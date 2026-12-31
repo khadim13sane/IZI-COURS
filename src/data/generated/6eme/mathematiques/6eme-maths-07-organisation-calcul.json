@@ -1,0 +1,492 @@
+{
+  "id": "6eme-maths-07-organisation-calcul",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Organisation d’un calcul",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Calculer une expression avec ou sans parenthèses en respectant les priorités.",
+    "Calculer de gauche à droite une suite d’additions et de soustractions, ou de multiplications et de divisions.",
+    "Utiliser la distributivité pour développer ou factoriser et calculer mentalement.",
+    "Traduire un problème par une expression numérique et la calculer."
+  ],
+  "prerequis": [
+    "Les quatre opérations sur les décimaux.",
+    "Tables de multiplication.",
+    "Calcul mental sur les multiples de 10 et de 100."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $3 \\times 6$ ?",
+      "options": [
+        "$9$",
+        "$18$",
+        "$36$",
+        "$12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3 \\times 6 = 18$."
+    },
+    {
+      "question": "Combien font $25 - 18$ ?",
+      "options": [
+        "$7$",
+        "$43$",
+        "$17$",
+        "$8$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$18 + 7 = 25$."
+    },
+    {
+      "question": "Combien font $14 \\times 100$ ?",
+      "options": [
+        "$114$",
+        "$1,400$",
+        "$140$",
+        "$14,000$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ajoute deux zéros."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les priorités opératoires",
+      "introduction": [
+        "À la librairie de Rufisque, Fatou achète une trousse à $1\\,200$ FCFA et $3$ cahiers à $450$ FCFA l'un. Elle écrit $1\\,200 + 3 \\times 450$. Si l'on calculait de gauche à droite sans règle, on trouverait $1\\,203 \\times 450$, un résultat absurde. Pour que tout le monde obtienne le même résultat, les mathématiciens ont fixé des règles de priorité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Parenthèses, puis multiplications et divisions, puis additions et soustractions",
+          "contenu": [
+            "Dans une expression, on effectue **d'abord les calculs entre parenthèses**, en commençant par les parenthèses les plus intérieures. Ensuite, on effectue les **multiplications et les divisions**. Enfin, on effectue les **additions et les soustractions**. Pour la facture de Fatou, il faut d'abord calculer le prix des cahiers : $3 \\times 450 = 1\\,350$, puis ajouter la trousse : $1\\,200 + 1\\,350 = 2\\,550$ FCFA.",
+            "Les parenthèses permettent de changer l'ordre naturel des calculs. Comparons $25 - 3 \\times 4 + 2$ et $25 - 3 \\times (4 + 2)$. Dans le premier cas, on calcule $3 \\times 4 = 12$ puis $25 - 12 + 2 = 15$. Dans le second, on calcule $4 + 2 = 6$, puis $3 \\times 6 = 18$, puis $25 - 18 = 7$. Les deux expressions ont les mêmes nombres mais pas le même résultat.",
+            "On présente le calcul ligne par ligne : on recopie l'expression en remplaçant à chaque ligne **une seule opération** par son résultat, et on garde le signe égal bien aligné. Cette présentation évite les oublis et permet au lecteur de suivre chaque étape."
+          ],
+          "attention": "Méthode et pièges fréquents : à priorité égale, on calcule de gauche à droite. Ainsi $18 - 5 + 3 = 13 + 3 = 16$ et non $18 - 8 = 10$ ; de même $24 \\div 4 \\times 2 = 12$ et non $3$. Ne calcule jamais une addition avant une multiplication qui la précède ou la suit. Recopie toujours ce que tu n'as pas encore calculé, et vérifie à la fin que toutes les parenthèses ont disparu.",
+          "formules": [
+            "A = 25 - 3 \\times (4 + 2) = 25 - 3 \\times 6 = 25 - 18 = 7"
+          ],
+          "tableau": {
+            "titre": "Ordre des opérations",
+            "headers": [
+              "Priorité",
+              "Opérations concernées",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "1re",
+                "Calculs entre parenthèses",
+                "$(4 + 2) = 6$"
+              ],
+              [
+                "2e",
+                "Multiplications et divisions",
+                "$3 \\times 6 = 18$"
+              ],
+              [
+                "3e",
+                "Additions et soustractions",
+                "$25 - 18 = 7$"
+              ],
+              [
+                "Égalité",
+                "Même priorité : de gauche à droite",
+                "$24 \\div 4 \\times 2 = 6 \\times 2 = 12$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Parenthèses imbriquées",
+          "contenu": [
+            "Quand une parenthèse en contient une autre, on commence par la plus intérieure. Pour $E = 50 - (3 \\times (2 + 4) + 8)$, on calcule d'abord $2 + 4 = 6$, ce qui donne $50 - (3 \\times 6 + 8)$. Dans la grande parenthèse, la multiplication passe avant l'addition : $3 \\times 6 = 18$, puis $18 + 8 = 26$. Enfin $50 - 26 = 24$.",
+            "Le **quotient** s'écrit parfois avec une barre de fraction, qui joue le rôle de parenthèses : $\\dfrac{15 + 5}{7 - 3}$ signifie $(15 + 5) \\div (7 - 3) = 20 \\div 4 = 5$. Dans une expression avec des décimaux, les règles restent identiques : $12{,}5 + 2{,}5 \\times 4 = 12{,}5 + 10 = 22{,}5$."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-07-priorites"
+      ]
+    },
+    {
+      "titre": "La distributivité et le calcul réfléchi",
+      "introduction": [
+        "Certains calculs se simplifient en les reformulant. La distributivité de la multiplication par rapport à l'addition et à la soustraction permet de calculer de tête des produits qui paraissent difficiles, comme $14 \\times 102$ ou $25 \\times 48$."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Développer pour calculer plus vite",
+          "contenu": [
+            "**Propriété (distributivité)** : pour tous nombres $k$, $a$ et $b$, $k \\times (a + b) = k \\times a + k \\times b$ et $k \\times (a - b) = k \\times a - k \\times b$. On « distribue » le facteur $k$ sur chaque terme de la parenthèse.",
+            "Pour calculer $14 \\times 102$, on écrit $102 = 100 + 2$ : $14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,400 + 28 = 1\\,428$. Pour $25 \\times 48$, on écrit $48 = 50 - 2$ : $25 \\times 48 = 25 \\times 50 - 25 \\times 2 = 1\\,250 - 50 = 1\\,200$. On choisit la décomposition qui fait apparaître des multiples de $10$ ou de $100$.",
+            "Un commerçant du marché Sandaga vend $12$ pagnes à $2\\,500$ FCFA. Il calcule $12 \\times 2\\,500 = 10 \\times 2\\,500 + 2 \\times 2\\,500 = 25\\,000 + 5\\,000 = 30\\,000$ FCFA. Cette méthode évite la multiplication posée et réduit les erreurs."
+          ],
+          "formules": [
+            "k \\times (a + b) = k \\times a + k \\times b \\qquad k \\times (a - b) = k \\times a - k \\times b"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Développer",
+              "enonce": "Calculer de tête $14 \\times 102$ puis $25 \\times 48$.",
+              "etapes": [
+                "$102 = 100 + 2$, donc $14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,400 + 28$.",
+                "$48 = 50 - 2$, donc $25 \\times 48 = 25 \\times 50 - 25 \\times 2 = 1\\,250 - 50$."
+              ],
+              "conclusion": "$14 \\times 102 = 1\\,428$ et $25 \\times 48 = 1\\,200$."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Factoriser pour calculer plus vite",
+          "contenu": [
+            "La distributivité se lit aussi dans l'autre sens : quand deux produits ont un **facteur commun**, on le met en évidence. Pour $B = 7{,}5 \\times 6{,}4 + 7{,}5 \\times 3{,}6$, le facteur commun est $7{,}5$ : $B = 7{,}5 \\times (6{,}4 + 3{,}6) = 7{,}5 \\times 10 = 75$. Le calcul devient immédiat.",
+            "De même $8 \\times 37 + 8 \\times 63 = 8 \\times (37 + 63) = 8 \\times 100 = 800$, et $9 \\times 15 - 9 \\times 5 = 9 \\times (15 - 5) = 90$. Factoriser est utile quand la somme ou la différence des autres facteurs donne un nombre rond."
+          ],
+          "methode": {
+            "titre": "Calculer une expression",
+            "etapes": [
+              "Repérer les parenthèses et commencer par les plus intérieures.",
+              "Effectuer les multiplications et les divisions, de gauche à droite.",
+              "Effectuer les additions et les soustractions, de gauche à droite.",
+              "Recopier l’expression à chaque ligne en ne calculant qu’une opération à la fois, puis vérifier avec un ordre de grandeur."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Traduire un problème par une expression",
+      "introduction": [
+        "Un problème de la vie courante se résume souvent en une seule expression qui contient tous les calculs. L'écrire permet de vérifier la logique du raisonnement avant de calculer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Écrire puis calculer",
+          "contenu": [
+            "Fatou achète une trousse à $1\\,200$ FCFA, $3$ cahiers à $450$ FCFA l'un et $2$ stylos à $250$ FCFA l'un. Sa dépense est $1\\,200 + 3 \\times 450 + 2 \\times 250 = 1\\,200 + 1\\,350 + 500 = 3\\,050$ FCFA. Si elle paie avec un billet de $5\\,000$ FCFA, la monnaie rendue se note $5\\,000 - (1\\,200 + 3 \\times 450 + 2 \\times 250) = 5\\,000 - 3\\,050 = 1\\,950$ FCFA. La parenthèse regroupe toute la dépense avant la soustraction.",
+            "Pour une sortie scolaire, on écrit le coût total comme une somme de produits : prix de chaque car multiplié par le nombre de cars, plus le coût par élève multiplié par le nombre d'élèves. Les parenthèses servent à regrouper ce qui est payé **par chaque élève** avant de multiplier par l'effectif."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Placer des parenthèses",
+          "contenu": [
+            "On peut changer le résultat d'une expression en plaçant des parenthèses. Avec $5 + 3 \\times 2$, on trouve $5 + 6 = 11$ sans parenthèses, mais $(5 + 3) \\times 2 = 16$ avec. Avec $20 - 8 \\div 4$, on trouve $20 - 2 = 18$, alors que $(20 - 8) \\div 4 = 3$.",
+            "Les parenthèses ne sont donc jamais décoratives : elles indiquent quel groupe de nombres on traite en premier. Dans une facture, un devis ou un emploi du temps, une parenthèse oubliée change le prix final."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Priorités",
+      "enonce": "Calculer : $A = 25 - 3 \\times (4 + 2)$ ; $B = 18 - 5 + 3$ ; $C = 24 \\div 4 \\times 2$ ; $D = 40 - (12 - 2 \\times 3) \\div 2$.",
+      "corrige_etapes": [
+        "$A = 25 - 3 \\times 6 = 25 - 18 = 7$ ; $B = 13 + 3 = 16$ ; $C = 6 \\times 2 = 12$.",
+        "Pour $D$ : $2 \\times 3 = 6$ puis $12 - 6 = 6$ dans la parenthèse.",
+        "$D = 40 - 6 \\div 2 = 40 - 3 = 37$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Parenthèses imbriquées",
+      "enonce": "Calculer : $E = 50 - (3 \\times (2 + 4) + 8)$ ; $F = (15 + 5) \\div (7 - 3)$ ; $G = 12{,}5 + 2{,}5 \\times 4$.",
+      "corrige_etapes": [
+        "$E$ : $2 + 4 = 6$, puis $3 \\times 6 = 18$, puis $18 + 8 = 26$ ; $E = 50 - 26 = 24$.",
+        "$F = 20 \\div 4 = 5$.",
+        "$G = 12{,}5 + 10 = 22{,}5$ : la multiplication passe avant l'addition."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul réfléchi",
+      "enonce": "Calculer de tête en utilisant la distributivité : $14 \\times 102$ ; $25 \\times 48$ ; $7{,}5 \\times 6{,}4 + 7{,}5 \\times 3{,}6$.",
+      "corrige_etapes": [
+        "$14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,400 + 28 = 1\\,428$.",
+        "$25 \\times 48 = 25 \\times 50 - 25 \\times 2 = 1\\,250 - 50 = 1\\,200$.",
+        "$7{,}5 \\times (6{,}4 + 3{,}6) = 7{,}5 \\times 10 = 75$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La facture de Fatou",
+      "enonce": "À Rufisque, Fatou achète une trousse à $1\\,200$ FCFA, $3$ cahiers à $450$ FCFA l'un et $2$ stylos à $250$ FCFA l'un. 1) Écrire puis calculer sa dépense. 2) Elle paie avec $5\\,000$ FCFA : écrire en une seule expression la monnaie rendue. 3) Calculer cette monnaie.",
+      "corrige_etapes": [
+        "1) $1\\,200 + 3 \\times 450 + 2 \\times 250 = 1\\,200 + 1\\,350 + 500 = 3\\,050$ FCFA.",
+        "2) $5\\,000 - (1\\,200 + 3 \\times 450 + 2 \\times 250)$ : la parenthèse regroupe la dépense.",
+        "3) $5\\,000 - 3\\,050 = 1\\,950$ FCFA rendus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Placer des parenthèses",
+      "enonce": "1) Calculer $5 + 3 \\times 2$ puis $(5 + 3) \\times 2$. 2) Calculer $20 - 8 \\div 4$ puis $(20 - 8) \\div 4$. 3) Que remarque-t-on ?",
+      "corrige_etapes": [
+        "1) $5 + 3 \\times 2 = 5 + 6 = 11$ et $(5 + 3) \\times 2 = 8 \\times 2 = 16$.",
+        "2) $20 - 8 \\div 4 = 20 - 2 = 18$ et $(20 - 8) \\div 4 = 12 \\div 4 = 3$.",
+        "3) Les parenthèses changent l'ordre des calculs, donc le résultat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La sortie à Kaolack",
+      "enonce": "Une classe de $36$ élèves de 6ème organise une sortie à Kaolack. Elle loue $2$ cars à $45\\,000$ FCFA l'un. Chaque élève paie un repas à $1\\,500$ FCFA et une entrée à $500$ FCFA. 1) Écrire en une expression le coût total. 2) Calculer ce coût. 3) Quelle part revient à chaque élève ? 4) Vérifier $36 \\times (1\\,500 + 500)$ avec la distributivité.",
+      "corrige_etapes": [
+        "1) $2 \\times 45\\,000 + 36 \\times (1\\,500 + 500)$ : la parenthèse regroupe ce que paie chaque élève.",
+        "2) $90\\,000 + 36 \\times 2\\,000 = 90\\,000 + 72\\,000 = 162\\,000$ FCFA.",
+        "3) $162\\,000 \\div 36 = 4\\,500$ FCFA par élève.",
+        "4) $36 \\times 1\\,500 + 36 \\times 500 = 54\\,000 + 18\\,000 = 72\\,000$ : on retrouve le même résultat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "$25 - 3 \\times (4 + 2)$ vaut :",
+      "options": [
+        "$7$",
+        "$132$",
+        "$19$",
+        "$11$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 + 2 = 6$, $3 \\times 6 = 18$, $25 - 18 = 7$."
+    },
+    {
+      "question": "$18 - 5 + 3$ vaut :",
+      "options": [
+        "$10$",
+        "$16$",
+        "$20$",
+        "$26$"
+      ],
+      "correctIndex": 1,
+      "explanation": "De gauche à droite : 13 puis 16."
+    },
+    {
+      "question": "$24 \\div 4 \\times 2$ vaut :",
+      "options": [
+        "$3$",
+        "$12$",
+        "$48$",
+        "$6$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$24 \\div 4 = 6$ puis $6 \\times 2 = 12$."
+    },
+    {
+      "question": "Dans $5 + 3 \\times 2$, on calcule d'abord :",
+      "options": [
+        "$5 + 3$",
+        "$3 \\times 2$",
+        "tout de gauche à droite",
+        "la soustraction"
+      ],
+      "correctIndex": 1,
+      "explanation": "La multiplication est prioritaire sur l’addition."
+    },
+    {
+      "question": "$14 \\times 102$ vaut :",
+      "options": [
+        "$1\\,428$",
+        "$1\\,428{,}2$",
+        "$1\\,400$",
+        "$1\\,442$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$14 \\times 100 + 14 \\times 2$."
+    },
+    {
+      "question": "$25 \\times 48$ vaut :",
+      "options": [
+        "$1\\,200$",
+        "$1\\,250$",
+        "$1\\,150$",
+        "$1\\,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$25 \\times 50 - 25 \\times 2 = 1\\,200$."
+    },
+    {
+      "question": "$k \\times (a + b)$ est égal à :",
+      "options": [
+        "$k \\times a + k \\times b$",
+        "$k \\times a + b$",
+        "$k + a \\times b$",
+        "$k \\times a \\times b$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On distribue le facteur sur chaque terme."
+    },
+    {
+      "question": "Le facteur commun de $7{,}5 \\times 6{,}4 + 7{,}5 \\times 3{,}6$ est :",
+      "options": [
+        "$6{,}4$",
+        "$7{,}5$",
+        "$3{,}6$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On factorise : $7{,}5 \\times (6{,}4 + 3{,}6)$."
+    },
+    {
+      "question": "$(20 - 8) \\div 4$ vaut :",
+      "options": [
+        "$3$",
+        "$18$",
+        "$12$",
+        "$6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$12 \\div 4 = 3$."
+    },
+    {
+      "question": "Que fait-on en premier dans $50 - (3 \\times (2 + 4) + 8)$ ?",
+      "options": [
+        "$2 + 4$",
+        "$3 \\times 2$",
+        "$50 - 3$",
+        "$4 + 8$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On commence par la parenthèse la plus intérieure."
+    },
+    {
+      "question": "$12{,}5 + 2{,}5 \\times 4$ vaut :",
+      "options": [
+        "$22{,}5$",
+        "$60$",
+        "$15$",
+        "$37{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2{,}5 \\times 4 = 10$ puis $12{,}5 + 10$."
+    }
+  ],
+  "fiche_memo": [
+    "Parenthèses d’abord, puis multiplications et divisions, puis additions et soustractions.",
+    "À priorité égale, on calcule de gauche à droite.",
+    "Distributivité : $k \\times (a + b) = k \\times a + k \\times b$.",
+    "On factorise en mettant le facteur commun en évidence.",
+    "Parenthèses imbriquées : on commence par la plus intérieure.",
+    "Écrire le calcul ligne par ligne, une seule opération à chaque fois."
+  ],
+  "lexique": [
+    {
+      "terme": "Priorité opératoire",
+      "definition": "Ordre dans lequel on effectue les opérations."
+    },
+    {
+      "terme": "Parenthèses",
+      "definition": "Signes qui regroupent des calculs à faire en premier."
+    },
+    {
+      "terme": "Distributivité",
+      "definition": "Propriété qui relie la multiplication à l’addition et à la soustraction."
+    },
+    {
+      "terme": "Développer",
+      "definition": "Transformer un produit en somme ou en différence."
+    },
+    {
+      "terme": "Factoriser",
+      "definition": "Transformer une somme en produit en utilisant un facteur commun."
+    },
+    {
+      "terme": "Facteur",
+      "definition": "Nombre que l’on multiplie."
+    },
+    {
+      "terme": "Expression numérique",
+      "definition": "Suite de nombres et d’opérations."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quel est l’ordre des priorités ?",
+      "back": "Parenthèses, puis × et ÷, puis + et −."
+    },
+    {
+      "tag": "Piège",
+      "front": "Combien vaut $18 - 5 + 3$ ?",
+      "back": "$16$, car on calcule de gauche à droite."
+    },
+    {
+      "tag": "Astuce",
+      "front": "Comment calculer $14 \\times 102$ ?",
+      "back": "$14 \\times 100 + 14 \\times 2 = 1\\,428$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est la distributivité ?",
+      "back": "$k \\times (a + b) = k \\times a + k \\times b$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que faire avec deux parenthèses imbriquées ?",
+      "back": "Commencer par la plus intérieure."
+    },
+    {
+      "tag": "Usage",
+      "front": "À quoi servent les parenthèses ?",
+      "back": "À regrouper des calculs et à changer l’ordre des opérations."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Respecter les priorités opératoires (parenthèses, puis multiplications et divisions, puis additions et soustractions), calculer de gauche à droite à priorité égale, utiliser la distributivité pour calculer vite et traduire un problème par une expression.",
+  "schemas": [
+    {
+      "id": "6e-maths-07-priorites",
+      "titre": "Priorités opératoires",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ordre des calculs : parenthèses, puis multiplications et divisions, puis additions et soustractions, et la distributivité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Organiser un calcul</text>\n  <rect x=\"30\" y=\"44\" width=\"330\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">A = 25 − 3 × (4 + 2)</text>\n  <rect x=\"50\" y=\"84\" width=\"290\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"107\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1) parenthèses : 4 + 2 = 6</text>\n  <rect x=\"50\" y=\"128\" width=\"290\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"151\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2) multiplication : 3 × 6 = 18</text>\n  <rect x=\"50\" y=\"172\" width=\"290\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">3) soustraction : 25 − 18 = 7</text>\n  <text x=\"195\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"18\" font-weight=\"700\" fill=\"#10B981\">A = 7</text>\n  <text x=\"195\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de gauche à droite à priorité égale</text>\n  <rect x=\"380\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Distributivité</text>\n  <text x=\"535\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">k × (a + b) = k × a + k × b</text>\n  <text x=\"535\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">14 × 102 = 14 × 100 + 14 × 2</text>\n  <text x=\"535\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">= 1 400 + 28 = 1 428</text>\n  <rect x=\"380\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pièges</text>\n  <text x=\"535\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">18 − 5 + 3 = 16 (et non 10)</text>\n  <text x=\"535\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">24 ÷ 4 × 2 = 12 (et non 3)</text>\n  <text x=\"535\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">on ne saute jamais l’ordre</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On calcule d'abord la parenthèse, puis la multiplication, puis la soustraction : $25 - 3 \\times (4 + 2) = 7$."
+        },
+        {
+          "num": 2,
+          "label": "La distributivité : $14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,428$."
+        },
+        {
+          "num": 3,
+          "label": "À priorité égale, on calcule de gauche à droite : $18 - 5 + 3 = 16$."
+        }
+      ]
+    }
+  ]
+}

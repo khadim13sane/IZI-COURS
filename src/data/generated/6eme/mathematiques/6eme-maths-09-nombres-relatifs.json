@@ -1,0 +1,494 @@
+{
+  "id": "6eme-maths-09-nombres-relatifs",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Nombres décimaux relatifs",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Comprendre et utiliser les nombres décimaux positifs et négatifs.",
+    "Déterminer l’opposé d’un nombre relatif.",
+    "Comparer et ranger des nombres relatifs en s’aidant d’une droite graduée.",
+    "Additionner et soustraire deux nombres décimaux relatifs simples."
+  ],
+  "prerequis": [
+    "Nombres décimaux arithmétiques et comparaison.",
+    "Droite graduée.",
+    "Addition et soustraction des décimaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel nombre est le plus grand ?",
+      "options": [
+        "$0{,}5$",
+        "$0{,}05$",
+        "$0{,}005$",
+        "$0{,}050$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comparer les dixièmes : 5 dixièmes est le plus grand."
+    },
+    {
+      "question": "Combien font $8{,}5 - 2$ ?",
+      "options": [
+        "$6{,}5$",
+        "$10{,}5$",
+        "$6{,}3$",
+        "$7{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8{,}5 - 2 = 6{,}5$."
+    },
+    {
+      "question": "Sur une droite graduée orientée vers la droite, un nombre est plus grand quand il est :",
+      "options": [
+        "plus à gauche",
+        "plus à droite",
+        "plus petit",
+        "au centre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les nombres augmentent vers la droite."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Positifs, négatifs et opposés",
+      "introduction": [
+        "Dans un ascenseur d'un immeuble du Plateau à Dakar, le rez-de-chaussée est noté $0$, les étages $+1$, $+2$, $+3$ et les sous-sols du parking $-1$ et $-2$. De même, un congélateur du marché affiche $-18\\,^\\circ$C, et un compte qui doit de l'argent à la banque affiche un solde de $-1\\,500$ FCFA. Pour décrire ces situations, on a besoin de nombres précédés d'un signe : les nombres **relatifs**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Nombres relatifs et opposé",
+          "contenu": [
+            "Un **nombre décimal relatif** est formé d'un **signe** ($+$ ou $-$) et d'une **distance à zéro**, qui est un décimal arithmétique. Les nombres précédés de $+$ sont **positifs** ; on peut omettre le signe : $+4{,}5 = 4{,}5$. Les nombres précédés de $-$ sont **négatifs**, comme $-3{,}2$. Le nombre $0$ est à la fois positif et négatif : il n'a pas de signe.",
+            "Deux nombres sont **opposés** lorsqu'ils ont la **même distance à zéro** et des **signes contraires**. L'opposé de $+5{,}4$ est $-5{,}4$, l'opposé de $-3{,}2$ est $+3{,}2$, et l'opposé de $0$ est $0$. Sur la droite graduée, deux nombres opposés sont symétriques par rapport à l'origine $O$.",
+            "Quand on ajoute deux nombres opposés, on obtient $0$ : $(+5{,}4) + (-5{,}4) = 0$. C'est la situation du commerçant qui doit $1\\,500$ FCFA et qui rembourse exactement $1\\,500$ FCFA : sa dette disparaît."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le **signe** et la **distance à zéro**. Le nombre $-12$ a pour distance à zéro $12$, pas $-12$. L'opposé d'un nombre négatif est positif : l'opposé de $-3{,}2$ est $+3{,}2$, et non $-3{,}2$. Pour trouver l'opposé, change seulement le signe et garde la distance. Un nombre sans signe devant est positif.",
+          "formules": [
+            "a + (-a) = 0 \\qquad \\text{opposé de } (-a) = +a"
+          ],
+          "tableau": {
+            "titre": "Opposés",
+            "headers": [
+              "Nombre",
+              "Opposé",
+              "Distance à zéro"
+            ],
+            "rows": [
+              [
+                "$+5{,}4$",
+                "$-5{,}4$",
+                "$5{,}4$"
+              ],
+              [
+                "$-3{,}2$",
+                "$+3{,}2$",
+                "$3{,}2$"
+              ],
+              [
+                "$-12$",
+                "$+12$",
+                "$12$"
+              ],
+              [
+                "$0$",
+                "$0$",
+                "$0$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Comparer et ranger sur une droite graduée",
+          "contenu": [
+            "Sur une droite graduée orientée vers la droite, **plus un nombre est à droite, plus il est grand**. Donc tout nombre positif est supérieur à tout nombre négatif, et $0$ est supérieur à tout nombre négatif. Pour deux nombres positifs, on compare les distances à zéro. Pour deux nombres **négatifs**, c'est le contraire : le plus grand est celui qui est le plus proche de $0$.",
+            "Ainsi $-2 > -8$, car $-2$ est plus près de $0$ que $-8$. De même $-0{,}5 < -0{,}05$, car $0{,}5 > 0{,}05$. Pour **ranger** des nombres dans l'ordre croissant, on écrit d'abord les négatifs du plus éloigné de zéro au plus proche, puis $0$, puis les positifs : $-7 < -3{,}5 < -0{,}5 < 0 < 2$.",
+            "Par une journée froide en montagne, $-12\\,^\\circ$C est plus froid que $-3\\,^\\circ$C. Le sens du langage quotidien aide à vérifier : un solde de $-12\\,000$ FCFA est pire qu'un solde de $-3\\,000$ FCFA."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-09-relatifs"
+      ]
+    },
+    {
+      "titre": "Additionner des nombres relatifs",
+      "introduction": [
+        "Pour suivre l'évolution d'un solde ou d'une température, on additionne des nombres relatifs. La règle dépend des signes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Même signe ou signes contraires",
+          "contenu": [
+            "**Même signe** : on garde le signe commun et on additionne les distances à zéro. $(-4) + (-2{,}5) = -6{,}5$ : on a perdu $4$ puis encore $2{,}5$, soit $6{,}5$ en tout. De même $(+3) + (+5) = +8$.",
+            "**Signes contraires** : on garde le signe de celui qui a la plus grande distance à zéro, et on **soustrait** les distances à zéro. $(-7) + (+3) = -4$, car $7 > 3$ et le signe est $-$ ; $(+8{,}5) + (-2) = +6{,}5$, car $8{,}5 > 2$ et le signe est $+$. Si les distances sont égales, le résultat est $0$ : $(-6) + (+6) = 0$.",
+            "Moussa doit $1\\,500$ FCFA : son solde est $-1\\,500$. Il reçoit $4\\,000$ FCFA : $(-1\\,500) + (+4\\,000) = +2\\,500$. Il dépense ensuite $3\\,000$ FCFA : $(+2\\,500) + (-3\\,000) = -500$. Son solde final est $-500$ FCFA : il doit de nouveau $500$ FCFA."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Additionner",
+              "enonce": "Calculer $(-4) + (-2{,}5)$, $(-7) + (+3)$ et $(+8{,}5) + (-2)$.",
+              "etapes": [
+                "Même signe ($-$) : $4 + 2{,}5 = 6{,}5$, donc $(-4) + (-2{,}5) = -6{,}5$.",
+                "Signes contraires : $7 - 3 = 4$ et le signe est celui de $-7$ : $(-7) + (+3) = -4$.",
+                "Signes contraires : $8{,}5 - 2 = 6{,}5$, signe $+$ : $(+8{,}5) + (-2) = +6{,}5$."
+              ],
+              "conclusion": "Les résultats sont $-6{,}5$, $-4$ et $+6{,}5$."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Représenter une addition sur la droite",
+          "contenu": [
+            "Ajouter un nombre positif, c'est se déplacer vers la droite ; ajouter un nombre négatif, c'est se déplacer vers la gauche. Pour $(-7) + (+3)$, on part de $-7$ et on avance de $3$ vers la droite : on arrive en $-4$. Pour $(+2) + (-5)$, on part de $+2$ et on recule de $5$ : on arrive en $-3$.",
+            "Cette image est utile pour contrôler un résultat : si l'on ajoute un nombre positif, le résultat doit être plus à droite ; si l'on ajoute un nombre négatif, il doit être plus à gauche."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Soustraire des nombres relatifs",
+      "introduction": [
+        "Soustraire un relatif est le contraire d'ajouter, ce qui conduit à une règle très simple : on transforme toute soustraction en addition."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Soustraire, c’est ajouter l’opposé",
+          "contenu": [
+            "**Règle** : soustraire un nombre, c'est ajouter son opposé. $4 - (-3) = 4 + (+3) = 7$ ; $(-5) - (+2) = (-5) + (-2) = -7$ ; $(-2{,}5) - (-4) = (-2{,}5) + (+4) = +1{,}5$ ; $0 - (+9) = -9$.",
+            "On peut interpréter une soustraction comme un **écart** : la différence $(-2) - (-18)$ donne l'écart de température entre $-2\\,^\\circ$C et $-18\\,^\\circ$C. On calcule $(-2) + (+18) = +16$, soit $16$ degrés d'écart. Le nombre obtenu est toujours « arrivée moins départ »."
+          ],
+          "formules": [
+            "a - b = a + (\\text{opposé de } b)"
+          ],
+          "methode": {
+            "titre": "Soustraire deux relatifs",
+            "etapes": [
+              "Repérer la soustraction et le nombre que l’on retire.",
+              "Remplacer la soustraction par l’addition de l’opposé de ce nombre.",
+              "Appliquer la règle des signes de l’addition (même signe, signes contraires).",
+              "Contrôler avec la droite graduée et écrire la phrase réponse avec l’unité."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Problèmes de températures et d’altitudes",
+          "contenu": [
+            "Quand une température passe de $-7\\,^\\circ$C à $+4\\,^\\circ$C, la variation est $(+4) - (-7) = (+4) + (+7) = +11$ : le thermomètre a monté de $11$ degrés. Dans l'immeuble du Plateau, un ascenseur qui passe du sous-sol $-2$ au septième étage $+7$ parcourt $(+7) - (-2) = 9$ étages.",
+            "On fait toujours attention au sens : la différence « arrivée moins départ » est positive si l'on monte et négative si l'on descend. De $+4$ à $-7$, la variation est $(-7) - (+4) = -11$."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Opposés",
+      "enonce": "Donner l'opposé de $+5{,}4$ ; $-3{,}2$ ; $0$ ; $-12$. Quelle est la somme d'un nombre et de son opposé ?",
+      "corrige_etapes": [
+        "L'opposé de $+5{,}4$ est $-5{,}4$ ; celui de $-3{,}2$ est $+3{,}2$.",
+        "L'opposé de $0$ est $0$ ; celui de $-12$ est $+12$.",
+        "La somme d'un nombre et de son opposé vaut toujours $0$ : par exemple $(+12) + (-12) = 0$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Comparer et ranger",
+      "enonce": "Comparer $-12$ et $-3$ ; $-0{,}5$ et $-0{,}05$ ; $+2$ et $-8$. Puis ranger dans l'ordre croissant : $-3{,}5$ ; $2$ ; $-0{,}5$ ; $0$ ; $-7$.",
+      "corrige_etapes": [
+        "$-12 < -3$ car $-12$ est plus loin de $0$ vers la gauche.",
+        "$-0{,}5 < -0{,}05$ car $0{,}5 > 0{,}05$ ; $-8 < +2$ car un négatif est inférieur à un positif.",
+        "Ordre croissant : $-7 < -3{,}5 < -0{,}5 < 0 < 2$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Additions",
+      "enonce": "Calculer : $(-4) + (-2{,}5)$ ; $(-7) + (+3)$ ; $(+8{,}5) + (-2)$ ; $(-6) + (+6)$.",
+      "corrige_etapes": [
+        "$(-4) + (-2{,}5) = -6{,}5$ : même signe, on additionne $4$ et $2{,}5$.",
+        "$(-7) + (+3) = -4$ ; $(+8{,}5) + (-2) = +6{,}5$ : signes contraires, on soustrait les distances.",
+        "$(-6) + (+6) = 0$ : ce sont deux nombres opposés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Soustractions",
+      "enonce": "Calculer : $4 - (-3)$ ; $(-5) - (+2)$ ; $(-2{,}5) - (-4)$ ; $0 - (+9)$. Écrire d'abord chaque soustraction sous forme d'addition.",
+      "corrige_etapes": [
+        "$4 - (-3) = 4 + (+3) = 7$ ; $(-5) - (+2) = (-5) + (-2) = -7$.",
+        "$(-2{,}5) - (-4) = (-2{,}5) + (+4) = +1{,}5$.",
+        "$0 - (+9) = 0 + (-9) = -9$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le solde de Moussa",
+      "enonce": "Moussa doit $1\\,500$ FCFA à un ami : son solde est $-1\\,500$. Il reçoit $4\\,000$ FCFA puis dépense $3\\,000$ FCFA. 1) Calculer son solde après avoir reçu l'argent. 2) Calculer son solde final. 3) Doit-il de l'argent ? Combien ?",
+      "corrige_etapes": [
+        "1) $(-1\\,500) + (+4\\,000) = +2\\,500$ FCFA.",
+        "2) $(+2\\,500) + (-3\\,000) = -500$ FCFA.",
+        "3) Le solde est négatif : Moussa doit $500$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Températures et étages",
+      "enonce": "1) Ranger dans l'ordre croissant les températures $-18$ ; $-2$ ; $+4$ ; $-7$ ; $0$ (en degrés Celsius). 2) Calculer l'écart entre $-2$ et $-18$. 3) La température passe de $-7$ à $+4$ : calculer la variation. 4) Dans un immeuble du Plateau, un ascenseur passe du sous-sol $-2$ au septième étage : combien d'étages parcourt-il ?",
+      "corrige_etapes": [
+        "1) $-18 < -7 < -2 < 0 < +4$.",
+        "2) $(-2) - (-18) = (-2) + (+18) = +16$ : écart de $16$ degrés.",
+        "3) $(+4) - (-7) = (+4) + (+7) = +11$ : la température a monté de $11$ degrés.",
+        "4) $(+7) - (-2) = 9$ : l'ascenseur parcourt $9$ étages."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L'opposé de $-3{,}2$ est :",
+      "options": [
+        "$+3{,}2$",
+        "$-3{,}2$",
+        "$0{,}32$",
+        "$-0{,}32$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On change le signe, on garde la distance."
+    },
+    {
+      "question": "Quel nombre est le plus grand ?",
+      "options": [
+        "$-12$",
+        "$-3$",
+        "$-8$",
+        "$-20$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$-3$ est le plus près de $0$."
+    },
+    {
+      "question": "Le nombre $0$ est :",
+      "options": [
+        "positif seulement",
+        "négatif seulement",
+        "à la fois positif et négatif",
+        "ni l’un ni l’autre"
+      ],
+      "correctIndex": 2,
+      "explanation": "$0$ n'a pas de signe."
+    },
+    {
+      "question": "$(-4) + (-2{,}5)$ vaut :",
+      "options": [
+        "$-6{,}5$",
+        "$-1{,}5$",
+        "$6{,}5$",
+        "$1{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Même signe : on additionne les distances."
+    },
+    {
+      "question": "$(-7) + (+3)$ vaut :",
+      "options": [
+        "$-4$",
+        "$4$",
+        "$-10$",
+        "$10$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Signes contraires, le signe de $-7$ l'emporte."
+    },
+    {
+      "question": "La somme de deux nombres opposés vaut :",
+      "options": [
+        "$0$",
+        "$1$",
+        "le double",
+        "un nombre négatif"
+      ],
+      "correctIndex": 0,
+      "explanation": "$a + (-a) = 0$."
+    },
+    {
+      "question": "$4 - (-3)$ vaut :",
+      "options": [
+        "$7$",
+        "$1$",
+        "$-7$",
+        "$-1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 + (+3) = 7$."
+    },
+    {
+      "question": "Soustraire un nombre, c'est :",
+      "options": [
+        "ajouter son opposé",
+        "ajouter le nombre",
+        "multiplier par $-1$",
+        "le diviser"
+      ],
+      "correctIndex": 0,
+      "explanation": "$a - b = a + (-b)$."
+    },
+    {
+      "question": "Dans l'ordre croissant, $-7$ ; $2$ ; $-0{,}5$ se rangent :",
+      "options": [
+        "$-7 < -0{,}5 < 2$",
+        "$-0{,}5 < -7 < 2$",
+        "$2 < -0{,}5 < -7$",
+        "$-7 < 2 < -0{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Du plus à gauche au plus à droite."
+    },
+    {
+      "question": "Ajouter un nombre positif, c'est se déplacer :",
+      "options": [
+        "vers la droite",
+        "vers la gauche",
+        "vers zéro",
+        "sur place"
+      ],
+      "correctIndex": 0,
+      "explanation": "On avance dans le sens des nombres croissants."
+    },
+    {
+      "question": "Un solde passe de $-1\\,500$ à $+2\\,500$ FCFA. La variation est :",
+      "options": [
+        "$+4\\,000$",
+        "$-4\\,000$",
+        "$+1\\,000$",
+        "$-1\\,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2\\,500 - (-1\\,500) = 4\\,000$."
+    }
+  ],
+  "fiche_memo": [
+    "Un relatif est un signe et une distance à zéro.",
+    "Deux opposés ont la même distance à zéro et des signes contraires, leur somme vaut 0.",
+    "Sur la droite graduée, le plus grand est le plus à droite : −2 > −8.",
+    "Même signe : on garde le signe et on additionne les distances.",
+    "Signes contraires : signe du plus éloigné de 0, et on soustrait les distances.",
+    "Soustraire, c’est ajouter l’opposé : a − b = a + (−b)."
+  ],
+  "lexique": [
+    {
+      "terme": "Nombre relatif",
+      "definition": "Nombre muni d’un signe + ou −."
+    },
+    {
+      "terme": "Opposé",
+      "definition": "Nombre de même distance à zéro et de signe contraire."
+    },
+    {
+      "terme": "Distance à zéro",
+      "definition": "Valeur du nombre sans son signe."
+    },
+    {
+      "terme": "Positif",
+      "definition": "Nombre supérieur ou égal à zéro."
+    },
+    {
+      "terme": "Négatif",
+      "definition": "Nombre inférieur ou égal à zéro."
+    },
+    {
+      "terme": "Ordre croissant",
+      "definition": "Du plus petit au plus grand."
+    },
+    {
+      "terme": "Écart",
+      "definition": "Différence entre deux valeurs : arrivée moins départ."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’opposé de −3,2 ?",
+      "back": "C'est $+3{,}2$."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment comparer deux négatifs ?",
+      "back": "Le plus grand est le plus proche de 0."
+    },
+    {
+      "tag": "Somme",
+      "front": "Que vaut $a + (-a)$ ?",
+      "back": "$0$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment additionner deux relatifs de signes contraires ?",
+      "back": "On garde le signe du plus éloigné de 0 et on soustrait les distances."
+    },
+    {
+      "tag": "Soustraction",
+      "front": "Comment calcule-t-on $4 - (-3)$ ?",
+      "back": "$4 + (+3) = 7$."
+    },
+    {
+      "tag": "Usage",
+      "front": "Comment calcule-t-on un écart ?",
+      "back": "Arrivée moins départ."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Reconnaître les nombres positifs et négatifs, déterminer l’opposé d’un nombre, les comparer et les ranger sur une droite graduée, puis additionner et soustraire deux nombres décimaux relatifs.",
+  "schemas": [
+    {
+      "id": "6e-maths-09-relatifs",
+      "titre": "Droite graduée des relatifs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée des nombres relatifs avec les points A en −3 et B en +2, opposés et règle d’addition\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Nombres relatifs</text>\n  <rect x=\"30\" y=\"40\" width=\"660\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"50\" y1=\"95\" x2=\"660\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"660,87 676,95 660,103\" fill=\"#0F172A\"/>\n  <line x1=\"85\" y1=\"86\" x2=\"85\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"85\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−5</text><line x1=\"140\" y1=\"86\" x2=\"140\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"140\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−4</text><line x1=\"195\" y1=\"86\" x2=\"195\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−3</text><line x1=\"250\" y1=\"86\" x2=\"250\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"250\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−2</text><line x1=\"305\" y1=\"86\" x2=\"305\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"305\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−1</text><line x1=\"360\" y1=\"86\" x2=\"360\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">0</text><line x1=\"415\" y1=\"86\" x2=\"415\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"415\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+1</text><line x1=\"470\" y1=\"86\" x2=\"470\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"470\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+2</text><line x1=\"525\" y1=\"86\" x2=\"525\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"525\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+3</text><line x1=\"580\" y1=\"86\" x2=\"580\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"580\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+4</text><line x1=\"635\" y1=\"86\" x2=\"635\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"635\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+5</text>\n  <circle cx=\"195\" cy=\"95\" r=\"6\" fill=\"#E85D3F\"/><text x=\"195\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">A(−3)</text>\n  <circle cx=\"525\" cy=\"95\" r=\"6\" fill=\"#E85D3F\"/><text x=\"525\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">A’(+3)</text>\n  <circle cx=\"360\" cy=\"95\" r=\"6\" fill=\"#10B981\"/><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">O</text>\n  <text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus on va vers la droite, plus le nombre est grand : −3 &lt; +3</text>\n  <rect x=\"30\" y=\"166\" width=\"320\" height=\"108\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Additionner</text>\n  <text x=\"190\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">même signe : on ajoute les distances</text>\n  <text x=\"190\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(−4) + (−2,5) = −6,5</text>\n  <text x=\"190\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">signes contraires : on soustrait</text>\n  <text x=\"190\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(−7) + (+3) = −4</text>\n  <rect x=\"370\" y=\"166\" width=\"320\" height=\"108\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Soustraire</text>\n  <text x=\"530\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">a − b = a + (opposé de b)</text>\n  <text x=\"530\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4 − (−3) = 4 + (+3) = 7</text>\n  <text x=\"530\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(−5) − (+2) = −7</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Deux nombres opposés sont symétriques par rapport à $O$ : $-3$ et $+3$."
+        },
+        {
+          "num": 2,
+          "label": "Additionner : même signe, on ajoute les distances ; signes contraires, on les soustrait."
+        },
+        {
+          "num": 3,
+          "label": "Soustraire : $a - b = a + (\\text{opposé de } b)$."
+        }
+      ]
+    }
+  ]
+}

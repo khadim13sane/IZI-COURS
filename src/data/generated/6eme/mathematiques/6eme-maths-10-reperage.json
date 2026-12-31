@@ -1,0 +1,492 @@
+{
+  "id": "6eme-maths-10-reperage",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Repérage",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Lire l’abscisse d’un point sur une droite graduée et placer un point d’abscisse donnée.",
+    "Calculer la distance entre deux points d’une droite graduée.",
+    "Lire les coordonnées d’un point dans un repère du plan.",
+    "Placer un point connaissant ses coordonnées, sans inverser abscisse et ordonnée."
+  ],
+  "prerequis": [
+    "Nombres décimaux relatifs.",
+    "Droite graduée.",
+    "Usage de la règle et de l’équerre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel nombre est le plus petit ?",
+      "options": [
+        "$-3$",
+        "$-1$",
+        "$0$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plus à gauche sur la droite graduée."
+    },
+    {
+      "question": "Combien font $2{,}5 - (-1{,}5)$ ?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$-4$",
+        "$3{,}75$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2{,}5 + 1{,}5 = 4$."
+    },
+    {
+      "question": "Deux droites perpendiculaires se coupent avec un angle :",
+      "options": [
+        "droit",
+        "plat",
+        "aigu",
+        "nul"
+      ],
+      "correctIndex": 0,
+      "explanation": "Perpendiculaires : angle de 90 degrés."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Repérage sur une droite graduée",
+      "introduction": [
+        "Sur la route nationale qui relie Dakar à Thiès, des bornes kilométriques permettent de connaître sa position exacte. En mathématiques, on utilise une droite graduée définie par une **origine** $O$ d'abscisse $0$, un **sens** donné par une flèche et une **unité de longueur**. Chaque point de la droite correspond à un nombre relatif unique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Abscisse d’un point",
+          "contenu": [
+            "Sur une droite graduée, chaque point est repéré par un nombre relatif appelé son **abscisse**. On note $A(3{,}5)$ si l'abscisse du point $A$ est $3{,}5$. L'origine $O$ a pour abscisse $0$ ; les points à droite de $O$ ont une abscisse positive, ceux à gauche une abscisse négative.",
+            "Pour **placer** le point $B(-1{,}5)$ sur une droite graduée d'unité $1$ cm, on part de $O$ et on se déplace de $1{,}5$ cm vers la gauche. Pour **lire** l'abscisse d'un point, on compte les graduations entre $O$ et ce point, en tenant compte du sens et de la valeur d'une graduation (parfois $0{,}5$ ou $0{,}1$, pas toujours $1$).",
+            "La graduation doit être régulière : entre deux graduations consécutives, la même longueur correspond à la même différence de nombres. On vérifie toujours la valeur d'une graduation avant de lire une abscisse, comme on vérifie l'échelle d'une carte."
+          ],
+          "attention": "Méthode et pièges fréquents : lis d'abord la valeur d'une graduation, sinon tu comptes des unités de $0{,}5$ comme des unités entières. Une abscisse négative se place **à gauche** de l'origine : $-1{,}5$ n'est pas à droite de $O$. Ne confonds pas l'abscisse d'un point (un nombre) et sa distance à $O$ (un nombre positif) : $B(-1{,}5)$ est à la distance $1{,}5$ de $O$.",
+          "tableau": {
+            "titre": "Points d’une droite graduée",
+            "headers": [
+              "Point",
+              "Abscisse",
+              "Position par rapport à O"
+            ],
+            "rows": [
+              [
+                "A",
+                "$+2{,}5$",
+                "À droite, à 2,5 unités"
+              ],
+              [
+                "B",
+                "$-1{,}5$",
+                "À gauche, à 1,5 unité"
+              ],
+              [
+                "C",
+                "$+0{,}5$",
+                "À droite, à 0,5 unité"
+              ],
+              [
+                "O",
+                "$0$",
+                "Origine"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Distance entre deux points",
+          "contenu": [
+            "La distance entre deux points $A$ et $B$ d'une droite graduée s'obtient en soustrayant la plus petite abscisse à la plus grande. Pour $A(2{,}5)$ et $B(-1{,}5)$, on a $AB = 2{,}5 - (-1{,}5) = 2{,}5 + 1{,}5 = 4$ unités. Pour $B(-1{,}5)$ et $C(0{,}5)$, $BC = 0{,}5 - (-1{,}5) = 2$ unités.",
+            "Une distance est toujours **positive** : on ne l'écrit jamais $-4$. Si l'unité est le kilomètre, $AB = 4$ km. Sur la route nationale, deux bornes d'abscisses $38$ et $60$ sont distantes de $60 - 38 = 22$ km."
+          ],
+          "formules": [
+            "AB = (\\text{plus grande abscisse}) - (\\text{plus petite abscisse})"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-10-reperage"
+      ]
+    },
+    {
+      "titre": "Repérage dans le plan",
+      "introduction": [
+        "Pour repérer une position sur une feuille, sur un plan de quartier ou sur un écran, une seule droite ne suffit plus. On utilise **deux droites graduées perpendiculaires** qui se coupent en $O$ : c'est un repère du plan."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Abscisse et ordonnée",
+          "contenu": [
+            "Dans un repère, la droite graduée **horizontale** est l'**axe des abscisses**, la droite **verticale** est l'**axe des ordonnées**. Chaque point $M$ du plan est repéré par un couple de nombres relatifs $(x\\ ;\\ y)$ : $x$ est son **abscisse**, $y$ son **ordonnée**. On écrit $M(x\\ ;\\ y)$.",
+            "Pour **placer** $P(3\\ ;\\ -2)$, on part de $O$, on avance de $3$ unités vers la droite sur l'axe des abscisses, puis on **descend** de $2$ unités parallèlement à l'axe des ordonnées. Pour **lire** les coordonnées d'un point, on trace mentalement les perpendiculaires aux axes qui passent par ce point et on lit les graduations.",
+            "Le point $O$ a pour coordonnées $(0\\ ;\\ 0)$. Un point de l'axe des abscisses a pour ordonnée $0$, comme $(4\\ ;\\ 0)$. Un point de l'axe des ordonnées a pour abscisse $0$, comme $(0\\ ;\\ -3)$."
+          ],
+          "formules": [
+            "M(x\\ ;\\ y) \\quad x : \\text{abscisse (horizontal)} \\quad y : \\text{ordonnée (vertical)}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Placer et lire",
+              "enonce": "Placer $P(3\\ ;\\ -2)$ puis indiquer les coordonnées de $A$ si l'on avance de $3$ à droite et de $2$ vers le haut depuis $O$.",
+              "etapes": [
+                "On part de $O$ : $3$ unités vers la droite, puis $2$ unités vers le bas : on obtient $P(3\\ ;\\ -2)$.",
+                "$3$ à droite et $2$ vers le haut donnent le point $A(3\\ ;\\ 2)$."
+              ],
+              "conclusion": "$P(3\\ ;\\ -2)$ et $A(3\\ ;\\ 2)$ ont la même abscisse mais pas la même ordonnée."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Ne jamais inverser l’ordre",
+          "contenu": [
+            "Le couple $(x\\ ;\\ y)$ est **ordonné** : le point $A(2\\ ;\\ 5)$ n'est pas au même endroit que $B(5\\ ;\\ 2)$. On écrit toujours l'abscisse (horizontal) avant l'ordonnée (vertical). Pour s'en souvenir : on marche d'abord sur le sol, puis on monte l'escalier.",
+            "Dans le plan d'un quartier, la mosquée peut se trouver en $(2\\ ;\\ -1)$ et le lycée en $(2\\ ;\\ 3)$ : les deux bâtiments ont la même abscisse, donc ils sont alignés verticalement, à $3 - (-1) = 4$ carreaux l'un de l'autre."
+          ],
+          "methode": {
+            "titre": "Placer un point dans un repère",
+            "etapes": [
+              "Lire le couple (abscisse ; ordonnée) et repérer le signe de chaque nombre.",
+              "Partir de O et se déplacer sur l’axe des abscisses de |x| unités, à droite si x est positif, à gauche sinon.",
+              "Se déplacer parallèlement à l’axe des ordonnées de |y| unités, vers le haut si y est positif, vers le bas sinon.",
+              "Marquer le point, le nommer et vérifier en relisant ses coordonnées."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Utiliser un repère pour résoudre un problème",
+      "introduction": [
+        "Un repère permet de décrire des figures par des nombres et de calculer des longueurs sur des segments parallèles aux axes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Figures et longueurs dans le repère",
+          "contenu": [
+            "Plaçons $A(1\\ ;\\ 1)$, $B(5\\ ;\\ 1)$, $C(5\\ ;\\ 4)$ et $D(1\\ ;\\ 4)$. Les points $A$ et $B$ ont la même ordonnée : le segment $[AB]$ est horizontal et $AB = 5 - 1 = 4$ unités. Les points $B$ et $C$ ont la même abscisse : $[BC]$ est vertical et $BC = 4 - 1 = 3$ unités. Les quatre angles sont droits : $ABCD$ est un rectangle de périmètre $2 \\times (4 + 3) = 14$ unités et d'aire $4 \\times 3 = 12$ unités carrées.",
+            "Pour trouver un quatrième sommet, on s'appuie sur les longueurs : si $A(-3\\ ;\\ -1)$, $B(1\\ ;\\ -1)$ et $C(3\\ ;\\ 2)$, le segment $[AB]$ est horizontal de longueur $4$. Pour que $ABCD$ soit un parallélogramme, $[DC]$ doit lui aussi être horizontal de longueur $4$, donc $D(3 - 4\\ ;\\ 2) = D(-1\\ ;\\ 2)$."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Plan de quartier",
+          "contenu": [
+            "Sur un plan quadrillé de Dakar où un carreau représente $100$ m, le lycée est en $(2\\ ;\\ 3)$ et le marché en $(5\\ ;\\ 3)$. Les deux points ont la même ordonnée : ils sont sur la même rue horizontale, à $5 - 2 = 3$ carreaux, soit $300$ m. De la mosquée $(2\\ ;\\ -1)$ au lycée, on monte de $3 - (-1) = 4$ carreaux, soit $400$ m.",
+            "Quand on n'est pas sur une ligne parallèle à un axe, on se déplace en deux temps : d'abord horizontalement, puis verticalement, en comptant les carreaux de chaque déplacement."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Distances sur une droite graduée",
+      "enonce": "Sur une droite graduée d'unité $1$ cm, placer $A(2{,}5)$, $B(-1{,}5)$ et $C(0{,}5)$. Calculer $AB$, $BC$ et $AC$.",
+      "corrige_etapes": [
+        "$AB = 2{,}5 - (-1{,}5) = 2{,}5 + 1{,}5 = 4$ cm.",
+        "$BC = 0{,}5 - (-1{,}5) = 2$ cm.",
+        "$AC = 2{,}5 - 0{,}5 = 2$ cm. Comme $AB = BC + AC$, le point $C$ est entre $B$ et $A$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Lire des coordonnées",
+      "enonce": "On donne $A(3\\ ;\\ 2)$, $B(-2\\ ;\\ 3)$, $C(-3\\ ;\\ -2)$ et $D(2\\ ;\\ -3)$. Pour chaque point, décrire le déplacement depuis $O$.",
+      "corrige_etapes": [
+        "$A$ : $3$ à droite puis $2$ vers le haut ; $B$ : $2$ à gauche puis $3$ vers le haut.",
+        "$C$ : $3$ à gauche puis $2$ vers le bas ; $D$ : $2$ à droite puis $3$ vers le bas.",
+        "On lit toujours l'abscisse (horizontal) avant l'ordonnée (vertical)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Points particuliers",
+      "enonce": "Placer $P(3\\ ;\\ -2)$. Le point $(4\\ ;\\ 0)$ est-il sur un axe ? Même question pour $(0\\ ;\\ -3)$. $A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont-ils confondus ?",
+      "corrige_etapes": [
+        "$P$ : $3$ unités à droite de $O$ puis $2$ unités vers le bas.",
+        "$(4\\ ;\\ 0)$ est sur l'axe des abscisses ; $(0\\ ;\\ -3)$ est sur l'axe des ordonnées.",
+        "$A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont deux points différents : l'ordre abscisse-ordonnée compte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un rectangle dans le repère",
+      "enonce": "Placer $A(1\\ ;\\ 1)$, $B(5\\ ;\\ 1)$, $C(5\\ ;\\ 4)$ et $D(1\\ ;\\ 4)$. Calculer $AB$ et $BC$, puis le périmètre et l'aire de $ABCD$ en unités.",
+      "corrige_etapes": [
+        "$AB = 5 - 1 = 4$ (même ordonnée) et $BC = 4 - 1 = 3$ (même abscisse).",
+        "$ABCD$ a quatre angles droits : c'est un rectangle. Périmètre : $2 \\times (4 + 3) = 14$ unités.",
+        "Aire : $4 \\times 3 = 12$ unités carrées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le plan du quartier",
+      "enonce": "Sur un plan où un carreau représente $100$ m, le lycée est en $(2\\ ;\\ 3)$, le marché en $(5\\ ;\\ 3)$ et la mosquée en $(2\\ ;\\ -1)$. Calculer en mètres la distance du lycée au marché, puis de la mosquée au lycée, et la longueur du trajet mosquée, lycée, marché.",
+      "corrige_etapes": [
+        "Lycée-marché : même ordonnée, $5 - 2 = 3$ carreaux, soit $300$ m.",
+        "Mosquée-lycée : même abscisse, $3 - (-1) = 4$ carreaux, soit $400$ m.",
+        "Trajet complet : $400 + 300 = 700$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le quatrième sommet",
+      "enonce": "On donne $A(-3\\ ;\\ -1)$, $B(1\\ ;\\ -1)$ et $C(3\\ ;\\ 2)$. 1) Placer ces points dans un repère. 2) Calculer $AB$. 3) Déterminer les coordonnées de $D$ pour que $ABCD$ soit un parallélogramme. 4) Donner les coordonnées de $C'$, le point symétrique de $C$ par rapport à l'axe des ordonnées.",
+      "corrige_etapes": [
+        "1) $A$ est en bas à gauche, $B$ à droite de $A$ sur la même ligne, $C$ plus haut à droite.",
+        "2) $A$ et $B$ ont la même ordonnée : $AB = 1 - (-3) = 4$.",
+        "3) $[DC]$ doit être horizontal de longueur $4$ : $D(3 - 4\\ ;\\ 2) = D(-1\\ ;\\ 2)$.",
+        "4) Le symétrique de $C(3\\ ;\\ 2)$ par rapport à l'axe des ordonnées est $C'(-3\\ ;\\ 2)$ : l'abscisse change de signe, l'ordonnée ne change pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L'abscisse de l'origine $O$ est :",
+      "options": [
+        "$0$",
+        "$1$",
+        "$-1$",
+        "inconnue"
+      ],
+      "correctIndex": 0,
+      "explanation": "$O$ a pour abscisse $0$."
+    },
+    {
+      "question": "Dans $M(x\\ ;\\ y)$, $x$ est :",
+      "options": [
+        "l'abscisse",
+        "l'ordonnée",
+        "l'origine",
+        "le rayon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le premier nombre se lit sur l’axe horizontal."
+    },
+    {
+      "question": "L'axe des ordonnées est :",
+      "options": [
+        "vertical",
+        "horizontal",
+        "oblique",
+        "circulaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est vertical."
+    },
+    {
+      "question": "Pour placer $P(3\\ ;\\ -2)$, on va :",
+      "options": [
+        "3 à droite et 2 vers le bas",
+        "3 vers le haut et 2 à droite",
+        "2 à droite et 3 vers le bas",
+        "3 à gauche et 2 vers le haut"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abscisse positive : droite ; ordonnée négative : bas."
+    },
+    {
+      "question": "$A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont :",
+      "options": [
+        "deux points différents",
+        "le même point",
+        "symétriques par rapport à O",
+        "alignés avec O"
+      ],
+      "correctIndex": 0,
+      "explanation": "On ne peut pas inverser l’abscisse et l’ordonnée."
+    },
+    {
+      "question": "Un point de l'axe des abscisses a pour ordonnée :",
+      "options": [
+        "$0$",
+        "$1$",
+        "son abscisse",
+        "un nombre négatif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est à hauteur zéro."
+    },
+    {
+      "question": "Distance entre $A(2{,}5)$ et $B(-1{,}5)$ :",
+      "options": [
+        "$4$",
+        "$1$",
+        "$-4$",
+        "$3{,}75$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2{,}5 - (-1{,}5) = 4$."
+    },
+    {
+      "question": "Une distance est toujours :",
+      "options": [
+        "positive",
+        "négative",
+        "nulle",
+        "décimale"
+      ],
+      "correctIndex": 0,
+      "explanation": "On ne parle pas de distance négative."
+    },
+    {
+      "question": "$A(1\\ ;\\ 1)$ et $B(5\\ ;\\ 1)$ : $AB$ vaut :",
+      "options": [
+        "$4$",
+        "$6$",
+        "$5$",
+        "$1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Même ordonnée : $5 - 1 = 4$."
+    },
+    {
+      "question": "Deux points de même abscisse sont sur une droite :",
+      "options": [
+        "verticale",
+        "horizontale",
+        "oblique",
+        "parallèle à aucun axe"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’abscisse est la position horizontale, elle ne change pas."
+    },
+    {
+      "question": "Le repère du plan est formé de deux droites graduées :",
+      "options": [
+        "perpendiculaires",
+        "parallèles",
+        "confondues",
+        "sécantes obliques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les axes sont perpendiculaires en O."
+    }
+  ],
+  "fiche_memo": [
+    "Sur une droite graduée, chaque point a une abscisse, nombre relatif.",
+    "La distance AB est la plus grande abscisse moins la plus petite.",
+    "Dans un repère du plan : deux axes perpendiculaires en O.",
+    "Un point se note M(abscisse ; ordonnée) : horizontal puis vertical.",
+    "O a pour coordonnées (0 ; 0).",
+    "Deux points de même ordonnée sont sur une droite horizontale."
+  ],
+  "lexique": [
+    {
+      "terme": "Abscisse",
+      "definition": "Premier nombre, lu sur l’axe horizontal."
+    },
+    {
+      "terme": "Ordonnée",
+      "definition": "Deuxième nombre, lu sur l’axe vertical."
+    },
+    {
+      "terme": "Origine",
+      "definition": "Point O de coordonnées (0 ; 0)."
+    },
+    {
+      "terme": "Repère",
+      "definition": "Deux droites graduées perpendiculaires."
+    },
+    {
+      "terme": "Coordonnées",
+      "definition": "Couple (abscisse ; ordonnée) d’un point."
+    },
+    {
+      "terme": "Graduation",
+      "definition": "Repère régulier sur un axe."
+    },
+    {
+      "terme": "Axe",
+      "definition": "Droite graduée du repère."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Notation",
+      "front": "Comment note-t-on un point du plan ?",
+      "back": "M(abscisse ; ordonnée)."
+    },
+    {
+      "tag": "Ordre",
+      "front": "Quel nombre vient en premier ?",
+      "back": "L’abscisse, lue sur l’axe horizontal."
+    },
+    {
+      "tag": "Distance",
+      "front": "Comment calcule-t-on AB sur une droite graduée ?",
+      "back": "Plus grande abscisse moins plus petite."
+    },
+    {
+      "tag": "Origine",
+      "front": "Quelles sont les coordonnées de O ?",
+      "back": "$(0\\ ;\\ 0)$."
+    },
+    {
+      "tag": "Alignement",
+      "front": "Que dire de deux points de même ordonnée ?",
+      "back": "Ils sont sur une droite horizontale."
+    },
+    {
+      "tag": "Piège",
+      "front": "$A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont-ils confondus ?",
+      "back": "Non, ils sont à des endroits différents."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Repérer un point sur une droite graduée par son abscisse, calculer une distance, puis lire et placer un point dans un repère du plan par ses coordonnées (abscisse ; ordonnée).",
+  "schemas": [
+    {
+      "id": "6e-maths-10-reperage",
+      "titre": "Repérage dans le plan",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère du plan avec l’axe des abscisses, l’axe des ordonnées et les points A(3;2), B(−2;3), C(−3;−2) et D(2;−3)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Se repérer dans le plan</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"236\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"80\" y1=\"244\" x2=\"80\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"110\" y1=\"244\" x2=\"110\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"140\" y1=\"244\" x2=\"140\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"170\" y1=\"244\" x2=\"170\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"200\" y1=\"244\" x2=\"200\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"230\" y1=\"244\" x2=\"230\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"260\" y1=\"244\" x2=\"260\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"290\" y1=\"244\" x2=\"290\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"320\" y1=\"244\" x2=\"320\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"244\" x2=\"320\" y2=\"244\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"214\" x2=\"320\" y2=\"214\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"184\" x2=\"320\" y2=\"184\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"154\" x2=\"320\" y2=\"154\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"124\" x2=\"320\" y2=\"124\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"94\" x2=\"320\" y2=\"94\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/>\n  <line x1=\"74\" y1=\"154\" x2=\"328\" y2=\"154\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"200\" y1=\"250\" x2=\"200\" y2=\"56\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <text x=\"338\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">x</text>\n  <text x=\"210\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">y</text>\n  <text x=\"192\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">O</text>\n  <circle cx=\"290\" cy=\"94\" r=\"5\" fill=\"#E85D3F\"/><text x=\"294\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">A(3 ; 2)</text><circle cx=\"140\" cy=\"64\" r=\"5\" fill=\"#E85D3F\"/><text x=\"140\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">B(−2 ; 3)</text><circle cx=\"110\" cy=\"214\" r=\"5\" fill=\"#E85D3F\"/><text x=\"110\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">C(−3 ; −2)</text><circle cx=\"260\" cy=\"244\" r=\"5\" fill=\"#E85D3F\"/><text x=\"268\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">D(2 ; −3)</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Abscisse puis ordonnée</text>\n  <text x=\"540\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">(horizontal ; vertical)</text>\n  <text x=\"540\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">P(3 ; −2) : 3 à droite, 2 vers le bas</text>\n  <text x=\"540\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">A(2 ; 5) et B(5 ; 2) sont différents</text>\n  <rect x=\"390\" y=\"158\" width=\"300\" height=\"116\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sur une droite graduée</text>\n  <text x=\"540\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A(2,5)   B(−1,5)</text>\n  <text x=\"540\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AB = 2,5 − (−1,5) = 4</text>\n  <text x=\"540\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus grande abscisse − plus petite</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les coordonnées s'écrivent toujours $(\\text{abscisse} ; \\text{ordonnée})$ : horizontal d'abord, vertical ensuite."
+        },
+        {
+          "num": 2,
+          "label": "$A(3 ; 2)$ est dans le coin en haut à droite, $C(-3 ; -2)$ dans le coin en bas à gauche."
+        },
+        {
+          "num": 3,
+          "label": "Sur une droite graduée, $AB = 2{,}5 - (-1{,}5) = 4$."
+        }
+      ]
+    }
+  ]
+}

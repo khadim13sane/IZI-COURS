@@ -1,0 +1,495 @@
+{
+  "id": "6eme-maths-11-intro-geometrie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Introduction à la géométrie",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Connaître et noter un point, une droite (AB), une demi-droite [AB) et un segment [AB].",
+    "Utiliser correctement les symboles ∈ et ∉.",
+    "Distinguer le segment [AB] et sa longueur AB, et placer le milieu d’un segment.",
+    "Appliquer l’inégalité triangulaire pour savoir si trois longueurs peuvent former un triangle."
+  ],
+  "prerequis": [
+    "Utiliser une règle graduée.",
+    "Utiliser un compas.",
+    "Nombres décimaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $9 \\div 2$ ?",
+      "options": [
+        "$4{,}5$",
+        "$4$",
+        "$5$",
+        "$18$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4{,}5 \\times 2 = 9$."
+    },
+    {
+      "question": "Quel instrument sert à mesurer une longueur ?",
+      "options": [
+        "la règle graduée",
+        "le rapporteur",
+        "le compas seul",
+        "l’équerre seule"
+      ],
+      "correctIndex": 0,
+      "explanation": "La règle graduée donne la longueur."
+    },
+    {
+      "question": "Combien font $3 + 4$ ?",
+      "options": [
+        "$7$",
+        "$12$",
+        "$1$",
+        "$34$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 + 4 = 7$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Point, droite, demi-droite et segment",
+      "introduction": [
+        "En observant les objets autour de nous (une table, une règle, un fil tendu entre deux piquets dans une cour), la géométrie en retient des figures idéales : le **point**, la **droite** illimitée dans les deux sens, la **demi-droite** et le **segment**. Pour les nommer sans se tromper, on utilise des notations précises."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les notations",
+          "contenu": [
+            "Un **point** se note avec une lettre majuscule : $A$, $B$, $M$. Par deux points distincts $A$ et $B$ passe une **unique droite**, notée $(AB)$. Elle est illimitée des deux côtés. La **demi-droite** $[AB)$ a pour origine $A$ et passe par $B$ : elle est limitée en $A$ et illimitée du côté de $B$. Le **segment** $[AB]$ est la partie de droite limitée par $A$ et $B$.",
+            "La **longueur** du segment $[AB]$ est un nombre avec une unité, notée $AB$ **sans crochets ni parenthèses**. On écrit $AB = 4{,}5$ cm. On ne dit pas que le segment $[AB]$ « est égal » à $4{,}5$ cm : c'est sa longueur qui l'est. Deux segments ayant la même longueur sont dits **de même longueur**, ils ne sont pas forcément confondus.",
+            "On mesure $AB$ avec une règle graduée : on place le zéro sur $A$ et on lit la graduation en face de $B$. On reporte une longueur au compas en prenant l'écartement sur la règle, puis en piquant la pointe sèche sur le point de départ."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélange pas les trois types de parenthèses. $(AB)$ est une droite, $[AB)$ une demi-droite, $[AB]$ un segment, et $AB$ tout seul est un nombre. On écrit $AB = 6$ cm, jamais $[AB] = 6$ cm. Une droite ne s'arrête pas : on la trace au-delà des points $A$ et $B$ avec des flèches ou en la prolongeant, alors qu'un segment s'arrête nettement à ses extrémités.",
+          "tableau": {
+            "titre": "Vocabulaire et notations",
+            "headers": [
+              "Objet",
+              "Notation",
+              "Signification"
+            ],
+            "rows": [
+              [
+                "Droite passant par A et B",
+                "$(AB)$",
+                "Illimitée des deux côtés"
+              ],
+              [
+                "Demi-droite d’origine A passant par B",
+                "$[AB)$",
+                "Limitée en A, illimitée côté B"
+              ],
+              [
+                "Segment d’extrémités A et B",
+                "$[AB]$",
+                "Portion de droite limitée par A et B"
+              ],
+              [
+                "Longueur du segment [AB]",
+                "$AB$",
+                "Nombre avec une unité, ex. AB = 4,5 cm"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Appartenance et alignement",
+          "contenu": [
+            "Pour dire qu'un point appartient à une ligne, on écrit $\\in$ ; pour dire qu'il n'y appartient pas, $\\notin$. Si $I$ est sur le segment $[AB]$, on écrit $I \\in [AB]$. Ces symboles relient un **point** à une **ligne** : on n'écrit jamais $AB \\in \\dots$ avec une longueur.",
+            "Trois points sont **alignés** s'ils sont sur une même droite. Prenons $A$, $B$, $C$ alignés dans cet ordre avec $AB = 3$ cm et $BC = 2$ cm : alors $AC = 5$ cm. On a $B \\in [AC]$, $C \\in [AB)$ (la demi-droite d'origine $A$ passant par $B$ se prolonge au-delà de $B$), $C \\in (AB)$, mais $C \\notin [AB]$ et $A \\notin [BC)$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Appartenance",
+              "enonce": "Les points $A$, $B$, $C$ sont alignés dans cet ordre, avec $AB = 3$ cm et $BC = 2$ cm. Les affirmations $B \\in [AC]$, $C \\in [AB)$, $C \\in [AB]$ sont-elles vraies ?",
+              "etapes": [
+                "$B$ est entre $A$ et $C$ : $B \\in [AC]$ est vraie.",
+                "La demi-droite $[AB)$ commence en $A$ et passe par $B$, donc elle contient $C$ au-delà de $B$ : $C \\in [AB)$ est vraie.",
+                "Le segment $[AB]$ s'arrête en $B$ et $AB = 3 < AC = 5$ : $C \\in [AB]$ est fausse."
+              ],
+              "conclusion": "Les deux premières affirmations sont vraies, la troisième est fausse."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-11-notations"
+      ]
+    },
+    {
+      "titre": "Milieu d’un segment",
+      "introduction": [
+        "Le milieu d'un segment le partage en deux parties de même longueur. On l'utilise pour couper une corde en deux, pour trouver le centre d'une route ou d'une ligne de terrain."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Définition et construction",
+          "contenu": [
+            "Le **milieu** $I$ du segment $[AB]$ est le point du segment $[AB]$ tel que $AI = IB$. On a alors $AI = IB = \\dfrac{AB}{2}$. Pour $AB = 4{,}5$ cm, $AI = IB = 4{,}5 \\div 2 = 2{,}25$ cm. On le place en mesurant $AB$, en divisant par $2$ et en reportant la longueur $AI$ depuis $A$.",
+            "Pour un terrain de football de $100$ m, le centre est à $50$ m de chaque but. Pour deux bornes à $38$ et $60$ km de Dakar, le point à mi-chemin est à $(38 + 60) \\div 2 = 49$ km. Retrouver le milieu par le calcul sert à contrôler le tracé."
+          ],
+          "formules": [
+            "I \\text{ milieu de } [AB] \\iff I \\in [AB] \\text{ et } AI = IB = \\dfrac{AB}{2}"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Utiliser le milieu",
+          "contenu": [
+            "Si $I$ est le milieu de $[EF]$ et si $EI = 2{,}8$ cm, alors $IF = 2{,}8$ cm et $EF = 2 \\times 2{,}8 = 5{,}6$ cm. On peut passer de la longueur du segment à celle d'une moitié, et réciproquement.",
+            "Attention : il ne suffit pas que $AI = IB$. Il faut aussi que $I$ soit **sur le segment** $[AB]$. Un point $I$ équidistant de $A$ et de $B$ mais situé loin du segment n'est pas son milieu.",
+            "On code le milieu sur une figure en marquant deux petits traits identiques sur $[AI]$ et sur $[IB]$. Ce codage rappelle que ces deux segments ont la même longueur, et il permet de lire la figure sans refaire les mesures."
+          ],
+          "methode": {
+            "titre": "Placer le milieu d’un segment",
+            "etapes": [
+              "Mesurer la longueur AB avec la règle graduée.",
+              "Calculer la moitié de AB : AI = AB ÷ 2.",
+              "Reporter cette longueur depuis A sur le segment avec la règle ou le compas.",
+              "Marquer I, vérifier que IB = AI et coder le segment avec deux petits traits identiques."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’inégalité triangulaire",
+      "introduction": [
+        "Pour aller de Dakar à Thiès en passant par Rufisque, la route fait environ $25 + 45 = 70$ km, soit à peu près la distance directe, car Rufisque se trouve sur le trajet. Par un détour par Mbour, la route serait beaucoup plus longue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Énoncé de l’inégalité",
+          "contenu": [
+            "**Inégalité triangulaire** : pour tous points $A$, $B$, $C$, on a $AC \\leqslant AB + BC$. Le chemin direct est toujours le plus court. L'égalité $AC = AB + BC$ a lieu **si et seulement si** $B$ est sur le segment $[AC]$.",
+            "Pour savoir si trois longueurs peuvent former un triangle, on compare la plus grande à la somme des deux autres. Avec $3$, $4$ et $5$ cm : $5 < 3 + 4 = 7$, le triangle existe. Avec $4$, $5$ et $10$ cm : $10 > 4 + 5 = 9$, impossible, les deux petits côtés ne se rejoignent pas. Avec $3$, $4$ et $7$ cm : $7 = 3 + 4$, les points sont alignés, le triangle est « aplati »."
+          ],
+          "formules": [
+            "AC \\leqslant AB + BC \\qquad \\text{égalité} \\iff B \\in [AC]"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Applications",
+          "contenu": [
+            "Un triangle de côtés $6$, $6$ et $11$ cm existe car $11 < 6 + 6 = 12$. Un triangle de côtés $2$, $3$ et $6$ cm n'existe pas car $6 > 2 + 3 = 5$. La même idée explique qu'on ne peut pas tracer un triangle quand deux des côtés sont trop courts pour se rejoindre.",
+            "Pour un trajet, on peut comparer : Dakar à Thiès en passant par Mbour (environ $80 + 60 = 140$ km) est bien plus long que le trajet direct d'environ $70$ km, ce qui illustre l'inégalité. Ces distances sont arrondies, à titre d'exemple.",
+            "Retiens la phrase-clé : **dans un triangle, un côté est toujours plus court que la somme des deux autres**. Elle sert à vérifier une construction avant de sortir le compas."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Notations",
+      "enonce": "Donner la notation de : la droite passant par $A$ et $B$ ; la demi-droite d'origine $A$ passant par $B$ ; le segment d'extrémités $A$ et $B$ ; la longueur de ce segment.",
+      "corrige_etapes": [
+        "La droite passant par les deux points $A$ et $B$ se note $(AB)$, avec des parenthèses.",
+        "La demi-droite d'origine $A$ passant par $B$ se note $[AB)$ ; le segment se note $[AB]$.",
+        "Sa longueur se note $AB$, sans crochets ni parenthèses, par exemple $AB = 4{,}5$ cm.",
+        "Attention : les parenthèses désignent la droite, les crochets tournés vers le point désignent un segment ou une demi-droite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Appartenance",
+      "enonce": "Les points $A$, $B$, $C$ sont alignés dans cet ordre, avec $AB = 3$ cm et $BC = 2$ cm. Calculer $AC$, puis dire si les affirmations sont vraies : $B \\in [AC]$ ; $C \\in [AB)$ ; $A \\in [BC)$ ; $C \\in (AB)$ ; $C \\in [AB]$.",
+      "corrige_etapes": [
+        "$AC = AB + BC = 3 + 2 = 5$ cm car $B$ est entre $A$ et $C$.",
+        "$B \\in [AC]$ vraie ; $C \\in [AB)$ vraie ; $C \\in (AB)$ vraie.",
+        "$A \\in [BC)$ fausse : $A$ est de l'autre côté de $B$ ; $C \\in [AB]$ fausse : $AB < AC$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Milieu",
+      "enonce": "1) $AB = 7$ cm : calculer $AI$ si $I$ est le milieu de $[AB]$. 2) $AB = 9{,}4$ cm : calculer $AI$. 3) $I$ est le milieu de $[EF]$ et $EI = 2{,}8$ cm : calculer $EF$.",
+      "corrige_etapes": [
+        "1) Le milieu partage le segment en deux parties égales : $AI = 7 \\div 2 = 3{,}5$ cm.",
+        "2) $AI = 9{,}4 \\div 2 = 4{,}7$ cm, et on vérifie que $IB = 4{,}7$ cm aussi.",
+        "3) $I$ est le milieu de $[EF]$, donc $IF = EI = 2{,}8$ cm et $EF = 2 \\times 2{,}8 = 5{,}6$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Triangle possible ?",
+      "enonce": "Dire si l'on peut tracer un triangle avec les longueurs suivantes (en cm) : $3$, $4$, $5$ ; $4$, $5$, $10$ ; $3$, $4$, $7$ ; $6$, $6$, $11$. Justifier.",
+      "corrige_etapes": [
+        "$3$, $4$, $5$ : $5 < 3 + 4 = 7$, le triangle existe.",
+        "$4$, $5$, $10$ : $10 > 4 + 5 = 9$, impossible.",
+        "$3$, $4$, $7$ : $7 = 3 + 4$, les points sont alignés, pas de vrai triangle ; $6$, $6$, $11$ : $11 < 12$, le triangle existe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Dakar, Rufisque, Thiès",
+      "enonce": "Les distances routières approximatives sont : Dakar–Rufisque $25$ km, Rufisque–Thiès $45$ km, Dakar–Thiès $70$ km. 1) Calculer $25 + 45$ et conclure sur la position de Rufisque. 2) Dakar–Mbour vaut environ $80$ km et Mbour–Thiès environ $60$ km : calculer la longueur du détour par Mbour et l'écart avec le trajet direct.",
+      "corrige_etapes": [
+        "1) $25 + 45 = 70$ km : égalité, donc Rufisque est sur le trajet le plus court entre Dakar et Thiès.",
+        "2) $80 + 60 = 140$ km par Mbour.",
+        "L'écart avec le trajet direct est $140 - 70 = 70$ km : le détour allonge le chemin, conformément à l'inégalité triangulaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une figure à construire",
+      "enonce": "1) Tracer un segment $[AB]$ de $8$ cm et placer son milieu $I$ ; calculer $AI$. 2) Placer sur la demi-droite $[AB)$ le point $M$ tel que $AM = 10$ cm. Que dire de $B$ par rapport à $[AM]$ ? Calculer $BM$. 3) Peut-on construire un triangle $ABC$ avec $AC = 3$ cm et $BC = 4$ cm ? 4) Et avec $AC = 3$ cm et $BC = 6$ cm ?",
+      "corrige_etapes": [
+        "1) $AI = 8 \\div 2 = 4$ cm.",
+        "2) $M$ est sur $[AB)$ au-delà de $B$ car $AM = 10 > AB = 8$ ; $B \\in [AM]$ et $BM = 10 - 8 = 2$ cm.",
+        "3) $AB = 8$ cm et $3 + 4 = 7$ : $8 > 7$, impossible.",
+        "4) $8 < 3 + 6 = 9$ : le plus grand côté est plus petit que la somme des deux autres, le triangle existe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La droite passant par $A$ et $B$ se note :",
+      "options": [
+        "$(AB)$",
+        "$[AB]$",
+        "$[AB)$",
+        "$AB$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parenthèses : droite."
+    },
+    {
+      "question": "Le segment d'extrémités $A$ et $B$ se note :",
+      "options": [
+        "$[AB]$",
+        "$(AB)$",
+        "$[AB)$",
+        "$AB$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Crochets des deux côtés : segment."
+    },
+    {
+      "question": "La longueur du segment $[AB]$ se note :",
+      "options": [
+        "$AB$",
+        "$[AB]$",
+        "$(AB)$",
+        "$\\overline{AB}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sans crochets ni parenthèses."
+    },
+    {
+      "question": "Le symbole $\\in$ signifie :",
+      "options": [
+        "appartient à",
+        "est égal à",
+        "est parallèle à",
+        "est inférieur à"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il relie un point à une ligne."
+    },
+    {
+      "question": "Si $I$ est le milieu de $[AB]$ avec $AB = 9{,}4$ cm, alors $AI$ vaut :",
+      "options": [
+        "$4{,}7$ cm",
+        "$9{,}4$ cm",
+        "$18{,}8$ cm",
+        "$2{,}35$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$9{,}4 \\div 2 = 4{,}7$."
+    },
+    {
+      "question": "La demi-droite $[AB)$ est limitée :",
+      "options": [
+        "en A seulement",
+        "en B seulement",
+        "en A et en B",
+        "nulle part"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son origine est A."
+    },
+    {
+      "question": "L'inégalité triangulaire s'écrit :",
+      "options": [
+        "$AC \\leqslant AB + BC$",
+        "$AC \\geqslant AB + BC$",
+        "$AC = AB + BC$ toujours",
+        "$AB = AC$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le chemin direct est le plus court."
+    },
+    {
+      "question": "Peut-on construire un triangle de côtés $4$, $5$ et $10$ ?",
+      "options": [
+        "Non",
+        "Oui",
+        "Seulement avec un compas",
+        "Oui si on prolonge"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 > 4 + 5$."
+    },
+    {
+      "question": "Si $AC = AB + BC$, alors :",
+      "options": [
+        "$B \\in [AC]$",
+        "$B$ est loin de $[AC]$",
+        "$A = C$",
+        "$AB = BC$"
+      ],
+      "correctIndex": 0,
+      "explanation": "B est sur le segment, les trois points sont alignés."
+    },
+    {
+      "question": "Trois points sont alignés si :",
+      "options": [
+        "ils sont sur une même droite",
+        "ils forment un triangle",
+        "ils sont équidistants",
+        "ils sont sur un cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alignés : même droite."
+    },
+    {
+      "question": "$3$, $4$ et $7$ cm : les trois points sont :",
+      "options": [
+        "alignés",
+        "sommets d’un vrai triangle",
+        "sur un cercle",
+        "impossibles à placer"
+      ],
+      "correctIndex": 0,
+      "explanation": "$7 = 3 + 4$."
+    }
+  ],
+  "fiche_memo": [
+    "Droite (AB), demi-droite [AB), segment [AB], longueur AB.",
+    "Le symbole ∈ relie un point à une ligne, ∉ pour la non-appartenance.",
+    "Le milieu I de [AB] vérifie I ∈ [AB] et AI = IB = AB ÷ 2.",
+    "Trois points sont alignés s’ils sont sur une même droite.",
+    "Inégalité triangulaire : AC ≤ AB + BC.",
+    "Égalité si et seulement si B est sur le segment [AC]."
+  ],
+  "lexique": [
+    {
+      "terme": "Point",
+      "definition": "Position sans dimension, noté par une majuscule."
+    },
+    {
+      "terme": "Droite",
+      "definition": "Ligne droite illimitée des deux côtés."
+    },
+    {
+      "terme": "Demi-droite",
+      "definition": "Partie de droite limitée d’un seul côté."
+    },
+    {
+      "terme": "Segment",
+      "definition": "Partie de droite limitée par deux points."
+    },
+    {
+      "terme": "Milieu",
+      "definition": "Point du segment à égale distance des extrémités."
+    },
+    {
+      "terme": "Alignés",
+      "definition": "Se dit de points situés sur une même droite."
+    },
+    {
+      "terme": "Inégalité triangulaire",
+      "definition": "Le chemin direct est plus court qu’un détour."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Notation",
+      "front": "Comment note-t-on la droite passant par A et B ?",
+      "back": "$(AB)$."
+    },
+    {
+      "tag": "Notation",
+      "front": "Que désigne $AB$ sans crochets ?",
+      "back": "La longueur du segment, un nombre avec une unité."
+    },
+    {
+      "tag": "Milieu",
+      "front": "Quelle est la définition du milieu ?",
+      "back": "$I \\in [AB]$ et $AI = IB$."
+    },
+    {
+      "tag": "Symbole",
+      "front": "Que signifie ∉ ?",
+      "back": "N’appartient pas à."
+    },
+    {
+      "tag": "Triangle",
+      "front": "Quand peut-on construire un triangle ?",
+      "back": "Quand le plus grand côté est plus petit que la somme des deux autres."
+    },
+    {
+      "tag": "Alignement",
+      "front": "Que signifie $AC = AB + BC$ ?",
+      "back": "$B$ est sur le segment $[AC]$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Connaître le point, la droite, la demi-droite et le segment, utiliser les symboles d’appartenance, distinguer segment et longueur, placer le milieu d’un segment et appliquer l’inégalité triangulaire.",
+  "schemas": [
+    {
+      "id": "6e-maths-11-notations",
+      "titre": "Notations de géométrie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite (AB), demi-droite [AB), segment [AB] et son milieu I, et inégalité triangulaire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Notations de géométrie</text>\n  <rect x=\"30\" y=\"38\" width=\"380\" height=\"236\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">(AB)</text>\n  <line x1=\"80\" y1=\"68\" x2=\"390\" y2=\"68\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"80,68 92,62 92,74\" fill=\"#E85D3F\"/><polygon points=\"390,68 378,62 378,74\" fill=\"#E85D3F\"/>\n  <circle cx=\"170\" cy=\"68\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"290\" cy=\"68\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"290\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"60\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">[AB)</text>\n  <line x1=\"170\" y1=\"146\" x2=\"390\" y2=\"146\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <polygon points=\"390,146 378,140 378,152\" fill=\"#3B82F6\"/>\n  <circle cx=\"170\" cy=\"146\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"170\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"290\" cy=\"146\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"290\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"60\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">[AB]</text>\n  <line x1=\"170\" y1=\"224\" x2=\"290\" y2=\"224\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <circle cx=\"170\" cy=\"224\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"170\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"290\" cy=\"224\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"290\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <circle cx=\"230\" cy=\"224\" r=\"4.5\" fill=\"#E85D3F\"/><text x=\"230\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">I</text>\n  <text x=\"340\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">AI = IB</text>\n  <rect x=\"430\" y=\"44\" width=\"260\" height=\"106\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"560\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Milieu d’un segment</text>\n  <text x=\"560\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">I ∈ [AB] et AI = IB</text>\n  <text x=\"560\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">AB = 4,5 cm</text>\n  <text x=\"560\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">AI = IB = 4,5 ÷ 2 = 2,25 cm</text>\n  <rect x=\"430\" y=\"164\" width=\"260\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"560\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Inégalité triangulaire</text>\n  <text x=\"560\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">AC ≤ AB + BC</text>\n  <text x=\"560\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">3 ; 4 ; 5 : 5 &lt; 7, triangle</text>\n  <text x=\"560\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">4 ; 5 ; 10 : 10 &gt; 9, impossible</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$(AB)$ est une droite, $[AB)$ une demi-droite d'origine $A$, $[AB]$ un segment."
+        },
+        {
+          "num": 2,
+          "label": "Le milieu $I$ de $[AB]$ vérifie $AI = IB = \\dfrac{AB}{2}$."
+        },
+        {
+          "num": 3,
+          "label": "Inégalité triangulaire : $AC \\leqslant AB + BC$ ; un triangle $3$, $4$, $5$ existe, un triangle $4$, $5$, $10$ n'existe pas."
+        }
+      ]
+    }
+  ]
+}

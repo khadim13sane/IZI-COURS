@@ -1,0 +1,500 @@
+{
+  "id": "6eme-maths-08-proportionnalite",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Proportionnalité",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Reconnaître si un tableau traduit une situation de proportionnalité.",
+    "Calculer et utiliser le coefficient de proportionnalité.",
+    "Compléter un tableau de proportionnalité (linéarité, passage à l’unité, produit en croix).",
+    "Calculer un pourcentage d’une quantité et résoudre un problème de remise."
+  ],
+  "prerequis": [
+    "Multiplication et division des décimaux.",
+    "Lecture d’un tableau.",
+    "Fractions décimales : dixièmes et centièmes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $500 \\times 5$ ?",
+      "options": [
+        "$2,500$",
+        "$505$",
+        "$250$",
+        "$5,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$500 \\times 5 = 2\\,500$."
+    },
+    {
+      "question": "Combien font $1\\,800 \\div 3$ ?",
+      "options": [
+        "$600$",
+        "$900$",
+        "$300$",
+        "$6,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 \\times 600 = 1\\,800$."
+    },
+    {
+      "question": "Combien font $0{,}6 \\times 40$ ?",
+      "options": [
+        "$24$",
+        "$2{,}4$",
+        "$240$",
+        "$46$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$6 \\times 40 = 240$ puis $\\div 10$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Reconnaître la proportionnalité",
+      "introduction": [
+        "Chez un vendeur de jus de bissap à Dakar, $1$ bouteille coûte $500$ FCFA, $2$ bouteilles coûtent $1\\,000$ FCFA et $5$ bouteilles coûtent $2\\,500$ FCFA. Pour passer du nombre de bouteilles au prix, on multiplie toujours par le même nombre, $500$. En revanche, la taille d'un élève n'est pas proportionnelle à son âge : à $12$ ans, on ne mesure pas le double de sa taille à $6$ ans."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Tableau de proportionnalité et coefficient",
+          "contenu": [
+            "Deux grandeurs sont **proportionnelles** lorsque l'on obtient les valeurs de l'une en multipliant les valeurs de l'autre par un **même nombre non nul**, appelé **coefficient de proportionnalité**. On le présente dans un tableau à deux lignes. Pour les cahiers, le prix de $2$ cahiers est $700$ FCFA, donc le coefficient est $700 \\div 2 = 350$ FCFA par cahier.",
+            "Pour vérifier qu'un tableau est de proportionnalité, on calcule le quotient de chaque valeur du bas par la valeur du haut : si tous les quotients sont égaux, c'est un tableau de proportionnalité. Ici $700 \\div 2 = 1\\,400 \\div 4 = 2\\,100 \\div 6 = 3\\,500 \\div 10 = 350$.",
+            "Si **un seul** quotient est différent, le tableau n'est pas de proportionnalité. Un taxi à Dakar qui facture un forfait de $500$ FCFA plus $200$ FCFA par kilomètre donne $700$ FCFA pour $1$ km et $1\\,500$ FCFA pour $5$ km : $700 \\div 1 = 700$ alors que $1\\,500 \\div 5 = 300$. Le prix n'est pas proportionnel à la distance, à cause du forfait."
+          ],
+          "attention": "Méthode et pièges fréquents : ne conclus pas à la proportionnalité parce que les nombres augmentent ensemble. Il faut que **tous** les quotients soient égaux. Un tableau qui commence par $0$ pour $0$ n'est pas un test suffisant. Fais attention à l'ordre du quotient : on divise toujours la valeur de la deuxième ligne par celle de la première, sinon le coefficient est inversé.",
+          "formules": [
+            "\\text{coefficient} = \\dfrac{\\text{valeur du bas}}{\\text{valeur du haut}}"
+          ],
+          "tableau": {
+            "titre": "Cahiers et prix",
+            "headers": [
+              "Nombre de cahiers",
+              "2",
+              "4",
+              "6",
+              "10"
+            ],
+            "rows": [
+              [
+                "Prix (en FCFA)",
+                "$700$",
+                "$1\\,400$",
+                "$2\\,100$",
+                "$3\\,500$"
+              ],
+              [
+                "Quotient",
+                "$350$",
+                "$350$",
+                "$350$",
+                "$350$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Situations proportionnelles de la vie courante",
+          "contenu": [
+            "Le prix d'un produit vendu au kilogramme est proportionnel à la masse achetée. La consommation d'eau d'un robinet qui coule régulièrement est proportionnelle au temps. La distance parcourue à vitesse constante est proportionnelle à la durée. Au contraire, l'âge et la taille, le nombre de pages lues et la note d'un contrôle ne sont pas proportionnels.",
+            "Avant de calculer, demande-toi toujours : **si je double une quantité, l'autre double-t-elle ?** Si oui, la situation est candidate à la proportionnalité ; si non, aucun calcul de coefficient n'a de sens."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-08-proportionnalite"
+      ]
+    },
+    {
+      "titre": "Compléter un tableau de proportionnalité",
+      "introduction": [
+        "Dans un tableau de proportionnalité, il manque souvent une valeur. Trois méthodes permettent de la trouver : la linéarité, le passage à l'unité et le produit en croix."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Linéarité et passage à l’unité",
+          "contenu": [
+            "**Linéarité** : si on multiplie une valeur de la première ligne par un nombre, la valeur correspondante de la deuxième ligne est multipliée par le même nombre ; et la somme de deux valeurs de la première ligne correspond à la somme des deux valeurs du bas. Dans le tableau des cahiers, $2 + 4 = 6$ et $700 + 1\\,400 = 2\\,100$ ; de même $2 \\times 5 = 10$ et $700 \\times 5 = 3\\,500$.",
+            "**Passage à l'unité** : on cherche d'abord la valeur pour $1$. Si $3$ kg de mangues coûtent $1\\,800$ FCFA, alors $1$ kg coûte $1\\,800 \\div 3 = 600$ FCFA, donc $5$ kg coûtent $5 \\times 600 = 3\\,000$ FCFA. Cette méthode marche toujours, c'est la plus sûre.",
+            "Le **coefficient** donne un raccourci : pour passer du haut au bas on multiplie par $350$, pour passer du bas au haut on divise par $350$. Avec $2\\,450$ FCFA, on peut acheter $2\\,450 \\div 350 = 7$ cahiers."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Passage à l’unité",
+              "enonce": "$3$ kg de mangues coûtent $1\\,800$ FCFA. Quel est le prix de $5$ kg ? Combien de kilogrammes obtient-on avec $4\\,800$ FCFA ?",
+              "etapes": [
+                "Prix d'un kilogramme : $1\\,800 \\div 3 = 600$ FCFA.",
+                "Prix de $5$ kg : $5 \\times 600 = 3\\,000$ FCFA.",
+                "Avec $4\\,800$ FCFA : $4\\,800 \\div 600 = 8$ kg."
+              ],
+              "conclusion": "$5$ kg coûtent $3\\,000$ FCFA et $4\\,800$ FCFA permettent d'acheter $8$ kg."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le produit en croix",
+          "contenu": [
+            "Dans un tableau de proportionnalité, **les produits en croix sont égaux**. Si $4$ kg de riz coûtent $2\\,000$ FCFA, quel est le prix $x$ de $7$ kg ? On écrit $4 \\times x = 7 \\times 2\\,000$, donc $x = \\dfrac{7 \\times 2\\,000}{4} = \\dfrac{14\\,000}{4} = 3\\,500$ FCFA.",
+            "On retrouve le même résultat par le passage à l'unité : $2\\,000 \\div 4 = 500$ FCFA le kilogramme, puis $7 \\times 500 = 3\\,500$ FCFA. Le produit en croix est pratique quand on veut une réponse en une seule ligne, mais il faut bien repérer la valeur inconnue et la diviser par la valeur qui est en face d'elle."
+          ],
+          "methode": {
+            "titre": "Compléter un tableau de proportionnalité",
+            "etapes": [
+              "Vérifier que la situation est bien proportionnelle (quotients égaux).",
+              "Calculer le coefficient ou le prix d’une unité.",
+              "Multiplier ou diviser pour trouver la valeur manquante, ou utiliser le produit en croix.",
+              "Vérifier en recalculant le quotient et rédiger une phrase réponse avec l’unité."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les pourcentages",
+      "introduction": [
+        "Dans les boutiques de Dakar, une affiche annonce « $20\\,\\%$ de remise ». Un pourcentage exprime une proportion pour $100$. Calculer un pourcentage d'une quantité est donc un cas de proportionnalité, avec le coefficient $\\dfrac{p}{100}$."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Calculer un pourcentage d’une quantité",
+          "contenu": [
+            "Un pourcentage $p\\,\\%$ correspond à la fraction $\\dfrac{p}{100}$. Calculer $p\\,\\%$ d'une quantité $Q$, c'est calculer $\\dfrac{p}{100} \\times Q$. Dans une classe de $40$ élèves où $60\\,\\%$ sont des filles, le nombre de filles est $0{,}6 \\times 40 = 24$.",
+            "Quelques pourcentages se calculent de tête : $50\\,\\%$ revient à diviser par $2$, $25\\,\\%$ à diviser par $4$, $10\\,\\%$ à diviser par $10$. Ainsi $10\\,\\%$ de $12\\,500$ FCFA valent $1\\,250$ FCFA, et $25\\,\\%$ de $800$ FCFA valent $200$ FCFA."
+          ],
+          "formules": [
+            "p\\,\\% \\text{ de } Q = \\dfrac{p}{100} \\times Q"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Une remise",
+              "enonce": "Un sac coûte $15\\,000$ FCFA. Une remise de $20\\,\\%$ est accordée. Quel est le prix à payer ?",
+              "etapes": [
+                "Montant de la remise : $\\dfrac{20}{100} \\times 15\\,000 = 0{,}2 \\times 15\\,000 = 3\\,000$ FCFA.",
+                "Prix à payer : $15\\,000 - 3\\,000 = 12\\,000$ FCFA."
+              ],
+              "conclusion": "Le sac coûte $12\\,000$ FCFA après la remise."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pourcentage et tableau",
+          "contenu": [
+            "Un pourcentage se traite aussi avec un tableau de proportionnalité : la première ligne contient $100$ et la quantité totale, la seconde contient $p$ et la valeur cherchée. Pour $25\\,\\%$ de $800$, on a $100 \\to 800$ et $25 \\to x$, donc $x = 25 \\times 800 \\div 100 = 200$.",
+            "Une remise de $15\\,\\%$ sur un pagne à $8\\,000$ FCFA vaut $0{,}15 \\times 8\\,000 = 1\\,200$ FCFA, et le nouveau prix est $8\\,000 - 1\\,200 = 6\\,800$ FCFA. On doit toujours préciser de **quelle quantité** on calcule le pourcentage."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaître la proportionnalité",
+      "enonce": "Tableau A : $(1 ; 3)$, $(2 ; 6)$, $(5 ; 15)$. Tableau B : $(1 ; 500)$, $(2 ; 900)$, $(3 ; 1\\,300)$. Lesquels sont de proportionnalité ? Donner le coefficient s'il existe.",
+      "corrige_etapes": [
+        "Tableau A : $3 \\div 1 = 6 \\div 2 = 15 \\div 5 = 3$ : les quotients sont égaux, le coefficient est $3$.",
+        "Tableau B : $500 \\div 1 = 500$ mais $900 \\div 2 = 450$ : les quotients sont différents.",
+        "Le tableau B n'est pas de proportionnalité, un seul quotient différent suffit à conclure."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter avec le coefficient",
+      "enonce": "Un cahier coûte $350$ FCFA. Compléter le tableau : $3$ cahiers, $5$ cahiers, $8$ cahiers, $12$ cahiers. Combien de cahiers pour $2\\,450$ FCFA ?",
+      "corrige_etapes": [
+        "$3 \\times 350 = 1\\,050$ ; $5 \\times 350 = 1\\,750$ ; $8 \\times 350 = 2\\,800$.",
+        "$12 \\times 350 = 4\\,200$ FCFA.",
+        "$2\\,450 \\div 350 = 7$ cahiers."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer des pourcentages",
+      "enonce": "Calculer : $10\\,\\%$ de $12\\,500$ ; $25\\,\\%$ de $800$ ; $60\\,\\%$ de $40$ ; $50\\,\\%$ de $3\\,600$.",
+      "corrige_etapes": [
+        "$10\\,\\%$ de $12\\,500 = 12\\,500 \\div 10 = 1\\,250$ ; $25\\,\\%$ de $800 = 800 \\div 4 = 200$.",
+        "$60\\,\\%$ de $40 = 0{,}6 \\times 40 = 24$.",
+        "$50\\,\\%$ de $3\\,600 = 3\\,600 \\div 2 = 1\\,800$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les mangues",
+      "enonce": "$3$ kg de mangues coûtent $1\\,800$ FCFA. 1) Prix de $5$ kg. 2) Prix de $8$ kg. 3) Quelle masse obtient-on avec $7\\,200$ FCFA ? 4) Vérifier avec le produit en croix pour $5$ kg.",
+      "corrige_etapes": [
+        "1) $1$ kg coûte $1\\,800 \\div 3 = 600$ FCFA ; $5$ kg coûtent $3\\,000$ FCFA.",
+        "2) $8 \\times 600 = 4\\,800$ FCFA. 3) $7\\,200 \\div 600 = 12$ kg.",
+        "4) $x = 5 \\times 1\\,800 \\div 3 = 9\\,000 \\div 3 = 3\\,000$ FCFA : on retrouve le même résultat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Deux remises",
+      "enonce": "1) Un sac coûte $15\\,000$ FCFA avec $20\\,\\%$ de remise : calculer le prix à payer. 2) Un pagne coûte $8\\,000$ FCFA avec $15\\,\\%$ de remise : calculer le prix à payer. 3) Quelle remise est la plus avantageuse en FCFA ?",
+      "corrige_etapes": [
+        "1) Remise $0{,}2 \\times 15\\,000 = 3\\,000$ FCFA, prix $12\\,000$ FCFA.",
+        "2) Remise $0{,}15 \\times 8\\,000 = 1\\,200$ FCFA, prix $6\\,800$ FCFA.",
+        "3) La remise sur le sac ($3\\,000$ FCFA) est plus grande que celle sur le pagne ($1\\,200$ FCFA), car la quantité de départ n'est pas la même."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le thiéboudienne pour une fête",
+      "enonce": "Une recette pour $4$ personnes demande $800$ g de riz, $1{,}2$ kg de poisson et $0{,}2$ L d'huile. 1) Quel nombre multiplie-t-on pour passer de $4$ à $10$ personnes ? 2) Calculer les quantités pour $10$ personnes. 3) Le riz coûte $600$ FCFA le kilogramme et le poisson $3\\,500$ FCFA le kilogramme : calculer le coût du riz et du poisson pour $10$ personnes. 4) La cuisinière demande $10\\,\\%$ de ce coût pour son travail : calculer ce montant et le total à payer.",
+      "corrige_etapes": [
+        "1) $10 \\div 4 = 2{,}5$.",
+        "2) Riz : $800 \\times 2{,}5 = 2\\,000$ g ; poisson : $1{,}2 \\times 2{,}5 = 3$ kg ; huile : $0{,}2 \\times 2{,}5 = 0{,}5$ L.",
+        "3) Riz : $2 \\times 600 = 1\\,200$ FCFA ; poisson : $3 \\times 3\\,500 = 10\\,500$ FCFA ; total $11\\,700$ FCFA.",
+        "4) $10\\,\\%$ de $11\\,700 = 1\\,170$ FCFA ; total à payer $11\\,700 + 1\\,170 = 12\\,870$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le coefficient d'un tableau où $2$ cahiers coûtent $700$ FCFA est :",
+      "options": [
+        "$350$",
+        "$1,400$",
+        "$700$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$700 \\div 2 = 350$."
+    },
+    {
+      "question": "Un tableau est de proportionnalité si :",
+      "options": [
+        "tous les quotients sont égaux",
+        "les nombres augmentent",
+        "il y a un zéro",
+        "les sommes sont égales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les quotients valeur du bas ÷ valeur du haut doivent être identiques."
+    },
+    {
+      "question": "L'âge et la taille d'un élève sont-ils proportionnels ?",
+      "options": [
+        "Oui toujours",
+        "Non",
+        "Oui avant 15 ans",
+        "Oui en maths"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ne double pas sa taille en doublant son âge."
+    },
+    {
+      "question": "$3$ kg à $1\\,800$ FCFA : le prix d'un kilogramme est :",
+      "options": [
+        "$600$ FCFA",
+        "$5,400$ FCFA",
+        "$900$ FCFA",
+        "$300$ FCFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "$1\\,800 \\div 3 = 600$."
+    },
+    {
+      "question": "$4$ kg coûtent $2\\,000$ FCFA. Le prix $x$ de $7$ kg s'obtient par :",
+      "options": [
+        "$x = 7 \\times 2\\,000 \\div 4$",
+        "$x = 4 \\times 7$",
+        "$x = 2\\,000 \\div 7$",
+        "$x = 4 \\times 2\\,000 \\div 7$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les produits en croix sont égaux : $4 \times x = 7 \times 2,000$."
+    },
+    {
+      "question": "$60\\,\\%$ de $40$ vaut :",
+      "options": [
+        "$24$",
+        "$2{,}4$",
+        "$60$",
+        "$100$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$0{,}6 \\times 40$."
+    },
+    {
+      "question": "$50\\,\\%$ d'une quantité, c'est :",
+      "options": [
+        "la moitié",
+        "le double",
+        "le quart",
+        "le dixième"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise par 2."
+    },
+    {
+      "question": "$25\\,\\%$ de $800$ vaut :",
+      "options": [
+        "$200$",
+        "$25$",
+        "$400$",
+        "$20$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise par 4."
+    },
+    {
+      "question": "Une remise de $20\\,\\%$ sur $15\\,000$ FCFA donne un prix de :",
+      "options": [
+        "$12,000$ FCFA",
+        "$3,000$ FCFA",
+        "$14,980$ FCFA",
+        "$18,000$ FCFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "Remise $3\\,000$, prix $15\\,000 - 3\\,000$."
+    },
+    {
+      "question": "Pour passer de $4$ à $10$ personnes, on multiplie les quantités par :",
+      "options": [
+        "$2{,}5$",
+        "$6$",
+        "$4$",
+        "$10$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 \\div 4 = 2{,}5$."
+    },
+    {
+      "question": "Dans un tableau, si on double une valeur du haut, la valeur du bas :",
+      "options": [
+        "double",
+        "reste égale",
+        "est divisée par 2",
+        "augmente de 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la linéarité."
+    }
+  ],
+  "fiche_memo": [
+    "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant par un même nombre non nul.",
+    "Ce nombre est le coefficient de proportionnalité.",
+    "On vérifie en calculant tous les quotients (valeur du bas ÷ valeur du haut).",
+    "Pour compléter : linéarité, passage à l’unité ou produit en croix.",
+    "$p\\,\\%$ de $Q$ : on calcule $\\frac{p}{100} \\times Q$.",
+    "Moitié : 50 %, quart : 25 %, dixième : 10 %."
+  ],
+  "lexique": [
+    {
+      "terme": "Proportionnalité",
+      "definition": "Relation où l’on passe d’une grandeur à l’autre en multipliant par un même nombre."
+    },
+    {
+      "terme": "Coefficient",
+      "definition": "Nombre par lequel on multiplie pour passer d’une ligne à l’autre."
+    },
+    {
+      "terme": "Linéarité",
+      "definition": "Propriété selon laquelle sommes et multiples se conservent."
+    },
+    {
+      "terme": "Passage à l’unité",
+      "definition": "Méthode qui consiste à chercher la valeur pour 1."
+    },
+    {
+      "terme": "Produit en croix",
+      "definition": "Égalité des produits en diagonale dans un tableau de proportionnalité."
+    },
+    {
+      "terme": "Pourcentage",
+      "definition": "Proportion exprimée pour 100."
+    },
+    {
+      "terme": "Remise",
+      "definition": "Réduction du prix."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quand deux grandeurs sont-elles proportionnelles ?",
+      "back": "Quand on passe de l’une à l’autre en multipliant par un même nombre."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calcule-t-on le coefficient ?",
+      "back": "En divisant la valeur du bas par celle du haut."
+    },
+    {
+      "tag": "Astuce",
+      "front": "Que signifie le passage à l’unité ?",
+      "back": "Chercher la valeur pour 1 puis multiplier."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on $p\\,\\%$ de $Q$ ?",
+      "back": "$\\frac{p}{100} \\times Q$."
+    },
+    {
+      "tag": "Repère",
+      "front": "Que vaut 50 % d’une quantité ?",
+      "back": "La moitié."
+    },
+    {
+      "tag": "Piège",
+      "front": "Quand un tableau n’est-il pas proportionnel ?",
+      "back": "Dès qu’un quotient diffère des autres."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Reconnaître une situation de proportionnalité, calculer le coefficient, compléter un tableau par la linéarité, le passage à l’unité ou le produit en croix, et calculer un pourcentage d’une quantité.",
+  "schemas": [
+    {
+      "id": "6e-maths-08-proportionnalite",
+      "titre": "Proportionnalité",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tableau de proportionnalité avec le coefficient 350, passage à l’unité et pourcentage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Proportionnalité</text>\n  <rect x=\"30\" y=\"44\" width=\"660\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cahiers et prix : le coefficient est 350 FCFA par cahier</text>\n  <rect x=\"50\" y=\"78\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"110\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cahiers</text>\n  <rect x=\"190\" y=\"78\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"245\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2</text>\n  <rect x=\"310\" y=\"78\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"365\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4</text>\n  <rect x=\"430\" y=\"78\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"485\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">6</text>\n  <rect x=\"550\" y=\"78\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"610\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">10</text>\n  <rect x=\"50\" y=\"114\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"110\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prix (FCFA)</text>\n  <rect x=\"190\" y=\"114\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"245\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">700</text>\n  <rect x=\"310\" y=\"114\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"365\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 400</text>\n  <rect x=\"430\" y=\"114\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"485\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2 100</text>\n  <rect x=\"550\" y=\"114\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"610\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">3 500</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">× 350 dans le sens du tableau, ÷ 350 dans l’autre sens</text>\n  <rect x=\"30\" y=\"180\" width=\"320\" height=\"94\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Passage à l’unité</text>\n  <text x=\"190\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">3 kg coûtent 1 800 FCFA</text>\n  <text x=\"190\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 kg coûte 1 800 ÷ 3 = 600</text>\n  <text x=\"190\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">5 kg coûtent 5 × 600 = 3 000</text>\n  <rect x=\"370\" y=\"180\" width=\"320\" height=\"94\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pourcentage</text>\n  <text x=\"530\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">p % de Q = (p ÷ 100) × Q</text>\n  <text x=\"530\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">60 % de 40 = 0,6 × 40 = 24</text>\n  <text x=\"530\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">25 % de 800 = 200</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans un tableau de proportionnalité, tous les quotients valent le même coefficient : ici $350$."
+        },
+        {
+          "num": 2,
+          "label": "Passage à l'unité : $3$ kg coûtent $1\\,800$ FCFA, donc $1$ kg coûte $600$ FCFA et $5$ kg coûtent $3\\,000$ FCFA."
+        },
+        {
+          "num": 3,
+          "label": "$p\\,\\%$ d'une quantité $Q$ se calcule par $\\dfrac{p}{100} \\times Q$."
+        }
+      ]
+    }
+  ]
+}

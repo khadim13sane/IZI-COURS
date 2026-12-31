@@ -192779,6 +192779,2978 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-maths-07-organisation-calcul",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Organisation d’un calcul",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Calculer une expression avec ou sans parenthèses en respectant les priorités.",
+      "Calculer de gauche à droite une suite d’additions et de soustractions, ou de multiplications et de divisions.",
+      "Utiliser la distributivité pour développer ou factoriser et calculer mentalement.",
+      "Traduire un problème par une expression numérique et la calculer."
+    ],
+    "prerequis": [
+      "Les quatre opérations sur les décimaux.",
+      "Tables de multiplication.",
+      "Calcul mental sur les multiples de 10 et de 100."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $3 \\times 6$ ?",
+        "options": [
+          "$9$",
+          "$18$",
+          "$36$",
+          "$12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3 \\times 6 = 18$."
+      },
+      {
+        "question": "Combien font $25 - 18$ ?",
+        "options": [
+          "$7$",
+          "$43$",
+          "$17$",
+          "$8$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$18 + 7 = 25$."
+      },
+      {
+        "question": "Combien font $14 \\times 100$ ?",
+        "options": [
+          "$114$",
+          "$1,400$",
+          "$140$",
+          "$14,000$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute deux zéros."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les priorités opératoires",
+        "introduction": [
+          "À la librairie de Rufisque, Fatou achète une trousse à $1\\,200$ FCFA et $3$ cahiers à $450$ FCFA l'un. Elle écrit $1\\,200 + 3 \\times 450$. Si l'on calculait de gauche à droite sans règle, on trouverait $1\\,203 \\times 450$, un résultat absurde. Pour que tout le monde obtienne le même résultat, les mathématiciens ont fixé des règles de priorité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Parenthèses, puis multiplications et divisions, puis additions et soustractions",
+            "contenu": [
+              "Dans une expression, on effectue **d'abord les calculs entre parenthèses**, en commençant par les parenthèses les plus intérieures. Ensuite, on effectue les **multiplications et les divisions**. Enfin, on effectue les **additions et les soustractions**. Pour la facture de Fatou, il faut d'abord calculer le prix des cahiers : $3 \\times 450 = 1\\,350$, puis ajouter la trousse : $1\\,200 + 1\\,350 = 2\\,550$ FCFA.",
+              "Les parenthèses permettent de changer l'ordre naturel des calculs. Comparons $25 - 3 \\times 4 + 2$ et $25 - 3 \\times (4 + 2)$. Dans le premier cas, on calcule $3 \\times 4 = 12$ puis $25 - 12 + 2 = 15$. Dans le second, on calcule $4 + 2 = 6$, puis $3 \\times 6 = 18$, puis $25 - 18 = 7$. Les deux expressions ont les mêmes nombres mais pas le même résultat.",
+              "On présente le calcul ligne par ligne : on recopie l'expression en remplaçant à chaque ligne **une seule opération** par son résultat, et on garde le signe égal bien aligné. Cette présentation évite les oublis et permet au lecteur de suivre chaque étape."
+            ],
+            "attention": "Méthode et pièges fréquents : à priorité égale, on calcule de gauche à droite. Ainsi $18 - 5 + 3 = 13 + 3 = 16$ et non $18 - 8 = 10$ ; de même $24 \\div 4 \\times 2 = 12$ et non $3$. Ne calcule jamais une addition avant une multiplication qui la précède ou la suit. Recopie toujours ce que tu n'as pas encore calculé, et vérifie à la fin que toutes les parenthèses ont disparu.",
+            "formules": [
+              "A = 25 - 3 \\times (4 + 2) = 25 - 3 \\times 6 = 25 - 18 = 7"
+            ],
+            "tableau": {
+              "titre": "Ordre des opérations",
+              "headers": [
+                "Priorité",
+                "Opérations concernées",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "1re",
+                  "Calculs entre parenthèses",
+                  "$(4 + 2) = 6$"
+                ],
+                [
+                  "2e",
+                  "Multiplications et divisions",
+                  "$3 \\times 6 = 18$"
+                ],
+                [
+                  "3e",
+                  "Additions et soustractions",
+                  "$25 - 18 = 7$"
+                ],
+                [
+                  "Égalité",
+                  "Même priorité : de gauche à droite",
+                  "$24 \\div 4 \\times 2 = 6 \\times 2 = 12$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Parenthèses imbriquées",
+            "contenu": [
+              "Quand une parenthèse en contient une autre, on commence par la plus intérieure. Pour $E = 50 - (3 \\times (2 + 4) + 8)$, on calcule d'abord $2 + 4 = 6$, ce qui donne $50 - (3 \\times 6 + 8)$. Dans la grande parenthèse, la multiplication passe avant l'addition : $3 \\times 6 = 18$, puis $18 + 8 = 26$. Enfin $50 - 26 = 24$.",
+              "Le **quotient** s'écrit parfois avec une barre de fraction, qui joue le rôle de parenthèses : $\\dfrac{15 + 5}{7 - 3}$ signifie $(15 + 5) \\div (7 - 3) = 20 \\div 4 = 5$. Dans une expression avec des décimaux, les règles restent identiques : $12{,}5 + 2{,}5 \\times 4 = 12{,}5 + 10 = 22{,}5$."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-07-priorites"
+        ]
+      },
+      {
+        "titre": "La distributivité et le calcul réfléchi",
+        "introduction": [
+          "Certains calculs se simplifient en les reformulant. La distributivité de la multiplication par rapport à l'addition et à la soustraction permet de calculer de tête des produits qui paraissent difficiles, comme $14 \\times 102$ ou $25 \\times 48$."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Développer pour calculer plus vite",
+            "contenu": [
+              "**Propriété (distributivité)** : pour tous nombres $k$, $a$ et $b$, $k \\times (a + b) = k \\times a + k \\times b$ et $k \\times (a - b) = k \\times a - k \\times b$. On « distribue » le facteur $k$ sur chaque terme de la parenthèse.",
+              "Pour calculer $14 \\times 102$, on écrit $102 = 100 + 2$ : $14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,400 + 28 = 1\\,428$. Pour $25 \\times 48$, on écrit $48 = 50 - 2$ : $25 \\times 48 = 25 \\times 50 - 25 \\times 2 = 1\\,250 - 50 = 1\\,200$. On choisit la décomposition qui fait apparaître des multiples de $10$ ou de $100$.",
+              "Un commerçant du marché Sandaga vend $12$ pagnes à $2\\,500$ FCFA. Il calcule $12 \\times 2\\,500 = 10 \\times 2\\,500 + 2 \\times 2\\,500 = 25\\,000 + 5\\,000 = 30\\,000$ FCFA. Cette méthode évite la multiplication posée et réduit les erreurs."
+            ],
+            "formules": [
+              "k \\times (a + b) = k \\times a + k \\times b \\qquad k \\times (a - b) = k \\times a - k \\times b"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Développer",
+                "enonce": "Calculer de tête $14 \\times 102$ puis $25 \\times 48$.",
+                "etapes": [
+                  "$102 = 100 + 2$, donc $14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,400 + 28$.",
+                  "$48 = 50 - 2$, donc $25 \\times 48 = 25 \\times 50 - 25 \\times 2 = 1\\,250 - 50$."
+                ],
+                "conclusion": "$14 \\times 102 = 1\\,428$ et $25 \\times 48 = 1\\,200$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Factoriser pour calculer plus vite",
+            "contenu": [
+              "La distributivité se lit aussi dans l'autre sens : quand deux produits ont un **facteur commun**, on le met en évidence. Pour $B = 7{,}5 \\times 6{,}4 + 7{,}5 \\times 3{,}6$, le facteur commun est $7{,}5$ : $B = 7{,}5 \\times (6{,}4 + 3{,}6) = 7{,}5 \\times 10 = 75$. Le calcul devient immédiat.",
+              "De même $8 \\times 37 + 8 \\times 63 = 8 \\times (37 + 63) = 8 \\times 100 = 800$, et $9 \\times 15 - 9 \\times 5 = 9 \\times (15 - 5) = 90$. Factoriser est utile quand la somme ou la différence des autres facteurs donne un nombre rond."
+            ],
+            "methode": {
+              "titre": "Calculer une expression",
+              "etapes": [
+                "Repérer les parenthèses et commencer par les plus intérieures.",
+                "Effectuer les multiplications et les divisions, de gauche à droite.",
+                "Effectuer les additions et les soustractions, de gauche à droite.",
+                "Recopier l’expression à chaque ligne en ne calculant qu’une opération à la fois, puis vérifier avec un ordre de grandeur."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Traduire un problème par une expression",
+        "introduction": [
+          "Un problème de la vie courante se résume souvent en une seule expression qui contient tous les calculs. L'écrire permet de vérifier la logique du raisonnement avant de calculer."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Écrire puis calculer",
+            "contenu": [
+              "Fatou achète une trousse à $1\\,200$ FCFA, $3$ cahiers à $450$ FCFA l'un et $2$ stylos à $250$ FCFA l'un. Sa dépense est $1\\,200 + 3 \\times 450 + 2 \\times 250 = 1\\,200 + 1\\,350 + 500 = 3\\,050$ FCFA. Si elle paie avec un billet de $5\\,000$ FCFA, la monnaie rendue se note $5\\,000 - (1\\,200 + 3 \\times 450 + 2 \\times 250) = 5\\,000 - 3\\,050 = 1\\,950$ FCFA. La parenthèse regroupe toute la dépense avant la soustraction.",
+              "Pour une sortie scolaire, on écrit le coût total comme une somme de produits : prix de chaque car multiplié par le nombre de cars, plus le coût par élève multiplié par le nombre d'élèves. Les parenthèses servent à regrouper ce qui est payé **par chaque élève** avant de multiplier par l'effectif."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Placer des parenthèses",
+            "contenu": [
+              "On peut changer le résultat d'une expression en plaçant des parenthèses. Avec $5 + 3 \\times 2$, on trouve $5 + 6 = 11$ sans parenthèses, mais $(5 + 3) \\times 2 = 16$ avec. Avec $20 - 8 \\div 4$, on trouve $20 - 2 = 18$, alors que $(20 - 8) \\div 4 = 3$.",
+              "Les parenthèses ne sont donc jamais décoratives : elles indiquent quel groupe de nombres on traite en premier. Dans une facture, un devis ou un emploi du temps, une parenthèse oubliée change le prix final."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Priorités",
+        "enonce": "Calculer : $A = 25 - 3 \\times (4 + 2)$ ; $B = 18 - 5 + 3$ ; $C = 24 \\div 4 \\times 2$ ; $D = 40 - (12 - 2 \\times 3) \\div 2$.",
+        "corrige_etapes": [
+          "$A = 25 - 3 \\times 6 = 25 - 18 = 7$ ; $B = 13 + 3 = 16$ ; $C = 6 \\times 2 = 12$.",
+          "Pour $D$ : $2 \\times 3 = 6$ puis $12 - 6 = 6$ dans la parenthèse.",
+          "$D = 40 - 6 \\div 2 = 40 - 3 = 37$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Parenthèses imbriquées",
+        "enonce": "Calculer : $E = 50 - (3 \\times (2 + 4) + 8)$ ; $F = (15 + 5) \\div (7 - 3)$ ; $G = 12{,}5 + 2{,}5 \\times 4$.",
+        "corrige_etapes": [
+          "$E$ : $2 + 4 = 6$, puis $3 \\times 6 = 18$, puis $18 + 8 = 26$ ; $E = 50 - 26 = 24$.",
+          "$F = 20 \\div 4 = 5$.",
+          "$G = 12{,}5 + 10 = 22{,}5$ : la multiplication passe avant l'addition."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul réfléchi",
+        "enonce": "Calculer de tête en utilisant la distributivité : $14 \\times 102$ ; $25 \\times 48$ ; $7{,}5 \\times 6{,}4 + 7{,}5 \\times 3{,}6$.",
+        "corrige_etapes": [
+          "$14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,400 + 28 = 1\\,428$.",
+          "$25 \\times 48 = 25 \\times 50 - 25 \\times 2 = 1\\,250 - 50 = 1\\,200$.",
+          "$7{,}5 \\times (6{,}4 + 3{,}6) = 7{,}5 \\times 10 = 75$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La facture de Fatou",
+        "enonce": "À Rufisque, Fatou achète une trousse à $1\\,200$ FCFA, $3$ cahiers à $450$ FCFA l'un et $2$ stylos à $250$ FCFA l'un. 1) Écrire puis calculer sa dépense. 2) Elle paie avec $5\\,000$ FCFA : écrire en une seule expression la monnaie rendue. 3) Calculer cette monnaie.",
+        "corrige_etapes": [
+          "1) $1\\,200 + 3 \\times 450 + 2 \\times 250 = 1\\,200 + 1\\,350 + 500 = 3\\,050$ FCFA.",
+          "2) $5\\,000 - (1\\,200 + 3 \\times 450 + 2 \\times 250)$ : la parenthèse regroupe la dépense.",
+          "3) $5\\,000 - 3\\,050 = 1\\,950$ FCFA rendus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Placer des parenthèses",
+        "enonce": "1) Calculer $5 + 3 \\times 2$ puis $(5 + 3) \\times 2$. 2) Calculer $20 - 8 \\div 4$ puis $(20 - 8) \\div 4$. 3) Que remarque-t-on ?",
+        "corrige_etapes": [
+          "1) $5 + 3 \\times 2 = 5 + 6 = 11$ et $(5 + 3) \\times 2 = 8 \\times 2 = 16$.",
+          "2) $20 - 8 \\div 4 = 20 - 2 = 18$ et $(20 - 8) \\div 4 = 12 \\div 4 = 3$.",
+          "3) Les parenthèses changent l'ordre des calculs, donc le résultat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La sortie à Kaolack",
+        "enonce": "Une classe de $36$ élèves de 6ème organise une sortie à Kaolack. Elle loue $2$ cars à $45\\,000$ FCFA l'un. Chaque élève paie un repas à $1\\,500$ FCFA et une entrée à $500$ FCFA. 1) Écrire en une expression le coût total. 2) Calculer ce coût. 3) Quelle part revient à chaque élève ? 4) Vérifier $36 \\times (1\\,500 + 500)$ avec la distributivité.",
+        "corrige_etapes": [
+          "1) $2 \\times 45\\,000 + 36 \\times (1\\,500 + 500)$ : la parenthèse regroupe ce que paie chaque élève.",
+          "2) $90\\,000 + 36 \\times 2\\,000 = 90\\,000 + 72\\,000 = 162\\,000$ FCFA.",
+          "3) $162\\,000 \\div 36 = 4\\,500$ FCFA par élève.",
+          "4) $36 \\times 1\\,500 + 36 \\times 500 = 54\\,000 + 18\\,000 = 72\\,000$ : on retrouve le même résultat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "$25 - 3 \\times (4 + 2)$ vaut :",
+        "options": [
+          "$7$",
+          "$132$",
+          "$19$",
+          "$11$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 + 2 = 6$, $3 \\times 6 = 18$, $25 - 18 = 7$."
+      },
+      {
+        "question": "$18 - 5 + 3$ vaut :",
+        "options": [
+          "$10$",
+          "$16$",
+          "$20$",
+          "$26$"
+        ],
+        "correctIndex": 1,
+        "explanation": "De gauche à droite : 13 puis 16."
+      },
+      {
+        "question": "$24 \\div 4 \\times 2$ vaut :",
+        "options": [
+          "$3$",
+          "$12$",
+          "$48$",
+          "$6$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$24 \\div 4 = 6$ puis $6 \\times 2 = 12$."
+      },
+      {
+        "question": "Dans $5 + 3 \\times 2$, on calcule d'abord :",
+        "options": [
+          "$5 + 3$",
+          "$3 \\times 2$",
+          "tout de gauche à droite",
+          "la soustraction"
+        ],
+        "correctIndex": 1,
+        "explanation": "La multiplication est prioritaire sur l’addition."
+      },
+      {
+        "question": "$14 \\times 102$ vaut :",
+        "options": [
+          "$1\\,428$",
+          "$1\\,428{,}2$",
+          "$1\\,400$",
+          "$1\\,442$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$14 \\times 100 + 14 \\times 2$."
+      },
+      {
+        "question": "$25 \\times 48$ vaut :",
+        "options": [
+          "$1\\,200$",
+          "$1\\,250$",
+          "$1\\,150$",
+          "$1\\,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$25 \\times 50 - 25 \\times 2 = 1\\,200$."
+      },
+      {
+        "question": "$k \\times (a + b)$ est égal à :",
+        "options": [
+          "$k \\times a + k \\times b$",
+          "$k \\times a + b$",
+          "$k + a \\times b$",
+          "$k \\times a \\times b$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On distribue le facteur sur chaque terme."
+      },
+      {
+        "question": "Le facteur commun de $7{,}5 \\times 6{,}4 + 7{,}5 \\times 3{,}6$ est :",
+        "options": [
+          "$6{,}4$",
+          "$7{,}5$",
+          "$3{,}6$",
+          "$10$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On factorise : $7{,}5 \\times (6{,}4 + 3{,}6)$."
+      },
+      {
+        "question": "$(20 - 8) \\div 4$ vaut :",
+        "options": [
+          "$3$",
+          "$18$",
+          "$12$",
+          "$6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$12 \\div 4 = 3$."
+      },
+      {
+        "question": "Que fait-on en premier dans $50 - (3 \\times (2 + 4) + 8)$ ?",
+        "options": [
+          "$2 + 4$",
+          "$3 \\times 2$",
+          "$50 - 3$",
+          "$4 + 8$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On commence par la parenthèse la plus intérieure."
+      },
+      {
+        "question": "$12{,}5 + 2{,}5 \\times 4$ vaut :",
+        "options": [
+          "$22{,}5$",
+          "$60$",
+          "$15$",
+          "$37{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2{,}5 \\times 4 = 10$ puis $12{,}5 + 10$."
+      }
+    ],
+    "fiche_memo": [
+      "Parenthèses d’abord, puis multiplications et divisions, puis additions et soustractions.",
+      "À priorité égale, on calcule de gauche à droite.",
+      "Distributivité : $k \\times (a + b) = k \\times a + k \\times b$.",
+      "On factorise en mettant le facteur commun en évidence.",
+      "Parenthèses imbriquées : on commence par la plus intérieure.",
+      "Écrire le calcul ligne par ligne, une seule opération à chaque fois."
+    ],
+    "lexique": [
+      {
+        "terme": "Priorité opératoire",
+        "definition": "Ordre dans lequel on effectue les opérations."
+      },
+      {
+        "terme": "Parenthèses",
+        "definition": "Signes qui regroupent des calculs à faire en premier."
+      },
+      {
+        "terme": "Distributivité",
+        "definition": "Propriété qui relie la multiplication à l’addition et à la soustraction."
+      },
+      {
+        "terme": "Développer",
+        "definition": "Transformer un produit en somme ou en différence."
+      },
+      {
+        "terme": "Factoriser",
+        "definition": "Transformer une somme en produit en utilisant un facteur commun."
+      },
+      {
+        "terme": "Facteur",
+        "definition": "Nombre que l’on multiplie."
+      },
+      {
+        "terme": "Expression numérique",
+        "definition": "Suite de nombres et d’opérations."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Quel est l’ordre des priorités ?",
+        "back": "Parenthèses, puis × et ÷, puis + et −."
+      },
+      {
+        "tag": "Piège",
+        "front": "Combien vaut $18 - 5 + 3$ ?",
+        "back": "$16$, car on calcule de gauche à droite."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Comment calculer $14 \\times 102$ ?",
+        "back": "$14 \\times 100 + 14 \\times 2 = 1\\,428$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle est la distributivité ?",
+        "back": "$k \\times (a + b) = k \\times a + k \\times b$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que faire avec deux parenthèses imbriquées ?",
+        "back": "Commencer par la plus intérieure."
+      },
+      {
+        "tag": "Usage",
+        "front": "À quoi servent les parenthèses ?",
+        "back": "À regrouper des calculs et à changer l’ordre des opérations."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Respecter les priorités opératoires (parenthèses, puis multiplications et divisions, puis additions et soustractions), calculer de gauche à droite à priorité égale, utiliser la distributivité pour calculer vite et traduire un problème par une expression.",
+    "schemas": [
+      {
+        "id": "6e-maths-07-priorites",
+        "titre": "Priorités opératoires",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ordre des calculs : parenthèses, puis multiplications et divisions, puis additions et soustractions, et la distributivité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Organiser un calcul</text>\n  <rect x=\"30\" y=\"44\" width=\"330\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">A = 25 − 3 × (4 + 2)</text>\n  <rect x=\"50\" y=\"84\" width=\"290\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"107\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1) parenthèses : 4 + 2 = 6</text>\n  <rect x=\"50\" y=\"128\" width=\"290\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"151\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2) multiplication : 3 × 6 = 18</text>\n  <rect x=\"50\" y=\"172\" width=\"290\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">3) soustraction : 25 − 18 = 7</text>\n  <text x=\"195\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"18\" font-weight=\"700\" fill=\"#10B981\">A = 7</text>\n  <text x=\"195\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de gauche à droite à priorité égale</text>\n  <rect x=\"380\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Distributivité</text>\n  <text x=\"535\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">k × (a + b) = k × a + k × b</text>\n  <text x=\"535\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">14 × 102 = 14 × 100 + 14 × 2</text>\n  <text x=\"535\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">= 1 400 + 28 = 1 428</text>\n  <rect x=\"380\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pièges</text>\n  <text x=\"535\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">18 − 5 + 3 = 16 (et non 10)</text>\n  <text x=\"535\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">24 ÷ 4 × 2 = 12 (et non 3)</text>\n  <text x=\"535\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">on ne saute jamais l’ordre</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On calcule d'abord la parenthèse, puis la multiplication, puis la soustraction : $25 - 3 \\times (4 + 2) = 7$."
+          },
+          {
+            "num": 2,
+            "label": "La distributivité : $14 \\times 102 = 14 \\times 100 + 14 \\times 2 = 1\\,428$."
+          },
+          {
+            "num": 3,
+            "label": "À priorité égale, on calcule de gauche à droite : $18 - 5 + 3 = 16$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-08-proportionnalite",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Proportionnalité",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Reconnaître si un tableau traduit une situation de proportionnalité.",
+      "Calculer et utiliser le coefficient de proportionnalité.",
+      "Compléter un tableau de proportionnalité (linéarité, passage à l’unité, produit en croix).",
+      "Calculer un pourcentage d’une quantité et résoudre un problème de remise."
+    ],
+    "prerequis": [
+      "Multiplication et division des décimaux.",
+      "Lecture d’un tableau.",
+      "Fractions décimales : dixièmes et centièmes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $500 \\times 5$ ?",
+        "options": [
+          "$2,500$",
+          "$505$",
+          "$250$",
+          "$5,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$500 \\times 5 = 2\\,500$."
+      },
+      {
+        "question": "Combien font $1\\,800 \\div 3$ ?",
+        "options": [
+          "$600$",
+          "$900$",
+          "$300$",
+          "$6,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 \\times 600 = 1\\,800$."
+      },
+      {
+        "question": "Combien font $0{,}6 \\times 40$ ?",
+        "options": [
+          "$24$",
+          "$2{,}4$",
+          "$240$",
+          "$46$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$6 \\times 40 = 240$ puis $\\div 10$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Reconnaître la proportionnalité",
+        "introduction": [
+          "Chez un vendeur de jus de bissap à Dakar, $1$ bouteille coûte $500$ FCFA, $2$ bouteilles coûtent $1\\,000$ FCFA et $5$ bouteilles coûtent $2\\,500$ FCFA. Pour passer du nombre de bouteilles au prix, on multiplie toujours par le même nombre, $500$. En revanche, la taille d'un élève n'est pas proportionnelle à son âge : à $12$ ans, on ne mesure pas le double de sa taille à $6$ ans."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Tableau de proportionnalité et coefficient",
+            "contenu": [
+              "Deux grandeurs sont **proportionnelles** lorsque l'on obtient les valeurs de l'une en multipliant les valeurs de l'autre par un **même nombre non nul**, appelé **coefficient de proportionnalité**. On le présente dans un tableau à deux lignes. Pour les cahiers, le prix de $2$ cahiers est $700$ FCFA, donc le coefficient est $700 \\div 2 = 350$ FCFA par cahier.",
+              "Pour vérifier qu'un tableau est de proportionnalité, on calcule le quotient de chaque valeur du bas par la valeur du haut : si tous les quotients sont égaux, c'est un tableau de proportionnalité. Ici $700 \\div 2 = 1\\,400 \\div 4 = 2\\,100 \\div 6 = 3\\,500 \\div 10 = 350$.",
+              "Si **un seul** quotient est différent, le tableau n'est pas de proportionnalité. Un taxi à Dakar qui facture un forfait de $500$ FCFA plus $200$ FCFA par kilomètre donne $700$ FCFA pour $1$ km et $1\\,500$ FCFA pour $5$ km : $700 \\div 1 = 700$ alors que $1\\,500 \\div 5 = 300$. Le prix n'est pas proportionnel à la distance, à cause du forfait."
+            ],
+            "attention": "Méthode et pièges fréquents : ne conclus pas à la proportionnalité parce que les nombres augmentent ensemble. Il faut que **tous** les quotients soient égaux. Un tableau qui commence par $0$ pour $0$ n'est pas un test suffisant. Fais attention à l'ordre du quotient : on divise toujours la valeur de la deuxième ligne par celle de la première, sinon le coefficient est inversé.",
+            "formules": [
+              "\\text{coefficient} = \\dfrac{\\text{valeur du bas}}{\\text{valeur du haut}}"
+            ],
+            "tableau": {
+              "titre": "Cahiers et prix",
+              "headers": [
+                "Nombre de cahiers",
+                "2",
+                "4",
+                "6",
+                "10"
+              ],
+              "rows": [
+                [
+                  "Prix (en FCFA)",
+                  "$700$",
+                  "$1\\,400$",
+                  "$2\\,100$",
+                  "$3\\,500$"
+                ],
+                [
+                  "Quotient",
+                  "$350$",
+                  "$350$",
+                  "$350$",
+                  "$350$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Situations proportionnelles de la vie courante",
+            "contenu": [
+              "Le prix d'un produit vendu au kilogramme est proportionnel à la masse achetée. La consommation d'eau d'un robinet qui coule régulièrement est proportionnelle au temps. La distance parcourue à vitesse constante est proportionnelle à la durée. Au contraire, l'âge et la taille, le nombre de pages lues et la note d'un contrôle ne sont pas proportionnels.",
+              "Avant de calculer, demande-toi toujours : **si je double une quantité, l'autre double-t-elle ?** Si oui, la situation est candidate à la proportionnalité ; si non, aucun calcul de coefficient n'a de sens."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-08-proportionnalite"
+        ]
+      },
+      {
+        "titre": "Compléter un tableau de proportionnalité",
+        "introduction": [
+          "Dans un tableau de proportionnalité, il manque souvent une valeur. Trois méthodes permettent de la trouver : la linéarité, le passage à l'unité et le produit en croix."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Linéarité et passage à l’unité",
+            "contenu": [
+              "**Linéarité** : si on multiplie une valeur de la première ligne par un nombre, la valeur correspondante de la deuxième ligne est multipliée par le même nombre ; et la somme de deux valeurs de la première ligne correspond à la somme des deux valeurs du bas. Dans le tableau des cahiers, $2 + 4 = 6$ et $700 + 1\\,400 = 2\\,100$ ; de même $2 \\times 5 = 10$ et $700 \\times 5 = 3\\,500$.",
+              "**Passage à l'unité** : on cherche d'abord la valeur pour $1$. Si $3$ kg de mangues coûtent $1\\,800$ FCFA, alors $1$ kg coûte $1\\,800 \\div 3 = 600$ FCFA, donc $5$ kg coûtent $5 \\times 600 = 3\\,000$ FCFA. Cette méthode marche toujours, c'est la plus sûre.",
+              "Le **coefficient** donne un raccourci : pour passer du haut au bas on multiplie par $350$, pour passer du bas au haut on divise par $350$. Avec $2\\,450$ FCFA, on peut acheter $2\\,450 \\div 350 = 7$ cahiers."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Passage à l’unité",
+                "enonce": "$3$ kg de mangues coûtent $1\\,800$ FCFA. Quel est le prix de $5$ kg ? Combien de kilogrammes obtient-on avec $4\\,800$ FCFA ?",
+                "etapes": [
+                  "Prix d'un kilogramme : $1\\,800 \\div 3 = 600$ FCFA.",
+                  "Prix de $5$ kg : $5 \\times 600 = 3\\,000$ FCFA.",
+                  "Avec $4\\,800$ FCFA : $4\\,800 \\div 600 = 8$ kg."
+                ],
+                "conclusion": "$5$ kg coûtent $3\\,000$ FCFA et $4\\,800$ FCFA permettent d'acheter $8$ kg."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le produit en croix",
+            "contenu": [
+              "Dans un tableau de proportionnalité, **les produits en croix sont égaux**. Si $4$ kg de riz coûtent $2\\,000$ FCFA, quel est le prix $x$ de $7$ kg ? On écrit $4 \\times x = 7 \\times 2\\,000$, donc $x = \\dfrac{7 \\times 2\\,000}{4} = \\dfrac{14\\,000}{4} = 3\\,500$ FCFA.",
+              "On retrouve le même résultat par le passage à l'unité : $2\\,000 \\div 4 = 500$ FCFA le kilogramme, puis $7 \\times 500 = 3\\,500$ FCFA. Le produit en croix est pratique quand on veut une réponse en une seule ligne, mais il faut bien repérer la valeur inconnue et la diviser par la valeur qui est en face d'elle."
+            ],
+            "methode": {
+              "titre": "Compléter un tableau de proportionnalité",
+              "etapes": [
+                "Vérifier que la situation est bien proportionnelle (quotients égaux).",
+                "Calculer le coefficient ou le prix d’une unité.",
+                "Multiplier ou diviser pour trouver la valeur manquante, ou utiliser le produit en croix.",
+                "Vérifier en recalculant le quotient et rédiger une phrase réponse avec l’unité."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les pourcentages",
+        "introduction": [
+          "Dans les boutiques de Dakar, une affiche annonce « $20\\,\\%$ de remise ». Un pourcentage exprime une proportion pour $100$. Calculer un pourcentage d'une quantité est donc un cas de proportionnalité, avec le coefficient $\\dfrac{p}{100}$."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Calculer un pourcentage d’une quantité",
+            "contenu": [
+              "Un pourcentage $p\\,\\%$ correspond à la fraction $\\dfrac{p}{100}$. Calculer $p\\,\\%$ d'une quantité $Q$, c'est calculer $\\dfrac{p}{100} \\times Q$. Dans une classe de $40$ élèves où $60\\,\\%$ sont des filles, le nombre de filles est $0{,}6 \\times 40 = 24$.",
+              "Quelques pourcentages se calculent de tête : $50\\,\\%$ revient à diviser par $2$, $25\\,\\%$ à diviser par $4$, $10\\,\\%$ à diviser par $10$. Ainsi $10\\,\\%$ de $12\\,500$ FCFA valent $1\\,250$ FCFA, et $25\\,\\%$ de $800$ FCFA valent $200$ FCFA."
+            ],
+            "formules": [
+              "p\\,\\% \\text{ de } Q = \\dfrac{p}{100} \\times Q"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Une remise",
+                "enonce": "Un sac coûte $15\\,000$ FCFA. Une remise de $20\\,\\%$ est accordée. Quel est le prix à payer ?",
+                "etapes": [
+                  "Montant de la remise : $\\dfrac{20}{100} \\times 15\\,000 = 0{,}2 \\times 15\\,000 = 3\\,000$ FCFA.",
+                  "Prix à payer : $15\\,000 - 3\\,000 = 12\\,000$ FCFA."
+                ],
+                "conclusion": "Le sac coûte $12\\,000$ FCFA après la remise."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pourcentage et tableau",
+            "contenu": [
+              "Un pourcentage se traite aussi avec un tableau de proportionnalité : la première ligne contient $100$ et la quantité totale, la seconde contient $p$ et la valeur cherchée. Pour $25\\,\\%$ de $800$, on a $100 \\to 800$ et $25 \\to x$, donc $x = 25 \\times 800 \\div 100 = 200$.",
+              "Une remise de $15\\,\\%$ sur un pagne à $8\\,000$ FCFA vaut $0{,}15 \\times 8\\,000 = 1\\,200$ FCFA, et le nouveau prix est $8\\,000 - 1\\,200 = 6\\,800$ FCFA. On doit toujours préciser de **quelle quantité** on calcule le pourcentage."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Reconnaître la proportionnalité",
+        "enonce": "Tableau A : $(1 ; 3)$, $(2 ; 6)$, $(5 ; 15)$. Tableau B : $(1 ; 500)$, $(2 ; 900)$, $(3 ; 1\\,300)$. Lesquels sont de proportionnalité ? Donner le coefficient s'il existe.",
+        "corrige_etapes": [
+          "Tableau A : $3 \\div 1 = 6 \\div 2 = 15 \\div 5 = 3$ : les quotients sont égaux, le coefficient est $3$.",
+          "Tableau B : $500 \\div 1 = 500$ mais $900 \\div 2 = 450$ : les quotients sont différents.",
+          "Le tableau B n'est pas de proportionnalité, un seul quotient différent suffit à conclure."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter avec le coefficient",
+        "enonce": "Un cahier coûte $350$ FCFA. Compléter le tableau : $3$ cahiers, $5$ cahiers, $8$ cahiers, $12$ cahiers. Combien de cahiers pour $2\\,450$ FCFA ?",
+        "corrige_etapes": [
+          "$3 \\times 350 = 1\\,050$ ; $5 \\times 350 = 1\\,750$ ; $8 \\times 350 = 2\\,800$.",
+          "$12 \\times 350 = 4\\,200$ FCFA.",
+          "$2\\,450 \\div 350 = 7$ cahiers."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer des pourcentages",
+        "enonce": "Calculer : $10\\,\\%$ de $12\\,500$ ; $25\\,\\%$ de $800$ ; $60\\,\\%$ de $40$ ; $50\\,\\%$ de $3\\,600$.",
+        "corrige_etapes": [
+          "$10\\,\\%$ de $12\\,500 = 12\\,500 \\div 10 = 1\\,250$ ; $25\\,\\%$ de $800 = 800 \\div 4 = 200$.",
+          "$60\\,\\%$ de $40 = 0{,}6 \\times 40 = 24$.",
+          "$50\\,\\%$ de $3\\,600 = 3\\,600 \\div 2 = 1\\,800$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les mangues",
+        "enonce": "$3$ kg de mangues coûtent $1\\,800$ FCFA. 1) Prix de $5$ kg. 2) Prix de $8$ kg. 3) Quelle masse obtient-on avec $7\\,200$ FCFA ? 4) Vérifier avec le produit en croix pour $5$ kg.",
+        "corrige_etapes": [
+          "1) $1$ kg coûte $1\\,800 \\div 3 = 600$ FCFA ; $5$ kg coûtent $3\\,000$ FCFA.",
+          "2) $8 \\times 600 = 4\\,800$ FCFA. 3) $7\\,200 \\div 600 = 12$ kg.",
+          "4) $x = 5 \\times 1\\,800 \\div 3 = 9\\,000 \\div 3 = 3\\,000$ FCFA : on retrouve le même résultat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Deux remises",
+        "enonce": "1) Un sac coûte $15\\,000$ FCFA avec $20\\,\\%$ de remise : calculer le prix à payer. 2) Un pagne coûte $8\\,000$ FCFA avec $15\\,\\%$ de remise : calculer le prix à payer. 3) Quelle remise est la plus avantageuse en FCFA ?",
+        "corrige_etapes": [
+          "1) Remise $0{,}2 \\times 15\\,000 = 3\\,000$ FCFA, prix $12\\,000$ FCFA.",
+          "2) Remise $0{,}15 \\times 8\\,000 = 1\\,200$ FCFA, prix $6\\,800$ FCFA.",
+          "3) La remise sur le sac ($3\\,000$ FCFA) est plus grande que celle sur le pagne ($1\\,200$ FCFA), car la quantité de départ n'est pas la même."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le thiéboudienne pour une fête",
+        "enonce": "Une recette pour $4$ personnes demande $800$ g de riz, $1{,}2$ kg de poisson et $0{,}2$ L d'huile. 1) Quel nombre multiplie-t-on pour passer de $4$ à $10$ personnes ? 2) Calculer les quantités pour $10$ personnes. 3) Le riz coûte $600$ FCFA le kilogramme et le poisson $3\\,500$ FCFA le kilogramme : calculer le coût du riz et du poisson pour $10$ personnes. 4) La cuisinière demande $10\\,\\%$ de ce coût pour son travail : calculer ce montant et le total à payer.",
+        "corrige_etapes": [
+          "1) $10 \\div 4 = 2{,}5$.",
+          "2) Riz : $800 \\times 2{,}5 = 2\\,000$ g ; poisson : $1{,}2 \\times 2{,}5 = 3$ kg ; huile : $0{,}2 \\times 2{,}5 = 0{,}5$ L.",
+          "3) Riz : $2 \\times 600 = 1\\,200$ FCFA ; poisson : $3 \\times 3\\,500 = 10\\,500$ FCFA ; total $11\\,700$ FCFA.",
+          "4) $10\\,\\%$ de $11\\,700 = 1\\,170$ FCFA ; total à payer $11\\,700 + 1\\,170 = 12\\,870$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le coefficient d'un tableau où $2$ cahiers coûtent $700$ FCFA est :",
+        "options": [
+          "$350$",
+          "$1,400$",
+          "$700$",
+          "$2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$700 \\div 2 = 350$."
+      },
+      {
+        "question": "Un tableau est de proportionnalité si :",
+        "options": [
+          "tous les quotients sont égaux",
+          "les nombres augmentent",
+          "il y a un zéro",
+          "les sommes sont égales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les quotients valeur du bas ÷ valeur du haut doivent être identiques."
+      },
+      {
+        "question": "L'âge et la taille d'un élève sont-ils proportionnels ?",
+        "options": [
+          "Oui toujours",
+          "Non",
+          "Oui avant 15 ans",
+          "Oui en maths"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ne double pas sa taille en doublant son âge."
+      },
+      {
+        "question": "$3$ kg à $1\\,800$ FCFA : le prix d'un kilogramme est :",
+        "options": [
+          "$600$ FCFA",
+          "$5,400$ FCFA",
+          "$900$ FCFA",
+          "$300$ FCFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "$1\\,800 \\div 3 = 600$."
+      },
+      {
+        "question": "$4$ kg coûtent $2\\,000$ FCFA. Le prix $x$ de $7$ kg s'obtient par :",
+        "options": [
+          "$x = 7 \\times 2\\,000 \\div 4$",
+          "$x = 4 \\times 7$",
+          "$x = 2\\,000 \\div 7$",
+          "$x = 4 \\times 2\\,000 \\div 7$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les produits en croix sont égaux : $4 \times x = 7 \times 2,000$."
+      },
+      {
+        "question": "$60\\,\\%$ de $40$ vaut :",
+        "options": [
+          "$24$",
+          "$2{,}4$",
+          "$60$",
+          "$100$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$0{,}6 \\times 40$."
+      },
+      {
+        "question": "$50\\,\\%$ d'une quantité, c'est :",
+        "options": [
+          "la moitié",
+          "le double",
+          "le quart",
+          "le dixième"
+        ],
+        "correctIndex": 0,
+        "explanation": "On divise par 2."
+      },
+      {
+        "question": "$25\\,\\%$ de $800$ vaut :",
+        "options": [
+          "$200$",
+          "$25$",
+          "$400$",
+          "$20$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On divise par 4."
+      },
+      {
+        "question": "Une remise de $20\\,\\%$ sur $15\\,000$ FCFA donne un prix de :",
+        "options": [
+          "$12,000$ FCFA",
+          "$3,000$ FCFA",
+          "$14,980$ FCFA",
+          "$18,000$ FCFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "Remise $3\\,000$, prix $15\\,000 - 3\\,000$."
+      },
+      {
+        "question": "Pour passer de $4$ à $10$ personnes, on multiplie les quantités par :",
+        "options": [
+          "$2{,}5$",
+          "$6$",
+          "$4$",
+          "$10$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 \\div 4 = 2{,}5$."
+      },
+      {
+        "question": "Dans un tableau, si on double une valeur du haut, la valeur du bas :",
+        "options": [
+          "double",
+          "reste égale",
+          "est divisée par 2",
+          "augmente de 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la linéarité."
+      }
+    ],
+    "fiche_memo": [
+      "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant par un même nombre non nul.",
+      "Ce nombre est le coefficient de proportionnalité.",
+      "On vérifie en calculant tous les quotients (valeur du bas ÷ valeur du haut).",
+      "Pour compléter : linéarité, passage à l’unité ou produit en croix.",
+      "$p\\,\\%$ de $Q$ : on calcule $\\frac{p}{100} \\times Q$.",
+      "Moitié : 50 %, quart : 25 %, dixième : 10 %."
+    ],
+    "lexique": [
+      {
+        "terme": "Proportionnalité",
+        "definition": "Relation où l’on passe d’une grandeur à l’autre en multipliant par un même nombre."
+      },
+      {
+        "terme": "Coefficient",
+        "definition": "Nombre par lequel on multiplie pour passer d’une ligne à l’autre."
+      },
+      {
+        "terme": "Linéarité",
+        "definition": "Propriété selon laquelle sommes et multiples se conservent."
+      },
+      {
+        "terme": "Passage à l’unité",
+        "definition": "Méthode qui consiste à chercher la valeur pour 1."
+      },
+      {
+        "terme": "Produit en croix",
+        "definition": "Égalité des produits en diagonale dans un tableau de proportionnalité."
+      },
+      {
+        "terme": "Pourcentage",
+        "definition": "Proportion exprimée pour 100."
+      },
+      {
+        "terme": "Remise",
+        "definition": "Réduction du prix."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quand deux grandeurs sont-elles proportionnelles ?",
+        "back": "Quand on passe de l’une à l’autre en multipliant par un même nombre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calcule-t-on le coefficient ?",
+        "back": "En divisant la valeur du bas par celle du haut."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Que signifie le passage à l’unité ?",
+        "back": "Chercher la valeur pour 1 puis multiplier."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on $p\\,\\%$ de $Q$ ?",
+        "back": "$\\frac{p}{100} \\times Q$."
+      },
+      {
+        "tag": "Repère",
+        "front": "Que vaut 50 % d’une quantité ?",
+        "back": "La moitié."
+      },
+      {
+        "tag": "Piège",
+        "front": "Quand un tableau n’est-il pas proportionnel ?",
+        "back": "Dès qu’un quotient diffère des autres."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Reconnaître une situation de proportionnalité, calculer le coefficient, compléter un tableau par la linéarité, le passage à l’unité ou le produit en croix, et calculer un pourcentage d’une quantité.",
+    "schemas": [
+      {
+        "id": "6e-maths-08-proportionnalite",
+        "titre": "Proportionnalité",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tableau de proportionnalité avec le coefficient 350, passage à l’unité et pourcentage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Proportionnalité</text>\n  <rect x=\"30\" y=\"44\" width=\"660\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cahiers et prix : le coefficient est 350 FCFA par cahier</text>\n  <rect x=\"50\" y=\"78\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"110\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cahiers</text>\n  <rect x=\"190\" y=\"78\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"245\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2</text>\n  <rect x=\"310\" y=\"78\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"365\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4</text>\n  <rect x=\"430\" y=\"78\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"485\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">6</text>\n  <rect x=\"550\" y=\"78\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"610\" y=\"97\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">10</text>\n  <rect x=\"50\" y=\"114\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"110\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prix (FCFA)</text>\n  <rect x=\"190\" y=\"114\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"245\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">700</text>\n  <rect x=\"310\" y=\"114\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"365\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 400</text>\n  <rect x=\"430\" y=\"114\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"485\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2 100</text>\n  <rect x=\"550\" y=\"114\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"610\" y=\"133\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">3 500</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">× 350 dans le sens du tableau, ÷ 350 dans l’autre sens</text>\n  <rect x=\"30\" y=\"180\" width=\"320\" height=\"94\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Passage à l’unité</text>\n  <text x=\"190\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">3 kg coûtent 1 800 FCFA</text>\n  <text x=\"190\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 kg coûte 1 800 ÷ 3 = 600</text>\n  <text x=\"190\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">5 kg coûtent 5 × 600 = 3 000</text>\n  <rect x=\"370\" y=\"180\" width=\"320\" height=\"94\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pourcentage</text>\n  <text x=\"530\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">p % de Q = (p ÷ 100) × Q</text>\n  <text x=\"530\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">60 % de 40 = 0,6 × 40 = 24</text>\n  <text x=\"530\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">25 % de 800 = 200</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans un tableau de proportionnalité, tous les quotients valent le même coefficient : ici $350$."
+          },
+          {
+            "num": 2,
+            "label": "Passage à l'unité : $3$ kg coûtent $1\\,800$ FCFA, donc $1$ kg coûte $600$ FCFA et $5$ kg coûtent $3\\,000$ FCFA."
+          },
+          {
+            "num": 3,
+            "label": "$p\\,\\%$ d'une quantité $Q$ se calcule par $\\dfrac{p}{100} \\times Q$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-09-nombres-relatifs",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Nombres décimaux relatifs",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Comprendre et utiliser les nombres décimaux positifs et négatifs.",
+      "Déterminer l’opposé d’un nombre relatif.",
+      "Comparer et ranger des nombres relatifs en s’aidant d’une droite graduée.",
+      "Additionner et soustraire deux nombres décimaux relatifs simples."
+    ],
+    "prerequis": [
+      "Nombres décimaux arithmétiques et comparaison.",
+      "Droite graduée.",
+      "Addition et soustraction des décimaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel nombre est le plus grand ?",
+        "options": [
+          "$0{,}5$",
+          "$0{,}05$",
+          "$0{,}005$",
+          "$0{,}050$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comparer les dixièmes : 5 dixièmes est le plus grand."
+      },
+      {
+        "question": "Combien font $8{,}5 - 2$ ?",
+        "options": [
+          "$6{,}5$",
+          "$10{,}5$",
+          "$6{,}3$",
+          "$7{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$8{,}5 - 2 = 6{,}5$."
+      },
+      {
+        "question": "Sur une droite graduée orientée vers la droite, un nombre est plus grand quand il est :",
+        "options": [
+          "plus à gauche",
+          "plus à droite",
+          "plus petit",
+          "au centre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les nombres augmentent vers la droite."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Positifs, négatifs et opposés",
+        "introduction": [
+          "Dans un ascenseur d'un immeuble du Plateau à Dakar, le rez-de-chaussée est noté $0$, les étages $+1$, $+2$, $+3$ et les sous-sols du parking $-1$ et $-2$. De même, un congélateur du marché affiche $-18\\,^\\circ$C, et un compte qui doit de l'argent à la banque affiche un solde de $-1\\,500$ FCFA. Pour décrire ces situations, on a besoin de nombres précédés d'un signe : les nombres **relatifs**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Nombres relatifs et opposé",
+            "contenu": [
+              "Un **nombre décimal relatif** est formé d'un **signe** ($+$ ou $-$) et d'une **distance à zéro**, qui est un décimal arithmétique. Les nombres précédés de $+$ sont **positifs** ; on peut omettre le signe : $+4{,}5 = 4{,}5$. Les nombres précédés de $-$ sont **négatifs**, comme $-3{,}2$. Le nombre $0$ est à la fois positif et négatif : il n'a pas de signe.",
+              "Deux nombres sont **opposés** lorsqu'ils ont la **même distance à zéro** et des **signes contraires**. L'opposé de $+5{,}4$ est $-5{,}4$, l'opposé de $-3{,}2$ est $+3{,}2$, et l'opposé de $0$ est $0$. Sur la droite graduée, deux nombres opposés sont symétriques par rapport à l'origine $O$.",
+              "Quand on ajoute deux nombres opposés, on obtient $0$ : $(+5{,}4) + (-5{,}4) = 0$. C'est la situation du commerçant qui doit $1\\,500$ FCFA et qui rembourse exactement $1\\,500$ FCFA : sa dette disparaît."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le **signe** et la **distance à zéro**. Le nombre $-12$ a pour distance à zéro $12$, pas $-12$. L'opposé d'un nombre négatif est positif : l'opposé de $-3{,}2$ est $+3{,}2$, et non $-3{,}2$. Pour trouver l'opposé, change seulement le signe et garde la distance. Un nombre sans signe devant est positif.",
+            "formules": [
+              "a + (-a) = 0 \\qquad \\text{opposé de } (-a) = +a"
+            ],
+            "tableau": {
+              "titre": "Opposés",
+              "headers": [
+                "Nombre",
+                "Opposé",
+                "Distance à zéro"
+              ],
+              "rows": [
+                [
+                  "$+5{,}4$",
+                  "$-5{,}4$",
+                  "$5{,}4$"
+                ],
+                [
+                  "$-3{,}2$",
+                  "$+3{,}2$",
+                  "$3{,}2$"
+                ],
+                [
+                  "$-12$",
+                  "$+12$",
+                  "$12$"
+                ],
+                [
+                  "$0$",
+                  "$0$",
+                  "$0$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Comparer et ranger sur une droite graduée",
+            "contenu": [
+              "Sur une droite graduée orientée vers la droite, **plus un nombre est à droite, plus il est grand**. Donc tout nombre positif est supérieur à tout nombre négatif, et $0$ est supérieur à tout nombre négatif. Pour deux nombres positifs, on compare les distances à zéro. Pour deux nombres **négatifs**, c'est le contraire : le plus grand est celui qui est le plus proche de $0$.",
+              "Ainsi $-2 > -8$, car $-2$ est plus près de $0$ que $-8$. De même $-0{,}5 < -0{,}05$, car $0{,}5 > 0{,}05$. Pour **ranger** des nombres dans l'ordre croissant, on écrit d'abord les négatifs du plus éloigné de zéro au plus proche, puis $0$, puis les positifs : $-7 < -3{,}5 < -0{,}5 < 0 < 2$.",
+              "Par une journée froide en montagne, $-12\\,^\\circ$C est plus froid que $-3\\,^\\circ$C. Le sens du langage quotidien aide à vérifier : un solde de $-12\\,000$ FCFA est pire qu'un solde de $-3\\,000$ FCFA."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-09-relatifs"
+        ]
+      },
+      {
+        "titre": "Additionner des nombres relatifs",
+        "introduction": [
+          "Pour suivre l'évolution d'un solde ou d'une température, on additionne des nombres relatifs. La règle dépend des signes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Même signe ou signes contraires",
+            "contenu": [
+              "**Même signe** : on garde le signe commun et on additionne les distances à zéro. $(-4) + (-2{,}5) = -6{,}5$ : on a perdu $4$ puis encore $2{,}5$, soit $6{,}5$ en tout. De même $(+3) + (+5) = +8$.",
+              "**Signes contraires** : on garde le signe de celui qui a la plus grande distance à zéro, et on **soustrait** les distances à zéro. $(-7) + (+3) = -4$, car $7 > 3$ et le signe est $-$ ; $(+8{,}5) + (-2) = +6{,}5$, car $8{,}5 > 2$ et le signe est $+$. Si les distances sont égales, le résultat est $0$ : $(-6) + (+6) = 0$.",
+              "Moussa doit $1\\,500$ FCFA : son solde est $-1\\,500$. Il reçoit $4\\,000$ FCFA : $(-1\\,500) + (+4\\,000) = +2\\,500$. Il dépense ensuite $3\\,000$ FCFA : $(+2\\,500) + (-3\\,000) = -500$. Son solde final est $-500$ FCFA : il doit de nouveau $500$ FCFA."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Additionner",
+                "enonce": "Calculer $(-4) + (-2{,}5)$, $(-7) + (+3)$ et $(+8{,}5) + (-2)$.",
+                "etapes": [
+                  "Même signe ($-$) : $4 + 2{,}5 = 6{,}5$, donc $(-4) + (-2{,}5) = -6{,}5$.",
+                  "Signes contraires : $7 - 3 = 4$ et le signe est celui de $-7$ : $(-7) + (+3) = -4$.",
+                  "Signes contraires : $8{,}5 - 2 = 6{,}5$, signe $+$ : $(+8{,}5) + (-2) = +6{,}5$."
+                ],
+                "conclusion": "Les résultats sont $-6{,}5$, $-4$ et $+6{,}5$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Représenter une addition sur la droite",
+            "contenu": [
+              "Ajouter un nombre positif, c'est se déplacer vers la droite ; ajouter un nombre négatif, c'est se déplacer vers la gauche. Pour $(-7) + (+3)$, on part de $-7$ et on avance de $3$ vers la droite : on arrive en $-4$. Pour $(+2) + (-5)$, on part de $+2$ et on recule de $5$ : on arrive en $-3$.",
+              "Cette image est utile pour contrôler un résultat : si l'on ajoute un nombre positif, le résultat doit être plus à droite ; si l'on ajoute un nombre négatif, il doit être plus à gauche."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Soustraire des nombres relatifs",
+        "introduction": [
+          "Soustraire un relatif est le contraire d'ajouter, ce qui conduit à une règle très simple : on transforme toute soustraction en addition."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Soustraire, c’est ajouter l’opposé",
+            "contenu": [
+              "**Règle** : soustraire un nombre, c'est ajouter son opposé. $4 - (-3) = 4 + (+3) = 7$ ; $(-5) - (+2) = (-5) + (-2) = -7$ ; $(-2{,}5) - (-4) = (-2{,}5) + (+4) = +1{,}5$ ; $0 - (+9) = -9$.",
+              "On peut interpréter une soustraction comme un **écart** : la différence $(-2) - (-18)$ donne l'écart de température entre $-2\\,^\\circ$C et $-18\\,^\\circ$C. On calcule $(-2) + (+18) = +16$, soit $16$ degrés d'écart. Le nombre obtenu est toujours « arrivée moins départ »."
+            ],
+            "formules": [
+              "a - b = a + (\\text{opposé de } b)"
+            ],
+            "methode": {
+              "titre": "Soustraire deux relatifs",
+              "etapes": [
+                "Repérer la soustraction et le nombre que l’on retire.",
+                "Remplacer la soustraction par l’addition de l’opposé de ce nombre.",
+                "Appliquer la règle des signes de l’addition (même signe, signes contraires).",
+                "Contrôler avec la droite graduée et écrire la phrase réponse avec l’unité."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Problèmes de températures et d’altitudes",
+            "contenu": [
+              "Quand une température passe de $-7\\,^\\circ$C à $+4\\,^\\circ$C, la variation est $(+4) - (-7) = (+4) + (+7) = +11$ : le thermomètre a monté de $11$ degrés. Dans l'immeuble du Plateau, un ascenseur qui passe du sous-sol $-2$ au septième étage $+7$ parcourt $(+7) - (-2) = 9$ étages.",
+              "On fait toujours attention au sens : la différence « arrivée moins départ » est positive si l'on monte et négative si l'on descend. De $+4$ à $-7$, la variation est $(-7) - (+4) = -11$."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Opposés",
+        "enonce": "Donner l'opposé de $+5{,}4$ ; $-3{,}2$ ; $0$ ; $-12$. Quelle est la somme d'un nombre et de son opposé ?",
+        "corrige_etapes": [
+          "L'opposé de $+5{,}4$ est $-5{,}4$ ; celui de $-3{,}2$ est $+3{,}2$.",
+          "L'opposé de $0$ est $0$ ; celui de $-12$ est $+12$.",
+          "La somme d'un nombre et de son opposé vaut toujours $0$ : par exemple $(+12) + (-12) = 0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Comparer et ranger",
+        "enonce": "Comparer $-12$ et $-3$ ; $-0{,}5$ et $-0{,}05$ ; $+2$ et $-8$. Puis ranger dans l'ordre croissant : $-3{,}5$ ; $2$ ; $-0{,}5$ ; $0$ ; $-7$.",
+        "corrige_etapes": [
+          "$-12 < -3$ car $-12$ est plus loin de $0$ vers la gauche.",
+          "$-0{,}5 < -0{,}05$ car $0{,}5 > 0{,}05$ ; $-8 < +2$ car un négatif est inférieur à un positif.",
+          "Ordre croissant : $-7 < -3{,}5 < -0{,}5 < 0 < 2$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Additions",
+        "enonce": "Calculer : $(-4) + (-2{,}5)$ ; $(-7) + (+3)$ ; $(+8{,}5) + (-2)$ ; $(-6) + (+6)$.",
+        "corrige_etapes": [
+          "$(-4) + (-2{,}5) = -6{,}5$ : même signe, on additionne $4$ et $2{,}5$.",
+          "$(-7) + (+3) = -4$ ; $(+8{,}5) + (-2) = +6{,}5$ : signes contraires, on soustrait les distances.",
+          "$(-6) + (+6) = 0$ : ce sont deux nombres opposés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Soustractions",
+        "enonce": "Calculer : $4 - (-3)$ ; $(-5) - (+2)$ ; $(-2{,}5) - (-4)$ ; $0 - (+9)$. Écrire d'abord chaque soustraction sous forme d'addition.",
+        "corrige_etapes": [
+          "$4 - (-3) = 4 + (+3) = 7$ ; $(-5) - (+2) = (-5) + (-2) = -7$.",
+          "$(-2{,}5) - (-4) = (-2{,}5) + (+4) = +1{,}5$.",
+          "$0 - (+9) = 0 + (-9) = -9$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le solde de Moussa",
+        "enonce": "Moussa doit $1\\,500$ FCFA à un ami : son solde est $-1\\,500$. Il reçoit $4\\,000$ FCFA puis dépense $3\\,000$ FCFA. 1) Calculer son solde après avoir reçu l'argent. 2) Calculer son solde final. 3) Doit-il de l'argent ? Combien ?",
+        "corrige_etapes": [
+          "1) $(-1\\,500) + (+4\\,000) = +2\\,500$ FCFA.",
+          "2) $(+2\\,500) + (-3\\,000) = -500$ FCFA.",
+          "3) Le solde est négatif : Moussa doit $500$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Températures et étages",
+        "enonce": "1) Ranger dans l'ordre croissant les températures $-18$ ; $-2$ ; $+4$ ; $-7$ ; $0$ (en degrés Celsius). 2) Calculer l'écart entre $-2$ et $-18$. 3) La température passe de $-7$ à $+4$ : calculer la variation. 4) Dans un immeuble du Plateau, un ascenseur passe du sous-sol $-2$ au septième étage : combien d'étages parcourt-il ?",
+        "corrige_etapes": [
+          "1) $-18 < -7 < -2 < 0 < +4$.",
+          "2) $(-2) - (-18) = (-2) + (+18) = +16$ : écart de $16$ degrés.",
+          "3) $(+4) - (-7) = (+4) + (+7) = +11$ : la température a monté de $11$ degrés.",
+          "4) $(+7) - (-2) = 9$ : l'ascenseur parcourt $9$ étages."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L'opposé de $-3{,}2$ est :",
+        "options": [
+          "$+3{,}2$",
+          "$-3{,}2$",
+          "$0{,}32$",
+          "$-0{,}32$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On change le signe, on garde la distance."
+      },
+      {
+        "question": "Quel nombre est le plus grand ?",
+        "options": [
+          "$-12$",
+          "$-3$",
+          "$-8$",
+          "$-20$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$-3$ est le plus près de $0$."
+      },
+      {
+        "question": "Le nombre $0$ est :",
+        "options": [
+          "positif seulement",
+          "négatif seulement",
+          "à la fois positif et négatif",
+          "ni l’un ni l’autre"
+        ],
+        "correctIndex": 2,
+        "explanation": "$0$ n'a pas de signe."
+      },
+      {
+        "question": "$(-4) + (-2{,}5)$ vaut :",
+        "options": [
+          "$-6{,}5$",
+          "$-1{,}5$",
+          "$6{,}5$",
+          "$1{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Même signe : on additionne les distances."
+      },
+      {
+        "question": "$(-7) + (+3)$ vaut :",
+        "options": [
+          "$-4$",
+          "$4$",
+          "$-10$",
+          "$10$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Signes contraires, le signe de $-7$ l'emporte."
+      },
+      {
+        "question": "La somme de deux nombres opposés vaut :",
+        "options": [
+          "$0$",
+          "$1$",
+          "le double",
+          "un nombre négatif"
+        ],
+        "correctIndex": 0,
+        "explanation": "$a + (-a) = 0$."
+      },
+      {
+        "question": "$4 - (-3)$ vaut :",
+        "options": [
+          "$7$",
+          "$1$",
+          "$-7$",
+          "$-1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 + (+3) = 7$."
+      },
+      {
+        "question": "Soustraire un nombre, c'est :",
+        "options": [
+          "ajouter son opposé",
+          "ajouter le nombre",
+          "multiplier par $-1$",
+          "le diviser"
+        ],
+        "correctIndex": 0,
+        "explanation": "$a - b = a + (-b)$."
+      },
+      {
+        "question": "Dans l'ordre croissant, $-7$ ; $2$ ; $-0{,}5$ se rangent :",
+        "options": [
+          "$-7 < -0{,}5 < 2$",
+          "$-0{,}5 < -7 < 2$",
+          "$2 < -0{,}5 < -7$",
+          "$-7 < 2 < -0{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Du plus à gauche au plus à droite."
+      },
+      {
+        "question": "Ajouter un nombre positif, c'est se déplacer :",
+        "options": [
+          "vers la droite",
+          "vers la gauche",
+          "vers zéro",
+          "sur place"
+        ],
+        "correctIndex": 0,
+        "explanation": "On avance dans le sens des nombres croissants."
+      },
+      {
+        "question": "Un solde passe de $-1\\,500$ à $+2\\,500$ FCFA. La variation est :",
+        "options": [
+          "$+4\\,000$",
+          "$-4\\,000$",
+          "$+1\\,000$",
+          "$-1\\,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2\\,500 - (-1\\,500) = 4\\,000$."
+      }
+    ],
+    "fiche_memo": [
+      "Un relatif est un signe et une distance à zéro.",
+      "Deux opposés ont la même distance à zéro et des signes contraires, leur somme vaut 0.",
+      "Sur la droite graduée, le plus grand est le plus à droite : −2 > −8.",
+      "Même signe : on garde le signe et on additionne les distances.",
+      "Signes contraires : signe du plus éloigné de 0, et on soustrait les distances.",
+      "Soustraire, c’est ajouter l’opposé : a − b = a + (−b)."
+    ],
+    "lexique": [
+      {
+        "terme": "Nombre relatif",
+        "definition": "Nombre muni d’un signe + ou −."
+      },
+      {
+        "terme": "Opposé",
+        "definition": "Nombre de même distance à zéro et de signe contraire."
+      },
+      {
+        "terme": "Distance à zéro",
+        "definition": "Valeur du nombre sans son signe."
+      },
+      {
+        "terme": "Positif",
+        "definition": "Nombre supérieur ou égal à zéro."
+      },
+      {
+        "terme": "Négatif",
+        "definition": "Nombre inférieur ou égal à zéro."
+      },
+      {
+        "terme": "Ordre croissant",
+        "definition": "Du plus petit au plus grand."
+      },
+      {
+        "terme": "Écart",
+        "definition": "Différence entre deux valeurs : arrivée moins départ."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’opposé de −3,2 ?",
+        "back": "C'est $+3{,}2$."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment comparer deux négatifs ?",
+        "back": "Le plus grand est le plus proche de 0."
+      },
+      {
+        "tag": "Somme",
+        "front": "Que vaut $a + (-a)$ ?",
+        "back": "$0$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment additionner deux relatifs de signes contraires ?",
+        "back": "On garde le signe du plus éloigné de 0 et on soustrait les distances."
+      },
+      {
+        "tag": "Soustraction",
+        "front": "Comment calcule-t-on $4 - (-3)$ ?",
+        "back": "$4 + (+3) = 7$."
+      },
+      {
+        "tag": "Usage",
+        "front": "Comment calcule-t-on un écart ?",
+        "back": "Arrivée moins départ."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Reconnaître les nombres positifs et négatifs, déterminer l’opposé d’un nombre, les comparer et les ranger sur une droite graduée, puis additionner et soustraire deux nombres décimaux relatifs.",
+    "schemas": [
+      {
+        "id": "6e-maths-09-relatifs",
+        "titre": "Droite graduée des relatifs",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée des nombres relatifs avec les points A en −3 et B en +2, opposés et règle d’addition\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Nombres relatifs</text>\n  <rect x=\"30\" y=\"40\" width=\"660\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"50\" y1=\"95\" x2=\"660\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"660,87 676,95 660,103\" fill=\"#0F172A\"/>\n  <line x1=\"85\" y1=\"86\" x2=\"85\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"85\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−5</text><line x1=\"140\" y1=\"86\" x2=\"140\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"140\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−4</text><line x1=\"195\" y1=\"86\" x2=\"195\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−3</text><line x1=\"250\" y1=\"86\" x2=\"250\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"250\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−2</text><line x1=\"305\" y1=\"86\" x2=\"305\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"305\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">−1</text><line x1=\"360\" y1=\"86\" x2=\"360\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">0</text><line x1=\"415\" y1=\"86\" x2=\"415\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"415\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+1</text><line x1=\"470\" y1=\"86\" x2=\"470\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"470\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+2</text><line x1=\"525\" y1=\"86\" x2=\"525\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"525\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+3</text><line x1=\"580\" y1=\"86\" x2=\"580\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"580\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+4</text><line x1=\"635\" y1=\"86\" x2=\"635\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"635\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+5</text>\n  <circle cx=\"195\" cy=\"95\" r=\"6\" fill=\"#E85D3F\"/><text x=\"195\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">A(−3)</text>\n  <circle cx=\"525\" cy=\"95\" r=\"6\" fill=\"#E85D3F\"/><text x=\"525\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">A’(+3)</text>\n  <circle cx=\"360\" cy=\"95\" r=\"6\" fill=\"#10B981\"/><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">O</text>\n  <text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus on va vers la droite, plus le nombre est grand : −3 &lt; +3</text>\n  <rect x=\"30\" y=\"166\" width=\"320\" height=\"108\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Additionner</text>\n  <text x=\"190\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">même signe : on ajoute les distances</text>\n  <text x=\"190\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(−4) + (−2,5) = −6,5</text>\n  <text x=\"190\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">signes contraires : on soustrait</text>\n  <text x=\"190\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(−7) + (+3) = −4</text>\n  <rect x=\"370\" y=\"166\" width=\"320\" height=\"108\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Soustraire</text>\n  <text x=\"530\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">a − b = a + (opposé de b)</text>\n  <text x=\"530\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4 − (−3) = 4 + (+3) = 7</text>\n  <text x=\"530\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(−5) − (+2) = −7</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Deux nombres opposés sont symétriques par rapport à $O$ : $-3$ et $+3$."
+          },
+          {
+            "num": 2,
+            "label": "Additionner : même signe, on ajoute les distances ; signes contraires, on les soustrait."
+          },
+          {
+            "num": 3,
+            "label": "Soustraire : $a - b = a + (\\text{opposé de } b)$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-10-reperage",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Repérage",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Lire l’abscisse d’un point sur une droite graduée et placer un point d’abscisse donnée.",
+      "Calculer la distance entre deux points d’une droite graduée.",
+      "Lire les coordonnées d’un point dans un repère du plan.",
+      "Placer un point connaissant ses coordonnées, sans inverser abscisse et ordonnée."
+    ],
+    "prerequis": [
+      "Nombres décimaux relatifs.",
+      "Droite graduée.",
+      "Usage de la règle et de l’équerre."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel nombre est le plus petit ?",
+        "options": [
+          "$-3$",
+          "$-1$",
+          "$0$",
+          "$2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plus à gauche sur la droite graduée."
+      },
+      {
+        "question": "Combien font $2{,}5 - (-1{,}5)$ ?",
+        "options": [
+          "$4$",
+          "$1$",
+          "$-4$",
+          "$3{,}75$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2{,}5 + 1{,}5 = 4$."
+      },
+      {
+        "question": "Deux droites perpendiculaires se coupent avec un angle :",
+        "options": [
+          "droit",
+          "plat",
+          "aigu",
+          "nul"
+        ],
+        "correctIndex": 0,
+        "explanation": "Perpendiculaires : angle de 90 degrés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Repérage sur une droite graduée",
+        "introduction": [
+          "Sur la route nationale qui relie Dakar à Thiès, des bornes kilométriques permettent de connaître sa position exacte. En mathématiques, on utilise une droite graduée définie par une **origine** $O$ d'abscisse $0$, un **sens** donné par une flèche et une **unité de longueur**. Chaque point de la droite correspond à un nombre relatif unique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Abscisse d’un point",
+            "contenu": [
+              "Sur une droite graduée, chaque point est repéré par un nombre relatif appelé son **abscisse**. On note $A(3{,}5)$ si l'abscisse du point $A$ est $3{,}5$. L'origine $O$ a pour abscisse $0$ ; les points à droite de $O$ ont une abscisse positive, ceux à gauche une abscisse négative.",
+              "Pour **placer** le point $B(-1{,}5)$ sur une droite graduée d'unité $1$ cm, on part de $O$ et on se déplace de $1{,}5$ cm vers la gauche. Pour **lire** l'abscisse d'un point, on compte les graduations entre $O$ et ce point, en tenant compte du sens et de la valeur d'une graduation (parfois $0{,}5$ ou $0{,}1$, pas toujours $1$).",
+              "La graduation doit être régulière : entre deux graduations consécutives, la même longueur correspond à la même différence de nombres. On vérifie toujours la valeur d'une graduation avant de lire une abscisse, comme on vérifie l'échelle d'une carte."
+            ],
+            "attention": "Méthode et pièges fréquents : lis d'abord la valeur d'une graduation, sinon tu comptes des unités de $0{,}5$ comme des unités entières. Une abscisse négative se place **à gauche** de l'origine : $-1{,}5$ n'est pas à droite de $O$. Ne confonds pas l'abscisse d'un point (un nombre) et sa distance à $O$ (un nombre positif) : $B(-1{,}5)$ est à la distance $1{,}5$ de $O$.",
+            "tableau": {
+              "titre": "Points d’une droite graduée",
+              "headers": [
+                "Point",
+                "Abscisse",
+                "Position par rapport à O"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "$+2{,}5$",
+                  "À droite, à 2,5 unités"
+                ],
+                [
+                  "B",
+                  "$-1{,}5$",
+                  "À gauche, à 1,5 unité"
+                ],
+                [
+                  "C",
+                  "$+0{,}5$",
+                  "À droite, à 0,5 unité"
+                ],
+                [
+                  "O",
+                  "$0$",
+                  "Origine"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Distance entre deux points",
+            "contenu": [
+              "La distance entre deux points $A$ et $B$ d'une droite graduée s'obtient en soustrayant la plus petite abscisse à la plus grande. Pour $A(2{,}5)$ et $B(-1{,}5)$, on a $AB = 2{,}5 - (-1{,}5) = 2{,}5 + 1{,}5 = 4$ unités. Pour $B(-1{,}5)$ et $C(0{,}5)$, $BC = 0{,}5 - (-1{,}5) = 2$ unités.",
+              "Une distance est toujours **positive** : on ne l'écrit jamais $-4$. Si l'unité est le kilomètre, $AB = 4$ km. Sur la route nationale, deux bornes d'abscisses $38$ et $60$ sont distantes de $60 - 38 = 22$ km."
+            ],
+            "formules": [
+              "AB = (\\text{plus grande abscisse}) - (\\text{plus petite abscisse})"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-10-reperage"
+        ]
+      },
+      {
+        "titre": "Repérage dans le plan",
+        "introduction": [
+          "Pour repérer une position sur une feuille, sur un plan de quartier ou sur un écran, une seule droite ne suffit plus. On utilise **deux droites graduées perpendiculaires** qui se coupent en $O$ : c'est un repère du plan."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Abscisse et ordonnée",
+            "contenu": [
+              "Dans un repère, la droite graduée **horizontale** est l'**axe des abscisses**, la droite **verticale** est l'**axe des ordonnées**. Chaque point $M$ du plan est repéré par un couple de nombres relatifs $(x\\ ;\\ y)$ : $x$ est son **abscisse**, $y$ son **ordonnée**. On écrit $M(x\\ ;\\ y)$.",
+              "Pour **placer** $P(3\\ ;\\ -2)$, on part de $O$, on avance de $3$ unités vers la droite sur l'axe des abscisses, puis on **descend** de $2$ unités parallèlement à l'axe des ordonnées. Pour **lire** les coordonnées d'un point, on trace mentalement les perpendiculaires aux axes qui passent par ce point et on lit les graduations.",
+              "Le point $O$ a pour coordonnées $(0\\ ;\\ 0)$. Un point de l'axe des abscisses a pour ordonnée $0$, comme $(4\\ ;\\ 0)$. Un point de l'axe des ordonnées a pour abscisse $0$, comme $(0\\ ;\\ -3)$."
+            ],
+            "formules": [
+              "M(x\\ ;\\ y) \\quad x : \\text{abscisse (horizontal)} \\quad y : \\text{ordonnée (vertical)}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Placer et lire",
+                "enonce": "Placer $P(3\\ ;\\ -2)$ puis indiquer les coordonnées de $A$ si l'on avance de $3$ à droite et de $2$ vers le haut depuis $O$.",
+                "etapes": [
+                  "On part de $O$ : $3$ unités vers la droite, puis $2$ unités vers le bas : on obtient $P(3\\ ;\\ -2)$.",
+                  "$3$ à droite et $2$ vers le haut donnent le point $A(3\\ ;\\ 2)$."
+                ],
+                "conclusion": "$P(3\\ ;\\ -2)$ et $A(3\\ ;\\ 2)$ ont la même abscisse mais pas la même ordonnée."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Ne jamais inverser l’ordre",
+            "contenu": [
+              "Le couple $(x\\ ;\\ y)$ est **ordonné** : le point $A(2\\ ;\\ 5)$ n'est pas au même endroit que $B(5\\ ;\\ 2)$. On écrit toujours l'abscisse (horizontal) avant l'ordonnée (vertical). Pour s'en souvenir : on marche d'abord sur le sol, puis on monte l'escalier.",
+              "Dans le plan d'un quartier, la mosquée peut se trouver en $(2\\ ;\\ -1)$ et le lycée en $(2\\ ;\\ 3)$ : les deux bâtiments ont la même abscisse, donc ils sont alignés verticalement, à $3 - (-1) = 4$ carreaux l'un de l'autre."
+            ],
+            "methode": {
+              "titre": "Placer un point dans un repère",
+              "etapes": [
+                "Lire le couple (abscisse ; ordonnée) et repérer le signe de chaque nombre.",
+                "Partir de O et se déplacer sur l’axe des abscisses de |x| unités, à droite si x est positif, à gauche sinon.",
+                "Se déplacer parallèlement à l’axe des ordonnées de |y| unités, vers le haut si y est positif, vers le bas sinon.",
+                "Marquer le point, le nommer et vérifier en relisant ses coordonnées."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Utiliser un repère pour résoudre un problème",
+        "introduction": [
+          "Un repère permet de décrire des figures par des nombres et de calculer des longueurs sur des segments parallèles aux axes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Figures et longueurs dans le repère",
+            "contenu": [
+              "Plaçons $A(1\\ ;\\ 1)$, $B(5\\ ;\\ 1)$, $C(5\\ ;\\ 4)$ et $D(1\\ ;\\ 4)$. Les points $A$ et $B$ ont la même ordonnée : le segment $[AB]$ est horizontal et $AB = 5 - 1 = 4$ unités. Les points $B$ et $C$ ont la même abscisse : $[BC]$ est vertical et $BC = 4 - 1 = 3$ unités. Les quatre angles sont droits : $ABCD$ est un rectangle de périmètre $2 \\times (4 + 3) = 14$ unités et d'aire $4 \\times 3 = 12$ unités carrées.",
+              "Pour trouver un quatrième sommet, on s'appuie sur les longueurs : si $A(-3\\ ;\\ -1)$, $B(1\\ ;\\ -1)$ et $C(3\\ ;\\ 2)$, le segment $[AB]$ est horizontal de longueur $4$. Pour que $ABCD$ soit un parallélogramme, $[DC]$ doit lui aussi être horizontal de longueur $4$, donc $D(3 - 4\\ ;\\ 2) = D(-1\\ ;\\ 2)$."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Plan de quartier",
+            "contenu": [
+              "Sur un plan quadrillé de Dakar où un carreau représente $100$ m, le lycée est en $(2\\ ;\\ 3)$ et le marché en $(5\\ ;\\ 3)$. Les deux points ont la même ordonnée : ils sont sur la même rue horizontale, à $5 - 2 = 3$ carreaux, soit $300$ m. De la mosquée $(2\\ ;\\ -1)$ au lycée, on monte de $3 - (-1) = 4$ carreaux, soit $400$ m.",
+              "Quand on n'est pas sur une ligne parallèle à un axe, on se déplace en deux temps : d'abord horizontalement, puis verticalement, en comptant les carreaux de chaque déplacement."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Distances sur une droite graduée",
+        "enonce": "Sur une droite graduée d'unité $1$ cm, placer $A(2{,}5)$, $B(-1{,}5)$ et $C(0{,}5)$. Calculer $AB$, $BC$ et $AC$.",
+        "corrige_etapes": [
+          "$AB = 2{,}5 - (-1{,}5) = 2{,}5 + 1{,}5 = 4$ cm.",
+          "$BC = 0{,}5 - (-1{,}5) = 2$ cm.",
+          "$AC = 2{,}5 - 0{,}5 = 2$ cm. Comme $AB = BC + AC$, le point $C$ est entre $B$ et $A$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Lire des coordonnées",
+        "enonce": "On donne $A(3\\ ;\\ 2)$, $B(-2\\ ;\\ 3)$, $C(-3\\ ;\\ -2)$ et $D(2\\ ;\\ -3)$. Pour chaque point, décrire le déplacement depuis $O$.",
+        "corrige_etapes": [
+          "$A$ : $3$ à droite puis $2$ vers le haut ; $B$ : $2$ à gauche puis $3$ vers le haut.",
+          "$C$ : $3$ à gauche puis $2$ vers le bas ; $D$ : $2$ à droite puis $3$ vers le bas.",
+          "On lit toujours l'abscisse (horizontal) avant l'ordonnée (vertical)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Points particuliers",
+        "enonce": "Placer $P(3\\ ;\\ -2)$. Le point $(4\\ ;\\ 0)$ est-il sur un axe ? Même question pour $(0\\ ;\\ -3)$. $A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont-ils confondus ?",
+        "corrige_etapes": [
+          "$P$ : $3$ unités à droite de $O$ puis $2$ unités vers le bas.",
+          "$(4\\ ;\\ 0)$ est sur l'axe des abscisses ; $(0\\ ;\\ -3)$ est sur l'axe des ordonnées.",
+          "$A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont deux points différents : l'ordre abscisse-ordonnée compte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un rectangle dans le repère",
+        "enonce": "Placer $A(1\\ ;\\ 1)$, $B(5\\ ;\\ 1)$, $C(5\\ ;\\ 4)$ et $D(1\\ ;\\ 4)$. Calculer $AB$ et $BC$, puis le périmètre et l'aire de $ABCD$ en unités.",
+        "corrige_etapes": [
+          "$AB = 5 - 1 = 4$ (même ordonnée) et $BC = 4 - 1 = 3$ (même abscisse).",
+          "$ABCD$ a quatre angles droits : c'est un rectangle. Périmètre : $2 \\times (4 + 3) = 14$ unités.",
+          "Aire : $4 \\times 3 = 12$ unités carrées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le plan du quartier",
+        "enonce": "Sur un plan où un carreau représente $100$ m, le lycée est en $(2\\ ;\\ 3)$, le marché en $(5\\ ;\\ 3)$ et la mosquée en $(2\\ ;\\ -1)$. Calculer en mètres la distance du lycée au marché, puis de la mosquée au lycée, et la longueur du trajet mosquée, lycée, marché.",
+        "corrige_etapes": [
+          "Lycée-marché : même ordonnée, $5 - 2 = 3$ carreaux, soit $300$ m.",
+          "Mosquée-lycée : même abscisse, $3 - (-1) = 4$ carreaux, soit $400$ m.",
+          "Trajet complet : $400 + 300 = 700$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le quatrième sommet",
+        "enonce": "On donne $A(-3\\ ;\\ -1)$, $B(1\\ ;\\ -1)$ et $C(3\\ ;\\ 2)$. 1) Placer ces points dans un repère. 2) Calculer $AB$. 3) Déterminer les coordonnées de $D$ pour que $ABCD$ soit un parallélogramme. 4) Donner les coordonnées de $C'$, le point symétrique de $C$ par rapport à l'axe des ordonnées.",
+        "corrige_etapes": [
+          "1) $A$ est en bas à gauche, $B$ à droite de $A$ sur la même ligne, $C$ plus haut à droite.",
+          "2) $A$ et $B$ ont la même ordonnée : $AB = 1 - (-3) = 4$.",
+          "3) $[DC]$ doit être horizontal de longueur $4$ : $D(3 - 4\\ ;\\ 2) = D(-1\\ ;\\ 2)$.",
+          "4) Le symétrique de $C(3\\ ;\\ 2)$ par rapport à l'axe des ordonnées est $C'(-3\\ ;\\ 2)$ : l'abscisse change de signe, l'ordonnée ne change pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L'abscisse de l'origine $O$ est :",
+        "options": [
+          "$0$",
+          "$1$",
+          "$-1$",
+          "inconnue"
+        ],
+        "correctIndex": 0,
+        "explanation": "$O$ a pour abscisse $0$."
+      },
+      {
+        "question": "Dans $M(x\\ ;\\ y)$, $x$ est :",
+        "options": [
+          "l'abscisse",
+          "l'ordonnée",
+          "l'origine",
+          "le rayon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le premier nombre se lit sur l’axe horizontal."
+      },
+      {
+        "question": "L'axe des ordonnées est :",
+        "options": [
+          "vertical",
+          "horizontal",
+          "oblique",
+          "circulaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est vertical."
+      },
+      {
+        "question": "Pour placer $P(3\\ ;\\ -2)$, on va :",
+        "options": [
+          "3 à droite et 2 vers le bas",
+          "3 vers le haut et 2 à droite",
+          "2 à droite et 3 vers le bas",
+          "3 à gauche et 2 vers le haut"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abscisse positive : droite ; ordonnée négative : bas."
+      },
+      {
+        "question": "$A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont :",
+        "options": [
+          "deux points différents",
+          "le même point",
+          "symétriques par rapport à O",
+          "alignés avec O"
+        ],
+        "correctIndex": 0,
+        "explanation": "On ne peut pas inverser l’abscisse et l’ordonnée."
+      },
+      {
+        "question": "Un point de l'axe des abscisses a pour ordonnée :",
+        "options": [
+          "$0$",
+          "$1$",
+          "son abscisse",
+          "un nombre négatif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est à hauteur zéro."
+      },
+      {
+        "question": "Distance entre $A(2{,}5)$ et $B(-1{,}5)$ :",
+        "options": [
+          "$4$",
+          "$1$",
+          "$-4$",
+          "$3{,}75$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2{,}5 - (-1{,}5) = 4$."
+      },
+      {
+        "question": "Une distance est toujours :",
+        "options": [
+          "positive",
+          "négative",
+          "nulle",
+          "décimale"
+        ],
+        "correctIndex": 0,
+        "explanation": "On ne parle pas de distance négative."
+      },
+      {
+        "question": "$A(1\\ ;\\ 1)$ et $B(5\\ ;\\ 1)$ : $AB$ vaut :",
+        "options": [
+          "$4$",
+          "$6$",
+          "$5$",
+          "$1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Même ordonnée : $5 - 1 = 4$."
+      },
+      {
+        "question": "Deux points de même abscisse sont sur une droite :",
+        "options": [
+          "verticale",
+          "horizontale",
+          "oblique",
+          "parallèle à aucun axe"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’abscisse est la position horizontale, elle ne change pas."
+      },
+      {
+        "question": "Le repère du plan est formé de deux droites graduées :",
+        "options": [
+          "perpendiculaires",
+          "parallèles",
+          "confondues",
+          "sécantes obliques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les axes sont perpendiculaires en O."
+      }
+    ],
+    "fiche_memo": [
+      "Sur une droite graduée, chaque point a une abscisse, nombre relatif.",
+      "La distance AB est la plus grande abscisse moins la plus petite.",
+      "Dans un repère du plan : deux axes perpendiculaires en O.",
+      "Un point se note M(abscisse ; ordonnée) : horizontal puis vertical.",
+      "O a pour coordonnées (0 ; 0).",
+      "Deux points de même ordonnée sont sur une droite horizontale."
+    ],
+    "lexique": [
+      {
+        "terme": "Abscisse",
+        "definition": "Premier nombre, lu sur l’axe horizontal."
+      },
+      {
+        "terme": "Ordonnée",
+        "definition": "Deuxième nombre, lu sur l’axe vertical."
+      },
+      {
+        "terme": "Origine",
+        "definition": "Point O de coordonnées (0 ; 0)."
+      },
+      {
+        "terme": "Repère",
+        "definition": "Deux droites graduées perpendiculaires."
+      },
+      {
+        "terme": "Coordonnées",
+        "definition": "Couple (abscisse ; ordonnée) d’un point."
+      },
+      {
+        "terme": "Graduation",
+        "definition": "Repère régulier sur un axe."
+      },
+      {
+        "terme": "Axe",
+        "definition": "Droite graduée du repère."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notation",
+        "front": "Comment note-t-on un point du plan ?",
+        "back": "M(abscisse ; ordonnée)."
+      },
+      {
+        "tag": "Ordre",
+        "front": "Quel nombre vient en premier ?",
+        "back": "L’abscisse, lue sur l’axe horizontal."
+      },
+      {
+        "tag": "Distance",
+        "front": "Comment calcule-t-on AB sur une droite graduée ?",
+        "back": "Plus grande abscisse moins plus petite."
+      },
+      {
+        "tag": "Origine",
+        "front": "Quelles sont les coordonnées de O ?",
+        "back": "$(0\\ ;\\ 0)$."
+      },
+      {
+        "tag": "Alignement",
+        "front": "Que dire de deux points de même ordonnée ?",
+        "back": "Ils sont sur une droite horizontale."
+      },
+      {
+        "tag": "Piège",
+        "front": "$A(2\\ ;\\ 5)$ et $B(5\\ ;\\ 2)$ sont-ils confondus ?",
+        "back": "Non, ils sont à des endroits différents."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Repérer un point sur une droite graduée par son abscisse, calculer une distance, puis lire et placer un point dans un repère du plan par ses coordonnées (abscisse ; ordonnée).",
+    "schemas": [
+      {
+        "id": "6e-maths-10-reperage",
+        "titre": "Repérage dans le plan",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère du plan avec l’axe des abscisses, l’axe des ordonnées et les points A(3;2), B(−2;3), C(−3;−2) et D(2;−3)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Se repérer dans le plan</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"236\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"80\" y1=\"244\" x2=\"80\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"110\" y1=\"244\" x2=\"110\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"140\" y1=\"244\" x2=\"140\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"170\" y1=\"244\" x2=\"170\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"200\" y1=\"244\" x2=\"200\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"230\" y1=\"244\" x2=\"230\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"260\" y1=\"244\" x2=\"260\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"290\" y1=\"244\" x2=\"290\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"320\" y1=\"244\" x2=\"320\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"244\" x2=\"320\" y2=\"244\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"214\" x2=\"320\" y2=\"214\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"184\" x2=\"320\" y2=\"184\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"154\" x2=\"320\" y2=\"154\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"124\" x2=\"320\" y2=\"124\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"94\" x2=\"320\" y2=\"94\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><line x1=\"80\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#CBD5E1\" stroke-width=\"1\"/>\n  <line x1=\"74\" y1=\"154\" x2=\"328\" y2=\"154\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"200\" y1=\"250\" x2=\"200\" y2=\"56\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <text x=\"338\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">x</text>\n  <text x=\"210\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">y</text>\n  <text x=\"192\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">O</text>\n  <circle cx=\"290\" cy=\"94\" r=\"5\" fill=\"#E85D3F\"/><text x=\"294\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">A(3 ; 2)</text><circle cx=\"140\" cy=\"64\" r=\"5\" fill=\"#E85D3F\"/><text x=\"140\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">B(−2 ; 3)</text><circle cx=\"110\" cy=\"214\" r=\"5\" fill=\"#E85D3F\"/><text x=\"110\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">C(−3 ; −2)</text><circle cx=\"260\" cy=\"244\" r=\"5\" fill=\"#E85D3F\"/><text x=\"268\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">D(2 ; −3)</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Abscisse puis ordonnée</text>\n  <text x=\"540\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">(horizontal ; vertical)</text>\n  <text x=\"540\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">P(3 ; −2) : 3 à droite, 2 vers le bas</text>\n  <text x=\"540\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">A(2 ; 5) et B(5 ; 2) sont différents</text>\n  <rect x=\"390\" y=\"158\" width=\"300\" height=\"116\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sur une droite graduée</text>\n  <text x=\"540\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A(2,5)   B(−1,5)</text>\n  <text x=\"540\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AB = 2,5 − (−1,5) = 4</text>\n  <text x=\"540\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus grande abscisse − plus petite</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les coordonnées s'écrivent toujours $(\\text{abscisse} ; \\text{ordonnée})$ : horizontal d'abord, vertical ensuite."
+          },
+          {
+            "num": 2,
+            "label": "$A(3 ; 2)$ est dans le coin en haut à droite, $C(-3 ; -2)$ dans le coin en bas à gauche."
+          },
+          {
+            "num": 3,
+            "label": "Sur une droite graduée, $AB = 2{,}5 - (-1{,}5) = 4$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-11-intro-geometrie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Introduction à la géométrie",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Connaître et noter un point, une droite (AB), une demi-droite [AB) et un segment [AB].",
+      "Utiliser correctement les symboles ∈ et ∉.",
+      "Distinguer le segment [AB] et sa longueur AB, et placer le milieu d’un segment.",
+      "Appliquer l’inégalité triangulaire pour savoir si trois longueurs peuvent former un triangle."
+    ],
+    "prerequis": [
+      "Utiliser une règle graduée.",
+      "Utiliser un compas.",
+      "Nombres décimaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $9 \\div 2$ ?",
+        "options": [
+          "$4{,}5$",
+          "$4$",
+          "$5$",
+          "$18$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4{,}5 \\times 2 = 9$."
+      },
+      {
+        "question": "Quel instrument sert à mesurer une longueur ?",
+        "options": [
+          "la règle graduée",
+          "le rapporteur",
+          "le compas seul",
+          "l’équerre seule"
+        ],
+        "correctIndex": 0,
+        "explanation": "La règle graduée donne la longueur."
+      },
+      {
+        "question": "Combien font $3 + 4$ ?",
+        "options": [
+          "$7$",
+          "$12$",
+          "$1$",
+          "$34$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 + 4 = 7$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Point, droite, demi-droite et segment",
+        "introduction": [
+          "En observant les objets autour de nous (une table, une règle, un fil tendu entre deux piquets dans une cour), la géométrie en retient des figures idéales : le **point**, la **droite** illimitée dans les deux sens, la **demi-droite** et le **segment**. Pour les nommer sans se tromper, on utilise des notations précises."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les notations",
+            "contenu": [
+              "Un **point** se note avec une lettre majuscule : $A$, $B$, $M$. Par deux points distincts $A$ et $B$ passe une **unique droite**, notée $(AB)$. Elle est illimitée des deux côtés. La **demi-droite** $[AB)$ a pour origine $A$ et passe par $B$ : elle est limitée en $A$ et illimitée du côté de $B$. Le **segment** $[AB]$ est la partie de droite limitée par $A$ et $B$.",
+              "La **longueur** du segment $[AB]$ est un nombre avec une unité, notée $AB$ **sans crochets ni parenthèses**. On écrit $AB = 4{,}5$ cm. On ne dit pas que le segment $[AB]$ « est égal » à $4{,}5$ cm : c'est sa longueur qui l'est. Deux segments ayant la même longueur sont dits **de même longueur**, ils ne sont pas forcément confondus.",
+              "On mesure $AB$ avec une règle graduée : on place le zéro sur $A$ et on lit la graduation en face de $B$. On reporte une longueur au compas en prenant l'écartement sur la règle, puis en piquant la pointe sèche sur le point de départ."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélange pas les trois types de parenthèses. $(AB)$ est une droite, $[AB)$ une demi-droite, $[AB]$ un segment, et $AB$ tout seul est un nombre. On écrit $AB = 6$ cm, jamais $[AB] = 6$ cm. Une droite ne s'arrête pas : on la trace au-delà des points $A$ et $B$ avec des flèches ou en la prolongeant, alors qu'un segment s'arrête nettement à ses extrémités.",
+            "tableau": {
+              "titre": "Vocabulaire et notations",
+              "headers": [
+                "Objet",
+                "Notation",
+                "Signification"
+              ],
+              "rows": [
+                [
+                  "Droite passant par A et B",
+                  "$(AB)$",
+                  "Illimitée des deux côtés"
+                ],
+                [
+                  "Demi-droite d’origine A passant par B",
+                  "$[AB)$",
+                  "Limitée en A, illimitée côté B"
+                ],
+                [
+                  "Segment d’extrémités A et B",
+                  "$[AB]$",
+                  "Portion de droite limitée par A et B"
+                ],
+                [
+                  "Longueur du segment [AB]",
+                  "$AB$",
+                  "Nombre avec une unité, ex. AB = 4,5 cm"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Appartenance et alignement",
+            "contenu": [
+              "Pour dire qu'un point appartient à une ligne, on écrit $\\in$ ; pour dire qu'il n'y appartient pas, $\\notin$. Si $I$ est sur le segment $[AB]$, on écrit $I \\in [AB]$. Ces symboles relient un **point** à une **ligne** : on n'écrit jamais $AB \\in \\dots$ avec une longueur.",
+              "Trois points sont **alignés** s'ils sont sur une même droite. Prenons $A$, $B$, $C$ alignés dans cet ordre avec $AB = 3$ cm et $BC = 2$ cm : alors $AC = 5$ cm. On a $B \\in [AC]$, $C \\in [AB)$ (la demi-droite d'origine $A$ passant par $B$ se prolonge au-delà de $B$), $C \\in (AB)$, mais $C \\notin [AB]$ et $A \\notin [BC)$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Appartenance",
+                "enonce": "Les points $A$, $B$, $C$ sont alignés dans cet ordre, avec $AB = 3$ cm et $BC = 2$ cm. Les affirmations $B \\in [AC]$, $C \\in [AB)$, $C \\in [AB]$ sont-elles vraies ?",
+                "etapes": [
+                  "$B$ est entre $A$ et $C$ : $B \\in [AC]$ est vraie.",
+                  "La demi-droite $[AB)$ commence en $A$ et passe par $B$, donc elle contient $C$ au-delà de $B$ : $C \\in [AB)$ est vraie.",
+                  "Le segment $[AB]$ s'arrête en $B$ et $AB = 3 < AC = 5$ : $C \\in [AB]$ est fausse."
+                ],
+                "conclusion": "Les deux premières affirmations sont vraies, la troisième est fausse."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-11-notations"
+        ]
+      },
+      {
+        "titre": "Milieu d’un segment",
+        "introduction": [
+          "Le milieu d'un segment le partage en deux parties de même longueur. On l'utilise pour couper une corde en deux, pour trouver le centre d'une route ou d'une ligne de terrain."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Définition et construction",
+            "contenu": [
+              "Le **milieu** $I$ du segment $[AB]$ est le point du segment $[AB]$ tel que $AI = IB$. On a alors $AI = IB = \\dfrac{AB}{2}$. Pour $AB = 4{,}5$ cm, $AI = IB = 4{,}5 \\div 2 = 2{,}25$ cm. On le place en mesurant $AB$, en divisant par $2$ et en reportant la longueur $AI$ depuis $A$.",
+              "Pour un terrain de football de $100$ m, le centre est à $50$ m de chaque but. Pour deux bornes à $38$ et $60$ km de Dakar, le point à mi-chemin est à $(38 + 60) \\div 2 = 49$ km. Retrouver le milieu par le calcul sert à contrôler le tracé."
+            ],
+            "formules": [
+              "I \\text{ milieu de } [AB] \\iff I \\in [AB] \\text{ et } AI = IB = \\dfrac{AB}{2}"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Utiliser le milieu",
+            "contenu": [
+              "Si $I$ est le milieu de $[EF]$ et si $EI = 2{,}8$ cm, alors $IF = 2{,}8$ cm et $EF = 2 \\times 2{,}8 = 5{,}6$ cm. On peut passer de la longueur du segment à celle d'une moitié, et réciproquement.",
+              "Attention : il ne suffit pas que $AI = IB$. Il faut aussi que $I$ soit **sur le segment** $[AB]$. Un point $I$ équidistant de $A$ et de $B$ mais situé loin du segment n'est pas son milieu.",
+              "On code le milieu sur une figure en marquant deux petits traits identiques sur $[AI]$ et sur $[IB]$. Ce codage rappelle que ces deux segments ont la même longueur, et il permet de lire la figure sans refaire les mesures."
+            ],
+            "methode": {
+              "titre": "Placer le milieu d’un segment",
+              "etapes": [
+                "Mesurer la longueur AB avec la règle graduée.",
+                "Calculer la moitié de AB : AI = AB ÷ 2.",
+                "Reporter cette longueur depuis A sur le segment avec la règle ou le compas.",
+                "Marquer I, vérifier que IB = AI et coder le segment avec deux petits traits identiques."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "L’inégalité triangulaire",
+        "introduction": [
+          "Pour aller de Dakar à Thiès en passant par Rufisque, la route fait environ $25 + 45 = 70$ km, soit à peu près la distance directe, car Rufisque se trouve sur le trajet. Par un détour par Mbour, la route serait beaucoup plus longue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Énoncé de l’inégalité",
+            "contenu": [
+              "**Inégalité triangulaire** : pour tous points $A$, $B$, $C$, on a $AC \\leqslant AB + BC$. Le chemin direct est toujours le plus court. L'égalité $AC = AB + BC$ a lieu **si et seulement si** $B$ est sur le segment $[AC]$.",
+              "Pour savoir si trois longueurs peuvent former un triangle, on compare la plus grande à la somme des deux autres. Avec $3$, $4$ et $5$ cm : $5 < 3 + 4 = 7$, le triangle existe. Avec $4$, $5$ et $10$ cm : $10 > 4 + 5 = 9$, impossible, les deux petits côtés ne se rejoignent pas. Avec $3$, $4$ et $7$ cm : $7 = 3 + 4$, les points sont alignés, le triangle est « aplati »."
+            ],
+            "formules": [
+              "AC \\leqslant AB + BC \\qquad \\text{égalité} \\iff B \\in [AC]"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Applications",
+            "contenu": [
+              "Un triangle de côtés $6$, $6$ et $11$ cm existe car $11 < 6 + 6 = 12$. Un triangle de côtés $2$, $3$ et $6$ cm n'existe pas car $6 > 2 + 3 = 5$. La même idée explique qu'on ne peut pas tracer un triangle quand deux des côtés sont trop courts pour se rejoindre.",
+              "Pour un trajet, on peut comparer : Dakar à Thiès en passant par Mbour (environ $80 + 60 = 140$ km) est bien plus long que le trajet direct d'environ $70$ km, ce qui illustre l'inégalité. Ces distances sont arrondies, à titre d'exemple.",
+              "Retiens la phrase-clé : **dans un triangle, un côté est toujours plus court que la somme des deux autres**. Elle sert à vérifier une construction avant de sortir le compas."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Notations",
+        "enonce": "Donner la notation de : la droite passant par $A$ et $B$ ; la demi-droite d'origine $A$ passant par $B$ ; le segment d'extrémités $A$ et $B$ ; la longueur de ce segment.",
+        "corrige_etapes": [
+          "La droite passant par les deux points $A$ et $B$ se note $(AB)$, avec des parenthèses.",
+          "La demi-droite d'origine $A$ passant par $B$ se note $[AB)$ ; le segment se note $[AB]$.",
+          "Sa longueur se note $AB$, sans crochets ni parenthèses, par exemple $AB = 4{,}5$ cm.",
+          "Attention : les parenthèses désignent la droite, les crochets tournés vers le point désignent un segment ou une demi-droite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Appartenance",
+        "enonce": "Les points $A$, $B$, $C$ sont alignés dans cet ordre, avec $AB = 3$ cm et $BC = 2$ cm. Calculer $AC$, puis dire si les affirmations sont vraies : $B \\in [AC]$ ; $C \\in [AB)$ ; $A \\in [BC)$ ; $C \\in (AB)$ ; $C \\in [AB]$.",
+        "corrige_etapes": [
+          "$AC = AB + BC = 3 + 2 = 5$ cm car $B$ est entre $A$ et $C$.",
+          "$B \\in [AC]$ vraie ; $C \\in [AB)$ vraie ; $C \\in (AB)$ vraie.",
+          "$A \\in [BC)$ fausse : $A$ est de l'autre côté de $B$ ; $C \\in [AB]$ fausse : $AB < AC$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Milieu",
+        "enonce": "1) $AB = 7$ cm : calculer $AI$ si $I$ est le milieu de $[AB]$. 2) $AB = 9{,}4$ cm : calculer $AI$. 3) $I$ est le milieu de $[EF]$ et $EI = 2{,}8$ cm : calculer $EF$.",
+        "corrige_etapes": [
+          "1) Le milieu partage le segment en deux parties égales : $AI = 7 \\div 2 = 3{,}5$ cm.",
+          "2) $AI = 9{,}4 \\div 2 = 4{,}7$ cm, et on vérifie que $IB = 4{,}7$ cm aussi.",
+          "3) $I$ est le milieu de $[EF]$, donc $IF = EI = 2{,}8$ cm et $EF = 2 \\times 2{,}8 = 5{,}6$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Triangle possible ?",
+        "enonce": "Dire si l'on peut tracer un triangle avec les longueurs suivantes (en cm) : $3$, $4$, $5$ ; $4$, $5$, $10$ ; $3$, $4$, $7$ ; $6$, $6$, $11$. Justifier.",
+        "corrige_etapes": [
+          "$3$, $4$, $5$ : $5 < 3 + 4 = 7$, le triangle existe.",
+          "$4$, $5$, $10$ : $10 > 4 + 5 = 9$, impossible.",
+          "$3$, $4$, $7$ : $7 = 3 + 4$, les points sont alignés, pas de vrai triangle ; $6$, $6$, $11$ : $11 < 12$, le triangle existe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Dakar, Rufisque, Thiès",
+        "enonce": "Les distances routières approximatives sont : Dakar–Rufisque $25$ km, Rufisque–Thiès $45$ km, Dakar–Thiès $70$ km. 1) Calculer $25 + 45$ et conclure sur la position de Rufisque. 2) Dakar–Mbour vaut environ $80$ km et Mbour–Thiès environ $60$ km : calculer la longueur du détour par Mbour et l'écart avec le trajet direct.",
+        "corrige_etapes": [
+          "1) $25 + 45 = 70$ km : égalité, donc Rufisque est sur le trajet le plus court entre Dakar et Thiès.",
+          "2) $80 + 60 = 140$ km par Mbour.",
+          "L'écart avec le trajet direct est $140 - 70 = 70$ km : le détour allonge le chemin, conformément à l'inégalité triangulaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une figure à construire",
+        "enonce": "1) Tracer un segment $[AB]$ de $8$ cm et placer son milieu $I$ ; calculer $AI$. 2) Placer sur la demi-droite $[AB)$ le point $M$ tel que $AM = 10$ cm. Que dire de $B$ par rapport à $[AM]$ ? Calculer $BM$. 3) Peut-on construire un triangle $ABC$ avec $AC = 3$ cm et $BC = 4$ cm ? 4) Et avec $AC = 3$ cm et $BC = 6$ cm ?",
+        "corrige_etapes": [
+          "1) $AI = 8 \\div 2 = 4$ cm.",
+          "2) $M$ est sur $[AB)$ au-delà de $B$ car $AM = 10 > AB = 8$ ; $B \\in [AM]$ et $BM = 10 - 8 = 2$ cm.",
+          "3) $AB = 8$ cm et $3 + 4 = 7$ : $8 > 7$, impossible.",
+          "4) $8 < 3 + 6 = 9$ : le plus grand côté est plus petit que la somme des deux autres, le triangle existe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La droite passant par $A$ et $B$ se note :",
+        "options": [
+          "$(AB)$",
+          "$[AB]$",
+          "$[AB)$",
+          "$AB$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Parenthèses : droite."
+      },
+      {
+        "question": "Le segment d'extrémités $A$ et $B$ se note :",
+        "options": [
+          "$[AB]$",
+          "$(AB)$",
+          "$[AB)$",
+          "$AB$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Crochets des deux côtés : segment."
+      },
+      {
+        "question": "La longueur du segment $[AB]$ se note :",
+        "options": [
+          "$AB$",
+          "$[AB]$",
+          "$(AB)$",
+          "$\\overline{AB}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans crochets ni parenthèses."
+      },
+      {
+        "question": "Le symbole $\\in$ signifie :",
+        "options": [
+          "appartient à",
+          "est égal à",
+          "est parallèle à",
+          "est inférieur à"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il relie un point à une ligne."
+      },
+      {
+        "question": "Si $I$ est le milieu de $[AB]$ avec $AB = 9{,}4$ cm, alors $AI$ vaut :",
+        "options": [
+          "$4{,}7$ cm",
+          "$9{,}4$ cm",
+          "$18{,}8$ cm",
+          "$2{,}35$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$9{,}4 \\div 2 = 4{,}7$."
+      },
+      {
+        "question": "La demi-droite $[AB)$ est limitée :",
+        "options": [
+          "en A seulement",
+          "en B seulement",
+          "en A et en B",
+          "nulle part"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son origine est A."
+      },
+      {
+        "question": "L'inégalité triangulaire s'écrit :",
+        "options": [
+          "$AC \\leqslant AB + BC$",
+          "$AC \\geqslant AB + BC$",
+          "$AC = AB + BC$ toujours",
+          "$AB = AC$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le chemin direct est le plus court."
+      },
+      {
+        "question": "Peut-on construire un triangle de côtés $4$, $5$ et $10$ ?",
+        "options": [
+          "Non",
+          "Oui",
+          "Seulement avec un compas",
+          "Oui si on prolonge"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 > 4 + 5$."
+      },
+      {
+        "question": "Si $AC = AB + BC$, alors :",
+        "options": [
+          "$B \\in [AC]$",
+          "$B$ est loin de $[AC]$",
+          "$A = C$",
+          "$AB = BC$"
+        ],
+        "correctIndex": 0,
+        "explanation": "B est sur le segment, les trois points sont alignés."
+      },
+      {
+        "question": "Trois points sont alignés si :",
+        "options": [
+          "ils sont sur une même droite",
+          "ils forment un triangle",
+          "ils sont équidistants",
+          "ils sont sur un cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alignés : même droite."
+      },
+      {
+        "question": "$3$, $4$ et $7$ cm : les trois points sont :",
+        "options": [
+          "alignés",
+          "sommets d’un vrai triangle",
+          "sur un cercle",
+          "impossibles à placer"
+        ],
+        "correctIndex": 0,
+        "explanation": "$7 = 3 + 4$."
+      }
+    ],
+    "fiche_memo": [
+      "Droite (AB), demi-droite [AB), segment [AB], longueur AB.",
+      "Le symbole ∈ relie un point à une ligne, ∉ pour la non-appartenance.",
+      "Le milieu I de [AB] vérifie I ∈ [AB] et AI = IB = AB ÷ 2.",
+      "Trois points sont alignés s’ils sont sur une même droite.",
+      "Inégalité triangulaire : AC ≤ AB + BC.",
+      "Égalité si et seulement si B est sur le segment [AC]."
+    ],
+    "lexique": [
+      {
+        "terme": "Point",
+        "definition": "Position sans dimension, noté par une majuscule."
+      },
+      {
+        "terme": "Droite",
+        "definition": "Ligne droite illimitée des deux côtés."
+      },
+      {
+        "terme": "Demi-droite",
+        "definition": "Partie de droite limitée d’un seul côté."
+      },
+      {
+        "terme": "Segment",
+        "definition": "Partie de droite limitée par deux points."
+      },
+      {
+        "terme": "Milieu",
+        "definition": "Point du segment à égale distance des extrémités."
+      },
+      {
+        "terme": "Alignés",
+        "definition": "Se dit de points situés sur une même droite."
+      },
+      {
+        "terme": "Inégalité triangulaire",
+        "definition": "Le chemin direct est plus court qu’un détour."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notation",
+        "front": "Comment note-t-on la droite passant par A et B ?",
+        "back": "$(AB)$."
+      },
+      {
+        "tag": "Notation",
+        "front": "Que désigne $AB$ sans crochets ?",
+        "back": "La longueur du segment, un nombre avec une unité."
+      },
+      {
+        "tag": "Milieu",
+        "front": "Quelle est la définition du milieu ?",
+        "back": "$I \\in [AB]$ et $AI = IB$."
+      },
+      {
+        "tag": "Symbole",
+        "front": "Que signifie ∉ ?",
+        "back": "N’appartient pas à."
+      },
+      {
+        "tag": "Triangle",
+        "front": "Quand peut-on construire un triangle ?",
+        "back": "Quand le plus grand côté est plus petit que la somme des deux autres."
+      },
+      {
+        "tag": "Alignement",
+        "front": "Que signifie $AC = AB + BC$ ?",
+        "back": "$B$ est sur le segment $[AC]$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Connaître le point, la droite, la demi-droite et le segment, utiliser les symboles d’appartenance, distinguer segment et longueur, placer le milieu d’un segment et appliquer l’inégalité triangulaire.",
+    "schemas": [
+      {
+        "id": "6e-maths-11-notations",
+        "titre": "Notations de géométrie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite (AB), demi-droite [AB), segment [AB] et son milieu I, et inégalité triangulaire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Notations de géométrie</text>\n  <rect x=\"30\" y=\"38\" width=\"380\" height=\"236\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">(AB)</text>\n  <line x1=\"80\" y1=\"68\" x2=\"390\" y2=\"68\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"80,68 92,62 92,74\" fill=\"#E85D3F\"/><polygon points=\"390,68 378,62 378,74\" fill=\"#E85D3F\"/>\n  <circle cx=\"170\" cy=\"68\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"290\" cy=\"68\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"290\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"60\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">[AB)</text>\n  <line x1=\"170\" y1=\"146\" x2=\"390\" y2=\"146\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <polygon points=\"390,146 378,140 378,152\" fill=\"#3B82F6\"/>\n  <circle cx=\"170\" cy=\"146\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"170\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"290\" cy=\"146\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"290\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"60\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">[AB]</text>\n  <line x1=\"170\" y1=\"224\" x2=\"290\" y2=\"224\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <circle cx=\"170\" cy=\"224\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"170\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"290\" cy=\"224\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"290\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <circle cx=\"230\" cy=\"224\" r=\"4.5\" fill=\"#E85D3F\"/><text x=\"230\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">I</text>\n  <text x=\"340\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">AI = IB</text>\n  <rect x=\"430\" y=\"44\" width=\"260\" height=\"106\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"560\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Milieu d’un segment</text>\n  <text x=\"560\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">I ∈ [AB] et AI = IB</text>\n  <text x=\"560\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">AB = 4,5 cm</text>\n  <text x=\"560\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">AI = IB = 4,5 ÷ 2 = 2,25 cm</text>\n  <rect x=\"430\" y=\"164\" width=\"260\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"560\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Inégalité triangulaire</text>\n  <text x=\"560\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">AC ≤ AB + BC</text>\n  <text x=\"560\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">3 ; 4 ; 5 : 5 &lt; 7, triangle</text>\n  <text x=\"560\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">4 ; 5 ; 10 : 10 &gt; 9, impossible</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$(AB)$ est une droite, $[AB)$ une demi-droite d'origine $A$, $[AB]$ un segment."
+          },
+          {
+            "num": 2,
+            "label": "Le milieu $I$ de $[AB]$ vérifie $AI = IB = \\dfrac{AB}{2}$."
+          },
+          {
+            "num": 3,
+            "label": "Inégalité triangulaire : $AC \\leqslant AB + BC$ ; un triangle $3$, $4$, $5$ existe, un triangle $4$, $5$, $10$ n'existe pas."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-12-cercle",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Le cercle",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Construire un cercle au compas connaissant son centre et son rayon ou son diamètre.",
+      "Utiliser le vocabulaire : centre, rayon, diamètre, corde, arc et disque.",
+      "Déterminer si un point est sur, à l’intérieur ou à l’extérieur d’un cercle.",
+      "Calculer le périmètre d’un cercle avec la valeur approchée π ≈ 3,14."
+    ],
+    "prerequis": [
+      "Mesurer une longueur à la règle.",
+      "Manipuler un compas.",
+      "Multiplication des décimaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $2 \\times 3{,}5$ ?",
+        "options": [
+          "$7$",
+          "$5{,}5$",
+          "$6{,}5$",
+          "$1{,}75$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times 3{,}5 = 7$."
+      },
+      {
+        "question": "Combien font $3{,}14 \\times 10$ ?",
+        "options": [
+          "$31{,}4$",
+          "$3{,}140$",
+          "$314$",
+          "$0{,}314$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La virgule avance d’un rang vers la droite."
+      },
+      {
+        "question": "Quel instrument sert à tracer un cercle ?",
+        "options": [
+          "le compas",
+          "l’équerre",
+          "le rapporteur",
+          "la règle seule"
+        ],
+        "correctIndex": 0,
+        "explanation": "On trace un cercle avec un compas."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Définition, vocabulaire et construction",
+        "introduction": [
+          "Si tu plantes un piquet $O$ dans la cour d'un collège de Thiès ou de Kaolack avec une ficelle tendue de longueur $3$ m, la trace laissée par l'autre extrémité de la ficelle forme un **cercle** : tous les points du tracé sont exactement à la même distance de $O$. Le compas reproduit cette situation sur ton cahier."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition et vocabulaire",
+            "contenu": [
+              "Le **cercle** de centre $O$ et de rayon $R$, noté $\\mathcal{C}(O\\ ;\\ R)$, est l'ensemble des points situés à la distance $R$ du point $O$. Le **rayon** est un segment qui joint le centre à un point du cercle, ou sa longueur $R$. Tous les rayons d'un même cercle ont la même longueur.",
+              "Une **corde** est un segment dont les deux extrémités sont sur le cercle. Un **diamètre** est une corde qui passe par le centre : c'est la plus grande des cordes, et sa longueur est $D = 2 \\times R$. Un **arc de cercle** est une portion de cercle comprise entre deux de ses points. Le **disque** est la surface délimitée par le cercle, bord compris : ses points $M$ vérifient $OM \\leqslant R$.",
+              "Pour tracer un cercle de diamètre $7$ cm, on calcule d'abord le rayon $R = 7 \\div 2 = 3{,}5$ cm, on prend cet écartement sur la règle, on pique la pointe sèche sur $O$ et on trace d'un seul mouvement sans modifier l'écartement."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas rayon et diamètre. Si l'énoncé donne un diamètre de $8$ cm, règle le compas à $4$ cm, jamais à $8$ cm. Ne confonds pas non plus le cercle (la ligne courbe, qui a un périmètre) et le disque (la surface pleine, qui a une aire). Ne modifie jamais l'écartement du compas en cours de tracé, sinon la courbe ne se referme pas.",
+            "formules": [
+              "D = 2 \\times R \\qquad \\mathcal{C}(O\\ ;\\ R) = \\{M \\mid OM = R\\}"
+            ],
+            "tableau": {
+              "titre": "Vocabulaire du cercle",
+              "headers": [
+                "Terme",
+                "Définition",
+                "Exemple sur la figure"
+              ],
+              "rows": [
+                [
+                  "Rayon",
+                  "Segment du centre à un point du cercle",
+                  "$[OG]$ avec $OG = R$"
+                ],
+                [
+                  "Corde",
+                  "Segment dont les extrémités sont sur le cercle",
+                  "$[EF]$"
+                ],
+                [
+                  "Diamètre",
+                  "Corde passant par le centre, de longueur 2R",
+                  "$[AB]$"
+                ],
+                [
+                  "Arc de cercle",
+                  "Portion de cercle entre deux points",
+                  "l'arc $EF$"
+                ],
+                [
+                  "Disque",
+                  "Surface intérieure, bord compris",
+                  "$OM \\leqslant R$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Construire au compas",
+            "contenu": [
+              "Pour construire $\\mathcal{C}(O\\ ;\\ 3{,}5\\ \\text{cm})$, on place $O$, on règle l'écartement sur la règle graduée à $3{,}5$ cm, on pique en $O$ et on tourne. Le compas permet aussi de **reporter une longueur** : pour placer sur une droite un point $M$ tel que $OM = 4$ cm, on prend $4$ cm au compas et on trace un arc qui coupe la droite.",
+              "On retrouve le diamètre en traçant une droite qui passe par le centre : elle coupe le cercle en deux points $A$ et $B$ avec $AB = 2R$ et $O$ milieu de $[AB]$. Cette propriété permet de vérifier un tracé : $OA = OB = R$.",
+              "Pour dessiner une figure soignée, on trace d'abord le centre au crayon, puis le cercle au compas, et on code les rayons égaux par un même petit trait. Un cercle qui ne se referme pas révèle un compas mal serré : on recommence plutôt que de corriger à la main."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-12-cercle"
+        ]
+      },
+      {
+        "titre": "Position d’un point par rapport à un cercle",
+        "introduction": [
+          "Comparer la distance d'un point au centre et le rayon permet de dire si ce point est dans le disque, sur le cercle ou à l'extérieur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Sur, à l’intérieur ou à l’extérieur",
+            "contenu": [
+              "Soit $\\mathcal{C}(O\\ ;\\ 4\\text{ cm})$ et un point $M$. Si $OM = 4$ cm, $M$ est **sur le cercle**. Si $OM < 4$ cm, $M$ est **à l'intérieur** du cercle, donc dans le disque. Si $OM > 4$ cm, $M$ est **à l'extérieur**. Avec $OA = 3{,}2$, $OB = 4$ et $OC = 5{,}1$ cm, $A$ est à l'intérieur, $B$ sur le cercle, $C$ à l'extérieur.",
+              "Dans la cour, un élève situé à $2{,}5$ m du piquet est dans le cercle de rayon $3$ m ; un élève à $3$ m est juste sur le tracé ; un élève à $3{,}4$ m est à l'extérieur. Cette comparaison ne demande qu'une mesure de distance.",
+              "On peut aussi prévoir l'intersection de deux cercles : deux cercles de même rayon $3$ cm dont les centres sont distants de $4$ cm se coupent en deux points, qui sont à $3$ cm de chacun des centres. On utilise cette idée pour construire un triangle dont on connaît les trois côtés."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Position d’un point",
+                "enonce": "Le cercle $\\mathcal{C}(O\\ ;\\ 4\\text{ cm})$ est donné. On a $OA = 3{,}2$ cm, $OB = 4$ cm et $OC = 5{,}1$ cm. Où se trouvent $A$, $B$ et $C$ ?",
+                "etapes": [
+                  "$OA = 3{,}2 < 4$ : $A$ est à l'intérieur du cercle.",
+                  "$OB = 4$ : $B$ est sur le cercle.",
+                  "$OC = 5{,}1 > 4$ : $C$ est à l'extérieur du cercle."
+                ],
+                "conclusion": "$A$ est dans le disque, $B$ sur le cercle et $C$ en dehors."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La plus grande corde",
+            "contenu": [
+              "Une corde $[EF]$ d'un cercle de rayon $R$ vérifie $EF \\leqslant EO + OF = R + R = 2R$ par l'inégalité triangulaire. Elle est donc toujours plus petite que le diamètre, avec égalité quand $O$ est sur $[EF]$.",
+              "Cette remarque justifie qu'un diamètre soit la plus grande corde et que, pour un cercle de rayon $3$ cm, aucune corde ne dépasse $6$ cm. Au marché de Sandaga, un étalage circulaire de $2$ m de diamètre ne peut pas contenir un comptoir rectiligne de $2{,}5$ m : la plus grande ligne droite possible est le diamètre."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Le périmètre du cercle",
+        "introduction": [
+          "Le **périmètre** d'un cercle est la longueur de la ligne courbe. Le tour d'un rond-point à Dakar ou la roue d'un vélo en donnent des exemples concrets."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La formule avec π",
+            "contenu": [
+              "Le périmètre d'un cercle est proportionnel à son diamètre. Le coefficient de proportionnalité est le nombre $\\pi$ (« pi »), dont une valeur approchée est $3{,}14$. Le périmètre s'écrit $P = \\pi \\times D = 2 \\times \\pi \\times R$. Pour un cercle de rayon $5$ cm, $P = 2 \\times 3{,}14 \\times 5 = 31{,}4$ cm. Pour un diamètre de $7$ cm, $P = 3{,}14 \\times 7 = 21{,}98$ cm.",
+              "La valeur $3{,}14$ est approchée, donc le résultat l'est aussi : on écrit $P \\approx 31{,}4$ cm. Un rond-point de rayon $20$ m a un périmètre d'environ $2 \\times 3{,}14 \\times 20 = 125{,}6$ m."
+            ],
+            "formules": [
+              "P = \\pi \\times D = 2 \\times \\pi \\times R \\qquad \\pi \\approx 3{,}14"
+            ],
+            "methode": {
+              "titre": "Calculer le périmètre d’un cercle",
+              "etapes": [
+                "Identifier si l’énoncé donne le rayon ou le diamètre.",
+                "Choisir la formule P = π × D ou P = 2 × π × R.",
+                "Remplacer π par 3,14 et effectuer la multiplication des décimaux.",
+                "Écrire le résultat avec le signe ≈ et l’unité de longueur."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Applications",
+            "contenu": [
+              "Une roue de vélo de diamètre $70$ cm a un périmètre $3{,}14 \\times 70 = 219{,}8$ cm : à chaque tour, le vélo avance de $219{,}8$ cm. Pour parcourir $1$ km $= 100\\,000$ cm, la roue tourne $100\\,000 \\div 219{,}8 \\approx 455$ fois.",
+              "Un coureur qui fait $5$ tours d'une piste circulaire de rayon $3$ m parcourt $5 \\times 18{,}84 = 94{,}2$ m. On retrouve ici la multiplication des décimaux et le calcul d'un nombre de tours. Si l'on connaît le périmètre, on retrouve le diamètre en divisant par $3{,}14$ : une corde qui entoure un tronc de $62{,}8$ cm de tour correspond à un diamètre de $62{,}8 \\div 3{,}14 = 20$ cm."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Rayon et diamètre",
+        "enonce": "Un cercle a un rayon de $3{,}5$ cm : quel est son diamètre ? Un cercle a un diamètre de $8$ cm : quel écartement donne-t-on au compas ? Quelle est la plus grande corde d'un cercle ?",
+        "corrige_etapes": [
+          "$D = 2 \\times 3{,}5 = 7$ cm.",
+          "Pour un diamètre de $8$ cm, le rayon vaut $8 \\div 2 = 4$ cm : on règle le compas à $4$ cm.",
+          "La plus grande corde est le diamètre, de longueur $2R$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Position des points",
+        "enonce": "Le cercle $\\mathcal{C}(O\\ ;\\ 4\\text{ cm})$ est donné. $OA = 3{,}2$ cm, $OB = 4$ cm, $OC = 5{,}1$ cm. Où sont $A$, $B$, $C$ par rapport au cercle ? Lesquels sont dans le disque ?",
+        "corrige_etapes": [
+          "$OA = 3{,}2 < 4$ : $A$ est à l'intérieur du cercle.",
+          "$OB = 4$ : $B$ est sur le cercle ; $OC = 5{,}1 > 4$ : $C$ est à l'extérieur.",
+          "Les points $A$ et $B$ sont dans le disque (bord compris), pas $C$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Périmètres",
+        "enonce": "Avec $\\pi \\approx 3{,}14$, calculer le périmètre d'un cercle de rayon $5$ cm, d'un cercle de diamètre $7$ cm et d'un rond-point de rayon $20$ m.",
+        "corrige_etapes": [
+          "Rayon $5$ cm : $P = 2 \\times 3{,}14 \\times 5 = 31{,}4$ cm.",
+          "Diamètre $7$ cm : $P = 3{,}14 \\times 7 = 21{,}98$ cm.",
+          "Rayon $20$ m : $P = 2 \\times 3{,}14 \\times 20 = 125{,}6$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La roue du vélo",
+        "enonce": "Une roue de vélo a un diamètre de $70$ cm. 1) Calculer son périmètre. 2) Quelle distance le vélo parcourt-il en $10$ tours ? 3) Combien de tours la roue fait-elle pour parcourir $1$ km ? (arrondir à l'unité)",
+        "corrige_etapes": [
+          "1) $P = 3{,}14 \\times 70 = 219{,}8$ cm.",
+          "2) $10 \\times 219{,}8 = 2\\,198$ cm, soit environ $22$ m.",
+          "3) $1$ km $= 100\\,000$ cm et $100\\,000 \\div 219{,}8 \\approx 455$ tours."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La plus grande corde",
+        "enonce": "Un cercle a un rayon de $3$ cm, de centre $O$. $[EF]$ est une corde. 1) Que valent $OE$ et $OF$ ? 2) Que donne l'inégalité triangulaire pour $EF$ ? 3) Quelle est la plus grande valeur possible de $EF$ ? Dans quel cas est-elle atteinte ?",
+        "corrige_etapes": [
+          "1) $OE = OF = 3$ cm, car $E$ et $F$ sont sur le cercle.",
+          "2) $EF \\leqslant EO + OF = 3 + 3 = 6$ cm.",
+          "3) La plus grande valeur est $6$ cm, atteinte quand $O$ est sur $[EF]$ : la corde est alors un diamètre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le cercle de la cour",
+        "enonce": "Dans la cour d'un collège de Thiès, on trace un cercle avec un piquet $O$ et une ficelle de $3$ m. 1) Calculer le diamètre du cercle. 2) Calculer son périmètre ($\\pi \\approx 3{,}14$). 3) Trois élèves sont à $2{,}5$ m, $3$ m et $3{,}4$ m du piquet : où se trouvent-ils par rapport au cercle ? 4) Un coureur fait $5$ tours sur le tracé : quelle distance parcourt-il ?",
+        "corrige_etapes": [
+          "1) $D = 2 \\times 3 = 6$ m.",
+          "2) $P = 2 \\times 3{,}14 \\times 3 = 18{,}84$ m.",
+          "3) À $2{,}5$ m : à l'intérieur ; à $3$ m : sur le cercle ; à $3{,}4$ m : à l'extérieur.",
+          "4) $5 \\times 18{,}84 = 94{,}2$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Tous les points d'un cercle sont à la même distance :",
+        "options": [
+          "du centre",
+          "du diamètre",
+          "d’une corde",
+          "de l’arc"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la définition du cercle."
+      },
+      {
+        "question": "Le diamètre est égal à :",
+        "options": [
+          "$2 \\times R$",
+          "$R \\div 2$",
+          "$R + 2$",
+          "$R \\times R$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$D = 2R$."
+      },
+      {
+        "question": "La plus grande corde d'un cercle est :",
+        "options": [
+          "le diamètre",
+          "le rayon",
+          "l’arc",
+          "la tangente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le diamètre passe par le centre."
+      },
+      {
+        "question": "Un point $M$ est sur le cercle $\\mathcal{C}(O\\ ;\\ R)$ si :",
+        "options": [
+          "$OM = R$",
+          "$OM < R$",
+          "$OM > R$",
+          "$OM = 2R$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est à la distance R du centre."
+      },
+      {
+        "question": "Si $OM < R$, le point $M$ est :",
+        "options": [
+          "à l’intérieur du cercle",
+          "sur le cercle",
+          "à l’extérieur",
+          "au centre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est dans le disque."
+      },
+      {
+        "question": "Pour un diamètre de $8$ cm, on règle le compas à :",
+        "options": [
+          "$4$ cm",
+          "$8$ cm",
+          "$16$ cm",
+          "$2$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$R = 8 \\div 2 = 4$."
+      },
+      {
+        "question": "Le périmètre d'un cercle de rayon $R$ est :",
+        "options": [
+          "$2 \\times \\pi \\times R$",
+          "$\\pi \\times R \\times R$",
+          "$2 \\times R$",
+          "$\\pi + R$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$P = 2\\pi R$."
+      },
+      {
+        "question": "Avec $\\pi \\approx 3{,}14$, le périmètre d'un cercle de rayon $5$ cm est :",
+        "options": [
+          "$31{,}4$ cm",
+          "$15{,}7$ cm",
+          "$78{,}5$ cm",
+          "$10$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times 3{,}14 \\times 5$."
+      },
+      {
+        "question": "Le disque est :",
+        "options": [
+          "une surface",
+          "une ligne",
+          "un segment",
+          "un point"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le cercle est la ligne, le disque la surface."
+      },
+      {
+        "question": "Une corde dont les extrémités sont sur le cercle et qui passe par $O$ est :",
+        "options": [
+          "un diamètre",
+          "un rayon",
+          "un arc",
+          "une tangente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Corde passant par le centre."
+      },
+      {
+        "question": "Le nombre $\\pi$ est le coefficient de proportionnalité entre :",
+        "options": [
+          "le périmètre et le diamètre",
+          "le rayon et l’aire",
+          "le diamètre et le rayon",
+          "l’arc et la corde"
+        ],
+        "correctIndex": 0,
+        "explanation": "$P = \\pi \\times D$."
+      }
+    ],
+    "fiche_memo": [
+      "Cercle C(O ; R) : points à la distance R du centre O.",
+      "Diamètre = 2 × rayon, c’est la plus grande corde.",
+      "OM = R : sur le cercle ; OM < R : à l’intérieur ; OM > R : à l’extérieur.",
+      "Le cercle est une ligne, le disque est une surface.",
+      "Périmètre : P = 2 × π × R = π × D, avec π ≈ 3,14.",
+      "Ne jamais changer l’écartement du compas en cours de tracé."
+    ],
+    "lexique": [
+      {
+        "terme": "Cercle",
+        "definition": "Ensemble des points à la même distance du centre."
+      },
+      {
+        "terme": "Rayon",
+        "definition": "Segment du centre à un point du cercle."
+      },
+      {
+        "terme": "Diamètre",
+        "definition": "Corde passant par le centre."
+      },
+      {
+        "terme": "Corde",
+        "definition": "Segment dont les extrémités sont sur le cercle."
+      },
+      {
+        "terme": "Arc de cercle",
+        "definition": "Portion de cercle entre deux points."
+      },
+      {
+        "terme": "Disque",
+        "definition": "Surface intérieure d’un cercle."
+      },
+      {
+        "terme": "Périmètre",
+        "definition": "Longueur du cercle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un cercle ?",
+        "back": "Les points situés à la même distance du centre."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quel est le diamètre en fonction du rayon ?",
+        "back": "$D = 2 \\times R$."
+      },
+      {
+        "tag": "Position",
+        "front": "Quand un point est-il dans le disque ?",
+        "back": "Quand $OM \\leqslant R$."
+      },
+      {
+        "tag": "Périmètre",
+        "front": "Quelle est la formule du périmètre ?",
+        "back": "$P = 2 \\times \\pi \\times R$."
+      },
+      {
+        "tag": "Valeur",
+        "front": "Quelle valeur approchée de π utilise-t-on ?",
+        "back": "$3{,}14$."
+      },
+      {
+        "tag": "Piège",
+        "front": "Rayon ou diamètre sur le compas ?",
+        "back": "Toujours le rayon."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Définir et construire un cercle au compas, connaître le vocabulaire (centre, rayon, diamètre, corde, arc, disque), situer un point par rapport à un cercle et calculer son périmètre avec π.",
+    "schemas": [
+      {
+        "id": "6e-maths-12-cercle",
+        "titre": "Le cercle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cercle de centre O avec un rayon, un diamètre, une corde et un arc, et le périmètre du cercle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le cercle</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"200\" cy=\"156\" r=\"78\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"122\" y1=\"156\" x2=\"278\" y2=\"156\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <line x1=\"200\" y1=\"156\" x2=\"239\" y2=\"223.54998149518622\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <line x1=\"161\" y1=\"88.45001850481378\" x2=\"267.5499814951862\" y2=\"117\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <path d=\"M 161 88.45001850481378 A 78 78 0 0 1 267.5499814951862 117\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"5\" opacity=\"0.5\"/>\n  <circle cx=\"200\" cy=\"156\" r=\"4\" fill=\"#0F172A\"/><text x=\"204\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">O</text><circle cx=\"122\" cy=\"156\" r=\"4\" fill=\"#0F172A\"/><text x=\"110\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"278\" cy=\"156\" r=\"4\" fill=\"#0F172A\"/><text x=\"290\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <circle cx=\"239\" cy=\"223.54998149518622\" r=\"4\" fill=\"#0F172A\"/><text x=\"247\" y=\"237.54998149518622\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">G</text><circle cx=\"161\" cy=\"88.45001850481378\" r=\"4\" fill=\"#0F172A\"/><text x=\"151\" y=\"84.45001850481378\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">E</text><circle cx=\"267.5499814951862\" cy=\"117\" r=\"4\" fill=\"#0F172A\"/><text x=\"277.5499814951862\" y=\"113\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">F</text>\n  <text x=\"162\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">diamètre</text>\n  <text x=\"305\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#10B981\">rayon [OG]</text>\n  <text x=\"220\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">corde [EF] et arc EF</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rayon et diamètre</text>\n  <text x=\"540\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">D = 2 × R</text>\n  <text x=\"540\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">diamètre de 7 cm : rayon de 3,5 cm</text>\n  <text x=\"540\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le diamètre est la plus grande corde</text>\n  <rect x=\"390\" y=\"158\" width=\"300\" height=\"122\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Périmètre du cercle</text>\n  <text x=\"540\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">P = 2 × π × R = π × D</text>\n  <text x=\"540\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">π ≈ 3,14</text>\n  <text x=\"540\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">R = 5 cm : P ≈ 31,4 cm</text>\n  <text x=\"540\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">OM = R sur le cercle</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le diamètre $[AB]$ passe par $O$ et vaut $2R$ ; $[OG]$ est un rayon ; $[EF]$ est une corde."
+          },
+          {
+            "num": 2,
+            "label": "Un point $M$ est sur le cercle si $OM = R$, à l'intérieur si $OM < R$, à l'extérieur si $OM > R$."
+          },
+          {
+            "num": 3,
+            "label": "Périmètre : $P = 2 \\times \\pi \\times R$ avec $\\pi \\approx 3{,}14$."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

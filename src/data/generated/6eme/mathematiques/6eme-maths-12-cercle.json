@@ -1,0 +1,499 @@
+{
+  "id": "6eme-maths-12-cercle",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Le cercle",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Construire un cercle au compas connaissant son centre et son rayon ou son diamètre.",
+    "Utiliser le vocabulaire : centre, rayon, diamètre, corde, arc et disque.",
+    "Déterminer si un point est sur, à l’intérieur ou à l’extérieur d’un cercle.",
+    "Calculer le périmètre d’un cercle avec la valeur approchée π ≈ 3,14."
+  ],
+  "prerequis": [
+    "Mesurer une longueur à la règle.",
+    "Manipuler un compas.",
+    "Multiplication des décimaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $2 \\times 3{,}5$ ?",
+      "options": [
+        "$7$",
+        "$5{,}5$",
+        "$6{,}5$",
+        "$1{,}75$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2 \\times 3{,}5 = 7$."
+    },
+    {
+      "question": "Combien font $3{,}14 \\times 10$ ?",
+      "options": [
+        "$31{,}4$",
+        "$3{,}140$",
+        "$314$",
+        "$0{,}314$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La virgule avance d’un rang vers la droite."
+    },
+    {
+      "question": "Quel instrument sert à tracer un cercle ?",
+      "options": [
+        "le compas",
+        "l’équerre",
+        "le rapporteur",
+        "la règle seule"
+      ],
+      "correctIndex": 0,
+      "explanation": "On trace un cercle avec un compas."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Définition, vocabulaire et construction",
+      "introduction": [
+        "Si tu plantes un piquet $O$ dans la cour d'un collège de Thiès ou de Kaolack avec une ficelle tendue de longueur $3$ m, la trace laissée par l'autre extrémité de la ficelle forme un **cercle** : tous les points du tracé sont exactement à la même distance de $O$. Le compas reproduit cette situation sur ton cahier."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition et vocabulaire",
+          "contenu": [
+            "Le **cercle** de centre $O$ et de rayon $R$, noté $\\mathcal{C}(O\\ ;\\ R)$, est l'ensemble des points situés à la distance $R$ du point $O$. Le **rayon** est un segment qui joint le centre à un point du cercle, ou sa longueur $R$. Tous les rayons d'un même cercle ont la même longueur.",
+            "Une **corde** est un segment dont les deux extrémités sont sur le cercle. Un **diamètre** est une corde qui passe par le centre : c'est la plus grande des cordes, et sa longueur est $D = 2 \\times R$. Un **arc de cercle** est une portion de cercle comprise entre deux de ses points. Le **disque** est la surface délimitée par le cercle, bord compris : ses points $M$ vérifient $OM \\leqslant R$.",
+            "Pour tracer un cercle de diamètre $7$ cm, on calcule d'abord le rayon $R = 7 \\div 2 = 3{,}5$ cm, on prend cet écartement sur la règle, on pique la pointe sèche sur $O$ et on trace d'un seul mouvement sans modifier l'écartement."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas rayon et diamètre. Si l'énoncé donne un diamètre de $8$ cm, règle le compas à $4$ cm, jamais à $8$ cm. Ne confonds pas non plus le cercle (la ligne courbe, qui a un périmètre) et le disque (la surface pleine, qui a une aire). Ne modifie jamais l'écartement du compas en cours de tracé, sinon la courbe ne se referme pas.",
+          "formules": [
+            "D = 2 \\times R \\qquad \\mathcal{C}(O\\ ;\\ R) = \\{M \\mid OM = R\\}"
+          ],
+          "tableau": {
+            "titre": "Vocabulaire du cercle",
+            "headers": [
+              "Terme",
+              "Définition",
+              "Exemple sur la figure"
+            ],
+            "rows": [
+              [
+                "Rayon",
+                "Segment du centre à un point du cercle",
+                "$[OG]$ avec $OG = R$"
+              ],
+              [
+                "Corde",
+                "Segment dont les extrémités sont sur le cercle",
+                "$[EF]$"
+              ],
+              [
+                "Diamètre",
+                "Corde passant par le centre, de longueur 2R",
+                "$[AB]$"
+              ],
+              [
+                "Arc de cercle",
+                "Portion de cercle entre deux points",
+                "l'arc $EF$"
+              ],
+              [
+                "Disque",
+                "Surface intérieure, bord compris",
+                "$OM \\leqslant R$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Construire au compas",
+          "contenu": [
+            "Pour construire $\\mathcal{C}(O\\ ;\\ 3{,}5\\ \\text{cm})$, on place $O$, on règle l'écartement sur la règle graduée à $3{,}5$ cm, on pique en $O$ et on tourne. Le compas permet aussi de **reporter une longueur** : pour placer sur une droite un point $M$ tel que $OM = 4$ cm, on prend $4$ cm au compas et on trace un arc qui coupe la droite.",
+            "On retrouve le diamètre en traçant une droite qui passe par le centre : elle coupe le cercle en deux points $A$ et $B$ avec $AB = 2R$ et $O$ milieu de $[AB]$. Cette propriété permet de vérifier un tracé : $OA = OB = R$.",
+            "Pour dessiner une figure soignée, on trace d'abord le centre au crayon, puis le cercle au compas, et on code les rayons égaux par un même petit trait. Un cercle qui ne se referme pas révèle un compas mal serré : on recommence plutôt que de corriger à la main."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-12-cercle"
+      ]
+    },
+    {
+      "titre": "Position d’un point par rapport à un cercle",
+      "introduction": [
+        "Comparer la distance d'un point au centre et le rayon permet de dire si ce point est dans le disque, sur le cercle ou à l'extérieur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Sur, à l’intérieur ou à l’extérieur",
+          "contenu": [
+            "Soit $\\mathcal{C}(O\\ ;\\ 4\\text{ cm})$ et un point $M$. Si $OM = 4$ cm, $M$ est **sur le cercle**. Si $OM < 4$ cm, $M$ est **à l'intérieur** du cercle, donc dans le disque. Si $OM > 4$ cm, $M$ est **à l'extérieur**. Avec $OA = 3{,}2$, $OB = 4$ et $OC = 5{,}1$ cm, $A$ est à l'intérieur, $B$ sur le cercle, $C$ à l'extérieur.",
+            "Dans la cour, un élève situé à $2{,}5$ m du piquet est dans le cercle de rayon $3$ m ; un élève à $3$ m est juste sur le tracé ; un élève à $3{,}4$ m est à l'extérieur. Cette comparaison ne demande qu'une mesure de distance.",
+            "On peut aussi prévoir l'intersection de deux cercles : deux cercles de même rayon $3$ cm dont les centres sont distants de $4$ cm se coupent en deux points, qui sont à $3$ cm de chacun des centres. On utilise cette idée pour construire un triangle dont on connaît les trois côtés."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Position d’un point",
+              "enonce": "Le cercle $\\mathcal{C}(O\\ ;\\ 4\\text{ cm})$ est donné. On a $OA = 3{,}2$ cm, $OB = 4$ cm et $OC = 5{,}1$ cm. Où se trouvent $A$, $B$ et $C$ ?",
+              "etapes": [
+                "$OA = 3{,}2 < 4$ : $A$ est à l'intérieur du cercle.",
+                "$OB = 4$ : $B$ est sur le cercle.",
+                "$OC = 5{,}1 > 4$ : $C$ est à l'extérieur du cercle."
+              ],
+              "conclusion": "$A$ est dans le disque, $B$ sur le cercle et $C$ en dehors."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La plus grande corde",
+          "contenu": [
+            "Une corde $[EF]$ d'un cercle de rayon $R$ vérifie $EF \\leqslant EO + OF = R + R = 2R$ par l'inégalité triangulaire. Elle est donc toujours plus petite que le diamètre, avec égalité quand $O$ est sur $[EF]$.",
+            "Cette remarque justifie qu'un diamètre soit la plus grande corde et que, pour un cercle de rayon $3$ cm, aucune corde ne dépasse $6$ cm. Au marché de Sandaga, un étalage circulaire de $2$ m de diamètre ne peut pas contenir un comptoir rectiligne de $2{,}5$ m : la plus grande ligne droite possible est le diamètre."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Le périmètre du cercle",
+      "introduction": [
+        "Le **périmètre** d'un cercle est la longueur de la ligne courbe. Le tour d'un rond-point à Dakar ou la roue d'un vélo en donnent des exemples concrets."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La formule avec π",
+          "contenu": [
+            "Le périmètre d'un cercle est proportionnel à son diamètre. Le coefficient de proportionnalité est le nombre $\\pi$ (« pi »), dont une valeur approchée est $3{,}14$. Le périmètre s'écrit $P = \\pi \\times D = 2 \\times \\pi \\times R$. Pour un cercle de rayon $5$ cm, $P = 2 \\times 3{,}14 \\times 5 = 31{,}4$ cm. Pour un diamètre de $7$ cm, $P = 3{,}14 \\times 7 = 21{,}98$ cm.",
+            "La valeur $3{,}14$ est approchée, donc le résultat l'est aussi : on écrit $P \\approx 31{,}4$ cm. Un rond-point de rayon $20$ m a un périmètre d'environ $2 \\times 3{,}14 \\times 20 = 125{,}6$ m."
+          ],
+          "formules": [
+            "P = \\pi \\times D = 2 \\times \\pi \\times R \\qquad \\pi \\approx 3{,}14"
+          ],
+          "methode": {
+            "titre": "Calculer le périmètre d’un cercle",
+            "etapes": [
+              "Identifier si l’énoncé donne le rayon ou le diamètre.",
+              "Choisir la formule P = π × D ou P = 2 × π × R.",
+              "Remplacer π par 3,14 et effectuer la multiplication des décimaux.",
+              "Écrire le résultat avec le signe ≈ et l’unité de longueur."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Applications",
+          "contenu": [
+            "Une roue de vélo de diamètre $70$ cm a un périmètre $3{,}14 \\times 70 = 219{,}8$ cm : à chaque tour, le vélo avance de $219{,}8$ cm. Pour parcourir $1$ km $= 100\\,000$ cm, la roue tourne $100\\,000 \\div 219{,}8 \\approx 455$ fois.",
+            "Un coureur qui fait $5$ tours d'une piste circulaire de rayon $3$ m parcourt $5 \\times 18{,}84 = 94{,}2$ m. On retrouve ici la multiplication des décimaux et le calcul d'un nombre de tours. Si l'on connaît le périmètre, on retrouve le diamètre en divisant par $3{,}14$ : une corde qui entoure un tronc de $62{,}8$ cm de tour correspond à un diamètre de $62{,}8 \\div 3{,}14 = 20$ cm."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Rayon et diamètre",
+      "enonce": "Un cercle a un rayon de $3{,}5$ cm : quel est son diamètre ? Un cercle a un diamètre de $8$ cm : quel écartement donne-t-on au compas ? Quelle est la plus grande corde d'un cercle ?",
+      "corrige_etapes": [
+        "$D = 2 \\times 3{,}5 = 7$ cm.",
+        "Pour un diamètre de $8$ cm, le rayon vaut $8 \\div 2 = 4$ cm : on règle le compas à $4$ cm.",
+        "La plus grande corde est le diamètre, de longueur $2R$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Position des points",
+      "enonce": "Le cercle $\\mathcal{C}(O\\ ;\\ 4\\text{ cm})$ est donné. $OA = 3{,}2$ cm, $OB = 4$ cm, $OC = 5{,}1$ cm. Où sont $A$, $B$, $C$ par rapport au cercle ? Lesquels sont dans le disque ?",
+      "corrige_etapes": [
+        "$OA = 3{,}2 < 4$ : $A$ est à l'intérieur du cercle.",
+        "$OB = 4$ : $B$ est sur le cercle ; $OC = 5{,}1 > 4$ : $C$ est à l'extérieur.",
+        "Les points $A$ et $B$ sont dans le disque (bord compris), pas $C$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Périmètres",
+      "enonce": "Avec $\\pi \\approx 3{,}14$, calculer le périmètre d'un cercle de rayon $5$ cm, d'un cercle de diamètre $7$ cm et d'un rond-point de rayon $20$ m.",
+      "corrige_etapes": [
+        "Rayon $5$ cm : $P = 2 \\times 3{,}14 \\times 5 = 31{,}4$ cm.",
+        "Diamètre $7$ cm : $P = 3{,}14 \\times 7 = 21{,}98$ cm.",
+        "Rayon $20$ m : $P = 2 \\times 3{,}14 \\times 20 = 125{,}6$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La roue du vélo",
+      "enonce": "Une roue de vélo a un diamètre de $70$ cm. 1) Calculer son périmètre. 2) Quelle distance le vélo parcourt-il en $10$ tours ? 3) Combien de tours la roue fait-elle pour parcourir $1$ km ? (arrondir à l'unité)",
+      "corrige_etapes": [
+        "1) $P = 3{,}14 \\times 70 = 219{,}8$ cm.",
+        "2) $10 \\times 219{,}8 = 2\\,198$ cm, soit environ $22$ m.",
+        "3) $1$ km $= 100\\,000$ cm et $100\\,000 \\div 219{,}8 \\approx 455$ tours."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La plus grande corde",
+      "enonce": "Un cercle a un rayon de $3$ cm, de centre $O$. $[EF]$ est une corde. 1) Que valent $OE$ et $OF$ ? 2) Que donne l'inégalité triangulaire pour $EF$ ? 3) Quelle est la plus grande valeur possible de $EF$ ? Dans quel cas est-elle atteinte ?",
+      "corrige_etapes": [
+        "1) $OE = OF = 3$ cm, car $E$ et $F$ sont sur le cercle.",
+        "2) $EF \\leqslant EO + OF = 3 + 3 = 6$ cm.",
+        "3) La plus grande valeur est $6$ cm, atteinte quand $O$ est sur $[EF]$ : la corde est alors un diamètre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le cercle de la cour",
+      "enonce": "Dans la cour d'un collège de Thiès, on trace un cercle avec un piquet $O$ et une ficelle de $3$ m. 1) Calculer le diamètre du cercle. 2) Calculer son périmètre ($\\pi \\approx 3{,}14$). 3) Trois élèves sont à $2{,}5$ m, $3$ m et $3{,}4$ m du piquet : où se trouvent-ils par rapport au cercle ? 4) Un coureur fait $5$ tours sur le tracé : quelle distance parcourt-il ?",
+      "corrige_etapes": [
+        "1) $D = 2 \\times 3 = 6$ m.",
+        "2) $P = 2 \\times 3{,}14 \\times 3 = 18{,}84$ m.",
+        "3) À $2{,}5$ m : à l'intérieur ; à $3$ m : sur le cercle ; à $3{,}4$ m : à l'extérieur.",
+        "4) $5 \\times 18{,}84 = 94{,}2$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Tous les points d'un cercle sont à la même distance :",
+      "options": [
+        "du centre",
+        "du diamètre",
+        "d’une corde",
+        "de l’arc"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la définition du cercle."
+    },
+    {
+      "question": "Le diamètre est égal à :",
+      "options": [
+        "$2 \\times R$",
+        "$R \\div 2$",
+        "$R + 2$",
+        "$R \\times R$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$D = 2R$."
+    },
+    {
+      "question": "La plus grande corde d'un cercle est :",
+      "options": [
+        "le diamètre",
+        "le rayon",
+        "l’arc",
+        "la tangente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le diamètre passe par le centre."
+    },
+    {
+      "question": "Un point $M$ est sur le cercle $\\mathcal{C}(O\\ ;\\ R)$ si :",
+      "options": [
+        "$OM = R$",
+        "$OM < R$",
+        "$OM > R$",
+        "$OM = 2R$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est à la distance R du centre."
+    },
+    {
+      "question": "Si $OM < R$, le point $M$ est :",
+      "options": [
+        "à l’intérieur du cercle",
+        "sur le cercle",
+        "à l’extérieur",
+        "au centre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est dans le disque."
+    },
+    {
+      "question": "Pour un diamètre de $8$ cm, on règle le compas à :",
+      "options": [
+        "$4$ cm",
+        "$8$ cm",
+        "$16$ cm",
+        "$2$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$R = 8 \\div 2 = 4$."
+    },
+    {
+      "question": "Le périmètre d'un cercle de rayon $R$ est :",
+      "options": [
+        "$2 \\times \\pi \\times R$",
+        "$\\pi \\times R \\times R$",
+        "$2 \\times R$",
+        "$\\pi + R$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$P = 2\\pi R$."
+    },
+    {
+      "question": "Avec $\\pi \\approx 3{,}14$, le périmètre d'un cercle de rayon $5$ cm est :",
+      "options": [
+        "$31{,}4$ cm",
+        "$15{,}7$ cm",
+        "$78{,}5$ cm",
+        "$10$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2 \\times 3{,}14 \\times 5$."
+    },
+    {
+      "question": "Le disque est :",
+      "options": [
+        "une surface",
+        "une ligne",
+        "un segment",
+        "un point"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le cercle est la ligne, le disque la surface."
+    },
+    {
+      "question": "Une corde dont les extrémités sont sur le cercle et qui passe par $O$ est :",
+      "options": [
+        "un diamètre",
+        "un rayon",
+        "un arc",
+        "une tangente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corde passant par le centre."
+    },
+    {
+      "question": "Le nombre $\\pi$ est le coefficient de proportionnalité entre :",
+      "options": [
+        "le périmètre et le diamètre",
+        "le rayon et l’aire",
+        "le diamètre et le rayon",
+        "l’arc et la corde"
+      ],
+      "correctIndex": 0,
+      "explanation": "$P = \\pi \\times D$."
+    }
+  ],
+  "fiche_memo": [
+    "Cercle C(O ; R) : points à la distance R du centre O.",
+    "Diamètre = 2 × rayon, c’est la plus grande corde.",
+    "OM = R : sur le cercle ; OM < R : à l’intérieur ; OM > R : à l’extérieur.",
+    "Le cercle est une ligne, le disque est une surface.",
+    "Périmètre : P = 2 × π × R = π × D, avec π ≈ 3,14.",
+    "Ne jamais changer l’écartement du compas en cours de tracé."
+  ],
+  "lexique": [
+    {
+      "terme": "Cercle",
+      "definition": "Ensemble des points à la même distance du centre."
+    },
+    {
+      "terme": "Rayon",
+      "definition": "Segment du centre à un point du cercle."
+    },
+    {
+      "terme": "Diamètre",
+      "definition": "Corde passant par le centre."
+    },
+    {
+      "terme": "Corde",
+      "definition": "Segment dont les extrémités sont sur le cercle."
+    },
+    {
+      "terme": "Arc de cercle",
+      "definition": "Portion de cercle entre deux points."
+    },
+    {
+      "terme": "Disque",
+      "definition": "Surface intérieure d’un cercle."
+    },
+    {
+      "terme": "Périmètre",
+      "definition": "Longueur du cercle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un cercle ?",
+      "back": "Les points situés à la même distance du centre."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est le diamètre en fonction du rayon ?",
+      "back": "$D = 2 \\times R$."
+    },
+    {
+      "tag": "Position",
+      "front": "Quand un point est-il dans le disque ?",
+      "back": "Quand $OM \\leqslant R$."
+    },
+    {
+      "tag": "Périmètre",
+      "front": "Quelle est la formule du périmètre ?",
+      "back": "$P = 2 \\times \\pi \\times R$."
+    },
+    {
+      "tag": "Valeur",
+      "front": "Quelle valeur approchée de π utilise-t-on ?",
+      "back": "$3{,}14$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Rayon ou diamètre sur le compas ?",
+      "back": "Toujours le rayon."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Définir et construire un cercle au compas, connaître le vocabulaire (centre, rayon, diamètre, corde, arc, disque), situer un point par rapport à un cercle et calculer son périmètre avec π.",
+  "schemas": [
+    {
+      "id": "6e-maths-12-cercle",
+      "titre": "Le cercle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cercle de centre O avec un rayon, un diamètre, une corde et un arc, et le périmètre du cercle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le cercle</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"200\" cy=\"156\" r=\"78\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"122\" y1=\"156\" x2=\"278\" y2=\"156\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <line x1=\"200\" y1=\"156\" x2=\"239\" y2=\"223.54998149518622\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <line x1=\"161\" y1=\"88.45001850481378\" x2=\"267.5499814951862\" y2=\"117\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <path d=\"M 161 88.45001850481378 A 78 78 0 0 1 267.5499814951862 117\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"5\" opacity=\"0.5\"/>\n  <circle cx=\"200\" cy=\"156\" r=\"4\" fill=\"#0F172A\"/><text x=\"204\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">O</text><circle cx=\"122\" cy=\"156\" r=\"4\" fill=\"#0F172A\"/><text x=\"110\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"278\" cy=\"156\" r=\"4\" fill=\"#0F172A\"/><text x=\"290\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <circle cx=\"239\" cy=\"223.54998149518622\" r=\"4\" fill=\"#0F172A\"/><text x=\"247\" y=\"237.54998149518622\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">G</text><circle cx=\"161\" cy=\"88.45001850481378\" r=\"4\" fill=\"#0F172A\"/><text x=\"151\" y=\"84.45001850481378\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">E</text><circle cx=\"267.5499814951862\" cy=\"117\" r=\"4\" fill=\"#0F172A\"/><text x=\"277.5499814951862\" y=\"113\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">F</text>\n  <text x=\"162\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">diamètre</text>\n  <text x=\"305\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#10B981\">rayon [OG]</text>\n  <text x=\"220\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">corde [EF] et arc EF</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rayon et diamètre</text>\n  <text x=\"540\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">D = 2 × R</text>\n  <text x=\"540\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">diamètre de 7 cm : rayon de 3,5 cm</text>\n  <text x=\"540\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le diamètre est la plus grande corde</text>\n  <rect x=\"390\" y=\"158\" width=\"300\" height=\"122\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Périmètre du cercle</text>\n  <text x=\"540\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">P = 2 × π × R = π × D</text>\n  <text x=\"540\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">π ≈ 3,14</text>\n  <text x=\"540\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">R = 5 cm : P ≈ 31,4 cm</text>\n  <text x=\"540\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">OM = R sur le cercle</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le diamètre $[AB]$ passe par $O$ et vaut $2R$ ; $[OG]$ est un rayon ; $[EF]$ est une corde."
+        },
+        {
+          "num": 2,
+          "label": "Un point $M$ est sur le cercle si $OM = R$, à l'intérieur si $OM < R$, à l'extérieur si $OM > R$."
+        },
+        {
+          "num": 3,
+          "label": "Périmètre : $P = 2 \\times \\pi \\times R$ avec $\\pi \\approx 3{,}14$."
+        }
+      ]
+    }
+  ]
+}
