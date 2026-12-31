@@ -258,6 +258,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "1789, 1794, 1848 : la liberté arrive-t-elle à Saint-Louis ?",
+      "enonce": "Frise : $1789$ (Déclaration des droits de l'homme et du citoyen) ; $4$ février $1794$ (abolition de l'esclavage par la Convention) ; $1802$ (rétablissement de l'esclavage par Bonaparte, surtout aux Antilles) ; $27$ avril $1848$ (décret d'abolition définitive). À Saint-Louis, les habitants rédigent en $1789$ un cahier de doléances pour demander plus de liberté de commerce. 1) Calculez les durées $1789 \\to 1794$, $1794 \\to 1848$ et $1789 \\to 1848$. 2) Pourquoi la Déclaration de $1789$ ne met-elle pas fin à l'esclavage ? 3) Montrez que l'abolition de $1794$ ne règle pas durablement la question, y compris pour les comptoirs du Sénégal. 4) Que révèle cette chronologie sur le lien entre principes et réalité ?",
+      "corrige_etapes": [
+        "1) $1794 - 1789 = 5$ ans ; $1848 - 1794 = 54$ ans ; $1848 - 1789 = 59$ ans.",
+        "2) La Déclaration proclame l'égalité en droits, mais ses rédacteurs ne l'appliquent pas aux colonies : les intérêts des planteurs et des négociants, qui profitent de l'esclavage, pèsent lourd, et la Déclaration n'évoque pas l'esclavage.",
+        "3) L'abolition de $1794$ est décidée par la Convention, mais elle est mal appliquée dans les colonies et remise en cause par Bonaparte en $1802$. Une nouvelle abolition est nécessaire en $1848$ ; l'esclavage domestique subsiste ensuite dans l'intérieur du Sénégal, au-delà des comptoirs (application locale à vérifier dans le manuel).",
+        "4) Les principes proclamés en $1789$ mettent beaucoup de temps à devenir réalité : $59$ ans entre la Déclaration et l'abolition définitive. Les idées de liberté avancent grâce aux luttes d'abolitionnistes et des esclaves eux-mêmes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

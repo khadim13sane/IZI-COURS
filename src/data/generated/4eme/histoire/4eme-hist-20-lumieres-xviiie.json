@@ -258,6 +258,18 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Les idées des Lumières dans le Sénégal d'aujourd'hui",
+      "enonce": "Associez chaque idée des Lumières à une situation de la vie publique au Sénégal aujourd'hui : séparation des pouvoirs (Montesquieu, $1748$) ; souveraineté du peuple (Rousseau, $1762$) ; tolérance (Voltaire, $1763$) ; liberté d'expression. Situations : A. les citoyens choisissent le Président par le vote ; B. musulmans et chrétiens partagent des fêtes et des familles ; C. un journaliste publie un article critique ; D. le pouvoir exécutif, l'Assemblée nationale et les tribunaux sont des institutions distinctes. 1) Faites les quatre associations et justifiez-les. 2) Calculez le nombre d'années entre $1748$ et $1763$, puis entre $1763$ et aujourd'hui (prenez $2026$ comme année actuelle). 3) Pourquoi dit-on que ces idées sont « universelles » alors qu'elles sont nées en Europe ?",
+      "corrige_etapes": [
+        "1) Séparation des pouvoirs : D, car l'exécutif, le législatif et le judiciaire sont séparés pour limiter l'abus de pouvoir. Souveraineté du peuple : A, car le pouvoir vient du vote des citoyens. Tolérance : B, car chacun respecte la religion de l'autre. Liberté d'expression : C, car on peut critiquer et informer librement, dans les limites de la loi.",
+        "2) $1763 - 1748 = 15$ ans. $2026 - 1763 = 263$ ans, soit environ deux siècles et demi.",
+        "3) Elles sont nées dans l'Europe des Lumières, mais elles portent sur la dignité de tout être humain. Elles ont été reprises par d'autres peuples, y compris africains, pour réclamer l'égalité et la liberté. Les Lumières ont aussi leurs contradictions : certains auteurs ont critiqué l'esclavage, d'autres l'ont toléré, ce qui montre qu'il faut les lire de façon critique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

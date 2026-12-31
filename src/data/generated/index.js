@@ -73338,6 +73338,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Analyser un sujet sénégalais : Gorée et Saint-Louis dans la traite",
+        "enonce": "Sujet : « Gorée et Saint-Louis dans la traite négrière (XVIIe-XVIIIe siècles). » 1) Soulignez les mots clés du sujet et précisez ses limites dans l'espace et dans le temps. 2) Rédigez une problématique. 3) Proposez un plan en deux parties avec une idée directrice par partie. 4) Vérifiez que votre plan ne parle ni de la période d'avant 1600, ni de la colonisation du XIXe siècle.",
+        "corrige_etapes": [
+          "1) Mots clés : « Gorée », « Saint-Louis », « traite négrière », « dans » (le rôle joué par ces deux lieux). Limites dans l'espace : les deux comptoirs de la côte sénégalaise, en lien avec l'Atlantique. Limites dans le temps : XVIIe et XVIIIe siècles, soit de $1601$ à $1800$ ; Saint-Louis est fondée par les Français vers $1659$ et Gorée est reprise par les Français en $1677$ (dates données de mémoire, à vérifier dans le manuel).",
+          "2) Problématique possible : en quoi Gorée et Saint-Louis sont-elles à la fois des comptoirs de la traite et des lieux de rencontre entre Africains et Européens ?",
+          "3) Plan possible. I. Deux comptoirs au service du commerce atlantique : installation des Européens, commerce des captifs, de la gomme et de l'or, rôle des compagnies. II. Des sociétés façonnées par ce commerce : rôle des signares et des commerçants africains, société métisse, mémoire de la traite à Gorée.",
+          "4) Contrôle : le plan reste dans les XVIIe et XVIIIe siècles et sur les deux comptoirs. Rien sur l'Afrique avant $1600$ (chapitre 1) ni sur la conquête du XIXe siècle (hors sujet). Chaque partie répond à la problématique."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -73820,6 +73833,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un navire négrier au départ de la côte sénégambienne",
+        "enonce": "Un navire négrier fictif quitte un comptoir de la côte sénégambienne avec $400$ captifs à bord (valeur choisie pour l'exercice). On admet qu'un captif sur huit meurt pendant la traversée de l'Atlantique (le Passage du Milieu). 1) Calculez le nombre de captifs morts pendant la traversée, puis le nombre de captifs qui arrivent vivants en Amérique. 2) Expliquez le rôle d'un comptoir comme Saint-Louis ou Gorée dans le commerce triangulaire. 3) Au XVIIIe siècle, des femmes appelées signares, à Saint-Louis et à Gorée, servent d'intermédiaires entre les marchands européens et les sociétés africaines. Pourquoi leur rôle est-il important pour le commerce du comptoir ?",
+        "corrige_etapes": [
+          "1) Morts : $\\frac{1}{8} \\times 400 = 50$ captifs. Survivants : $400 - 50 = 350$ captifs. Ces chiffres sont un exemple, non une donnée historique.",
+          "2) Le comptoir est un point d'appui fortifié sur la côte : les Européens y stockent les marchandises (pacotille), y rassemblent les captifs achetés à des intermédiaires africains et y chargent les navires pour la traversée. Il fait le lien entre l'intérieur de l'Afrique et le commerce atlantique.",
+          "3) Les signares, femmes africaines ou métisses des comptoirs, connaissent les langues, les coutumes et les réseaux commerciaux. Elles négocient, logent les marchands, gèrent des maisons de commerce et possèdent parfois des captifs domestiques. Elles facilitent donc les échanges, mais profitent aussi d'un système fondé sur l'esclavage."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -79637,6 +79662,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Tchaka et Lat Dior : deux chefs face à des menaces différentes",
+        "enonce": "Tchaka (Afrique australe) dirige les Zoulous de $1816$ à $1828$. Lat Dior, damel du Cayor (Sénégal), meurt en $1886$ en combattant la pénétration coloniale, dans un contexte marqué par le chemin de fer Dakar–Saint-Louis. 1) Calculez la durée du règne de Tchaka, puis le nombre d'années entre la mort de Tchaka et celle de Lat Dior. 2) Complétez, pour chaque chef, une ligne « Menace principale » en choisissant parmi : voisins africains rivaux et migrations ; colonisation européenne. 3) Donnez une ressemblance et une différence entre les deux dirigeants (pouvoir, armée ou rapport aux Européens). 4) Pourquoi ne faut-il pas comparer les deux chefs sans tenir compte des dates ?",
+        "corrige_etapes": [
+          "1) Règne de Tchaka : $1828 - 1816 = 12$ ans. Écart entre les deux morts : $1886 - 1828 = 58$ ans.",
+          "2) Tchaka : voisins africains rivaux et migrations (le Mfecane) ; les Européens ne sont encore qu'en périphérie. Lat Dior : colonisation européenne, par la conquête militaire et les travaux comme le chemin de fer.",
+          "3) Ressemblance : ce sont deux chefs qui s'appuient sur une armée et une autorité forte pour défendre leur royaume. Différence : Tchaka bâtit un État militaire en expansion contre d'autres Africains, alors que Lat Dior défend l'indépendance du Cayor contre une puissance européenne.",
+          "4) Les deux chefs vivent à des époques différentes : $58$ ans les séparent et le rapport de force avec l'Europe a changé. Avant les années $1850$, les Européens contrôlent peu l'intérieur ; à la fin du siècle, la conquête s'accélère. Comparer sans dater risquerait un anachronisme."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -81597,6 +81635,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Les idées des Lumières dans le Sénégal d'aujourd'hui",
+        "enonce": "Associez chaque idée des Lumières à une situation de la vie publique au Sénégal aujourd'hui : séparation des pouvoirs (Montesquieu, $1748$) ; souveraineté du peuple (Rousseau, $1762$) ; tolérance (Voltaire, $1763$) ; liberté d'expression. Situations : A. les citoyens choisissent le Président par le vote ; B. musulmans et chrétiens partagent des fêtes et des familles ; C. un journaliste publie un article critique ; D. le pouvoir exécutif, l'Assemblée nationale et les tribunaux sont des institutions distinctes. 1) Faites les quatre associations et justifiez-les. 2) Calculez le nombre d'années entre $1748$ et $1763$, puis entre $1763$ et aujourd'hui (prenez $2026$ comme année actuelle). 3) Pourquoi dit-on que ces idées sont « universelles » alors qu'elles sont nées en Europe ?",
+        "corrige_etapes": [
+          "1) Séparation des pouvoirs : D, car l'exécutif, le législatif et le judiciaire sont séparés pour limiter l'abus de pouvoir. Souveraineté du peuple : A, car le pouvoir vient du vote des citoyens. Tolérance : B, car chacun respecte la religion de l'autre. Liberté d'expression : C, car on peut critiquer et informer librement, dans les limites de la loi.",
+          "2) $1763 - 1748 = 15$ ans. $2026 - 1763 = 263$ ans, soit environ deux siècles et demi.",
+          "3) Elles sont nées dans l'Europe des Lumières, mais elles portent sur la dignité de tout être humain. Elles ont été reprises par d'autres peuples, y compris africains, pour réclamer l'égalité et la liberté. Les Lumières ont aussi leurs contradictions : certains auteurs ont critiqué l'esclavage, d'autres l'ont toléré, ce qui montre qu'il faut les lire de façon critique."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -82080,6 +82130,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "1789, 1794, 1848 : la liberté arrive-t-elle à Saint-Louis ?",
+        "enonce": "Frise : $1789$ (Déclaration des droits de l'homme et du citoyen) ; $4$ février $1794$ (abolition de l'esclavage par la Convention) ; $1802$ (rétablissement de l'esclavage par Bonaparte, surtout aux Antilles) ; $27$ avril $1848$ (décret d'abolition définitive). À Saint-Louis, les habitants rédigent en $1789$ un cahier de doléances pour demander plus de liberté de commerce. 1) Calculez les durées $1789 \\to 1794$, $1794 \\to 1848$ et $1789 \\to 1848$. 2) Pourquoi la Déclaration de $1789$ ne met-elle pas fin à l'esclavage ? 3) Montrez que l'abolition de $1794$ ne règle pas durablement la question, y compris pour les comptoirs du Sénégal. 4) Que révèle cette chronologie sur le lien entre principes et réalité ?",
+        "corrige_etapes": [
+          "1) $1794 - 1789 = 5$ ans ; $1848 - 1794 = 54$ ans ; $1848 - 1789 = 59$ ans.",
+          "2) La Déclaration proclame l'égalité en droits, mais ses rédacteurs ne l'appliquent pas aux colonies : les intérêts des planteurs et des négociants, qui profitent de l'esclavage, pèsent lourd, et la Déclaration n'évoque pas l'esclavage.",
+          "3) L'abolition de $1794$ est décidée par la Convention, mais elle est mal appliquée dans les colonies et remise en cause par Bonaparte en $1802$. Une nouvelle abolition est nécessaire en $1848$ ; l'esclavage domestique subsiste ensuite dans l'intérieur du Sénégal, au-delà des comptoirs (application locale à vérifier dans le manuel).",
+          "4) Les principes proclamés en $1789$ mettent beaucoup de temps à devenir réalité : $59$ ans entre la Déclaration et l'abolition définitive. Les idées de liberté avancent grâce aux luttes d'abolitionnistes et des esclaves eux-mêmes."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -82568,6 +82631,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Liberté proclamée, esclavage maintenu : l'ombre de Gorée",
+        "enonce": "En $1776$, la Déclaration d'indépendance affirme que tous les hommes sont créés égaux. En $1790$, on estime que les États-Unis comptent environ $3\\,900\\,000$ habitants dont environ $700\\,000$ personnes réduites en esclavage (chiffres arrondis, donnés de mémoire). 1) Calculez la part de personnes esclaves dans la population, arrondie au pour cent. 2) Montrez la contradiction entre les principes de la Déclaration et cette réalité. 3) Une partie des captifs déportés vers les colonies américaines venait de la Sénégambie. Pourquoi des descendants de ces captifs viennent-ils aujourd'hui visiter Gorée ? 4) Citez deux autres exclus de la liberté en $1787$.",
+        "corrige_etapes": [
+          "1) $\\frac{700\\,000}{3\\,900\\,000} \\approx 0{,}18$, soit environ $18$ %. Environ un habitant sur cinq, ou presque, est esclave.",
+          "2) La Déclaration affirme l'égalité de tous, mais la Constitution de $1787$ maintient l'esclavage. La liberté est réservée aux hommes blancs libres et propriétaires. C'est une contradiction fondatrice.",
+          "3) Gorée est devenue un lieu de mémoire de la traite, avec la Maison des esclaves. Pour les descendants de captifs, c'est un lieu qui rappelle l'origine africaine de leur histoire. Sa valeur est surtout symbolique : le nombre de captifs réellement passés par cette maison est débattu par les historiens.",
+          "4) Les Amérindiens, chassés de leurs terres (Piste des larmes), et les femmes, qui n'ont pas le droit de vote."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -83057,6 +83133,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le pèlerinage à La Mecque d'un Sénégalais au XIXe siècle",
+        "enonce": "Au XIXe siècle, des pèlerins d'Afrique de l'Ouest partent à La Mecque. Le Hedjaz (La Mecque et Médine) dépend alors de l'Empire ottoman, qui contrôle l'Égypte depuis $1517$ et l'ensemble de la région jusqu'à la révolte arabe de $1916$ (dates de mémoire). 1) Calculez la durée de la domination ottomane sur le Hedjaz. 2) Un pèlerin de Saint-Louis met $8$ mois à l'aller, $2$ mois sur place et $8$ mois au retour (durées choisies pour l'exercice). Calculez la durée totale en mois puis en années. 3) Expliquez comment l'Empire ottoman, sans contrôler le Sénégal, a pu avoir une influence sur l'Afrique de l'Ouest. 4) Citez deux difficultés d'un tel voyage.",
+        "corrige_etapes": [
+          "1) $1916 - 1517 = 399$ ans, soit presque quatre siècles.",
+          "2) $8 + 2 + 8 = 18$ mois, soit $\\frac{18}{12} = 1{,}5$ an.",
+          "3) Le sultan ottoman est protecteur des lieux saints : les pèlerins ouest-africains passent par des territoires ottomans (Égypte, Hedjaz) et entrent en contact avec des savants, des livres et des idées du monde musulman. L'influence est religieuse et culturelle, non politique.",
+          "4) Parmi les difficultés : la durée et la distance (traversée du désert ou de la mer Rouge), le coût, les maladies, l'insécurité des routes et l'organisation des caravanes."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -83541,6 +83630,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Commenter le décret d'abolition de 1848 vu du Sénégal",
+        "enonce": "Document (formulation résumée) : l'article premier du décret du $27$ avril $1848$ prévoit que l'esclavage sera entièrement aboli dans toutes les colonies et possessions françaises, deux mois après la promulgation du décret dans chacune d'elles. 1) Présentez le document (nature, date, auteur, destinataires). 2) Dans quel contexte politique ce texte est-il pris ? Pourquoi le Sénégal est-il concerné ? 3) Construisez un plan de commentaire en deux parties. 4) Quelle limite la lecture critique doit-elle signaler ?",
+        "corrige_etapes": [
+          "1) Nature : texte de loi (décret). Date : $27$ avril $1848$. Auteur : le gouvernement provisoire de la IIe République, sous l'influence de Victor Schœlcher. Destinataires : les colonies et possessions françaises, dont les comptoirs du Sénégal.",
+          "2) Contexte : la révolution de février $1848$ met fin à la monarchie et ouvre la IIe République. Le Sénégal est concerné car Saint-Louis et Gorée sont des possessions françaises où l'esclavage existe encore : l'abolition y est applicable au milieu de l'année $1848$ (délai de deux mois).",
+          "3) Plan possible. I. Une rupture juridique : l'abolition est générale, « entière » et applicable dans toutes les possessions. II. Une application progressive : un délai de deux mois, des conséquences inégales selon les lieux, l'esclavage domestique qui persiste dans l'intérieur.",
+          "4) La lecture critique signale que le texte est une décision d'un pouvoir européen, qui parle de la liberté des esclaves sans les faire participer. Elle précise aussi que les effets réels sont plus lents que ce que le texte annonce (d'après le manuel, à vérifier)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [

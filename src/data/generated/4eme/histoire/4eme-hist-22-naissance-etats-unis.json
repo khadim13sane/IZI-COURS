@@ -263,6 +263,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Liberté proclamée, esclavage maintenu : l'ombre de Gorée",
+      "enonce": "En $1776$, la Déclaration d'indépendance affirme que tous les hommes sont créés égaux. En $1790$, on estime que les États-Unis comptent environ $3\\,900\\,000$ habitants dont environ $700\\,000$ personnes réduites en esclavage (chiffres arrondis, donnés de mémoire). 1) Calculez la part de personnes esclaves dans la population, arrondie au pour cent. 2) Montrez la contradiction entre les principes de la Déclaration et cette réalité. 3) Une partie des captifs déportés vers les colonies américaines venait de la Sénégambie. Pourquoi des descendants de ces captifs viennent-ils aujourd'hui visiter Gorée ? 4) Citez deux autres exclus de la liberté en $1787$.",
+      "corrige_etapes": [
+        "1) $\\frac{700\\,000}{3\\,900\\,000} \\approx 0{,}18$, soit environ $18$ %. Environ un habitant sur cinq, ou presque, est esclave.",
+        "2) La Déclaration affirme l'égalité de tous, mais la Constitution de $1787$ maintient l'esclavage. La liberté est réservée aux hommes blancs libres et propriétaires. C'est une contradiction fondatrice.",
+        "3) Gorée est devenue un lieu de mémoire de la traite, avec la Maison des esclaves. Pour les descendants de captifs, c'est un lieu qui rappelle l'origine africaine de leur histoire. Sa valeur est surtout symbolique : le nombre de captifs réellement passés par cette maison est débattu par les historiens.",
+        "4) Les Amérindiens, chassés de leurs terres (Piste des larmes), et les femmes, qui n'ont pas le droit de vote."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

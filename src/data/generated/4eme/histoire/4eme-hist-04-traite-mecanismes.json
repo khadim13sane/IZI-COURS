@@ -257,6 +257,18 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Un navire négrier au départ de la côte sénégambienne",
+      "enonce": "Un navire négrier fictif quitte un comptoir de la côte sénégambienne avec $400$ captifs à bord (valeur choisie pour l'exercice). On admet qu'un captif sur huit meurt pendant la traversée de l'Atlantique (le Passage du Milieu). 1) Calculez le nombre de captifs morts pendant la traversée, puis le nombre de captifs qui arrivent vivants en Amérique. 2) Expliquez le rôle d'un comptoir comme Saint-Louis ou Gorée dans le commerce triangulaire. 3) Au XVIIIe siècle, des femmes appelées signares, à Saint-Louis et à Gorée, servent d'intermédiaires entre les marchands européens et les sociétés africaines. Pourquoi leur rôle est-il important pour le commerce du comptoir ?",
+      "corrige_etapes": [
+        "1) Morts : $\\frac{1}{8} \\times 400 = 50$ captifs. Survivants : $400 - 50 = 350$ captifs. Ces chiffres sont un exemple, non une donnée historique.",
+        "2) Le comptoir est un point d'appui fortifié sur la côte : les Européens y stockent les marchandises (pacotille), y rassemblent les captifs achetés à des intermédiaires africains et y chargent les navires pour la traversée. Il fait le lien entre l'intérieur de l'Afrique et le commerce atlantique.",
+        "3) Les signares, femmes africaines ou métisses des comptoirs, connaissent les langues, les coutumes et les réseaux commerciaux. Elles négocient, logent les marchands, gèrent des maisons de commerce et possèdent parfois des captifs domestiques. Elles facilitent donc les échanges, mais profitent aussi d'un système fondé sur l'esclavage."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

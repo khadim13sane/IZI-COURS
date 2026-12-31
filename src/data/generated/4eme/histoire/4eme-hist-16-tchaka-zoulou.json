@@ -258,6 +258,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Tchaka et Lat Dior : deux chefs face à des menaces différentes",
+      "enonce": "Tchaka (Afrique australe) dirige les Zoulous de $1816$ à $1828$. Lat Dior, damel du Cayor (Sénégal), meurt en $1886$ en combattant la pénétration coloniale, dans un contexte marqué par le chemin de fer Dakar–Saint-Louis. 1) Calculez la durée du règne de Tchaka, puis le nombre d'années entre la mort de Tchaka et celle de Lat Dior. 2) Complétez, pour chaque chef, une ligne « Menace principale » en choisissant parmi : voisins africains rivaux et migrations ; colonisation européenne. 3) Donnez une ressemblance et une différence entre les deux dirigeants (pouvoir, armée ou rapport aux Européens). 4) Pourquoi ne faut-il pas comparer les deux chefs sans tenir compte des dates ?",
+      "corrige_etapes": [
+        "1) Règne de Tchaka : $1828 - 1816 = 12$ ans. Écart entre les deux morts : $1886 - 1828 = 58$ ans.",
+        "2) Tchaka : voisins africains rivaux et migrations (le Mfecane) ; les Européens ne sont encore qu'en périphérie. Lat Dior : colonisation européenne, par la conquête militaire et les travaux comme le chemin de fer.",
+        "3) Ressemblance : ce sont deux chefs qui s'appuient sur une armée et une autorité forte pour défendre leur royaume. Différence : Tchaka bâtit un État militaire en expansion contre d'autres Africains, alors que Lat Dior défend l'indépendance du Cayor contre une puissance européenne.",
+        "4) Les deux chefs vivent à des époques différentes : $58$ ans les séparent et le rapport de force avec l'Europe a changé. Avant les années $1850$, les Européens contrôlent peu l'intérieur ; à la fin du siècle, la conquête s'accélère. Comparer sans dater risquerait un anachronisme."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

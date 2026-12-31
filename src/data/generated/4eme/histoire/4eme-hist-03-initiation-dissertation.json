@@ -259,6 +259,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Analyser un sujet sénégalais : Gorée et Saint-Louis dans la traite",
+      "enonce": "Sujet : « Gorée et Saint-Louis dans la traite négrière (XVIIe-XVIIIe siècles). » 1) Soulignez les mots clés du sujet et précisez ses limites dans l'espace et dans le temps. 2) Rédigez une problématique. 3) Proposez un plan en deux parties avec une idée directrice par partie. 4) Vérifiez que votre plan ne parle ni de la période d'avant 1600, ni de la colonisation du XIXe siècle.",
+      "corrige_etapes": [
+        "1) Mots clés : « Gorée », « Saint-Louis », « traite négrière », « dans » (le rôle joué par ces deux lieux). Limites dans l'espace : les deux comptoirs de la côte sénégalaise, en lien avec l'Atlantique. Limites dans le temps : XVIIe et XVIIIe siècles, soit de $1601$ à $1800$ ; Saint-Louis est fondée par les Français vers $1659$ et Gorée est reprise par les Français en $1677$ (dates données de mémoire, à vérifier dans le manuel).",
+        "2) Problématique possible : en quoi Gorée et Saint-Louis sont-elles à la fois des comptoirs de la traite et des lieux de rencontre entre Africains et Européens ?",
+        "3) Plan possible. I. Deux comptoirs au service du commerce atlantique : installation des Européens, commerce des captifs, de la gomme et de l'or, rôle des compagnies. II. Des sociétés façonnées par ce commerce : rôle des signares et des commerçants africains, société métisse, mémoire de la traite à Gorée.",
+        "4) Contrôle : le plan reste dans les XVIIe et XVIIIe siècles et sur les deux comptoirs. Rien sur l'Afrique avant $1600$ (chapitre 1) ni sur la conquête du XIXe siècle (hors sujet). Chaque partie répond à la problématique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

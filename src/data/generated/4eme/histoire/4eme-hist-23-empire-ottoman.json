@@ -264,6 +264,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le pèlerinage à La Mecque d'un Sénégalais au XIXe siècle",
+      "enonce": "Au XIXe siècle, des pèlerins d'Afrique de l'Ouest partent à La Mecque. Le Hedjaz (La Mecque et Médine) dépend alors de l'Empire ottoman, qui contrôle l'Égypte depuis $1517$ et l'ensemble de la région jusqu'à la révolte arabe de $1916$ (dates de mémoire). 1) Calculez la durée de la domination ottomane sur le Hedjaz. 2) Un pèlerin de Saint-Louis met $8$ mois à l'aller, $2$ mois sur place et $8$ mois au retour (durées choisies pour l'exercice). Calculez la durée totale en mois puis en années. 3) Expliquez comment l'Empire ottoman, sans contrôler le Sénégal, a pu avoir une influence sur l'Afrique de l'Ouest. 4) Citez deux difficultés d'un tel voyage.",
+      "corrige_etapes": [
+        "1) $1916 - 1517 = 399$ ans, soit presque quatre siècles.",
+        "2) $8 + 2 + 8 = 18$ mois, soit $\\frac{18}{12} = 1{,}5$ an.",
+        "3) Le sultan ottoman est protecteur des lieux saints : les pèlerins ouest-africains passent par des territoires ottomans (Égypte, Hedjaz) et entrent en contact avec des savants, des livres et des idées du monde musulman. L'influence est religieuse et culturelle, non politique.",
+        "4) Parmi les difficultés : la durée et la distance (traversée du désert ou de la mer Rouge), le coût, les maladies, l'insécurité des routes et l'organisation des caravanes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

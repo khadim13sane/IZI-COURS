@@ -259,6 +259,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Commenter le décret d'abolition de 1848 vu du Sénégal",
+      "enonce": "Document (formulation résumée) : l'article premier du décret du $27$ avril $1848$ prévoit que l'esclavage sera entièrement aboli dans toutes les colonies et possessions françaises, deux mois après la promulgation du décret dans chacune d'elles. 1) Présentez le document (nature, date, auteur, destinataires). 2) Dans quel contexte politique ce texte est-il pris ? Pourquoi le Sénégal est-il concerné ? 3) Construisez un plan de commentaire en deux parties. 4) Quelle limite la lecture critique doit-elle signaler ?",
+      "corrige_etapes": [
+        "1) Nature : texte de loi (décret). Date : $27$ avril $1848$. Auteur : le gouvernement provisoire de la IIe République, sous l'influence de Victor Schœlcher. Destinataires : les colonies et possessions françaises, dont les comptoirs du Sénégal.",
+        "2) Contexte : la révolution de février $1848$ met fin à la monarchie et ouvre la IIe République. Le Sénégal est concerné car Saint-Louis et Gorée sont des possessions françaises où l'esclavage existe encore : l'abolition y est applicable au milieu de l'année $1848$ (délai de deux mois).",
+        "3) Plan possible. I. Une rupture juridique : l'abolition est générale, « entière » et applicable dans toutes les possessions. II. Une application progressive : un délai de deux mois, des conséquences inégales selon les lieux, l'esclavage domestique qui persiste dans l'intérieur.",
+        "4) La lecture critique signale que le texte est une décision d'un pouvoir européen, qui parle de la liberté des esclaves sans les faire participer. Elle précise aussi que les effets réels sont plus lents que ce que le texte annonce (d'après le manuel, à vérifier)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
