@@ -257,6 +257,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Un puits cylindrique près de Kolda",
+      "enonce": "Un puits cylindrique d'un village près de Kolda a un diamètre de $1{,}2$ m et une profondeur de $12$ m (valeurs choisies pour l'exercice ; on prend $\\pi \\approx 3{,}14$). 1) Calculer le volume du puits en $\\text{m}^3$, puis en litres (arrondi au litre). 2) Il contient de l'eau sur une hauteur de $3$ m. Calculer le volume d'eau en litres. 3) Combien de bidons de $20$ litres peut-on remplir complètement avec cette eau ?",
+      "corrige_etapes": [
+        "1) Le rayon vaut $0{,}6$ m. $V = 3{,}14 \\times 0{,}6^2 \\times 12 = 3{,}14 \\times 0{,}36 \\times 12 = 13{,}5648\\ \\text{m}^3$. Comme $1\\ \\text{m}^3 = 1\\,000$ L, cela fait environ $13\\,565$ L.",
+        "2) $V = 3{,}14 \\times 0{,}36 \\times 3 = 3{,}3912\\ \\text{m}^3$, soit $3\\,391{,}2$ L d'eau.",
+        "3) $3\\,391{,}2 \\div 20 = 169{,}56$ : on peut remplir complètement $169$ bidons."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

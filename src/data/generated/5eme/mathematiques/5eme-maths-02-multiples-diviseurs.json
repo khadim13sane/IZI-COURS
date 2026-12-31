@@ -288,6 +288,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Lots de sacs et cars rapides à Kaolack",
+      "enonce": "1) Une coopérative de Kaolack dispose de $84$ sacs de mil et de $108$ sacs d'arachide (quantités choisies pour l'exercice). Elle veut former le plus grand nombre de lots identiques, sans reste, avec les deux produits. Combien de lots peut-elle former et que contient chaque lot ? 2) Deux cars rapides partent ensemble de la gare à $7$ h. Le premier repart toutes les $12$ minutes, le second toutes les $18$ minutes. À quelle heure repartiront-ils de nouveau ensemble ?",
+      "corrige_etapes": [
+        "1) On cherche $\\text{PGCD}(84\\,;\\,108)$. $84 = 2^2 \\times 3 \\times 7$ et $108 = 2^2 \\times 3^3$, donc $\\text{PGCD} = 2^2 \\times 3 = 12$.",
+        "La coopérative forme $12$ lots. Chaque lot contient $84 \\div 12 = 7$ sacs de mil et $108 \\div 12 = 9$ sacs d'arachide.",
+        "2) On cherche $\\text{PPCM}(12\\,;\\,18)$. $12 = 2^2 \\times 3$ et $18 = 2 \\times 3^2$, donc $\\text{PPCM} = 2^2 \\times 3^2 = 36$.",
+        "Les deux cars repartent ensemble au bout de $36$ minutes, soit à $7$ h $36$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

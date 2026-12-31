@@ -273,6 +273,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Un champ en parallélogramme près de Fatick",
+      "enonce": "Un champ près de Fatick a la forme d'un parallélogramme $ABCD$ avec $AB = 40$ m, $BC = 30$ m et une hauteur de $25$ m relative au côté $[AB]$ (valeurs choisies pour l'exercice). 1) Calculer son aire en $\\text{m}^2$, puis en hectares. 2) Donner $CD$ et $AD$ et calculer son périmètre. 3) Le propriétaire clôture le champ avec du grillage à $1\\,500$ FCFA le mètre. Combien paie-t-il ?",
+      "corrige_etapes": [
+        "1) Aire $= 40 \\times 25 = 1\\,000\\ \\text{m}^2$. Comme $1\\ \\text{ha} = 10\\,000\\ \\text{m}^2$, l'aire vaut $0{,}1$ ha.",
+        "2) Les côtés opposés d'un parallélogramme sont égaux : $CD = AB = 40$ m et $AD = BC = 30$ m. Périmètre $= 2 \\times (40 + 30) = 140$ m.",
+        "3) $140 \\times 1\\,500 = 210\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

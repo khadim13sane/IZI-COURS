@@ -134388,6 +134388,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le Sénégal en puissances de 10",
+        "enonce": "On arrondit : le Sénégal compte environ $18\\,000\\,000$ habitants et sa superficie est d'environ $197\\,000\\ \\text{km}^2$ (valeurs arrondies pour l'exercice). 1) Écrire $18\\,000\\,000$ sous la forme $18 \\times 10^n$. 2) Écrire $197\\,000$ sous la forme $1{,}97 \\times 10^n$. 3) Sachant que $1\\ \\text{km}^2 = 10^6\\ \\text{m}^2$, exprimer la superficie du pays en $\\text{m}^2$ avec une puissance de $10$. 4) Calculer la densité approchée (nombre d'habitants par $\\text{km}^2$), arrondie à l'unité.",
+        "corrige_etapes": [
+          "1) $18\\,000\\,000 = 18 \\times 1\\,000\\,000 = 18 \\times 10^6$.",
+          "2) $197\\,000 = 1{,}97 \\times 100\\,000 = 1{,}97 \\times 10^5$.",
+          "3) $1{,}97 \\times 10^5 \\times 10^6 = 1{,}97 \\times 10^{5+6} = 1{,}97 \\times 10^{11}\\ \\text{m}^2$.",
+          "4) $\\frac{18\\,000\\,000}{197\\,000} \\approx 91{,}4$, soit environ $91$ habitants par $\\text{km}^2$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -134901,6 +134915,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Lots de sacs et cars rapides à Kaolack",
+        "enonce": "1) Une coopérative de Kaolack dispose de $84$ sacs de mil et de $108$ sacs d'arachide (quantités choisies pour l'exercice). Elle veut former le plus grand nombre de lots identiques, sans reste, avec les deux produits. Combien de lots peut-elle former et que contient chaque lot ? 2) Deux cars rapides partent ensemble de la gare à $7$ h. Le premier repart toutes les $12$ minutes, le second toutes les $18$ minutes. À quelle heure repartiront-ils de nouveau ensemble ?",
+        "corrige_etapes": [
+          "1) On cherche $\\text{PGCD}(84\\,;\\,108)$. $84 = 2^2 \\times 3 \\times 7$ et $108 = 2^2 \\times 3^3$, donc $\\text{PGCD} = 2^2 \\times 3 = 12$.",
+          "La coopérative forme $12$ lots. Chaque lot contient $84 \\div 12 = 7$ sacs de mil et $108 \\div 12 = 9$ sacs d'arachide.",
+          "2) On cherche $\\text{PPCM}(12\\,;\\,18)$. $12 = 2^2 \\times 3$ et $18 = 2 \\times 3^2$, donc $\\text{PPCM} = 2^2 \\times 3^2 = 36$.",
+          "Les deux cars repartent ensemble au bout de $36$ minutes, soit à $7$ h $36$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -135386,6 +135414,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $1 - \\frac{17}{20} = \\frac{3}{20}$ du champ reste libre.",
           "3) Arachide : $\\frac{3}{5} \\times 2\\,000 = 1\\,200$ m² ; mil : $\\frac{1}{4} \\times 2\\,000 = 500$ m² ; libre : $\\frac{3}{20} \\times 2\\,000 = 300$ m². On vérifie : $1\\,200 + 500 + 300 = 2\\,000$.",
           "4) $\\text{PGCD}(1\\,200\\,;\\,2\\,000) = 400$ donc $\\frac{1\\,200}{2\\,000} = \\frac{3}{5}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les cultures d'un champ près de Kaffrine",
+        "enonce": "Un champ de $40$ hectares près de Kaffrine (surface choisie pour l'exercice) est cultivé ainsi : les $\\frac{3}{8}$ du champ en arachide, le $\\frac{1}{4}$ du champ en mil, le reste en niébé. 1) Quelle fraction du champ est cultivée en arachide et en mil ? 2) Quelle fraction reste pour le niébé ? 3) Calculer la surface de chaque culture en hectares et vérifier que le total est $40$ ha.",
+        "corrige_etapes": [
+          "1) $\\frac{3}{8} + \\frac{1}{4} = \\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$ du champ.",
+          "2) $1 - \\frac{5}{8} = \\frac{8}{8} - \\frac{5}{8} = \\frac{3}{8}$ du champ pour le niébé.",
+          "3) Arachide : $\\frac{3}{8} \\times 40 = 15$ ha. Mil : $\\frac{1}{4} \\times 40 = 10$ ha. Niébé : $\\frac{3}{8} \\times 40 = 15$ ha.",
+          "Vérification : $15 + 10 + 15 = 40$ ha."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -136377,6 +136419,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Nouveau niveau $-12 + 4{,}5 = -7{,}5$ m, car $12 - 4{,}5 = 7{,}5$ avec le signe $-$.",
           "Comme $-7{,}5 > -12$, l'eau est plus proche du sol : sa distance à zéro est $7{,}5 < 12$.",
           "3) $(-3) - (-8) + (+2) = -3 + 8 + 2 = 7$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le solde d'un atelier de couture à Pikine",
+        "enonce": "Dans un atelier de couture de Pikine, le tailleur note ses opérations du mois en FCFA (montants choisis pour l'exercice), avec $+$ pour une entrée d'argent et $-$ pour une sortie : ventes $+85\\,000$ et $+62\\,500$ ; achat de tissu $-48\\,000$ ; loyer $-30\\,000$ ; électricité $-12\\,500$. 1) Calculer le solde du mois. 2) Le mois suivant, le solde de départ est $-8\\,000$ puis il encaisse $+15\\,000$ : quel est le nouveau solde ? 3) Comparer les soldes $-20\\,000$ et $-5\\,000$ : lequel est le meilleur pour le tailleur ?",
+        "corrige_etapes": [
+          "1) $85\\,000 + 62\\,500 + (-48\\,000) + (-30\\,000) + (-12\\,500)$. Les entrées valent $147\\,500$ et les sorties $90\\,500$, donc le solde est $147\\,500 - 90\\,500 = +57\\,000$ FCFA.",
+          "2) $(-8\\,000) + (+15\\,000) = +7\\,000$ FCFA.",
+          "3) $-5\\,000 > -20\\,000$ : le solde $-5\\,000$ est meilleur, car il est plus proche de $0$ (le manque d'argent est moins grand)."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -137840,6 +137895,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Deux rues parallèles à Thiès",
+        "enonce": "À Thiès, deux rues $(d_1)$ et $(d_2)$ sont parallèles. Une avenue les coupe et forme avec $(d_1)$ un angle de $68°$ (valeur choisie pour l'exercice). 1) Quelle est la mesure de l'angle alterne-interne de cet angle, puis de l'angle correspondant, de l'autre côté de la rue $(d_2)$ ? 2) Quelle est la mesure de l'angle adjacent supplémentaire à $68°$ ? 3) Un panneau solaire posé sur le toit d'une maison de Kolda est incliné de $68°$ par rapport à l'horizontale : quel angle forme-t-il avec la verticale du mur ?",
+        "corrige_etapes": [
+          "1) Les droites $(d_1)$ et $(d_2)$ sont parallèles : l'angle alterne-interne mesure $68°$ et l'angle correspondant mesure aussi $68°$.",
+          "2) Les angles supplémentaires ont une somme de $180°$ : $180° - 68° = 112°$.",
+          "3) Entre l'horizontale et la verticale on a un angle droit de $90°$ : le panneau forme avec la verticale $90° - 68° = 22°$ (angle complémentaire)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -138338,6 +138406,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Un champ en parallélogramme près de Fatick",
+        "enonce": "Un champ près de Fatick a la forme d'un parallélogramme $ABCD$ avec $AB = 40$ m, $BC = 30$ m et une hauteur de $25$ m relative au côté $[AB]$ (valeurs choisies pour l'exercice). 1) Calculer son aire en $\\text{m}^2$, puis en hectares. 2) Donner $CD$ et $AD$ et calculer son périmètre. 3) Le propriétaire clôture le champ avec du grillage à $1\\,500$ FCFA le mètre. Combien paie-t-il ?",
+        "corrige_etapes": [
+          "1) Aire $= 40 \\times 25 = 1\\,000\\ \\text{m}^2$. Comme $1\\ \\text{ha} = 10\\,000\\ \\text{m}^2$, l'aire vaut $0{,}1$ ha.",
+          "2) Les côtés opposés d'un parallélogramme sont égaux : $CD = AB = 40$ m et $AD = BC = 30$ m. Périmètre $= 2 \\times (40 + 30) = 140$ m.",
+          "3) $140 \\times 1\\,500 = 210\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -138829,6 +138910,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $P = 13 + 14 + 15 = 42$ m.",
           "3) $A = \\dfrac{14 \\times 12}{2} = 84\\ \\text{m}^2$.",
           "4) Prix : $84 \\times 40\\,000 = 3\\,360\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le pignon d'un hangar à Ziguinchor",
+        "enonce": "Le pignon d'un hangar d'école à Ziguinchor est un triangle isocèle $ABC$ de sommet principal $A$. L'angle au sommet $\\widehat{A}$ mesure $100°$, la base $[BC]$ mesure $8$ m et la hauteur issue de $A$ mesure environ $3{,}4$ m (valeurs choisies pour l'exercice). 1) Calculer les angles $\\widehat{B}$ et $\\widehat{C}$. 2) Calculer l'aire du pignon. 3) Un pot de peinture couvre $5\\ \\text{m}^2$. Combien de pots faut-il pour peindre le pignon une fois ?",
+        "corrige_etapes": [
+          "1) Dans un triangle isocèle, les angles à la base sont égaux et la somme des angles vaut $180°$ : $\\widehat{B} = \\widehat{C} = (180° - 100°) \\div 2 = 40°$.",
+          "2) Aire $= \\frac{8 \\times 3{,}4}{2} = 13{,}6\\ \\text{m}^2$.",
+          "3) $13{,}6 \\div 5 = 2{,}72$ : il faut $3$ pots, car on ne peut pas acheter une fraction de pot."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -139814,6 +139908,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $20\\ \\text{m}^3 = 20\\,000$ L.",
           "3) $\\dfrac{3}{4} \\times 20\\,000 = 15\\,000$ L.",
           "4) $\\mathcal{A}_{tot} = 2 \\times (4 \\times 2{,}5 + 4 \\times 2 + 2{,}5 \\times 2) = 2 \\times (10 + 8 + 5) = 46\\ \\text{m}^2$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Un puits cylindrique près de Kolda",
+        "enonce": "Un puits cylindrique d'un village près de Kolda a un diamètre de $1{,}2$ m et une profondeur de $12$ m (valeurs choisies pour l'exercice ; on prend $\\pi \\approx 3{,}14$). 1) Calculer le volume du puits en $\\text{m}^3$, puis en litres (arrondi au litre). 2) Il contient de l'eau sur une hauteur de $3$ m. Calculer le volume d'eau en litres. 3) Combien de bidons de $20$ litres peut-on remplir complètement avec cette eau ?",
+        "corrige_etapes": [
+          "1) Le rayon vaut $0{,}6$ m. $V = 3{,}14 \\times 0{,}6^2 \\times 12 = 3{,}14 \\times 0{,}36 \\times 12 = 13{,}5648\\ \\text{m}^3$. Comme $1\\ \\text{m}^3 = 1\\,000$ L, cela fait environ $13\\,565$ L.",
+          "2) $V = 3{,}14 \\times 0{,}36 \\times 3 = 3{,}3912\\ \\text{m}^3$, soit $3\\,391{,}2$ L d'eau.",
+          "3) $3\\,391{,}2 \\div 20 = 169{,}56$ : on peut remplir complètement $169$ bidons."
         ],
         "necessite_schema": false,
         "description_schema": ""

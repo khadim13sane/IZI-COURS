@@ -291,6 +291,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le Sénégal en puissances de 10",
+      "enonce": "On arrondit : le Sénégal compte environ $18\\,000\\,000$ habitants et sa superficie est d'environ $197\\,000\\ \\text{km}^2$ (valeurs arrondies pour l'exercice). 1) Écrire $18\\,000\\,000$ sous la forme $18 \\times 10^n$. 2) Écrire $197\\,000$ sous la forme $1{,}97 \\times 10^n$. 3) Sachant que $1\\ \\text{km}^2 = 10^6\\ \\text{m}^2$, exprimer la superficie du pays en $\\text{m}^2$ avec une puissance de $10$. 4) Calculer la densité approchée (nombre d'habitants par $\\text{km}^2$), arrondie à l'unité.",
+      "corrige_etapes": [
+        "1) $18\\,000\\,000 = 18 \\times 1\\,000\\,000 = 18 \\times 10^6$.",
+        "2) $197\\,000 = 1{,}97 \\times 100\\,000 = 1{,}97 \\times 10^5$.",
+        "3) $1{,}97 \\times 10^5 \\times 10^6 = 1{,}97 \\times 10^{5+6} = 1{,}97 \\times 10^{11}\\ \\text{m}^2$.",
+        "4) $\\frac{18\\,000\\,000}{197\\,000} \\approx 91{,}4$, soit environ $91$ habitants par $\\text{km}^2$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

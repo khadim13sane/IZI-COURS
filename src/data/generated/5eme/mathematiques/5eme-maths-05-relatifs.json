@@ -274,6 +274,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le solde d'un atelier de couture à Pikine",
+      "enonce": "Dans un atelier de couture de Pikine, le tailleur note ses opérations du mois en FCFA (montants choisis pour l'exercice), avec $+$ pour une entrée d'argent et $-$ pour une sortie : ventes $+85\\,000$ et $+62\\,500$ ; achat de tissu $-48\\,000$ ; loyer $-30\\,000$ ; électricité $-12\\,500$. 1) Calculer le solde du mois. 2) Le mois suivant, le solde de départ est $-8\\,000$ puis il encaisse $+15\\,000$ : quel est le nouveau solde ? 3) Comparer les soldes $-20\\,000$ et $-5\\,000$ : lequel est le meilleur pour le tailleur ?",
+      "corrige_etapes": [
+        "1) $85\\,000 + 62\\,500 + (-48\\,000) + (-30\\,000) + (-12\\,500)$. Les entrées valent $147\\,500$ et les sorties $90\\,500$, donc le solde est $147\\,500 - 90\\,500 = +57\\,000$ FCFA.",
+        "2) $(-8\\,000) + (+15\\,000) = +7\\,000$ FCFA.",
+        "3) $-5\\,000 > -20\\,000$ : le solde $-5\\,000$ est meilleur, car il est plus proche de $0$ (le manque d'argent est moins grand)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

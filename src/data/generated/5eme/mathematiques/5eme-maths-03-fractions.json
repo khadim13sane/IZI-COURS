@@ -263,6 +263,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les cultures d'un champ près de Kaffrine",
+      "enonce": "Un champ de $40$ hectares près de Kaffrine (surface choisie pour l'exercice) est cultivé ainsi : les $\\frac{3}{8}$ du champ en arachide, le $\\frac{1}{4}$ du champ en mil, le reste en niébé. 1) Quelle fraction du champ est cultivée en arachide et en mil ? 2) Quelle fraction reste pour le niébé ? 3) Calculer la surface de chaque culture en hectares et vérifier que le total est $40$ ha.",
+      "corrige_etapes": [
+        "1) $\\frac{3}{8} + \\frac{1}{4} = \\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$ du champ.",
+        "2) $1 - \\frac{5}{8} = \\frac{8}{8} - \\frac{5}{8} = \\frac{3}{8}$ du champ pour le niébé.",
+        "3) Arachide : $\\frac{3}{8} \\times 40 = 15$ ha. Mil : $\\frac{1}{4} \\times 40 = 10$ ha. Niébé : $\\frac{3}{8} \\times 40 = 15$ ha.",
+        "Vérification : $15 + 10 + 15 = 40$ ha."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

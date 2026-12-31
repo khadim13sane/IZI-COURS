@@ -262,6 +262,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Deux rues parallèles à Thiès",
+      "enonce": "À Thiès, deux rues $(d_1)$ et $(d_2)$ sont parallèles. Une avenue les coupe et forme avec $(d_1)$ un angle de $68°$ (valeur choisie pour l'exercice). 1) Quelle est la mesure de l'angle alterne-interne de cet angle, puis de l'angle correspondant, de l'autre côté de la rue $(d_2)$ ? 2) Quelle est la mesure de l'angle adjacent supplémentaire à $68°$ ? 3) Un panneau solaire posé sur le toit d'une maison de Kolda est incliné de $68°$ par rapport à l'horizontale : quel angle forme-t-il avec la verticale du mur ?",
+      "corrige_etapes": [
+        "1) Les droites $(d_1)$ et $(d_2)$ sont parallèles : l'angle alterne-interne mesure $68°$ et l'angle correspondant mesure aussi $68°$.",
+        "2) Les angles supplémentaires ont une somme de $180°$ : $180° - 68° = 112°$.",
+        "3) Entre l'horizontale et la verticale on a un angle droit de $90°$ : le panneau forme avec la verticale $90° - 68° = 22°$ (angle complémentaire)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
