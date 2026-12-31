@@ -146,6 +146,19 @@
         "Conclusion : tous les êtres vivants sont constitués de cellules."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Levure du pain et bactéries du lait caillé",
+      "enonce": "Un boulanger de Dakar prépare sa pâte à pain avec de la levure : les cellules de levure se multiplient par bourgeonnement et la pâte gonfle. À la maison, du lait caillé est obtenu grâce à des bactéries qui se multiplient dans le lait. Pour les calculs, on admet (valeurs choisies pour l'exercice) que le nombre de levures double toutes les $2\\text{ h}$ et que le nombre de bactéries double toutes les $30\\text{ min}$.\n1) Comment appelle-t-on le mode de multiplication de la levure ? Celui des bactéries ?\n2) On part d'une seule levure. Combien de levures y a-t-il après $6\\text{ h}$ ?\n3) On part d'une seule bactérie. Combien de bactéries y a-t-il après $2\\text{ h}$ ?\n4) Ces êtres sont-ils pluricellulaires ou unicellulaires ? Justifie.",
+      "corrige_etapes": [
+        "1) La levure se multiplie par bourgeonnement ; les bactéries se multiplient par scissiparité (division en deux cellules identiques).",
+        "2) En $6\\text{ h}$, le nombre de levures double $6 \\div 2 = 3$ fois : $1 \\to 2 \\to 4 \\to 8$. Il y a $8$ levures.",
+        "3) En $2\\text{ h} = 120\\text{ min}$, le nombre de bactéries double $120 \\div 30 = 4$ fois : $1 \\to 2 \\to 4 \\to 8 \\to 16$. Il y a $16$ bactéries.",
+        "4) Ce sont des êtres unicellulaires, car chacun est formé d'une seule cellule, qui assure toutes ses fonctions."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -161498,6 +161498,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Palétuviers, baobabs et filaos : des plantes selon leur milieu",
+        "enonce": "Trois végétaux du Sénégal vivent dans des milieux très différents :\n- le palétuvier pousse dans la mangrove du Saloum et de la Casamance, dans la vase inondée d'eau salée, avec des racines en forme d'échasses ;\n- le baobab pousse dans les régions sèches, sur un sol sableux, et garde de l'eau dans son tronc épais ;\n- le filao est planté sur les dunes du littoral des Niayes, près de la mer, pour retenir le sable.\n1) Pour chaque plante, indique le milieu où elle vit.\n2) Pourquoi ne trouve-t-on pas de palétuviers dans une région sèche comme le Ferlo ? Cite le facteur du milieu qui explique cette répartition.\n3) Cite trois facteurs du milieu qui peuvent expliquer où vit un être vivant.",
+        "corrige_etapes": [
+          "1) Palétuvier : mangrove (vase inondée, eau salée, estuaires du Saloum et de la Casamance). Baobab : régions sèches sur sol sableux. Filao : dunes du littoral, près de la mer.",
+          "2) Le palétuvier a besoin d'eau en abondance et d'un sol vaseux gorgé d'eau salée, que l'on ne trouve pas dans une région sèche comme le Ferlo. Le facteur qui explique cette répartition est l'humidité (la présence d'eau), avec la nature du sol.",
+          "3) Par exemple : l'humidité, la température, la nature du sol, la salinité de l'eau, la lumière."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -163517,6 +163529,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le pélican du Djoudj, entre ciel et eau",
+        "enonce": "Chaque année, des milliers de pélicans blancs viennent au parc national des oiseaux du Djoudj, dans le nord du Sénégal. Le pélican a de grandes ailes très larges et il plane longtemps en profitant de l'air chaud qui monte. Sur l'eau, il nage en utilisant ses pattes dont les quatre doigts sont reliés par une membrane.\n1) Dans quels milieux le pélican se déplace-t-il ? Cite le mode de déplacement correspondant à chaque milieu.\n2) Quel organe lui sert à voler ? Quelle caractéristique de cet organe favorise le vol plané ?\n3) Quel organe lui sert à nager ? Comment appelle-t-on la membrane qui relie ses doigts ?\n4) Un pélican vole à $50\\text{ km/h}$ pendant $8\\text{ h}$ (valeurs choisies pour l'exercice). Calcule la distance parcourue.",
+        "corrige_etapes": [
+          "1) Milieu aérien : le vol (en particulier le vol plané). Milieu aquatique : la nage. Il se déplace aussi sur terre par la marche, mais plus maladroitement.",
+          "2) L'aile, qui est son membre antérieur. Les ailes très larges offrent une grande surface d'appui dans l'air et lui permettent de planer en économisant son énergie.",
+          "3) Ses pattes (membres postérieurs). La membrane qui relie les doigts s'appelle la palmure ; elle augmente la surface qui pousse sur l'eau.",
+          "4) Distance = vitesse × durée = $50 \\times 8 = 400\\text{ km}$ (valeurs choisies pour l'exercice)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -163888,6 +163913,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : tous les êtres vivants sont constitués de cellules."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Levure du pain et bactéries du lait caillé",
+        "enonce": "Un boulanger de Dakar prépare sa pâte à pain avec de la levure : les cellules de levure se multiplient par bourgeonnement et la pâte gonfle. À la maison, du lait caillé est obtenu grâce à des bactéries qui se multiplient dans le lait. Pour les calculs, on admet (valeurs choisies pour l'exercice) que le nombre de levures double toutes les $2\\text{ h}$ et que le nombre de bactéries double toutes les $30\\text{ min}$.\n1) Comment appelle-t-on le mode de multiplication de la levure ? Celui des bactéries ?\n2) On part d'une seule levure. Combien de levures y a-t-il après $6\\text{ h}$ ?\n3) On part d'une seule bactérie. Combien de bactéries y a-t-il après $2\\text{ h}$ ?\n4) Ces êtres sont-ils pluricellulaires ou unicellulaires ? Justifie.",
+        "corrige_etapes": [
+          "1) La levure se multiplie par bourgeonnement ; les bactéries se multiplient par scissiparité (division en deux cellules identiques).",
+          "2) En $6\\text{ h}$, le nombre de levures double $6 \\div 2 = 3$ fois : $1 \\to 2 \\to 4 \\to 8$. Il y a $8$ levures.",
+          "3) En $2\\text{ h} = 120\\text{ min}$, le nombre de bactéries double $120 \\div 30 = 4$ fois : $1 \\to 2 \\to 4 \\to 8 \\to 16$. Il y a $16$ bactéries.",
+          "4) Ce sont des êtres unicellulaires, car chacun est formé d'une seule cellule, qui assure toutes ses fonctions."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -164162,6 +164200,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Il faut de l'humidité (l'hivernage fournit l'eau), une température chaude et une terre meuble qui laisse passer l'air.",
           "4) Chaque bouture donne une plante identique à la plante mère (même rendement, mêmes qualités), et la plantation est plus rapide que celle issue de graines.",
           "Conclusion : on peut obtenir une nouvelle plante sans graine."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Pourquoi semer le mil après les premières pluies ?",
+        "enonce": "Dans le Sine, un cultivateur attend les premières pluies de l'hivernage avant de semer son mil. Awa veut vérifier pourquoi. Elle prépare trois boîtes avec $40$ graines de mil chacune, à la même température (valeurs choisies pour l'exercice) : la boîte A contient du coton sec, la boîte B du coton humide, la boîte C des graines entièrement recouvertes d'eau. Après une semaine, $0$ graine a germé dans A, $36$ dans B et $0$ dans C.\n1) Quelle hypothèse Awa teste-t-elle dans la boîte A ? Que conclut-elle ?\n2) Pourquoi les graines de la boîte C ne germent-elles pas alors qu'elles ont de l'eau ?\n3) Quelle fraction des graines de la boîte B a germé ? Donne-la en pourcentage.\n4) Pourquoi le cultivateur attend-il les premières pluies pour semer ?",
+        "corrige_etapes": [
+          "1) Elle teste l'hypothèse que l'eau est nécessaire à la germination. Aucune graine ne germe sans eau : l'eau est une condition indispensable à la germination.",
+          "2) Les graines noyées manquent d'air (de dioxygène). La germination demande de l'eau, mais aussi de l'air : trop d'eau empêche la graine de respirer.",
+          "3) $\\frac{36}{40} = \\frac{9}{10}$, soit $90\\ \\%$ des graines.",
+          "4) Après les premières pluies, le sol est humide : les graines trouvent l'eau et l'air nécessaires et la chaleur de la saison pour germer, puis la jeune plante peut se développer."
         ],
         "necessite_schema": false
       }

@@ -299,6 +299,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le pélican du Djoudj, entre ciel et eau",
+      "enonce": "Chaque année, des milliers de pélicans blancs viennent au parc national des oiseaux du Djoudj, dans le nord du Sénégal. Le pélican a de grandes ailes très larges et il plane longtemps en profitant de l'air chaud qui monte. Sur l'eau, il nage en utilisant ses pattes dont les quatre doigts sont reliés par une membrane.\n1) Dans quels milieux le pélican se déplace-t-il ? Cite le mode de déplacement correspondant à chaque milieu.\n2) Quel organe lui sert à voler ? Quelle caractéristique de cet organe favorise le vol plané ?\n3) Quel organe lui sert à nager ? Comment appelle-t-on la membrane qui relie ses doigts ?\n4) Un pélican vole à $50\\text{ km/h}$ pendant $8\\text{ h}$ (valeurs choisies pour l'exercice). Calcule la distance parcourue.",
+      "corrige_etapes": [
+        "1) Milieu aérien : le vol (en particulier le vol plané). Milieu aquatique : la nage. Il se déplace aussi sur terre par la marche, mais plus maladroitement.",
+        "2) L'aile, qui est son membre antérieur. Les ailes très larges offrent une grande surface d'appui dans l'air et lui permettent de planer en économisant son énergie.",
+        "3) Ses pattes (membres postérieurs). La membrane qui relie les doigts s'appelle la palmure ; elle augmente la surface qui pousse sur l'eau.",
+        "4) Distance = vitesse × durée = $50 \\times 8 = 400\\text{ km}$ (valeurs choisies pour l'exercice)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
