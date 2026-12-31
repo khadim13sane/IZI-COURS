@@ -776,7 +776,7 @@ export function renderMethodoView(store, params = {}) {
 export function bindMethodoView(container, store, rerender = () => {}) {
   bindBreadcrumbShare(container, {
     title: 'DaradjiSN — Méthodo & Dissertations',
-    text: 'Méthodes, sujets corrigés, annales 2020-2025 et citations par classe sur DaradjiSN'
+    text: 'Méthodes, sujets corrigés, annales avec des corrigés et citations par classe sur DaradjiSN'
   });
 
   container.querySelectorAll('[data-methodo-class]').forEach((btn) => {

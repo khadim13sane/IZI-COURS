@@ -70,7 +70,7 @@ const CLASS_HERO_CONFIG = {
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta Terminale et ton BAC !',
     featuredTitle: 'PRÉPARE TON BAC AVEC DARAJI+',
-    featuredMeta: 'Annales 2020–2026 · Examens blancs',
+    featuredMeta: 'Annales du Bac · Examens blancs',
     featuredHref: '#/classe/terminale/annales',
     series: [
       { id: 'all', label: 'Toutes séries', subjects: null },
@@ -137,7 +137,7 @@ export function renderClassView(store, classId) {
                 <span class="cp-hero-title-light">${escapeHtml(cfg.titleLight)}</span><span class="cp-hero-title-bold">${escapeHtml(cfg.titleBold)}</span>
               </h1>
               <p class="cp-hero-sub">
-                Toutes les matières du programme officiel sénégalais. Cours clairs, TD à corrigés verrouillés, quiz interactifs, flashcards et annales corrigées. En route vers la Mention !
+                Toutes les matières du programme officiel sénégalais. Cours clairs, TD à corrigés verrouillés, quiz interactifs, flashcards et annales avec corrigés. En route vers la Mention !
               </p>
               <div class="cp-progress-pill" aria-label="Progression dans la classe">
                 <span class="cp-progress-text">

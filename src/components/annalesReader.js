@@ -935,7 +935,7 @@ export function renderAnnalesReader(rawPaperId) {
                             ? isOfficialPdf
                               ? 'Traite d’abord le sujet sur feuille, puis révèle le corrigé officiel PDF de l’Office du Bac.'
                               : 'Valide ton essai sur papier pour révéler le corrigé détaillé complet de cette épreuve.'
-                            : 'Les corrigés détaillés des Annales 2020–2026 sont inclus dans le Pass Daradji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
+                            : 'Les corrigés détaillés des annales qui en ont un sont inclus dans le Pass Daradji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
                         }
                       </p>
                       <button
@@ -1132,9 +1132,9 @@ export function bindAnnalesReader(container, renderApp, paperId) {
             '<p><strong>Ce corrigé est réservé au Pass Daraji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-corr-pass>Découvrir le Pass</button>'
           );
           corrLoading.querySelector('[data-ar-corr-pass]')?.addEventListener('click', () =>
-            openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' })
+            openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' })
           );
-          openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' });
+          openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' });
         } else if (outcome === 'missing') {
           showMessage('<p class="muted">Le corrigé de cette épreuve n’est pas disponible.</p>');
         } else {
@@ -1156,7 +1156,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     const msg = tcorr.querySelector('[data-ar-tcorr-msg]');
     btn?.addEventListener('click', () => {
       if (!isAdminBypassActive() && !hasActivePass()) {
-        openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' });
+        openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' });
         return;
       }
       btn.disabled = true;
@@ -1166,7 +1166,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
         btn.disabled = false;
         if (outcome === 'ok') renderApp();
         else if (outcome === 'login') { msg.textContent = 'Connecte-toi pour voir le corrigé.'; openAuthModal(); }
-        else if (outcome === 'pass') { msg.textContent = 'Ce corrigé est réservé au Pass Daraji.'; openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' }); }
+        else if (outcome === 'pass') { msg.textContent = 'Ce corrigé est réservé au Pass Daraji.'; openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' }); }
         else if (outcome === 'missing') msg.textContent = 'Le corrigé de cette épreuve n’est pas disponible.';
         else msg.textContent = 'Impossible de charger le corrigé (connexion requise).';
       });
@@ -1181,7 +1181,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
       showToast('Corrigé détaillé débloqué !');
       renderApp();
     } else {
-      openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' });
+      openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' });
     }
   });
 

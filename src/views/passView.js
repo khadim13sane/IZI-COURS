@@ -20,7 +20,7 @@ import { openAuthModal } from '../components/authModal.js';
 export const PASS_BENEFITS = [
   'Zéro publicité dans toute l’application',
   'Tous les TD et exercices corrigés pas à pas',
-  'Annales BFEM et BAC corrigées (2020–2026)',
+  "Annales BFEM et BAC : sujets officiels et d'entraînement, avec des corrigés",
   'Assistant Daradji illimité, en français et en wolof',
   'Quiz complets et téléchargement hors ligne illimités'
 ];
@@ -34,7 +34,7 @@ export const FREE_BENEFITS = [
 
 /** Versions courtes, pour les aperçus de l'accueil. */
 export const HOME_FREE_BENEFITS = ['Cours essentiels de la 6ème à la Terminale', 'Fiches mémo et 1 quiz rapide par chapitre', 'Mode hors ligne limité'];
-export const HOME_PASS_BENEFITS = ['Zéro publicité', 'Tous les TD et exercices corrigés', 'Annales BFEM et BAC corrigées (2020–2026)', 'Assistant Daradji illimité'];
+export const HOME_PASS_BENEFITS = ['Zéro publicité', 'Tous les TD et exercices corrigés', "Annales BFEM et BAC : sujets officiels et d'entraînement, avec des corrigés", 'Assistant Daradji illimité'];
 
 /**
  * Valeurs par défaut des trois offres ; les prix, la disponibilité et la date de fin viennent du serveur
