@@ -12,6 +12,7 @@ import { escapeHtml } from '../utils/dom.js';
 const EXAM_BY_CLASS = { '3eme': 'BFEM', terminale: 'Baccalauréat' };
 
 let seriesFilter = '';
+const seriesLabel = (code) => (code === 'G' ? 'STEG' : code);
 let lastSubjectKey = '';
 
 function examShort(exam) {
@@ -171,7 +172,7 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
   const renderCard = (paper, idx) => {
     const official = isOfficialAnnale(paper);
     const pdf = paper.format === 'official-pdf';
-    const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).join(' · ')}` : '';
+    const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).map(seriesLabel).join(' · ')}` : '';
     let status;
     if (!official) status = 'Entraînement · non officiel';
     else if (pdf || paper.subjectPdfUrl) {
@@ -219,7 +220,7 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
                   ${seriesList
                     .map(
                       (s) =>
-                        `<button type="button" class="ar-filter-pill ${seriesFilter === s ? 'is-active' : ''}" data-annale-series="${s}">${s}</button>`
+                        `<button type="button" class="ar-filter-pill ${seriesFilter === s ? 'is-active' : ''}" data-annale-series="${s}">${seriesLabel(s)}</button>`
                     )
                     .join('')}
                 </div>

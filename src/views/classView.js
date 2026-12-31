@@ -62,7 +62,7 @@ const CLASS_HERO_CONFIG = {
       { id: 'all', label: 'Toutes séries', subjects: null },
       { id: 'S1', label: 'S1 / S2', subjects: ['mathematiques', 'physique-chimie', 'svt', 'francais', 'anglais', 'histoire', 'geographie'] },
       { id: 'L1', label: 'L1 / L2', subjects: ['francais', 'philosophie', 'histoire', 'geographie', 'anglais', 'mathematiques'] },
-      { id: 'G', label: 'Série G', subjects: ['economie', 'mathematiques', 'francais', 'anglais', 'histoire', 'geographie'] }
+      { id: 'G', label: 'Série STEG', subjects: ['economie', 'mathematiques', 'francais', 'anglais', 'histoire', 'geographie'] }
     ]
   },
   terminale: {
@@ -77,7 +77,7 @@ const CLASS_HERO_CONFIG = {
       { id: 'S1', label: 'S1', subjects: ['mathematiques', 'physique-chimie', 'svt', 'philosophie', 'francais', 'anglais', 'histoire', 'geographie'] },
       { id: 'S2', label: 'S2', subjects: ['svt', 'physique-chimie', 'mathematiques', 'philosophie', 'francais', 'anglais', 'histoire', 'geographie'] },
       { id: 'L1', label: 'L1 / L2', subjects: ['francais', 'philosophie', 'histoire', 'geographie', 'anglais', 'mathematiques'] },
-      { id: 'G', label: 'Série G', subjects: ['economie', 'mathematiques', 'francais', 'philosophie', 'anglais', 'histoire', 'geographie'] }
+      { id: 'G', label: 'Série STEG', subjects: ['economie', 'mathematiques', 'francais', 'philosophie', 'anglais', 'histoire', 'geographie'] }
     ]
   }
 };

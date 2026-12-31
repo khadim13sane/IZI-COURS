@@ -11,12 +11,12 @@ export const ONBOARDING_CLASS_OPTIONS = [
   { id: 'seconde-l', classId: 'seconde', seriesId: 'L', label: 'Seconde L', shortLabel: '2nde L', cycle: 'Lycée' },
   { id: 'premiere-s', classId: 'premiere', seriesId: 'S', label: 'Première S', shortLabel: '1ère S', cycle: 'Lycée' },
   { id: 'premiere-l', classId: 'premiere', seriesId: 'L', label: 'Première L', shortLabel: '1ère L', cycle: 'Lycée' },
-  { id: 'premiere-g', classId: 'premiere', seriesId: 'G', label: 'Première G', shortLabel: '1ère G', cycle: 'Lycée' },
+  { id: 'premiere-g', classId: 'premiere', seriesId: 'G', label: 'Première STEG', shortLabel: '1ère STEG', cycle: 'Lycée' },
   { id: 'terminale-s1', classId: 'terminale', seriesId: 'S1', label: 'Terminale S1', shortLabel: 'Tle S1', cycle: 'Lycée' },
   { id: 'terminale-s2', classId: 'terminale', seriesId: 'S2', label: 'Terminale S2', shortLabel: 'Tle S2', cycle: 'Lycée' },
   { id: 'terminale-l1', classId: 'terminale', seriesId: 'L1', label: 'Terminale L1', shortLabel: 'Tle L1', cycle: 'Lycée' },
   { id: 'terminale-l2', classId: 'terminale', seriesId: 'L2', label: 'Terminale L2', shortLabel: 'Tle L2', cycle: 'Lycée' },
-  { id: 'terminale-g', classId: 'terminale', seriesId: 'G', label: 'Terminale G', shortLabel: 'Tle G', cycle: 'Lycée' }
+  { id: 'terminale-g', classId: 'terminale', seriesId: 'G', label: 'Terminale STEG', shortLabel: 'Tle STEG', cycle: 'Lycée' }
 ];
 
 const OBJECTIVE_OPTIONS = [
