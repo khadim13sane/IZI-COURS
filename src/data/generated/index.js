@@ -141496,6 +141496,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : la dentition renseigne sur le régime alimentaire d'un animal."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Les oiseaux du Djoudj et leur bec",
+        "enonce": "Dans le parc national des oiseaux du Djoudj, près de Saint-Louis, on observe : le pélican blanc, qui a un bec à poche pour pêcher ; le canard, qui a un bec plat qui filtre l'eau et la vase ; l'aigle pêcheur, qui a un bec crochu. 1) Associe chaque oiseau à son régime (piscivore, zoophage ou mangeur de petits animaux et de graines de l'eau) en t'appuyant sur la forme du bec. 2) Un pélican mange environ $1{,}5$ kg de poisson par jour (valeur choisie pour l'exercice). Combien de poisson mangent $2\\,000$ pélicans en un jour ? Donne la réponse en kg puis en tonnes. 3) Même question pour une période de $30$ jours. 4) Un pélican est-il phytophage, zoophage ou omnivore ? Justifie.",
+        "corrige_etapes": [
+          "1) Le pélican, avec son bec à poche, attrape des poissons : il est piscivore. L'aigle pêcheur, avec son bec crochu, déchire ses proies : c'est un zoophage. Le canard, avec son bec plat qui filtre, se nourrit de petits animaux et de graines trouvés dans l'eau et la vase.",
+          "2) $2\\,000 \\times 1{,}5 = 3\\,000$ kg, soit $3$ tonnes de poisson par jour.",
+          "3) $3 \\times 30 = 90$ tonnes de poisson en $30$ jours.",
+          "4) Le pélican est zoophage : il ne mange que des animaux (des poissons), donc un piscivore est un zoophage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -144170,6 +144184,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Des boutures de manioc près de Ziguinchor",
+        "enonce": "Un agriculteur près de Ziguinchor plante du manioc par bouturage : il coupe des tiges en morceaux (les boutures) de $25$ cm chacun et les enfonce dans le sol. Ses tiges mesurent $1{,}5$ m (valeurs choisies pour l'exercice). 1) Combien de boutures de $25$ cm peut-il tirer d'une tige ? 2) Il veut planter $10\\,000$ boutures sur $1$ hectare. Combien de tiges lui faut-il, au minimum ? 3) Les plants obtenus ressemblent-ils à la plante mère ou sont-ils différents ? Pourquoi ? 4) Donne un avantage et une limite de cette méthode par rapport aux graines.",
+        "corrige_etapes": [
+          "1) $1{,}5\\ \\text{m} = 150$ cm et $150 \\div 25 = 6$ boutures par tige.",
+          "2) $10\\,000 \\div 6 \\approx 1\\,666{,}7$ : il lui faut au minimum $1\\,667$ tiges.",
+          "3) Les plants sont identiques à la plante mère, car ils proviennent d'un morceau de celle-ci, sans fécondation : c'est une multiplication végétative.",
+          "4) Avantage : la plante repart vite et garde les qualités de la plante mère (rendement, goût). Limite : tous les plants sont identiques, donc la même maladie peut les toucher tous."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -144692,6 +144720,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : la nature du sol (sable, argile, humus) détermine sa capacité à retenir l'eau et les cultures possibles."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Un sol de champ de mil près de Diourbel",
+        "enonce": "Un élève prélève $300$ g de terre dans un champ de mil près de Diourbel. Après décantation dans un bocal d'eau, il sépare et pèse : $240$ g de sable, $45$ g d'argile et de limon, $15$ g d'humus (valeurs choisies pour l'exercice). 1) Vérifie que la somme est égale à $300$ g. 2) Calcule le pourcentage de chaque constituant. 3) De quel type de sol s'agit-il et comment l'eau y circule-t-elle ? 4) Donne deux moyens de l'améliorer.",
+        "corrige_etapes": [
+          "1) $240 + 45 + 15 = 300$ g : la somme est bien $300$ g.",
+          "2) Sable : $\\frac{240}{300} \\times 100 = 80\\,\\%$. Argile et limon : $\\frac{45}{300} \\times 100 = 15\\,\\%$. Humus : $\\frac{15}{300} \\times 100 = 5\\,\\%$.",
+          "3) C'est un sol sableux, pauvre en humus : l'eau s'infiltre très vite et le sol retient mal l'eau et les éléments nutritifs.",
+          "4) On peut apporter du fumier ou du compost pour augmenter l'humus, laisser le sol en jachère ou planter des arbres comme le kad, dont les feuilles fertilisent le sol."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -145760,6 +145802,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : une roche sédimentaire garde la mémoire d'anciens milieux."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Le sel du Lac Rose",
+        "enonce": "Au Lac Rose (lac Retba), des sauniers récoltent le sel qui se dépose au fond et sur les bords du lac. L'eau du lac est très salée : on suppose qu'elle contient $300$ g de sel par litre (valeur choisie pour l'exercice). 1) On fait évaporer entièrement $2$ L d'eau du lac dans une cuvette au soleil. Quelle masse de sel obtient-on ? 2) Le sel est-il un sédiment de type détritique (débris de roches) ou une roche formée par précipitation chimique ? Explique. 3) Quel test simple permet de reconnaître le sel parmi les roches sédimentaires ?",
+        "corrige_etapes": [
+          "1) $2 \\times 300 = 600$ g de sel.",
+          "2) Le sel se forme par précipitation chimique : l'eau s'évapore, la quantité de sel dissous devient trop grande et le sel se dépose en cristaux. Ce ne sont pas des débris de roches arrachés puis transportés.",
+          "3) Le sel a un goût salé et se dissout dans l'eau, ce qui le distingue du calcaire (effervescence avec le vinaigre) et de l'argile (pâte plastique humide)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

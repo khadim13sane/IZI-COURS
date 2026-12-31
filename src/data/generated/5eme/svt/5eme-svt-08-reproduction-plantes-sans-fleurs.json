@@ -314,6 +314,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Des boutures de manioc près de Ziguinchor",
+      "enonce": "Un agriculteur près de Ziguinchor plante du manioc par bouturage : il coupe des tiges en morceaux (les boutures) de $25$ cm chacun et les enfonce dans le sol. Ses tiges mesurent $1{,}5$ m (valeurs choisies pour l'exercice). 1) Combien de boutures de $25$ cm peut-il tirer d'une tige ? 2) Il veut planter $10\\,000$ boutures sur $1$ hectare. Combien de tiges lui faut-il, au minimum ? 3) Les plants obtenus ressemblent-ils à la plante mère ou sont-ils différents ? Pourquoi ? 4) Donne un avantage et une limite de cette méthode par rapport aux graines.",
+      "corrige_etapes": [
+        "1) $1{,}5\\ \\text{m} = 150$ cm et $150 \\div 25 = 6$ boutures par tige.",
+        "2) $10\\,000 \\div 6 \\approx 1\\,666{,}7$ : il lui faut au minimum $1\\,667$ tiges.",
+        "3) Les plants sont identiques à la plante mère, car ils proviennent d'un morceau de celle-ci, sans fécondation : c'est une multiplication végétative.",
+        "4) Avantage : la plante repart vite et garde les qualités de la plante mère (rendement, goût). Limite : tous les plants sont identiques, donc la même maladie peut les toucher tous."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

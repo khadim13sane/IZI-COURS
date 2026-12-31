@@ -305,6 +305,19 @@
         "Conclusion : une roche sédimentaire garde la mémoire d'anciens milieux."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Le sel du Lac Rose",
+      "enonce": "Au Lac Rose (lac Retba), des sauniers récoltent le sel qui se dépose au fond et sur les bords du lac. L'eau du lac est très salée : on suppose qu'elle contient $300$ g de sel par litre (valeur choisie pour l'exercice). 1) On fait évaporer entièrement $2$ L d'eau du lac dans une cuvette au soleil. Quelle masse de sel obtient-on ? 2) Le sel est-il un sédiment de type détritique (débris de roches) ou une roche formée par précipitation chimique ? Explique. 3) Quel test simple permet de reconnaître le sel parmi les roches sédimentaires ?",
+      "corrige_etapes": [
+        "1) $2 \\times 300 = 600$ g de sel.",
+        "2) Le sel se forme par précipitation chimique : l'eau s'évapore, la quantité de sel dissous devient trop grande et le sel se dépose en cristaux. Ce ne sont pas des débris de roches arrachés puis transportés.",
+        "3) Le sel a un goût salé et se dissout dans l'eau, ce qui le distingue du calcaire (effervescence avec le vinaigre) et de l'argile (pâte plastique humide)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
