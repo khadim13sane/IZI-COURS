@@ -247,6 +247,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Copier à la main ou imprimer : un calcul",
+      "enonce": "Dans une ville comme Tombouctou, un copiste recopie à la main un manuscrit de 200 pages à raison de 4 pages par jour (valeurs choisies pour l’exercice). 1) Combien de jours lui faut-il pour copier un seul exemplaire ? 2) Combien de jours faudrait-il à ce copiste pour en produire 100 exemplaires ? Convertissez ce résultat en années de 365 jours, au dixième près. 3) Vers 1450, Gutenberg met au point l’imprimerie. Expliquez en deux phrases pourquoi cette invention change la diffusion des livres, puis indiquez ce qu’un élève de Dakar peut faire aujourd’hui pour avoir un livre, comparé à l’époque des copistes.",
+      "corrige_etapes": [
+        "1) $200 \\div 4 = 50$ jours pour un exemplaire.",
+        "2) Pour 100 exemplaires : $50 \\times 100 = 5\\,000$ jours, soit $5\\,000 \\div 365 \\approx 13{,}7$ ans.",
+        "3) L’imprimerie à caractères mobiles permet de fabriquer vite et à bas prix de nombreux exemplaires identiques, alors que la copie à la main est lente et coûteuse. Aujourd’hui, un élève de Dakar peut acheter ou emprunter un livre imprimé dans une librairie ou une bibliothèque, au lieu d’attendre qu’un copiste le recopie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

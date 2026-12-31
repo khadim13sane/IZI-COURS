@@ -124176,6 +124176,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le calendrier de l’Hégire et les fêtes du Sénégal",
+        "enonce": "L’année de l’Hégire compte douze mois lunaires, soit environ 354 jours, contre 365 jours pour l’année du calendrier solaire. 1) De combien de jours une fête musulmane comme la Korité ou la Tabaski avance-t-elle chaque année dans le calendrier solaire ? 2) Au Sénégal, supposons que la Korité tombe vers le 20 mars 2026 (date arrondie, choisie pour l’exercice) : vers quelle date tombera-t-elle l’année suivante ? 3) L’Hégire date de 622. Calculez à peu près le nombre d’années lunaires écoulées entre 622 et 2026 en effectuant 1 404 × 365 ÷ 354, puis donnez la valeur arrondie.",
+        "corrige_etapes": [
+          "1) Chaque année, la fête avance d’environ $365 - 354 = 11$ jours dans le calendrier solaire.",
+          "2) Onze jours plus tôt que le 20 mars 2026, la Korité tombera vers le 9 mars 2027.",
+          "3) De 622 à 2026, il s’écoule $2026 - 622 = 1\\,404$ années solaires. Comme $1\\,404 \\times 365 \\div 354 \\approx 1\\,447{,}6$, cela fait environ 1 448 années lunaires : l’année de l’Hégire est donc proche de 1 448 en 2026."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -124658,6 +124671,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Première partie : les califes bien guidés conquièrent la Syrie, l’Égypte et la Perse ; les Omeyyades, depuis Damas, soumettent le Maghreb, l’Espagne (711) et sont arrêtés à Poitiers (732).",
           "Deuxième partie : en 750 les Abbassides fondent Bagdad ; le calife gouverne avec un vizir, des gouverneurs et des cadis ; l’arabe unifie l’empire et les juifs et chrétiens paient la djizya.",
           "Conclusion : cet empire diversifié ouvre la voie à une brillante civilisation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "De Médine au Tekrour : une frise en chiffres",
+        "enonce": "Voici quatre repères : 632, mort du Prophète ; 711, conquête de l’Espagne ; 750, début de la dynastie abbasside ; vers 1040, mort de War Diaby, roi du Tekrour, qui avait adopté l’islam dans la vallée du fleuve Sénégal. 1) Rangez ces repères dans l’ordre chronologique et indiquez le siècle de chacun. 2) Combien d’années séparent la mort du Prophète de la mort de War Diaby ? Et combien séparent le début des Abbassides de celle de War Diaby ? 3) Expliquez en deux phrases pourquoi on ne peut pas dire que tout le Sénégal est devenu musulman à l’époque de War Diaby.",
+        "corrige_etapes": [
+          "1) 632 (VIIe siècle), 711 (VIIIe siècle), 750 (VIIIe siècle), vers 1040 (XIe siècle). Ils sont déjà dans l’ordre chronologique.",
+          "2) $1040 - 632 = 408$ ans après la mort du Prophète, et $1040 - 750 = 290$ ans après le début des Abbassides.",
+          "3) Seul le roi du Tekrour, dans la moyenne vallée du fleuve, a adopté officiellement l’islam, et son royaume n’est qu’une partie de la Sénégambie. L’islam s’est ensuite diffusé progressivement, sur plusieurs siècles, par le commerce et la prédication."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -131905,6 +131931,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Retrouver les équivalents : fief et tribut",
+        "enonce": "Dans le Jolof, le Bourba Jolof est le souverain suprême. Il reçoit chaque année un tribut en grains, en bétail ou en étoffes des royaumes du Walo (Brak), du Cayor (Damel), du Baol (Teigne), du Sine (Bour Sine) et du Saloum (Bour Saloum). 1) Dans la pyramide féodale européenne, quel rôle ressemble à celui du Bourba et quel rôle ressemble à celui du Brak ou du Damel ? 2) Un vassal reçoit un fief en échange de sa fidélité. Que reçoit et que doit un royaume du Jolof ? 3) En 1549, la bataille de Danki met fin à l’unité du Jolof. Quel point commun cet événement a-t-il avec l’affaiblissement du roi en Europe du Xe au XIIIe siècle ? Quelle différence reste-t-elle entre les deux systèmes ?",
+        "corrige_etapes": [
+          "1) Le Bourba ressemble au roi ou au suzerain, tout en haut de la pyramide ; le Brak ou le Damel ressemble à un grand vassal, qui gouverne son territoire.",
+          "2) Un royaume du Jolof garde son territoire, ses chefs et ses coutumes, mais il reconnaît l’autorité du Bourba et lui verse un tribut chaque année. En Europe, le vassal reçoit un fief et doit sa fidélité et son aide militaire.",
+          "3) Dans les deux cas, le pouvoir central s’affaiblit quand les chefs deviennent trop puissants : après Danki, les royaumes se détachent du Bourba, comme les seigneurs échappent au roi. La différence : le Jolof est une confédération de royaumes qui paient un tribut, alors qu’en Europe les liens reposent sur l’hommage et le fief."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -132374,6 +132413,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Deuxième partie : vers 1450, Gutenberg invente l’imprimerie à caractères mobiles, qui permet de fabriquer vite et à bas prix de nombreux livres.",
           "Troisième partie : en Italie, grâce au mécénat, des artistes comme Léonard de Vinci, Michel-Ange et Raphaël inventent la perspective et étudient le corps humain.",
           "Conclusion : ces changements accélèrent la circulation des savoirs et préparent les progrès de la science."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Copier à la main ou imprimer : un calcul",
+        "enonce": "Dans une ville comme Tombouctou, un copiste recopie à la main un manuscrit de 200 pages à raison de 4 pages par jour (valeurs choisies pour l’exercice). 1) Combien de jours lui faut-il pour copier un seul exemplaire ? 2) Combien de jours faudrait-il à ce copiste pour en produire 100 exemplaires ? Convertissez ce résultat en années de 365 jours, au dixième près. 3) Vers 1450, Gutenberg met au point l’imprimerie. Expliquez en deux phrases pourquoi cette invention change la diffusion des livres, puis indiquez ce qu’un élève de Dakar peut faire aujourd’hui pour avoir un livre, comparé à l’époque des copistes.",
+        "corrige_etapes": [
+          "1) $200 \\div 4 = 50$ jours pour un exemplaire.",
+          "2) Pour 100 exemplaires : $50 \\times 100 = 5\\,000$ jours, soit $5\\,000 \\div 365 \\approx 13{,}7$ ans.",
+          "3) L’imprimerie à caractères mobiles permet de fabriquer vite et à bas prix de nombreux exemplaires identiques, alors que la copie à la main est lente et coûteuse. Aujourd’hui, un élève de Dakar peut acheter ou emprunter un livre imprimé dans une librairie ou une bibliothèque, au lieu d’attendre qu’un copiste le recopie."
         ],
         "necessite_schema": false,
         "description_schema": ""

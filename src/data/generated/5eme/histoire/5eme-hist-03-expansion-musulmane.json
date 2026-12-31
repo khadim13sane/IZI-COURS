@@ -256,6 +256,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "De Médine au Tekrour : une frise en chiffres",
+      "enonce": "Voici quatre repères : 632, mort du Prophète ; 711, conquête de l’Espagne ; 750, début de la dynastie abbasside ; vers 1040, mort de War Diaby, roi du Tekrour, qui avait adopté l’islam dans la vallée du fleuve Sénégal. 1) Rangez ces repères dans l’ordre chronologique et indiquez le siècle de chacun. 2) Combien d’années séparent la mort du Prophète de la mort de War Diaby ? Et combien séparent le début des Abbassides de celle de War Diaby ? 3) Expliquez en deux phrases pourquoi on ne peut pas dire que tout le Sénégal est devenu musulman à l’époque de War Diaby.",
+      "corrige_etapes": [
+        "1) 632 (VIIe siècle), 711 (VIIIe siècle), 750 (VIIIe siècle), vers 1040 (XIe siècle). Ils sont déjà dans l’ordre chronologique.",
+        "2) $1040 - 632 = 408$ ans après la mort du Prophète, et $1040 - 750 = 290$ ans après le début des Abbassides.",
+        "3) Seul le roi du Tekrour, dans la moyenne vallée du fleuve, a adopté officiellement l’islam, et son royaume n’est qu’une partie de la Sénégambie. L’islam s’est ensuite diffusé progressivement, sur plusieurs siècles, par le commerce et la prédication."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

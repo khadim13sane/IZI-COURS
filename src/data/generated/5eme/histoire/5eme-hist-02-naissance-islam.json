@@ -293,6 +293,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le calendrier de l’Hégire et les fêtes du Sénégal",
+      "enonce": "L’année de l’Hégire compte douze mois lunaires, soit environ 354 jours, contre 365 jours pour l’année du calendrier solaire. 1) De combien de jours une fête musulmane comme la Korité ou la Tabaski avance-t-elle chaque année dans le calendrier solaire ? 2) Au Sénégal, supposons que la Korité tombe vers le 20 mars 2026 (date arrondie, choisie pour l’exercice) : vers quelle date tombera-t-elle l’année suivante ? 3) L’Hégire date de 622. Calculez à peu près le nombre d’années lunaires écoulées entre 622 et 2026 en effectuant 1 404 × 365 ÷ 354, puis donnez la valeur arrondie.",
+      "corrige_etapes": [
+        "1) Chaque année, la fête avance d’environ $365 - 354 = 11$ jours dans le calendrier solaire.",
+        "2) Onze jours plus tôt que le 20 mars 2026, la Korité tombera vers le 9 mars 2027.",
+        "3) De 622 à 2026, il s’écoule $2026 - 622 = 1\\,404$ années solaires. Comme $1\\,404 \\times 365 \\div 354 \\approx 1\\,447{,}6$, cela fait environ 1 448 années lunaires : l’année de l’Hégire est donc proche de 1 448 en 2026."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

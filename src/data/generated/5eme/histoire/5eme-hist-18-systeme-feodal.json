@@ -251,6 +251,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Retrouver les équivalents : fief et tribut",
+      "enonce": "Dans le Jolof, le Bourba Jolof est le souverain suprême. Il reçoit chaque année un tribut en grains, en bétail ou en étoffes des royaumes du Walo (Brak), du Cayor (Damel), du Baol (Teigne), du Sine (Bour Sine) et du Saloum (Bour Saloum). 1) Dans la pyramide féodale européenne, quel rôle ressemble à celui du Bourba et quel rôle ressemble à celui du Brak ou du Damel ? 2) Un vassal reçoit un fief en échange de sa fidélité. Que reçoit et que doit un royaume du Jolof ? 3) En 1549, la bataille de Danki met fin à l’unité du Jolof. Quel point commun cet événement a-t-il avec l’affaiblissement du roi en Europe du Xe au XIIIe siècle ? Quelle différence reste-t-elle entre les deux systèmes ?",
+      "corrige_etapes": [
+        "1) Le Bourba ressemble au roi ou au suzerain, tout en haut de la pyramide ; le Brak ou le Damel ressemble à un grand vassal, qui gouverne son territoire.",
+        "2) Un royaume du Jolof garde son territoire, ses chefs et ses coutumes, mais il reconnaît l’autorité du Bourba et lui verse un tribut chaque année. En Europe, le vassal reçoit un fief et doit sa fidélité et son aide militaire.",
+        "3) Dans les deux cas, le pouvoir central s’affaiblit quand les chefs deviennent trop puissants : après Danki, les royaumes se détachent du Bourba, comme les seigneurs échappent au roi. La différence : le Jolof est une confédération de royaumes qui paient un tribut, alors qu’en Europe les liens reposent sur l’hommage et le fief."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
