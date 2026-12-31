@@ -37,8 +37,13 @@ export async function GET(
     if (!ID_SHAPE.test(id) || !Object.hasOwn(ANNALE_CORRIGES_LOADERS, id)) {
       return NextResponse.json({ error: 'NOT_FOUND' }, { status: 404, headers: NO_STORE });
     }
-    const loader = ANNALE_CORRIGES_LOADERS[id] as () => Promise<{ default: { exercises: unknown[]; meta: Record<string, unknown> } }>;
+    const loader = ANNALE_CORRIGES_LOADERS[id] as () => Promise<{
+      default: { exercises: unknown[]; meta: Record<string, unknown> };
+    }>;
     const mod = await loader();
-    return NextResponse.json({ paperId: id, exercises: mod.default.exercises, meta: mod.default.meta }, { headers: NO_STORE });
+    return NextResponse.json(
+      { paperId: id, exercises: mod.default.exercises, meta: mod.default.meta },
+      { headers: NO_STORE },
+    );
   });
 }
