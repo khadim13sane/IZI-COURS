@@ -5,6 +5,7 @@ export function renderPricingSection(store) {
   const activeClassId = store.getState().profile?.classId || '3eme';
 
   const monthly = PASS_PLANS.find((x) => x.id === 'monthly');
+  const quarterly = PASS_PLANS.find((x) => x.id === 'quarterly');
   const annual = PASS_PLANS.find((x) => x.id === 'annual');
 
   return `
@@ -17,7 +18,7 @@ export function renderPricingSection(store) {
           align: 'center'
         })}
 
-        <div class="pass-trio">
+        <div class="pass-trio pass-trio--four">
           <article class="pass-card pass-card--free" aria-labelledby="ld-free-title">
             <h3 id="ld-free-title" class="pass-card-name">Gratuit</h3>
             <p class="pass-card-desc">Pour apprendre chaque jour.</p>
@@ -34,6 +35,16 @@ export function renderPricingSection(store) {
             ${renderChecks(HOME_PASS_BENEFITS)}
             <a href="#/tarifs" class="pass-cta">Choisir le Pass mensuel</a>
             <p class="pass-note">Activation immédiate · Sans abonnement automatique</p>
+          </article>
+
+          <article class="pass-card pass-card--pro" aria-labelledby="ld-quarterly-title">
+            <span class="pass-badge pass-badge--save">Économise 17 %</span>
+            <h3 id="ld-quarterly-title" class="pass-card-name">Pass Daradji · Trimestriel</h3>
+            <p class="pass-card-desc">Un trimestre complet, sans y repenser chaque mois.</p>
+            <p class="pass-price"><span class="pass-price-amount">${quarterly.price} F</span><span class="pass-price-unit">/ ${quarterly.unit}</span></p>
+            ${renderChecks(HOME_PASS_BENEFITS)}
+            <a href="#/tarifs" class="pass-cta">Choisir le Pass trimestriel</a>
+            <p class="pass-note">Soit 1 667 F par mois · Sans abonnement automatique</p>
           </article>
 
           <article class="pass-card pass-card--pro" aria-labelledby="ld-annual-title">

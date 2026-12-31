@@ -301,6 +301,17 @@
   .pass-trio .pass-card--featured { order: 2; box-shadow: 0 0 0 3px #D94A2B, 0 24px 50px -22px rgba(13, 20, 69, 0.7); }
   .pass-trio .pass-card--pro:not(.pass-card--featured) { order: 3; }
 }
+/* Quatre cartes (Gratuit, mensuel, trimestriel, annuel) : deux colonnes en tablette, quatre en grand écran */
+@media (min-width: 700px) {
+  .pass-trio--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1100px) {
+  .pass-trio--four { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1240px; gap: 1rem; }
+  .pass-trio--four .pass-card { padding: 1.4rem 1.1rem; }
+  .pass-trio--four .pass-card--free { order: 1; }
+  .pass-trio--four .pass-card--featured { order: 2; }
+  .pass-trio--four .pass-card--pro:not(.pass-card--featured) { order: 3; }
+}
 .pass-trio .pass-card { padding: 1.5rem 1.3rem; }
 .pass-trio .pass-card-name { font-size: 1.2rem; }
 .pass-trio .pass-price-amount { font-size: clamp(2.2rem, 8vw, 2.7rem); }
