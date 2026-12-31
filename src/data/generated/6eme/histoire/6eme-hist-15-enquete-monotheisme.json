@@ -1,0 +1,447 @@
+{
+  "id": "6eme-hist-15-enquete-monotheisme",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Enquête sur le foyer des religions monothéistes (activité complémentaire)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Situer le foyer des trois religions monothéistes.",
+    "Associer chaque religion à son livre sacré.",
+    "Appliquer les étapes d’une enquête historique.",
+    "Donner des exemples de respect et de dialogue au Sénégal."
+  ],
+  "prerequis": [
+    "Savoir définir monothéisme et polythéisme.",
+    "Connaître la Palestine antique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le livre sacré de l’islam est :",
+      "options": [
+        "le Coran",
+        "la Torah",
+        "le Code d’Hammourabi",
+        "le papyrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est transmis en arabe."
+    },
+    {
+      "question": "Les trois religions monothéistes sont nées :",
+      "options": [
+        "au Proche-Orient",
+        "en Amérique",
+        "en Antarctique",
+        "en Australie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Palestine et péninsule Arabique."
+    },
+    {
+      "question": "Un historien doit comparer les points de vue :",
+      "options": [
+        "avec objectivité",
+        "avec colère",
+        "au hasard",
+        "sans lire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sans prendre parti."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le foyer des trois religions monothéistes",
+      "introduction": [
+        "Une **enquête historique** commence toujours par une question. Ici, la question est : d’où viennent le judaïsme, le christianisme et l’islam, et qu’ont-ils en commun ? Dans cette leçon, nous apprenons à observer ces trois religions comme le fait un historien : avec **respect** et **objectivité**, sans juger ni prendre parti."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un foyer au Proche-Orient",
+          "contenu": [
+            "Le **Proche-Orient** désigne l’ensemble des pays situés à l’est de la Méditerranée : la Palestine, la Syrie, l’Irak, mais aussi la **péninsule Arabique**. C’est le **foyer** de trois grandes religions monothéistes, c’est-à-dire de trois religions qui croient en un **Dieu unique**. Un foyer est le lieu où quelque chose est né avant de se répandre ailleurs.",
+            "Le **judaïsme** naît chez les Hébreux, autour de Jérusalem, comme on l’a vu au chapitre précédent. Son livre sacré est la **Torah**. Le **christianisme** apparaît au Ier siècle de notre ère en Palestine, autour de Jésus de Nazareth. Son livre sacré est la **Bible**, qui rassemble l’Ancien et le Nouveau Testament. L’**islam** apparaît au VIIe siècle en Arabie, à La Mecque et à Médine, autour du prophète Mohammed, et son livre sacré est le **Coran**. En 622, l’Hégire, le départ de La Mecque vers Médine, marque le début du calendrier musulman.",
+            "Chacune possède aussi son lieu de culte : la synagogue pour le judaïsme, l’église pour le christianisme, la mosquée pour l’islam. Ces religions se sont ensuite diffusées sur plusieurs continents. L’islam et le christianisme sont arrivés en Afrique de l’Ouest à des époques différentes, par le commerce, par la navigation et par la rencontre des peuples. Aujourd’hui, des millions d’Africains les pratiquent, parfois dans la même famille."
+          ],
+          "attention": "Méthode et pièges fréquents : à l’école, on étudie les religions comme des faits d’histoire, sans dire laquelle est « meilleure ». Ne confonds pas le livre sacré (Torah, Bible, Coran) et le lieu de culte (synagogue, église, mosquée). Pour une date, précise toujours avant ou après J.-C.",
+          "tableau": {
+            "titre": "Les trois religions monothéistes",
+            "headers": [
+              "Religion",
+              "Livre sacré",
+              "Lieu et époque d’apparition"
+            ],
+            "rows": [
+              [
+                "Judaïsme",
+                "la Torah",
+                "Palestine, autour de Jérusalem (Antiquité)"
+              ],
+              [
+                "Christianisme",
+                "la Bible",
+                "Palestine, Ier siècle apr. J.-C."
+              ],
+              [
+                "Islam",
+                "le Coran",
+                "Arabie, VIIe siècle apr. J.-C."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des points communs et des valeurs partagées",
+          "contenu": [
+            "Les trois religions partagent la foi en un **Dieu unique et créateur**. Elles se réfèrent aussi au patriarche **Abraham**, appelé **Ibrahim** en arabe. Elles recommandent des valeurs morales proches : la **justice**, la **solidarité** avec les pauvres, le respect des parents et d’autrui, l’honnêteté. Cela n’empêche pas qu’elles aient chacune leurs croyances, leurs textes et leurs pratiques propres. L’historien note les ressemblances comme les différences, sans les cacher.",
+            "Jérusalem est une ville sainte pour les trois religions, ce qui explique son importance dans l’histoire et dans l’actualité. Savoir cela aide à comprendre pourquoi la ville est si chargée de mémoire et pourquoi il est essentiel de parler de ces sujets avec calme et respect."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-15-monotheismes"
+      ]
+    },
+    {
+      "titre": "Mener une enquête et vivre ensemble au Sénégal",
+      "introduction": [
+        "Pour que l’enquête soit sérieuse, il faut une méthode. Elle sert à étudier les religions, mais aussi n’importe quel autre sujet d’histoire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La méthode d’enquête",
+          "contenu": [
+            "On suit quatre étapes. Premièrement, on formule une **question précise**, par exemple « Pourquoi Jérusalem est-elle une ville sainte pour trois religions ? » plutôt que « Parle des religions ». Deuxièmement, on interroge des **sources fiables** : cartes, frises, textes reconnus, manuels, musées, personnes compétentes. On évite les rumeurs et les images sans origine. Troisièmement, on **compare** les points de vue avec objectivité, en notant ce qui est commun et ce qui est différent. Enfin, on **conclut** par une phrase claire qui répond à la question de départ.",
+            "Un bon enquêteur sépare toujours trois choses : ce que dit le document, ce qu’il pense lui-même et ce qu’il ne sait pas encore. Il écrit ses sources, relit ses notes et accepte de changer d’avis si les documents le montrent. Cette rigueur est la même que pour l’étude d’une pyramide ou d’une stèle d’Axoum.",
+            "Prenons un petit exemple de classe à Thiès. Les élèves choisissent la question « Où sont nées les trois religions monothéistes ? ». Ils cherchent une carte du Proche-Orient dans leur manuel, lisent un court texte sur chaque religion, puis remplissent un tableau avec trois colonnes : le nom, le livre sacré et le lieu de naissance. Pour finir, ils rédigent deux phrases de conclusion et citent leurs sources. Chaque groupe présente son tableau devant la classe, et les camarades posent des questions avec courtoisie."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Formuler une bonne question d’enquête",
+              "enonce": "Transforme la demande « Parle de Jérusalem » en question d’enquête précise.",
+              "etapes": [
+                "Choisir un angle : la religion, la politique ou la géographie.",
+                "Poser une question qui appelle une réponse sourcée : « Quels peuples ont gouverné Jérusalem dans l’Antiquité, et pourquoi la ville était-elle importante ? »"
+              ],
+              "conclusion": "Une bonne question est précise, limitée dans le temps et dans l’espace, et on peut y répondre avec des documents."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Respect et dialogue au Sénégal",
+          "contenu": [
+            "Au Sénégal, la grande majorité de la population est musulmane, et une minorité est chrétienne. Les deux communautés vivent ensemble dans un esprit de **respect** et de **dialogue**. Les fêtes sont souvent partagées : à la Tabaski comme à Noël ou à Pâques, des familles invitent leurs voisins d’une autre religion et échangent des plats. Des pèlerinages comme le **Magal de Touba**, chez les musulmans, ou le pèlerinage marial de **Popenguine**, chez les catholiques, rassemblent chaque année des foules considérables et sont respectés par tous.",
+            "À **Joal-Fadiouth**, des musulmans et des chrétiens reposent dans le même cimetière, sur l’île aux coquillages. Le premier président du pays, Léopold Sédar Senghor, était catholique, dans un pays à majorité musulmane. Ces exemples montrent que la foi en un Dieu unique, la solidarité et la justice peuvent rapprocher les croyants plutôt que les opposer."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Livres sacrés",
+      "enonce": "Associe chaque religion à son livre sacré : judaïsme, christianisme, islam.",
+      "corrige_etapes": [
+        "Judaïsme : la Torah (au cœur de la Bible hébraïque).",
+        "Christianisme : la Bible (Ancien et Nouveau Testament).",
+        "Islam : le Coran."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Dialogue au Sénégal",
+      "enonce": "Donne un exemple concret de solidarité ou de dialogue entre religions au Sénégal.",
+      "corrige_etapes": [
+        "Des familles musulmanes et chrétiennes partagent des repas lors de la Tabaski, de Noël ou de Pâques.",
+        "À Joal-Fadiouth, musulmans et chrétiens reposent dans le même cimetière.",
+        "Ces pratiques montrent le respect mutuel et la solidarité, qui sont des valeurs communes aux religions monothéistes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Situer et dater",
+      "enonce": "Complète : le judaïsme naît autour de ..., le christianisme apparaît en ... au Ier siècle, l’islam apparaît en ... au VIIe siècle.",
+      "corrige_etapes": [
+        "Le judaïsme naît autour de Jérusalem, chez les Hébreux.",
+        "Le christianisme apparaît en Palestine au Ier siècle après J.-C.",
+        "L’islam apparaît en Arabie (La Mecque et Médine) au VIIe siècle après J.-C."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Poser des questions d’enquête",
+      "enonce": "Formule deux questions d’enquête pour mieux comprendre l’histoire de Jérusalem dans l’Antiquité.",
+      "corrige_etapes": [
+        "Exemple 1 : « Qui a construit le premier Temple de Jérusalem, et à quelle époque ? »",
+        "Exemple 2 : « Pourquoi Jérusalem a-t-elle été si souvent conquise par de grandes puissances ? »",
+        "Chaque question est précise et on peut y répondre avec des documents fiables : textes, cartes, frises, fouilles archéologiques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Écarts de dates",
+      "enonce": "Le christianisme apparaît au Ier siècle après J.-C. et l’islam au VIIe siècle, avec l’Hégire en 622. 1) Combien d’années séparent l’an 1 de l’Hégire (622) ? 2) Combien d’années se sont écoulées depuis l’Hégire jusqu’en 2026 ?",
+      "corrige_etapes": [
+        "1) De l’an 1 à l’an 622 : $622 - 1 = 621$ ans environ.",
+        "2) De 622 à 2026 : $2026 - 622 = 1404$ ans.",
+        "3) Dans les deux cas, on soustrait les années, car on est après J.-C. : on ne s’inverse pas comme pour une date avant J.-C."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le foyer des monothéismes",
+      "enonce": "Sujet : Le Proche-Orient est le foyer de trois religions monothéistes. a) Que signifie monothéiste ? b) Cite les trois religions et leurs livres sacrés. c) Donne deux valeurs communes. d) Donne un exemple de respect entre croyants au Sénégal.",
+      "corrige_etapes": [
+        "a) Qui croit en un Dieu unique.",
+        "b) Judaïsme (Torah), christianisme (Bible), islam (Coran).",
+        "c) Par exemple la justice et la solidarité, ainsi que le respect d’autrui.",
+        "d) Le partage des fêtes entre familles de religions différentes, ou le cimetière commun de Joal-Fadiouth."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les trois religions monothéistes sont :",
+      "options": [
+        "judaïsme, christianisme, islam",
+        "seulement le judaïsme",
+        "les religions grecques",
+        "les religions égyptiennes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles croient en un Dieu unique."
+    },
+    {
+      "question": "Le livre sacré du judaïsme est :",
+      "options": [
+        "la Torah",
+        "le Coran",
+        "la Bible chrétienne seule",
+        "le papyrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la Bible hébraïque."
+    },
+    {
+      "question": "Le livre sacré de l’islam est :",
+      "options": [
+        "le Coran",
+        "la Torah",
+        "le Code d’Hammourabi",
+        "un manuel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transmis en arabe."
+    },
+    {
+      "question": "Le livre sacré du christianisme est :",
+      "options": [
+        "la Bible",
+        "le Coran",
+        "la Torah seule",
+        "un conte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ancien et Nouveau Testament."
+    },
+    {
+      "question": "Abraham s’appelle en arabe :",
+      "options": [
+        "Ibrahim",
+        "Moussa",
+        "Salomon",
+        "David"
+      ],
+      "correctIndex": 0,
+      "explanation": "Référence commune aux trois religions."
+    },
+    {
+      "question": "L’islam apparaît en :",
+      "options": [
+        "Arabie",
+        "Chine",
+        "Amérique",
+        "Australie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au VIIe siècle apr. J.-C."
+    },
+    {
+      "question": "Une enquête commence par :",
+      "options": [
+        "une question précise",
+        "une conclusion",
+        "une rumeur",
+        "un dessin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Première étape."
+    },
+    {
+      "question": "Des sources fiables sont :",
+      "options": [
+        "des documents reconnus",
+        "des rumeurs",
+        "des images sans origine",
+        "des devinettes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Textes, cartes, frises."
+    },
+    {
+      "question": "Dans une enquête, on compare les points de vue :",
+      "options": [
+        "avec objectivité",
+        "avec colère",
+        "sans lire",
+        "en se moquant"
+      ],
+      "correctIndex": 0,
+      "explanation": "On respecte toutes les croyances."
+    },
+    {
+      "question": "Le Magal de Touba est :",
+      "options": [
+        "un pèlerinage musulman",
+        "un pèlerinage catholique",
+        "une bataille",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il rassemble de très nombreux fidèles."
+    },
+    {
+      "question": "Joal-Fadiouth est connue pour :",
+      "options": [
+        "son cimetière commun de musulmans et de chrétiens",
+        "ses pyramides",
+        "son désert",
+        "ses volcans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Symbole de convivialité."
+    }
+  ],
+  "fiche_memo": [
+    "Proche-Orient : foyer du judaïsme, du christianisme et de l’islam.",
+    "Livres sacrés : Torah (judaïsme), Bible (christianisme), Coran (islam).",
+    "Abraham (Ibrahim) : référence commune aux trois religions.",
+    "Valeurs communes : un Dieu unique, justice, solidarité, respect d’autrui.",
+    "Enquête : question précise, sources fiables, comparaison objective, conclusion.",
+    "Sénégal : respect, dialogue et fêtes partagées entre musulmans et chrétiens."
+  ],
+  "lexique": [
+    {
+      "terme": "Foyer",
+      "definition": "Lieu où une religion ou une civilisation est née."
+    },
+    {
+      "terme": "Monothéisme",
+      "definition": "Croyance en un Dieu unique."
+    },
+    {
+      "terme": "Torah",
+      "definition": "Livre sacré du judaïsme."
+    },
+    {
+      "terme": "Bible",
+      "definition": "Livre sacré du christianisme."
+    },
+    {
+      "terme": "Coran",
+      "definition": "Livre sacré de l’islam."
+    },
+    {
+      "terme": "Enquête",
+      "definition": "Recherche méthodique à partir de questions et de sources."
+    },
+    {
+      "terme": "Objectivité",
+      "definition": "Attitude qui consiste à ne pas prendre parti."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un foyer religieux ?",
+      "back": "Le lieu où une religion est née avant de se diffuser."
+    },
+    {
+      "tag": "Livre",
+      "front": "Quel est le livre sacré du judaïsme ?",
+      "back": "La Torah."
+    },
+    {
+      "tag": "Livre",
+      "front": "Quel est le livre sacré de l’islam ?",
+      "back": "Le Coran."
+    },
+    {
+      "tag": "Livre",
+      "front": "Quel est le livre sacré du christianisme ?",
+      "back": "La Bible."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est la référence commune aux trois religions ?",
+      "back": "Abraham, appelé Ibrahim en arabe."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelles sont les étapes d’une enquête ?",
+      "back": "Question, sources fiables, comparaison, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les civilisations antiques de l’Asie",
+  "resume_court": "Mener une petite enquête historique sur le Proche-Orient, foyer du judaïsme, du christianisme et de l’islam : apprendre à poser une question, choisir des sources fiables, comparer sans juger, repérer les points communs et illustrer le dialogue entre religions au Sénégal.",
+  "schemas": [
+    {
+      "id": "6h-15-monotheismes",
+      "titre": "Les trois religions monothéistes et la méthode d’enquête",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des trois religions monothéistes : judaïsme (Torah), christianisme (Bible), islam (Coran), avec Abraham ou Ibrahim comme référence commune, et les quatre étapes d’une enquête : question, sources, comparaison, conclusion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois religions monothéistes, un foyer commun</text>\n  <rect x=\"230\" y=\"36\" width=\"260\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Abraham (Ibrahim)</text><text x=\"360\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">référence commune aux trois religions</text>\n  <line x1=\"300\" y1=\"92\" x2=\"130\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"360\" y1=\"92\" x2=\"360\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"420\" y1=\"92\" x2=\"590\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"20\" y=\"124\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Judaïsme</text><text x=\"130\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livre : la Torah</text><text x=\"130\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né chez les Hébreux</text><text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jérusalem, Xe s. av. J.-C.</text>\n  <rect x=\"250\" y=\"124\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Christianisme</text><text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livre : la Bible</text><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né en Palestine</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ier siècle apr. J.-C.</text>\n  <rect x=\"480\" y=\"124\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Islam</text><text x=\"590\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livre : le Coran</text><text x=\"590\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né en Arabie</text><text x=\"590\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">VIIe siècle apr. J.-C.</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mener une enquête en quatre étapes</text>\n  <rect x=\"20\" y=\"262\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1. Question</text><text x=\"95\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">précise</text>\n  <line x1=\"172\" y1=\"288\" x2=\"182\" y2=\"288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"182,280 196,288 182,296\" fill=\"#0F172A\"/>\n  <rect x=\"198\" y=\"262\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"273\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">2. Sources</text><text x=\"273\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fiables</text>\n  <line x1=\"350\" y1=\"288\" x2=\"360\" y2=\"288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"360,280 374,288 360,296\" fill=\"#0F172A\"/>\n  <rect x=\"376\" y=\"262\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"451\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">3. Comparer</text><text x=\"451\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avec objectivité</text>\n  <line x1=\"528\" y1=\"288\" x2=\"538\" y2=\"288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"538,280 552,288 538,296\" fill=\"#0F172A\"/>\n  <rect x=\"554\" y=\"262\" width=\"146\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"627\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">4. Conclure</text><text x=\"627\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">en une phrase</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Abraham (Ibrahim) est une référence commune aux trois religions."
+        },
+        {
+          "num": 2,
+          "label": "Torah, Bible et Coran : trois livres sacrés différents."
+        },
+        {
+          "num": 3,
+          "label": "Enquête en quatre étapes : question, sources, comparaison, conclusion."
+        }
+      ]
+    }
+  ]
+}

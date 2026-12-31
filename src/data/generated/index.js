@@ -166323,6 +166323,1360 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-hist-13-mesopotamie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 13,
+    "titre_chapitre": "La Mésopotamie : cadre géographique et historique, civilisation",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer la Mésopotamie et expliquer le rôle du Tigre et de l’Euphrate.",
+      "Décrire l’écriture cunéiforme et la comparer aux hiéroglyphes.",
+      "Présenter les cités-États, les ziggourats et le Code d’Hammourabi.",
+      "Citer ce que nous devons aux savants mésopotamiens."
+    ],
+    "prerequis": [
+      "Connaître la civilisation égyptienne.",
+      "Savoir calculer une durée avant J.-C."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les deux fleuves de la Mésopotamie sont :",
+        "options": [
+          "le Tigre et l’Euphrate",
+          "le Nil et le Niger",
+          "le Sénégal et la Gambie",
+          "le Rhin et le Rhône"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mésopotamie veut dire « entre les fleuves »."
+      },
+      {
+        "question": "L’écriture cunéiforme est gravée sur :",
+        "options": [
+          "des tablettes d’argile",
+          "du papyrus",
+          "du papier",
+          "des écrans"
+        ],
+        "correctIndex": 0,
+        "explanation": "On appuie un roseau taillé dans l’argile fraîche."
+      },
+      {
+        "question": "Hammourabi est :",
+        "options": [
+          "un roi de Babylone",
+          "un pharaon",
+          "un dieu grec",
+          "un scribe égyptien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est connu pour son code de lois."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un pays entre deux fleuves",
+        "introduction": [
+          "En Asie occidentale, dans l’actuel **Irak**, deux grands fleuves coulent presque parallèlement : le **Tigre** et l’**Euphrate**. Les Grecs ont appelé ce pays la **Mésopotamie**, c’est-à-dire « le pays entre les fleuves ». C’est ici que naissent, en même temps qu’en Égypte, certaines des toutes premières villes et des premiers États du monde."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le Croissant fertile et l’irrigation",
+            "contenu": [
+              "La Mésopotamie fait partie du **Croissant fertile**, une bande de terres cultivables en forme d’arc qui va du Nil jusqu’au golfe Persique en passant par le Levant. Autour de cette bande s’étendent des steppes et des déserts. Entre le Tigre et l’Euphrate, la terre est riche en limon déposé par les crues, mais la pluie est rare. Pour vivre, les habitants doivent donc **irriguer** leurs champs.",
+              "Les paysans creusent des **canaux**, construisent des digues et des réservoirs, et répartissent l’eau entre les villages. Ce travail demande de s’organiser : il faut des chefs, des règles et des gens chargés de compter les récoltes. C’est ainsi que naissent des villes et des États. La situation est différente de celle de l’Égypte : le Nil déborde presque toujours à la même date, alors que les deux fleuves mésopotamiens sont plus capricieux. Leurs crues peuvent être trop fortes et détruire les digues, ou trop faibles et laisser les champs secs. Les habitants doivent donc surveiller sans cesse l’eau et réparer les canaux.",
+              "On retrouve une logique comparable au Sénégal, dans la vallée du fleuve : autour de Podor ou de Richard-Toll, le riz est cultivé grâce à l’eau du fleuve et à des aménagements d’irrigation. Dans les deux cas, la présence d’un grand fleuve permet de nourrir beaucoup de monde, à condition de s’organiser pour partager l’eau."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas la Mésopotamie (en Asie, avec deux fleuves) et l’Égypte (en Afrique, avec un seul fleuve). Pour comparer, fais toujours un tableau avec les mêmes critères pour les deux civilisations.",
+            "tableau": {
+              "titre": "Deux civilisations nées près de grands fleuves",
+              "headers": [
+                "Critère",
+                "Égypte",
+                "Mésopotamie"
+              ],
+              "rows": [
+                [
+                  "Fleuve(s)",
+                  "le Nil",
+                  "le Tigre et l’Euphrate"
+                ],
+                [
+                  "Crue",
+                  "régulière, chaque année",
+                  "irrégulière, parfois violente"
+                ],
+                [
+                  "Écriture",
+                  "hiéroglyphes sur papyrus et sur pierre",
+                  "cunéiforme sur tablettes d’argile"
+                ],
+                [
+                  "Pouvoir",
+                  "un pharaon pour tout le pays",
+                  "des cités-États dirigées chacune par un roi"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les Sumériens et l’invention de l’écriture",
+            "contenu": [
+              "Dans le sud de la Mésopotamie vivent les **Sumériens**. Vers **3 300 av. J.-C.**, dans des villes comme Uruk, ils inventent l’**écriture cunéiforme**. Le mot « cunéiforme » vient du latin et signifie « en forme de coin ». Le scribe prend un morceau d’argile fraîche, en fait une **tablette**, puis appuie dessus avec un roseau taillé. Chaque appui laisse une petite marque en forme de coin, et la combinaison de ces coins forme un signe. Une fois sèche, la tablette se conserve très longtemps, ce qui explique que l’on en ait retrouvé des centaines de milliers.",
+              "Au début, l’écriture sert surtout à **compter** : le nombre de sacs de grain, de moutons ou de jarres d’huile qui entrent dans les magasins du temple. Elle sert ensuite à noter des contrats, des lettres, des poèmes et des lois. Comme en Égypte, le métier de **scribe** est très important, mais il demande des années d’école : il faut apprendre des centaines de signes. L’écriture cunéiforme est utilisée pendant plus de trois mille ans, pour plusieurs langues différentes."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-13-mesopotamie"
+        ]
+      },
+      {
+        "titre": "Cités-États, lois et savoirs",
+        "introduction": [
+          "La Mésopotamie n’est pas un royaume unique comme l’Égypte pharaonique : elle est divisée en nombreuses cités indépendantes, souvent rivales."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les cités-États et les ziggourats",
+            "contenu": [
+              "Les principales cités sont **Ur**, **Uruk**, **Lagash** et plus tard **Babylone**. Chacune est une **cité-État** : une ville entourée de champs, avec son propre roi, son armée et son dieu protecteur. Le roi rend la justice, dirige les travaux d’irrigation et commande l’armée. Les cités se disputent l’eau et les terres, et l’une d’elles finit parfois par dominer les autres.",
+              "Au centre de la ville se dresse la **ziggourat**, un immense temple à étages, construit en briques d’argile, dédié au dieu protecteur de la cité. Les prêtres y célèbrent les cultes et y conservent des réserves. La ziggourat est visible de très loin : elle montre la puissance de la ville et le lien entre le roi et les dieux. Autour d’elle vivent les paysans, les artisans, les marchands et les scribes. Les marchands échangent de l’orge, de la laine, de l’argent et des tissus avec les régions voisines."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Hammourabi et son code de lois",
+            "contenu": [
+              "Vers **1792 av. J.-C.** monte sur le trône de Babylone le roi **Hammourabi**. Il conquiert une grande partie de la Mésopotamie et fait graver, vers **1750 av. J.-C.**, un ensemble de lois sur une haute **stèle** de pierre noire : c’est le **Code d’Hammourabi**, l’un des plus anciens codes de lois écrits que l’on connaisse. Il compte environ 280 articles qui règlent le commerce, les prêts, les mariages, l’héritage, les métiers, les dégâts causés aux voisins et les peines à appliquer.",
+              "Le texte est **public** : chacun peut savoir ce qui est permis et ce qui est puni. Le prologue explique que le roi reçoit sa mission des dieux, pour « faire régner la justice dans le pays ». Plusieurs règles utilisent le principe du talion, proche de « œil pour œil », mais les peines varient selon le rang de la victime et du coupable, ce qui nous paraît très injuste aujourd’hui. La stèle a été retrouvée en 1901-1902 à Suse, en Iran, et se trouve aujourd’hui au musée du Louvre, à Paris.",
+              "Une loi écrite et visible par tous limite l’arbitraire : un juge ne peut pas inventer une peine à sa guise. Dans la société sénégalaise, beaucoup de règles de la vie sociale ont longtemps été transmises oralement, par les anciens et les griots. Les deux systèmes ont leurs avantages : l’écrit se conserve sans changer, l’oral reste vivant et s’adapte à chaque situation."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Mesurer le temps qui sépare deux inventions",
+                "enonce": "L’écriture cunéiforme apparaît vers 3 300 av. J.-C. et le Code d’Hammourabi est gravé vers 1 750 av. J.-C. Combien d’années les séparent ?",
+                "etapes": [
+                  "Avant J.-C., plus le nombre est grand, plus la date est ancienne.",
+                  "On soustrait : $3300 - 1750 = 1550$."
+                ],
+                "conclusion": "Il s’écoule environ 1 550 ans entre l’invention de l’écriture et le Code d’Hammourabi."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Un héritage scientifique",
+            "contenu": [
+              "Les astronomes et les mathématiciens mésopotamiens observent le ciel et comptent en **base 60**. Nous leur devons la division du cercle en **360 degrés**, de l’heure en **60 minutes** et de la minute en **60 secondes**. Quand tu lis l’heure sur une montre à Dakar, tu utilises donc encore un système inventé il y a plus de trois mille ans. Les Mésopotamiens savent aussi calculer des surfaces, prévoir des éclipses et dresser des tables de multiplication sur des tablettes d’argile."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Comparer deux écritures",
+        "enonce": "Compare l’écriture égyptienne et l’écriture mésopotamienne : donne le nom de chacune et son support habituel.",
+        "corrige_etapes": [
+          "Égypte : les hiéroglyphes, écrits sur papyrus ou gravés sur la pierre des monuments.",
+          "Mésopotamie : l’écriture cunéiforme, faite de signes en forme de coins, gravés avec un roseau sur des tablettes d’argile.",
+          "Dans les deux cas, l’écriture est apprise par des scribes et sert d’abord à compter et à administrer."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pourquoi près des fleuves ?",
+        "enonce": "Pourquoi les premières grandes civilisations (Égypte, Mésopotamie) sont-elles nées près de grands fleuves ?",
+        "corrige_etapes": [
+          "Les fleuves apportent l’eau et le limon fertile, donc de bonnes récoltes.",
+          "On peut nourrir beaucoup d’habitants, ce qui permet la naissance de villes.",
+          "Pour partager l’eau et creuser des canaux, il faut s’organiser : cela favorise l’apparition de chefs, de lois et d’écriture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Un code de lois écrit",
+        "enonce": "Pourquoi le Code d’Hammourabi était-il important ?",
+        "corrige_etapes": [
+          "C’est l’un des plus anciens codes de lois écrits connus, gravé vers 1750 av. J.-C.",
+          "Il est public et gravé sur une stèle : chacun peut connaître les règles et les peines.",
+          "Il montre que le roi se présente comme le garant de la justice et qu’un État organisé existe déjà."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Loi écrite et tradition orale",
+        "enonce": "Le Code d’Hammourabi est un code de lois gravé sur la pierre (vers 1750 av. J.-C., date donnée de mémoire). Au Sénégal, beaucoup de règles de la vie sociale ont longtemps été transmises à l’oral. 1) L’écriture cunéiforme est inventée vers 3 300 av. J.-C. Combien d’années la séparent du code d’Hammourabi ? 2) Donne un avantage d’une loi écrite et publiée. 3) Donne un avantage de la transmission orale.",
+        "corrige_etapes": [
+          "1) $3300 - 1750 = 1550$ : environ 1 550 ans séparent l’invention de l’écriture et le code.",
+          "2) Une loi écrite et publiée est identique pour tous et ne change pas selon la mémoire de celui qui la raconte ; chacun peut la consulter.",
+          "3) La transmission orale est vivante : elle s’adapte aux situations, se transmet en famille et ne demande pas de savoir lire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les degrés et les minutes",
+        "enonce": "Les Mésopotamiens comptent en base 60. 1) Combien de minutes y a-t-il dans 3 heures ? 2) Un quart de cercle mesure combien de degrés ? 3) Combien de secondes dans une minute et demie ?",
+        "corrige_etapes": [
+          "1) $3 \\times 60 = 180$ minutes.",
+          "2) $360 \\div 4 = 90$ degrés : c’est un angle droit.",
+          "3) Une minute et demie vaut $60 + 30 = 90$ secondes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la civilisation mésopotamienne",
+        "enonce": "Sujet : Située en Asie occidentale, la Mésopotamie est la région du Tigre et de l’Euphrate. a) Explique le nom « Mésopotamie ». b) Cite deux cités-États. c) Décris une ziggourat. d) Cite deux héritages des Mésopotamiens que nous utilisons encore.",
+        "corrige_etapes": [
+          "a) Mésopotamie signifie « pays entre les fleuves » : le Tigre et l’Euphrate.",
+          "b) Par exemple Ur, Uruk, Lagash ou Babylone.",
+          "c) Une ziggourat est un immense temple à étages, construit en briques d’argile, dédié au dieu protecteur de la cité.",
+          "d) L’écriture (cunéiforme, avec les premières lois écrites) et le calcul du temps et des angles : 60 minutes dans une heure, 360 degrés dans un cercle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La Mésopotamie se trouve dans l’actuel :",
+        "options": [
+          "Irak",
+          "Sénégal",
+          "Brésil",
+          "Canada"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Asie occidentale."
+      },
+      {
+        "question": "Mésopotamie signifie :",
+        "options": [
+          "pays entre les fleuves",
+          "pays du soleil",
+          "pays des pyramides",
+          "pays de l’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mot d’origine grecque."
+      },
+      {
+        "question": "Les Sumériens inventent :",
+        "options": [
+          "l’écriture cunéiforme",
+          "les hiéroglyphes",
+          "l’alphabet latin",
+          "le papier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 3 300 av. J.-C."
+      },
+      {
+        "question": "L’écriture cunéiforme est gravée avec :",
+        "options": [
+          "un roseau taillé",
+          "un marteau",
+          "un stylo",
+          "un couteau d’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "On appuie dans l’argile fraîche."
+      },
+      {
+        "question": "Une ziggourat est :",
+        "options": [
+          "un temple à étages",
+          "un tombeau pyramidal",
+          "un port",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dédié au dieu protecteur de la cité."
+      },
+      {
+        "question": "Ur, Uruk et Lagash sont :",
+        "options": [
+          "des cités-États",
+          "des fleuves",
+          "des montagnes",
+          "des dieux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chacune a son roi."
+      },
+      {
+        "question": "Hammourabi règne sur :",
+        "options": [
+          "Babylone",
+          "Axoum",
+          "Carthage",
+          "Thèbes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fait graver ses lois."
+      },
+      {
+        "question": "Le Code d’Hammourabi date d’environ :",
+        "options": [
+          "1750 av. J.-C.",
+          "1750 apr. J.-C.",
+          "300 av. J.-C.",
+          "2000 apr. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est gravé sur une stèle de pierre."
+      },
+      {
+        "question": "Le cercle compte :",
+        "options": [
+          "360 degrés",
+          "100 degrés",
+          "24 degrés",
+          "12 degrés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Héritage mésopotamien."
+      },
+      {
+        "question": "L’heure est divisée en :",
+        "options": [
+          "60 minutes",
+          "100 minutes",
+          "30 minutes",
+          "12 minutes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Système de base 60."
+      },
+      {
+        "question": "Le Croissant fertile est :",
+        "options": [
+          "une bande de terres cultivables",
+          "un désert",
+          "une montagne",
+          "une mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il va du Nil au golfe Persique."
+      }
+    ],
+    "fiche_memo": [
+      "Mésopotamie : « pays entre les fleuves », Tigre et Euphrate, en Asie (actuel Irak).",
+      "Irrigation par canaux : elle favorise villes et États.",
+      "Sumériens : écriture cunéiforme vers 3 300 av. J.-C., sur tablettes d’argile.",
+      "Cités-États : Ur, Uruk, Lagash, Babylone ; ziggourat au centre.",
+      "Hammourabi, roi de Babylone : Code de lois gravé vers 1750 av. J.-C.",
+      "Héritage : 360 degrés dans un cercle, 60 minutes dans une heure."
+    ],
+    "lexique": [
+      {
+        "terme": "Mésopotamie",
+        "definition": "Pays entre le Tigre et l’Euphrate."
+      },
+      {
+        "terme": "Cunéiforme",
+        "definition": "Écriture en forme de coins sur argile."
+      },
+      {
+        "terme": "Cité-État",
+        "definition": "Ville indépendante avec son roi et son territoire."
+      },
+      {
+        "terme": "Ziggourat",
+        "definition": "Temple à étages de Mésopotamie."
+      },
+      {
+        "terme": "Stèle",
+        "definition": "Pierre dressée portant une inscription."
+      },
+      {
+        "terme": "Irrigation",
+        "definition": "Apport d’eau aux champs par des canaux."
+      },
+      {
+        "terme": "Code de lois",
+        "definition": "Ensemble de règles écrites."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que veut dire Mésopotamie ?",
+        "back": "Le pays entre les fleuves (Tigre et Euphrate)."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand apparaît l’écriture cunéiforme ?",
+        "back": "Vers 3 300 av. J.-C., chez les Sumériens."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une ziggourat ?",
+        "back": "Un temple à étages dédié au dieu de la cité."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Hammourabi ?",
+        "back": "Un roi de Babylone, auteur d’un code de lois."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand est gravé le Code d’Hammourabi ?",
+        "back": "Vers 1750 av. J.-C."
+      },
+      {
+        "tag": "Héritage",
+        "front": "Que devons-nous aux savants mésopotamiens ?",
+        "back": "Le cercle de 360 degrés et l’heure de 60 minutes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les civilisations antiques de l’Asie",
+    "resume_court": "Situer la Mésopotamie entre le Tigre et l’Euphrate, comprendre pourquoi une grande civilisation y est née, découvrir l’écriture cunéiforme des Sumériens, les cités-États et leurs ziggourats, le Code d’Hammourabi et l’héritage scientifique qui nous reste aujourd’hui.",
+    "schemas": [
+      {
+        "id": "6h-13-mesopotamie",
+        "titre": "La Mésopotamie : cadre et repères",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique de la Mésopotamie entre le Tigre et l’Euphrate avec les cités d’Ur, Uruk, Lagash et Babylone, et trois repères : écriture cunéiforme vers 3300 avant J.-C., Code d’Hammourabi vers 1750 avant J.-C., héritage de 360 degrés et 60 minutes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Mésopotamie : entre le Tigre et l’Euphrate</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"270\" rx=\"8\" fill=\"#FEF9C3\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M60 50 C 110 110, 160 130, 200 190 S 270 270, 300 300\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"5\"/>\n  <path d=\"M120 50 C 170 100, 215 140, 245 195 S 300 260, 320 300\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"5\"/>\n  <text x=\"52\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Euphrate</text><text x=\"205\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Tigre</text>\n  <circle cx=\"225\" cy=\"160\" r=\"6\" fill=\"#E85D3F\"/><text x=\"268\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Babylone</text>\n  <circle cx=\"232\" cy=\"215\" r=\"6\" fill=\"#E85D3F\"/><text x=\"262\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Uruk</text>\n  <circle cx=\"278\" cy=\"250\" r=\"6\" fill=\"#E85D3F\"/><text x=\"298\" y=\"267\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ur</text>\n  <circle cx=\"170\" cy=\"228\" r=\"6\" fill=\"#E85D3F\"/><text x=\"142\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lagash</text>\n  <text x=\"185\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">canaux d’irrigation entre les deux fleuves</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vers 3300 av. J.-C. : écriture cunéiforme</text><text x=\"537\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">signes en forme de coins</text><text x=\"537\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gravés dans l’argile avec un roseau taillé</text>\n  <rect x=\"375\" y=\"125\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vers 1750 av. J.-C. : Code d’Hammourabi</text><text x=\"537\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lois écrites gravées sur une stèle de pierre</text><text x=\"537\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">roi de Babylone</text>\n  <rect x=\"375\" y=\"210\" width=\"325\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"537\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un héritage scientifique</text><text x=\"537\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cercle : 360 degrés</text><text x=\"537\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">heure : 60 minutes</text><text x=\"537\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">minute : 60 secondes</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Tigre et l’Euphrate : deux fleuves, des canaux d’irrigation, des cités-États."
+          },
+          {
+            "num": 2,
+            "label": "Écriture cunéiforme vers 3 300 av. J.-C. et Code d’Hammourabi vers 1 750 av. J.-C."
+          },
+          {
+            "num": 3,
+            "label": "Un héritage encore utilisé : 360 degrés et 60 minutes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-14-palestine",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 14,
+    "titre_chapitre": "La Palestine : cadre géographique et historique, civilisation",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer la Palestine et expliquer son rôle de carrefour.",
+      "Décrire l’alphabet phénicien et son importance.",
+      "Présenter les Hébreux, Jérusalem et le monothéisme.",
+      "Distinguer polythéisme et monothéisme."
+    ],
+    "prerequis": [
+      "Connaître l’Égypte et la Mésopotamie.",
+      "Savoir lire une frise chronologique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les Phéniciens sont connus pour :",
+        "options": [
+          "leur alphabet et leur commerce maritime",
+          "leurs pyramides",
+          "leurs cathédrales",
+          "leurs fusées"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tyr, Sidon et Byblos sont leurs cités."
+      },
+      {
+        "question": "Le monothéisme est la croyance en :",
+        "options": [
+          "un seul Dieu",
+          "plusieurs dieux",
+          "aucun dieu",
+          "les astres seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mono veut dire « un seul »."
+      },
+      {
+        "question": "La capitale des Hébreux est :",
+        "options": [
+          "Jérusalem",
+          "Dakar",
+          "Thèbes",
+          "Rome"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ville sainte dès l’Antiquité."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un carrefour entre deux continents",
+        "introduction": [
+          "Sur la côte orientale de la mer Méditerranée se trouve une petite région appelée **Canaan**, puis **Palestine**. Sa surface est réduite, mais sa position est exceptionnelle : elle forme un pont entre l’**Afrique** (l’Égypte) et l’**Asie** (la Mésopotamie)."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le cadre géographique",
+            "contenu": [
+              "La Palestine est une bande de terre étroite, entre la **Méditerranée** à l’ouest et le désert à l’est. Elle comprend une plaine côtière, des collines et la vallée du **Jourdain**, un fleuve qui se jette dans la mer Morte. Le climat est de type méditerranéen : les hivers sont doux et pluvieux, les étés chauds et secs. On y cultive le blé, l’olivier et la vigne.",
+              "Toutes les routes entre l’Égypte et la Mésopotamie passent par cette région. Les caravanes, les armées et les marchands la traversent. Cette situation est une chance, car elle permet les échanges de produits, de techniques et d’idées. Les villes de la côte, comme celles des Phéniciens, vivent du commerce, tandis que l’intérieur vit de l’élevage et de l’agriculture. Mais c’est aussi un danger : les grandes puissances voisines veulent la contrôler et les guerres y sont fréquentes. Les pharaons d’Égypte, les rois de Mésopotamie puis d’autres empires l’envahissent tour à tour.",
+              "On peut comparer ce rôle à celui de Dakar aujourd’hui : la ville est un carrefour entre l’Afrique, l’Europe et l’Amérique, avec un grand port et un aéroport international, et c’est pour cela que beaucoup de personnes et de marchandises y passent."
+            ],
+            "attention": "Méthode et pièges fréquents : situe toujours une région par rapport à ses voisins (mer, continents, civilisations proches). Ne confonds pas les Phéniciens (un peuple de marins sur la côte) et les Hébreux (un peuple lié à Jérusalem et à une religion).",
+            "tableau": {
+              "titre": "Un carrefour très convoité",
+              "headers": [
+                "Voisin",
+                "Direction",
+                "Ce qu’il apporte ou veut"
+              ],
+              "rows": [
+                [
+                  "Égypte",
+                  "sud-ouest",
+                  "blé, objets, armées des pharaons"
+                ],
+                [
+                  "Mésopotamie",
+                  "est",
+                  "caravanes, écriture cunéiforme, conquêtes"
+                ],
+                [
+                  "Méditerranée",
+                  "ouest",
+                  "navires, commerce, colonies"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les Phéniciens et leur alphabet",
+            "contenu": [
+              "Dans le nord de la côte vivent les **Phéniciens**, regroupés dans des cités indépendantes comme **Tyr**, **Sidon** et **Byblos**. Ils manquent de terres cultivables, mais possèdent de bons ports et du bois de cèdre pour construire des navires. Ils deviennent d’excellents **navigateurs** et **marchands**. Ils fondent des comptoirs sur tout le pourtour de la Méditerranée, jusqu’en Afrique du Nord : c’est ainsi que Carthage, étudiée au chapitre 11, est une ancienne colonie phénicienne.",
+              "Pour tenir leurs comptes, ils simplifient l’écriture. Ils inventent un **alphabet de 22 signes**, qui notent chacun un son, uniquement des consonnes. Au lieu de centaines de signes comme les hiéroglyphes, il suffit d’apprendre 22 lettres : lire et écrire deviennent beaucoup plus accessibles. Les Grecs reprennent cet alphabet en y ajoutant des voyelles, puis les Romains le transforment à leur tour : il est l’**ancêtre de l’alphabet latin** que nous utilisons aujourd’hui.",
+              "Au Sénégal, le wolof s’écrit aujourd’hui avec l’alphabet latin, mais il a aussi longtemps été écrit en caractères arabes, ce que l’on appelle l’**ajami**. Cela montre qu’un même alphabet peut servir à noter des langues très différentes : on adapte les lettres aux sons de la langue."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-14-palestine"
+        ]
+      },
+      {
+        "titre": "Les Hébreux et le monothéisme",
+        "introduction": [
+          "Au sud de la côte, autour de Jérusalem, se développe un autre peuple qui va marquer l’histoire : les Hébreux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les Hébreux et Jérusalem",
+            "contenu": [
+              "Les Hébreux sont à l’origine un peuple de pasteurs semi-nomades. Selon leurs textes, leur ancêtre est **Abraham**. Après un séjour en Égypte et un long retour, ils s’installent en Canaan et s’organisent en royaume. Vers le **Xe siècle av. J.-C.**, sous les rois **David** puis **Salomon**, **Jérusalem** devient la capitale politique et religieuse. Salomon y fait construire le premier **Temple**, un grand sanctuaire dédié à leur Dieu.",
+              "Après Salomon, le royaume se divise en deux, puis il est conquis par de grandes puissances de la région. Une partie des habitants est déportée à Babylone, ce qui renforce leur attachement à leur foi et à leurs textes. Les Hébreux conservent leur identité malgré les épreuves : c’est ce qui explique la solidité de leur tradition religieuse.",
+              "La vie quotidienne repose sur l’élevage de moutons et de chèvres, la culture des céréales, de l’olivier et de la vigne. Les familles sont organisées en tribus, et le repos du septième jour, le sabbat, rythme la semaine. Comme les griots en Afrique de l’Ouest, des conteurs transmettent longtemps les récits de génération en génération avant qu’ils ne soient mis par écrit : l’oral et l’écrit se complètent."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le monothéisme et la Bible hébraïque",
+            "contenu": [
+              "Dans l’Antiquité, presque tous les peuples sont **polythéistes** : les Égyptiens, les Mésopotamiens, les Grecs et les Romains honorent plusieurs dieux. Les Hébreux, eux, sont **monothéistes** : ils adorent un **Dieu unique**, créateur du monde. Le **judaïsme** est la première grande religion monothéiste de l’histoire.",
+              "Les textes sacrés et les récits historiques sont rassemblés dans la **Bible hébraïque**, dont le cœur est la **Torah**. Ces écrits donnent des lois morales, des récits, des prières et des poèmes. Ils seront à l’origine d’autres traditions religieuses, comme on le verra dans le chapitre suivant sur le christianisme et l’islam. Pour l’historien, la Bible est une **source** précieuse : elle raconte le passé selon la foi de ceux qui l’ont écrite, il faut donc la croiser avec d’autres documents, comme les fouilles archéologiques."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux alphabets",
+                "enonce": "L’alphabet phénicien a 22 lettres et l’alphabet français 26. Quel est l’écart ?",
+                "etapes": [
+                  "On soustrait le plus petit nombre du plus grand.",
+                  "$26 - 22 = 4$."
+                ],
+                "conclusion": "Le français compte 4 lettres de plus que l’alphabet phénicien."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Polythéisme et monothéisme",
+        "enonce": "Explique la différence entre polythéisme et monothéisme.",
+        "corrige_etapes": [
+          "Le polythéisme est la croyance en plusieurs dieux (comme en Égypte, en Mésopotamie, en Grèce ou à Rome).",
+          "Le monothéisme est la croyance en un seul Dieu, créateur du monde.",
+          "Les Hébreux sont les premiers à pratiquer un monothéisme durable : c’est l’origine du judaïsme."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Un alphabet plus simple",
+        "enonce": "Pourquoi l’alphabet phénicien (22 lettres) était-il plus facile à apprendre que les hiéroglyphes (des centaines de signes) ?",
+        "corrige_etapes": [
+          "Il suffit de retenir 22 signes, qui notent chacun un son, au lieu de plusieurs centaines de signes.",
+          "On peut écrire n’importe quel mot en combinant les lettres.",
+          "Écrire n’est plus réservé à des scribes formés pendant de longues années : le commerce et la lecture se répandent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Une région convoitée",
+        "enonce": "Pourquoi cette région était-elle très convoitée dans l’Antiquité ?",
+        "corrige_etapes": [
+          "Elle se trouve entre l’Égypte et la Mésopotamie : toutes les routes de commerce et de guerre y passent.",
+          "Elle possède des ports sur la Méditerranée et des terres cultivables.",
+          "Les grandes puissances veulent la contrôler, ce qui provoque de nombreuses guerres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Alphabets et langues",
+        "enonce": "Les Phéniciens diffusent un alphabet de 22 lettres, ancêtre de nos alphabets. Au Sénégal, le wolof s’écrit aujourd’hui avec l’alphabet latin ; il a aussi longtemps été écrit en caractères arabes, ce que l’on appelle l’« ajami ». 1) L’alphabet français compte 26 lettres. Calcule l’écart avec l’alphabet phénicien. 2) Pourquoi un alphabet de peu de signes est-il plus facile à apprendre que l’écriture hiéroglyphique ? 3) Que montre l’ajami sur les alphabets ?",
+        "corrige_etapes": [
+          "1) $26 - 22 = 4$ : le français a 4 lettres de plus.",
+          "2) Il y a peu de signes à mémoriser, et chaque signe correspond à un son : on peut écrire tous les mots en les combinant.",
+          "3) Un même alphabet peut servir à écrire plusieurs langues : on adapte les lettres aux sons de la langue, comme l’arabe pour le wolof."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Dater les rois hébreux",
+        "enonce": "David et Salomon règnent vers le Xe siècle av. J.-C., c’est-à-dire entre 1000 et 900 av. J.-C. 1) Combien de siècles nous séparent du Xe siècle av. J.-C. (nous sommes au XXIe siècle) ? 2) Ce siècle est-il avant ou après la fondation de Carthage vers 814 av. J.-C. ?",
+        "corrige_etapes": [
+          "1) Du Xe siècle av. J.-C. au Ier siècle apr. J.-C., il y a 10 siècles, puis 20 siècles jusqu’à l’an 2000 : environ 30 siècles, donc près de 3 000 ans.",
+          "2) Le Xe siècle av. J.-C. est avant 814 av. J.-C., car 1000 est plus ancien que 814.",
+          "3) Rappel : avant J.-C., plus le nombre est grand, plus la date est ancienne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la Palestine antique",
+        "enonce": "Sujet : La Palestine est une terre étroite entre l’Égypte et la Mésopotamie. a) Situe-la. b) Qui sont les Phéniciens et que nous ont-ils transmis ? c) Qui sont les Hébreux et quelle est leur religion ? d) Pourquoi dit-on que la Palestine est un carrefour ?",
+        "corrige_etapes": [
+          "a) Elle est sur la côte orientale de la Méditerranée, entre l’Afrique (Égypte) et l’Asie (Mésopotamie).",
+          "b) Des marins et marchands de Tyr, Sidon et Byblos ; ils ont transmis un alphabet de 22 signes, ancêtre de nos alphabets.",
+          "c) Un peuple installé autour de Jérusalem, qui pratique le judaïsme, religion monothéiste.",
+          "d) Parce que les routes de commerce, les armées et les idées passent par elle entre trois mondes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La Palestine est située :",
+        "options": [
+          "sur la côte orientale de la Méditerranée",
+          "en Amérique",
+          "au pôle Nord",
+          "en Australie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre Afrique et Asie."
+      },
+      {
+        "question": "Les Phéniciens sont :",
+        "options": [
+          "des marins et marchands",
+          "des pharaons",
+          "des empereurs romains",
+          "des moines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tyr, Sidon, Byblos."
+      },
+      {
+        "question": "L’alphabet phénicien compte :",
+        "options": [
+          "22 signes",
+          "100 signes",
+          "700 signes",
+          "5 signes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seulement des consonnes."
+      },
+      {
+        "question": "Les Grecs reprennent l’alphabet :",
+        "options": [
+          "des Phéniciens",
+          "des Égyptiens",
+          "des Aztèques",
+          "des Chinois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et ajoutent les voyelles."
+      },
+      {
+        "question": "Le monothéisme est la croyance en :",
+        "options": [
+          "un seul Dieu",
+          "plusieurs dieux",
+          "les ancêtres seulement",
+          "la nature seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mono signifie un seul."
+      },
+      {
+        "question": "Le polythéisme est la croyance en :",
+        "options": [
+          "plusieurs dieux",
+          "un seul Dieu",
+          "aucun dieu",
+          "un roi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poly signifie plusieurs."
+      },
+      {
+        "question": "Les rois David et Salomon règnent vers :",
+        "options": [
+          "le Xe siècle av. J.-C.",
+          "le XXe siècle apr. J.-C.",
+          "le IIIe siècle apr. J.-C.",
+          "l’an 2000"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Jérusalem."
+      },
+      {
+        "question": "Salomon fait construire :",
+        "options": [
+          "le premier Temple de Jérusalem",
+          "les pyramides",
+          "la ziggourat d’Ur",
+          "le port de Carthage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un grand sanctuaire."
+      },
+      {
+        "question": "La Bible hébraïque est centrée sur :",
+        "options": [
+          "la Torah",
+          "le Code d’Hammourabi",
+          "les hiéroglyphes",
+          "le Coran"
+        ],
+        "correctIndex": 0,
+        "explanation": "Texte sacré du judaïsme."
+      },
+      {
+        "question": "Le judaïsme est :",
+        "options": [
+          "la première grande religion monothéiste",
+          "une religion polythéiste",
+          "une langue",
+          "un peuple de marins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il naît chez les Hébreux."
+      },
+      {
+        "question": "L’ajami est :",
+        "options": [
+          "l’écriture du wolof en caractères arabes",
+          "un dieu",
+          "un fleuve",
+          "un monument"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exemple d’un alphabet adapté."
+      }
+    ],
+    "fiche_memo": [
+      "Palestine : carrefour entre l’Égypte (Afrique) et la Mésopotamie (Asie).",
+      "Phéniciens : Tyr, Sidon, Byblos ; marins, marchands, colonies dont Carthage.",
+      "Alphabet phénicien : 22 signes, ancêtre de nos alphabets.",
+      "Hébreux : Jérusalem, David et Salomon (Xe siècle av. J.-C.), premier Temple.",
+      "Monothéisme : un seul Dieu ; polythéisme : plusieurs dieux.",
+      "Bible hébraïque et Torah : textes sacrés, source à croiser avec l’archéologie."
+    ],
+    "lexique": [
+      {
+        "terme": "Canaan",
+        "definition": "Ancien nom de la région de la Palestine."
+      },
+      {
+        "terme": "Phéniciens",
+        "definition": "Peuple de marins et de marchands de la côte."
+      },
+      {
+        "terme": "Alphabet",
+        "definition": "Ensemble de lettres notant les sons d’une langue."
+      },
+      {
+        "terme": "Monothéisme",
+        "definition": "Croyance en un Dieu unique."
+      },
+      {
+        "terme": "Polythéisme",
+        "definition": "Croyance en plusieurs dieux."
+      },
+      {
+        "terme": "Temple",
+        "definition": "Grand sanctuaire dédié à un dieu."
+      },
+      {
+        "terme": "Torah",
+        "definition": "Texte sacré central de la Bible hébraïque."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le monothéisme ?",
+        "back": "La croyance en un Dieu unique."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le polythéisme ?",
+        "back": "La croyance en plusieurs dieux."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où se trouve la Palestine ?",
+        "back": "Sur la côte orientale de la Méditerranée, entre Égypte et Mésopotamie."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Que transmettent les Phéniciens ?",
+        "back": "Un alphabet de 22 signes, ancêtre de nos alphabets."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle est la capitale des Hébreux ?",
+        "back": "Jérusalem, avec le premier Temple."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui sont David et Salomon ?",
+        "back": "Des rois des Hébreux vers le Xe siècle av. J.-C."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les civilisations antiques de l’Asie",
+    "resume_court": "Situer la Palestine, terre étroite entre l’Égypte et la Mésopotamie, comprendre pourquoi elle est convoitée, découvrir l’alphabet des Phéniciens et leurs voyages en Méditerranée, puis l’histoire des Hébreux, de Jérusalem et de leur religion monothéiste.",
+    "schemas": [
+      {
+        "id": "6h-14-palestine",
+        "titre": "La Palestine : carrefour, alphabet et monothéisme",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Palestine, carrefour entre l’Égypte à l’ouest-sud et la Mésopotamie à l’est ; deux héritages : l’alphabet phénicien de 22 lettres diffusé par Tyr, Sidon et Byblos, et le monothéisme des Hébreux autour de Jérusalem avec les rois David et Salomon vers le Xe siècle avant J.-C.\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Palestine : un carrefour entre Afrique et Asie</text>\n  <rect x=\"20\" y=\"50\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Égypte</text><text x=\"95\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Afrique</text><text x=\"95\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">hiéroglyphes</text>\n  <rect x=\"550\" y=\"50\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"625\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mésopotamie</text><text x=\"625\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Asie</text><text x=\"625\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cunéiforme</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Palestine (Canaan)</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">côte de la Méditerranée</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terre étroite entre deux mondes</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très convoitée</text>\n  <line x1=\"172\" y1=\"85\" x2=\"234\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"234,77 248,85 234,93\" fill=\"#0F172A\"/>\n  <line x1=\"550\" y1=\"85\" x2=\"472\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"486,77 472,85 486,93\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les Phéniciens (nord, sur la côte)</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cités : Tyr, Sidon, Byblos</text><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">navigateurs et marchands</text><text x=\"185\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">alphabet de 22 signes (consonnes)</text><text x=\"185\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transmis aux Grecs</text><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ancêtre de nos alphabets</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les Hébreux (autour de Jérusalem)</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un seul Dieu : monothéisme</text><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Xe siècle av. J.-C. : David, Salomon</text><text x=\"535\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premier Temple à Jérusalem</text><text x=\"535\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">textes réunis dans la Bible hébraïque</text><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">judaïsme</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La Palestine relie l’Égypte et la Mésopotamie."
+          },
+          {
+            "num": 2,
+            "label": "Les Phéniciens diffusent l’alphabet de 22 signes."
+          },
+          {
+            "num": 3,
+            "label": "Les Hébreux, autour de Jérusalem, pratiquent le monothéisme."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-15-enquete-monotheisme",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 15,
+    "titre_chapitre": "Enquête sur le foyer des religions monothéistes (activité complémentaire)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Situer le foyer des trois religions monothéistes.",
+      "Associer chaque religion à son livre sacré.",
+      "Appliquer les étapes d’une enquête historique.",
+      "Donner des exemples de respect et de dialogue au Sénégal."
+    ],
+    "prerequis": [
+      "Savoir définir monothéisme et polythéisme.",
+      "Connaître la Palestine antique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le livre sacré de l’islam est :",
+        "options": [
+          "le Coran",
+          "la Torah",
+          "le Code d’Hammourabi",
+          "le papyrus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est transmis en arabe."
+      },
+      {
+        "question": "Les trois religions monothéistes sont nées :",
+        "options": [
+          "au Proche-Orient",
+          "en Amérique",
+          "en Antarctique",
+          "en Australie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Palestine et péninsule Arabique."
+      },
+      {
+        "question": "Un historien doit comparer les points de vue :",
+        "options": [
+          "avec objectivité",
+          "avec colère",
+          "au hasard",
+          "sans lire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans prendre parti."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le foyer des trois religions monothéistes",
+        "introduction": [
+          "Une **enquête historique** commence toujours par une question. Ici, la question est : d’où viennent le judaïsme, le christianisme et l’islam, et qu’ont-ils en commun ? Dans cette leçon, nous apprenons à observer ces trois religions comme le fait un historien : avec **respect** et **objectivité**, sans juger ni prendre parti."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un foyer au Proche-Orient",
+            "contenu": [
+              "Le **Proche-Orient** désigne l’ensemble des pays situés à l’est de la Méditerranée : la Palestine, la Syrie, l’Irak, mais aussi la **péninsule Arabique**. C’est le **foyer** de trois grandes religions monothéistes, c’est-à-dire de trois religions qui croient en un **Dieu unique**. Un foyer est le lieu où quelque chose est né avant de se répandre ailleurs.",
+              "Le **judaïsme** naît chez les Hébreux, autour de Jérusalem, comme on l’a vu au chapitre précédent. Son livre sacré est la **Torah**. Le **christianisme** apparaît au Ier siècle de notre ère en Palestine, autour de Jésus de Nazareth. Son livre sacré est la **Bible**, qui rassemble l’Ancien et le Nouveau Testament. L’**islam** apparaît au VIIe siècle en Arabie, à La Mecque et à Médine, autour du prophète Mohammed, et son livre sacré est le **Coran**. En 622, l’Hégire, le départ de La Mecque vers Médine, marque le début du calendrier musulman.",
+              "Chacune possède aussi son lieu de culte : la synagogue pour le judaïsme, l’église pour le christianisme, la mosquée pour l’islam. Ces religions se sont ensuite diffusées sur plusieurs continents. L’islam et le christianisme sont arrivés en Afrique de l’Ouest à des époques différentes, par le commerce, par la navigation et par la rencontre des peuples. Aujourd’hui, des millions d’Africains les pratiquent, parfois dans la même famille."
+            ],
+            "attention": "Méthode et pièges fréquents : à l’école, on étudie les religions comme des faits d’histoire, sans dire laquelle est « meilleure ». Ne confonds pas le livre sacré (Torah, Bible, Coran) et le lieu de culte (synagogue, église, mosquée). Pour une date, précise toujours avant ou après J.-C.",
+            "tableau": {
+              "titre": "Les trois religions monothéistes",
+              "headers": [
+                "Religion",
+                "Livre sacré",
+                "Lieu et époque d’apparition"
+              ],
+              "rows": [
+                [
+                  "Judaïsme",
+                  "la Torah",
+                  "Palestine, autour de Jérusalem (Antiquité)"
+                ],
+                [
+                  "Christianisme",
+                  "la Bible",
+                  "Palestine, Ier siècle apr. J.-C."
+                ],
+                [
+                  "Islam",
+                  "le Coran",
+                  "Arabie, VIIe siècle apr. J.-C."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des points communs et des valeurs partagées",
+            "contenu": [
+              "Les trois religions partagent la foi en un **Dieu unique et créateur**. Elles se réfèrent aussi au patriarche **Abraham**, appelé **Ibrahim** en arabe. Elles recommandent des valeurs morales proches : la **justice**, la **solidarité** avec les pauvres, le respect des parents et d’autrui, l’honnêteté. Cela n’empêche pas qu’elles aient chacune leurs croyances, leurs textes et leurs pratiques propres. L’historien note les ressemblances comme les différences, sans les cacher.",
+              "Jérusalem est une ville sainte pour les trois religions, ce qui explique son importance dans l’histoire et dans l’actualité. Savoir cela aide à comprendre pourquoi la ville est si chargée de mémoire et pourquoi il est essentiel de parler de ces sujets avec calme et respect."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-15-monotheismes"
+        ]
+      },
+      {
+        "titre": "Mener une enquête et vivre ensemble au Sénégal",
+        "introduction": [
+          "Pour que l’enquête soit sérieuse, il faut une méthode. Elle sert à étudier les religions, mais aussi n’importe quel autre sujet d’histoire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La méthode d’enquête",
+            "contenu": [
+              "On suit quatre étapes. Premièrement, on formule une **question précise**, par exemple « Pourquoi Jérusalem est-elle une ville sainte pour trois religions ? » plutôt que « Parle des religions ». Deuxièmement, on interroge des **sources fiables** : cartes, frises, textes reconnus, manuels, musées, personnes compétentes. On évite les rumeurs et les images sans origine. Troisièmement, on **compare** les points de vue avec objectivité, en notant ce qui est commun et ce qui est différent. Enfin, on **conclut** par une phrase claire qui répond à la question de départ.",
+              "Un bon enquêteur sépare toujours trois choses : ce que dit le document, ce qu’il pense lui-même et ce qu’il ne sait pas encore. Il écrit ses sources, relit ses notes et accepte de changer d’avis si les documents le montrent. Cette rigueur est la même que pour l’étude d’une pyramide ou d’une stèle d’Axoum.",
+              "Prenons un petit exemple de classe à Thiès. Les élèves choisissent la question « Où sont nées les trois religions monothéistes ? ». Ils cherchent une carte du Proche-Orient dans leur manuel, lisent un court texte sur chaque religion, puis remplissent un tableau avec trois colonnes : le nom, le livre sacré et le lieu de naissance. Pour finir, ils rédigent deux phrases de conclusion et citent leurs sources. Chaque groupe présente son tableau devant la classe, et les camarades posent des questions avec courtoisie."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Formuler une bonne question d’enquête",
+                "enonce": "Transforme la demande « Parle de Jérusalem » en question d’enquête précise.",
+                "etapes": [
+                  "Choisir un angle : la religion, la politique ou la géographie.",
+                  "Poser une question qui appelle une réponse sourcée : « Quels peuples ont gouverné Jérusalem dans l’Antiquité, et pourquoi la ville était-elle importante ? »"
+                ],
+                "conclusion": "Une bonne question est précise, limitée dans le temps et dans l’espace, et on peut y répondre avec des documents."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Respect et dialogue au Sénégal",
+            "contenu": [
+              "Au Sénégal, la grande majorité de la population est musulmane, et une minorité est chrétienne. Les deux communautés vivent ensemble dans un esprit de **respect** et de **dialogue**. Les fêtes sont souvent partagées : à la Tabaski comme à Noël ou à Pâques, des familles invitent leurs voisins d’une autre religion et échangent des plats. Des pèlerinages comme le **Magal de Touba**, chez les musulmans, ou le pèlerinage marial de **Popenguine**, chez les catholiques, rassemblent chaque année des foules considérables et sont respectés par tous.",
+              "À **Joal-Fadiouth**, des musulmans et des chrétiens reposent dans le même cimetière, sur l’île aux coquillages. Le premier président du pays, Léopold Sédar Senghor, était catholique, dans un pays à majorité musulmane. Ces exemples montrent que la foi en un Dieu unique, la solidarité et la justice peuvent rapprocher les croyants plutôt que les opposer."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Livres sacrés",
+        "enonce": "Associe chaque religion à son livre sacré : judaïsme, christianisme, islam.",
+        "corrige_etapes": [
+          "Judaïsme : la Torah (au cœur de la Bible hébraïque).",
+          "Christianisme : la Bible (Ancien et Nouveau Testament).",
+          "Islam : le Coran."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Dialogue au Sénégal",
+        "enonce": "Donne un exemple concret de solidarité ou de dialogue entre religions au Sénégal.",
+        "corrige_etapes": [
+          "Des familles musulmanes et chrétiennes partagent des repas lors de la Tabaski, de Noël ou de Pâques.",
+          "À Joal-Fadiouth, musulmans et chrétiens reposent dans le même cimetière.",
+          "Ces pratiques montrent le respect mutuel et la solidarité, qui sont des valeurs communes aux religions monothéistes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Situer et dater",
+        "enonce": "Complète : le judaïsme naît autour de ..., le christianisme apparaît en ... au Ier siècle, l’islam apparaît en ... au VIIe siècle.",
+        "corrige_etapes": [
+          "Le judaïsme naît autour de Jérusalem, chez les Hébreux.",
+          "Le christianisme apparaît en Palestine au Ier siècle après J.-C.",
+          "L’islam apparaît en Arabie (La Mecque et Médine) au VIIe siècle après J.-C."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Poser des questions d’enquête",
+        "enonce": "Formule deux questions d’enquête pour mieux comprendre l’histoire de Jérusalem dans l’Antiquité.",
+        "corrige_etapes": [
+          "Exemple 1 : « Qui a construit le premier Temple de Jérusalem, et à quelle époque ? »",
+          "Exemple 2 : « Pourquoi Jérusalem a-t-elle été si souvent conquise par de grandes puissances ? »",
+          "Chaque question est précise et on peut y répondre avec des documents fiables : textes, cartes, frises, fouilles archéologiques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Écarts de dates",
+        "enonce": "Le christianisme apparaît au Ier siècle après J.-C. et l’islam au VIIe siècle, avec l’Hégire en 622. 1) Combien d’années séparent l’an 1 de l’Hégire (622) ? 2) Combien d’années se sont écoulées depuis l’Hégire jusqu’en 2026 ?",
+        "corrige_etapes": [
+          "1) De l’an 1 à l’an 622 : $622 - 1 = 621$ ans environ.",
+          "2) De 622 à 2026 : $2026 - 622 = 1404$ ans.",
+          "3) Dans les deux cas, on soustrait les années, car on est après J.-C. : on ne s’inverse pas comme pour une date avant J.-C."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le foyer des monothéismes",
+        "enonce": "Sujet : Le Proche-Orient est le foyer de trois religions monothéistes. a) Que signifie monothéiste ? b) Cite les trois religions et leurs livres sacrés. c) Donne deux valeurs communes. d) Donne un exemple de respect entre croyants au Sénégal.",
+        "corrige_etapes": [
+          "a) Qui croit en un Dieu unique.",
+          "b) Judaïsme (Torah), christianisme (Bible), islam (Coran).",
+          "c) Par exemple la justice et la solidarité, ainsi que le respect d’autrui.",
+          "d) Le partage des fêtes entre familles de religions différentes, ou le cimetière commun de Joal-Fadiouth."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les trois religions monothéistes sont :",
+        "options": [
+          "judaïsme, christianisme, islam",
+          "seulement le judaïsme",
+          "les religions grecques",
+          "les religions égyptiennes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles croient en un Dieu unique."
+      },
+      {
+        "question": "Le livre sacré du judaïsme est :",
+        "options": [
+          "la Torah",
+          "le Coran",
+          "la Bible chrétienne seule",
+          "le papyrus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la Bible hébraïque."
+      },
+      {
+        "question": "Le livre sacré de l’islam est :",
+        "options": [
+          "le Coran",
+          "la Torah",
+          "le Code d’Hammourabi",
+          "un manuel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transmis en arabe."
+      },
+      {
+        "question": "Le livre sacré du christianisme est :",
+        "options": [
+          "la Bible",
+          "le Coran",
+          "la Torah seule",
+          "un conte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancien et Nouveau Testament."
+      },
+      {
+        "question": "Abraham s’appelle en arabe :",
+        "options": [
+          "Ibrahim",
+          "Moussa",
+          "Salomon",
+          "David"
+        ],
+        "correctIndex": 0,
+        "explanation": "Référence commune aux trois religions."
+      },
+      {
+        "question": "L’islam apparaît en :",
+        "options": [
+          "Arabie",
+          "Chine",
+          "Amérique",
+          "Australie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au VIIe siècle apr. J.-C."
+      },
+      {
+        "question": "Une enquête commence par :",
+        "options": [
+          "une question précise",
+          "une conclusion",
+          "une rumeur",
+          "un dessin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Première étape."
+      },
+      {
+        "question": "Des sources fiables sont :",
+        "options": [
+          "des documents reconnus",
+          "des rumeurs",
+          "des images sans origine",
+          "des devinettes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Textes, cartes, frises."
+      },
+      {
+        "question": "Dans une enquête, on compare les points de vue :",
+        "options": [
+          "avec objectivité",
+          "avec colère",
+          "sans lire",
+          "en se moquant"
+        ],
+        "correctIndex": 0,
+        "explanation": "On respecte toutes les croyances."
+      },
+      {
+        "question": "Le Magal de Touba est :",
+        "options": [
+          "un pèlerinage musulman",
+          "un pèlerinage catholique",
+          "une bataille",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il rassemble de très nombreux fidèles."
+      },
+      {
+        "question": "Joal-Fadiouth est connue pour :",
+        "options": [
+          "son cimetière commun de musulmans et de chrétiens",
+          "ses pyramides",
+          "son désert",
+          "ses volcans"
+        ],
+        "correctIndex": 0,
+        "explanation": "Symbole de convivialité."
+      }
+    ],
+    "fiche_memo": [
+      "Proche-Orient : foyer du judaïsme, du christianisme et de l’islam.",
+      "Livres sacrés : Torah (judaïsme), Bible (christianisme), Coran (islam).",
+      "Abraham (Ibrahim) : référence commune aux trois religions.",
+      "Valeurs communes : un Dieu unique, justice, solidarité, respect d’autrui.",
+      "Enquête : question précise, sources fiables, comparaison objective, conclusion.",
+      "Sénégal : respect, dialogue et fêtes partagées entre musulmans et chrétiens."
+    ],
+    "lexique": [
+      {
+        "terme": "Foyer",
+        "definition": "Lieu où une religion ou une civilisation est née."
+      },
+      {
+        "terme": "Monothéisme",
+        "definition": "Croyance en un Dieu unique."
+      },
+      {
+        "terme": "Torah",
+        "definition": "Livre sacré du judaïsme."
+      },
+      {
+        "terme": "Bible",
+        "definition": "Livre sacré du christianisme."
+      },
+      {
+        "terme": "Coran",
+        "definition": "Livre sacré de l’islam."
+      },
+      {
+        "terme": "Enquête",
+        "definition": "Recherche méthodique à partir de questions et de sources."
+      },
+      {
+        "terme": "Objectivité",
+        "definition": "Attitude qui consiste à ne pas prendre parti."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un foyer religieux ?",
+        "back": "Le lieu où une religion est née avant de se diffuser."
+      },
+      {
+        "tag": "Livre",
+        "front": "Quel est le livre sacré du judaïsme ?",
+        "back": "La Torah."
+      },
+      {
+        "tag": "Livre",
+        "front": "Quel est le livre sacré de l’islam ?",
+        "back": "Le Coran."
+      },
+      {
+        "tag": "Livre",
+        "front": "Quel est le livre sacré du christianisme ?",
+        "back": "La Bible."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est la référence commune aux trois religions ?",
+        "back": "Abraham, appelé Ibrahim en arabe."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quelles sont les étapes d’une enquête ?",
+        "back": "Question, sources fiables, comparaison, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les civilisations antiques de l’Asie",
+    "resume_court": "Mener une petite enquête historique sur le Proche-Orient, foyer du judaïsme, du christianisme et de l’islam : apprendre à poser une question, choisir des sources fiables, comparer sans juger, repérer les points communs et illustrer le dialogue entre religions au Sénégal.",
+    "schemas": [
+      {
+        "id": "6h-15-monotheismes",
+        "titre": "Les trois religions monothéistes et la méthode d’enquête",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des trois religions monothéistes : judaïsme (Torah), christianisme (Bible), islam (Coran), avec Abraham ou Ibrahim comme référence commune, et les quatre étapes d’une enquête : question, sources, comparaison, conclusion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois religions monothéistes, un foyer commun</text>\n  <rect x=\"230\" y=\"36\" width=\"260\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Abraham (Ibrahim)</text><text x=\"360\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">référence commune aux trois religions</text>\n  <line x1=\"300\" y1=\"92\" x2=\"130\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"360\" y1=\"92\" x2=\"360\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"420\" y1=\"92\" x2=\"590\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"20\" y=\"124\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Judaïsme</text><text x=\"130\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livre : la Torah</text><text x=\"130\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né chez les Hébreux</text><text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jérusalem, Xe s. av. J.-C.</text>\n  <rect x=\"250\" y=\"124\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Christianisme</text><text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livre : la Bible</text><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né en Palestine</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ier siècle apr. J.-C.</text>\n  <rect x=\"480\" y=\"124\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Islam</text><text x=\"590\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livre : le Coran</text><text x=\"590\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né en Arabie</text><text x=\"590\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">VIIe siècle apr. J.-C.</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mener une enquête en quatre étapes</text>\n  <rect x=\"20\" y=\"262\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1. Question</text><text x=\"95\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">précise</text>\n  <line x1=\"172\" y1=\"288\" x2=\"182\" y2=\"288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"182,280 196,288 182,296\" fill=\"#0F172A\"/>\n  <rect x=\"198\" y=\"262\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"273\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">2. Sources</text><text x=\"273\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fiables</text>\n  <line x1=\"350\" y1=\"288\" x2=\"360\" y2=\"288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"360,280 374,288 360,296\" fill=\"#0F172A\"/>\n  <rect x=\"376\" y=\"262\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"451\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">3. Comparer</text><text x=\"451\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avec objectivité</text>\n  <line x1=\"528\" y1=\"288\" x2=\"538\" y2=\"288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"538,280 552,288 538,296\" fill=\"#0F172A\"/>\n  <rect x=\"554\" y=\"262\" width=\"146\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"627\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">4. Conclure</text><text x=\"627\" y=\"301\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">en une phrase</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Abraham (Ibrahim) est une référence commune aux trois religions."
+          },
+          {
+            "num": 2,
+            "label": "Torah, Bible et Coran : trois livres sacrés différents."
+          },
+          {
+            "num": 3,
+            "label": "Enquête en quatre étapes : question, sources, comparaison, conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

@@ -1,0 +1,448 @@
+{
+  "id": "6eme-hist-14-palestine",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 14,
+  "titre_chapitre": "La Palestine : cadre géographique et historique, civilisation",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer la Palestine et expliquer son rôle de carrefour.",
+    "Décrire l’alphabet phénicien et son importance.",
+    "Présenter les Hébreux, Jérusalem et le monothéisme.",
+    "Distinguer polythéisme et monothéisme."
+  ],
+  "prerequis": [
+    "Connaître l’Égypte et la Mésopotamie.",
+    "Savoir lire une frise chronologique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les Phéniciens sont connus pour :",
+      "options": [
+        "leur alphabet et leur commerce maritime",
+        "leurs pyramides",
+        "leurs cathédrales",
+        "leurs fusées"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tyr, Sidon et Byblos sont leurs cités."
+    },
+    {
+      "question": "Le monothéisme est la croyance en :",
+      "options": [
+        "un seul Dieu",
+        "plusieurs dieux",
+        "aucun dieu",
+        "les astres seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mono veut dire « un seul »."
+    },
+    {
+      "question": "La capitale des Hébreux est :",
+      "options": [
+        "Jérusalem",
+        "Dakar",
+        "Thèbes",
+        "Rome"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ville sainte dès l’Antiquité."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un carrefour entre deux continents",
+      "introduction": [
+        "Sur la côte orientale de la mer Méditerranée se trouve une petite région appelée **Canaan**, puis **Palestine**. Sa surface est réduite, mais sa position est exceptionnelle : elle forme un pont entre l’**Afrique** (l’Égypte) et l’**Asie** (la Mésopotamie)."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le cadre géographique",
+          "contenu": [
+            "La Palestine est une bande de terre étroite, entre la **Méditerranée** à l’ouest et le désert à l’est. Elle comprend une plaine côtière, des collines et la vallée du **Jourdain**, un fleuve qui se jette dans la mer Morte. Le climat est de type méditerranéen : les hivers sont doux et pluvieux, les étés chauds et secs. On y cultive le blé, l’olivier et la vigne.",
+            "Toutes les routes entre l’Égypte et la Mésopotamie passent par cette région. Les caravanes, les armées et les marchands la traversent. Cette situation est une chance, car elle permet les échanges de produits, de techniques et d’idées. Les villes de la côte, comme celles des Phéniciens, vivent du commerce, tandis que l’intérieur vit de l’élevage et de l’agriculture. Mais c’est aussi un danger : les grandes puissances voisines veulent la contrôler et les guerres y sont fréquentes. Les pharaons d’Égypte, les rois de Mésopotamie puis d’autres empires l’envahissent tour à tour.",
+            "On peut comparer ce rôle à celui de Dakar aujourd’hui : la ville est un carrefour entre l’Afrique, l’Europe et l’Amérique, avec un grand port et un aéroport international, et c’est pour cela que beaucoup de personnes et de marchandises y passent."
+          ],
+          "attention": "Méthode et pièges fréquents : situe toujours une région par rapport à ses voisins (mer, continents, civilisations proches). Ne confonds pas les Phéniciens (un peuple de marins sur la côte) et les Hébreux (un peuple lié à Jérusalem et à une religion).",
+          "tableau": {
+            "titre": "Un carrefour très convoité",
+            "headers": [
+              "Voisin",
+              "Direction",
+              "Ce qu’il apporte ou veut"
+            ],
+            "rows": [
+              [
+                "Égypte",
+                "sud-ouest",
+                "blé, objets, armées des pharaons"
+              ],
+              [
+                "Mésopotamie",
+                "est",
+                "caravanes, écriture cunéiforme, conquêtes"
+              ],
+              [
+                "Méditerranée",
+                "ouest",
+                "navires, commerce, colonies"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les Phéniciens et leur alphabet",
+          "contenu": [
+            "Dans le nord de la côte vivent les **Phéniciens**, regroupés dans des cités indépendantes comme **Tyr**, **Sidon** et **Byblos**. Ils manquent de terres cultivables, mais possèdent de bons ports et du bois de cèdre pour construire des navires. Ils deviennent d’excellents **navigateurs** et **marchands**. Ils fondent des comptoirs sur tout le pourtour de la Méditerranée, jusqu’en Afrique du Nord : c’est ainsi que Carthage, étudiée au chapitre 11, est une ancienne colonie phénicienne.",
+            "Pour tenir leurs comptes, ils simplifient l’écriture. Ils inventent un **alphabet de 22 signes**, qui notent chacun un son, uniquement des consonnes. Au lieu de centaines de signes comme les hiéroglyphes, il suffit d’apprendre 22 lettres : lire et écrire deviennent beaucoup plus accessibles. Les Grecs reprennent cet alphabet en y ajoutant des voyelles, puis les Romains le transforment à leur tour : il est l’**ancêtre de l’alphabet latin** que nous utilisons aujourd’hui.",
+            "Au Sénégal, le wolof s’écrit aujourd’hui avec l’alphabet latin, mais il a aussi longtemps été écrit en caractères arabes, ce que l’on appelle l’**ajami**. Cela montre qu’un même alphabet peut servir à noter des langues très différentes : on adapte les lettres aux sons de la langue."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-14-palestine"
+      ]
+    },
+    {
+      "titre": "Les Hébreux et le monothéisme",
+      "introduction": [
+        "Au sud de la côte, autour de Jérusalem, se développe un autre peuple qui va marquer l’histoire : les Hébreux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les Hébreux et Jérusalem",
+          "contenu": [
+            "Les Hébreux sont à l’origine un peuple de pasteurs semi-nomades. Selon leurs textes, leur ancêtre est **Abraham**. Après un séjour en Égypte et un long retour, ils s’installent en Canaan et s’organisent en royaume. Vers le **Xe siècle av. J.-C.**, sous les rois **David** puis **Salomon**, **Jérusalem** devient la capitale politique et religieuse. Salomon y fait construire le premier **Temple**, un grand sanctuaire dédié à leur Dieu.",
+            "Après Salomon, le royaume se divise en deux, puis il est conquis par de grandes puissances de la région. Une partie des habitants est déportée à Babylone, ce qui renforce leur attachement à leur foi et à leurs textes. Les Hébreux conservent leur identité malgré les épreuves : c’est ce qui explique la solidité de leur tradition religieuse.",
+            "La vie quotidienne repose sur l’élevage de moutons et de chèvres, la culture des céréales, de l’olivier et de la vigne. Les familles sont organisées en tribus, et le repos du septième jour, le sabbat, rythme la semaine. Comme les griots en Afrique de l’Ouest, des conteurs transmettent longtemps les récits de génération en génération avant qu’ils ne soient mis par écrit : l’oral et l’écrit se complètent."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le monothéisme et la Bible hébraïque",
+          "contenu": [
+            "Dans l’Antiquité, presque tous les peuples sont **polythéistes** : les Égyptiens, les Mésopotamiens, les Grecs et les Romains honorent plusieurs dieux. Les Hébreux, eux, sont **monothéistes** : ils adorent un **Dieu unique**, créateur du monde. Le **judaïsme** est la première grande religion monothéiste de l’histoire.",
+            "Les textes sacrés et les récits historiques sont rassemblés dans la **Bible hébraïque**, dont le cœur est la **Torah**. Ces écrits donnent des lois morales, des récits, des prières et des poèmes. Ils seront à l’origine d’autres traditions religieuses, comme on le verra dans le chapitre suivant sur le christianisme et l’islam. Pour l’historien, la Bible est une **source** précieuse : elle raconte le passé selon la foi de ceux qui l’ont écrite, il faut donc la croiser avec d’autres documents, comme les fouilles archéologiques."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux alphabets",
+              "enonce": "L’alphabet phénicien a 22 lettres et l’alphabet français 26. Quel est l’écart ?",
+              "etapes": [
+                "On soustrait le plus petit nombre du plus grand.",
+                "$26 - 22 = 4$."
+              ],
+              "conclusion": "Le français compte 4 lettres de plus que l’alphabet phénicien."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Polythéisme et monothéisme",
+      "enonce": "Explique la différence entre polythéisme et monothéisme.",
+      "corrige_etapes": [
+        "Le polythéisme est la croyance en plusieurs dieux (comme en Égypte, en Mésopotamie, en Grèce ou à Rome).",
+        "Le monothéisme est la croyance en un seul Dieu, créateur du monde.",
+        "Les Hébreux sont les premiers à pratiquer un monothéisme durable : c’est l’origine du judaïsme."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Un alphabet plus simple",
+      "enonce": "Pourquoi l’alphabet phénicien (22 lettres) était-il plus facile à apprendre que les hiéroglyphes (des centaines de signes) ?",
+      "corrige_etapes": [
+        "Il suffit de retenir 22 signes, qui notent chacun un son, au lieu de plusieurs centaines de signes.",
+        "On peut écrire n’importe quel mot en combinant les lettres.",
+        "Écrire n’est plus réservé à des scribes formés pendant de longues années : le commerce et la lecture se répandent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Une région convoitée",
+      "enonce": "Pourquoi cette région était-elle très convoitée dans l’Antiquité ?",
+      "corrige_etapes": [
+        "Elle se trouve entre l’Égypte et la Mésopotamie : toutes les routes de commerce et de guerre y passent.",
+        "Elle possède des ports sur la Méditerranée et des terres cultivables.",
+        "Les grandes puissances veulent la contrôler, ce qui provoque de nombreuses guerres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Alphabets et langues",
+      "enonce": "Les Phéniciens diffusent un alphabet de 22 lettres, ancêtre de nos alphabets. Au Sénégal, le wolof s’écrit aujourd’hui avec l’alphabet latin ; il a aussi longtemps été écrit en caractères arabes, ce que l’on appelle l’« ajami ». 1) L’alphabet français compte 26 lettres. Calcule l’écart avec l’alphabet phénicien. 2) Pourquoi un alphabet de peu de signes est-il plus facile à apprendre que l’écriture hiéroglyphique ? 3) Que montre l’ajami sur les alphabets ?",
+      "corrige_etapes": [
+        "1) $26 - 22 = 4$ : le français a 4 lettres de plus.",
+        "2) Il y a peu de signes à mémoriser, et chaque signe correspond à un son : on peut écrire tous les mots en les combinant.",
+        "3) Un même alphabet peut servir à écrire plusieurs langues : on adapte les lettres aux sons de la langue, comme l’arabe pour le wolof."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Dater les rois hébreux",
+      "enonce": "David et Salomon règnent vers le Xe siècle av. J.-C., c’est-à-dire entre 1000 et 900 av. J.-C. 1) Combien de siècles nous séparent du Xe siècle av. J.-C. (nous sommes au XXIe siècle) ? 2) Ce siècle est-il avant ou après la fondation de Carthage vers 814 av. J.-C. ?",
+      "corrige_etapes": [
+        "1) Du Xe siècle av. J.-C. au Ier siècle apr. J.-C., il y a 10 siècles, puis 20 siècles jusqu’à l’an 2000 : environ 30 siècles, donc près de 3 000 ans.",
+        "2) Le Xe siècle av. J.-C. est avant 814 av. J.-C., car 1000 est plus ancien que 814.",
+        "3) Rappel : avant J.-C., plus le nombre est grand, plus la date est ancienne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la Palestine antique",
+      "enonce": "Sujet : La Palestine est une terre étroite entre l’Égypte et la Mésopotamie. a) Situe-la. b) Qui sont les Phéniciens et que nous ont-ils transmis ? c) Qui sont les Hébreux et quelle est leur religion ? d) Pourquoi dit-on que la Palestine est un carrefour ?",
+      "corrige_etapes": [
+        "a) Elle est sur la côte orientale de la Méditerranée, entre l’Afrique (Égypte) et l’Asie (Mésopotamie).",
+        "b) Des marins et marchands de Tyr, Sidon et Byblos ; ils ont transmis un alphabet de 22 signes, ancêtre de nos alphabets.",
+        "c) Un peuple installé autour de Jérusalem, qui pratique le judaïsme, religion monothéiste.",
+        "d) Parce que les routes de commerce, les armées et les idées passent par elle entre trois mondes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La Palestine est située :",
+      "options": [
+        "sur la côte orientale de la Méditerranée",
+        "en Amérique",
+        "au pôle Nord",
+        "en Australie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre Afrique et Asie."
+    },
+    {
+      "question": "Les Phéniciens sont :",
+      "options": [
+        "des marins et marchands",
+        "des pharaons",
+        "des empereurs romains",
+        "des moines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tyr, Sidon, Byblos."
+    },
+    {
+      "question": "L’alphabet phénicien compte :",
+      "options": [
+        "22 signes",
+        "100 signes",
+        "700 signes",
+        "5 signes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seulement des consonnes."
+    },
+    {
+      "question": "Les Grecs reprennent l’alphabet :",
+      "options": [
+        "des Phéniciens",
+        "des Égyptiens",
+        "des Aztèques",
+        "des Chinois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Et ajoutent les voyelles."
+    },
+    {
+      "question": "Le monothéisme est la croyance en :",
+      "options": [
+        "un seul Dieu",
+        "plusieurs dieux",
+        "les ancêtres seulement",
+        "la nature seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mono signifie un seul."
+    },
+    {
+      "question": "Le polythéisme est la croyance en :",
+      "options": [
+        "plusieurs dieux",
+        "un seul Dieu",
+        "aucun dieu",
+        "un roi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poly signifie plusieurs."
+    },
+    {
+      "question": "Les rois David et Salomon règnent vers :",
+      "options": [
+        "le Xe siècle av. J.-C.",
+        "le XXe siècle apr. J.-C.",
+        "le IIIe siècle apr. J.-C.",
+        "l’an 2000"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Jérusalem."
+    },
+    {
+      "question": "Salomon fait construire :",
+      "options": [
+        "le premier Temple de Jérusalem",
+        "les pyramides",
+        "la ziggourat d’Ur",
+        "le port de Carthage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un grand sanctuaire."
+    },
+    {
+      "question": "La Bible hébraïque est centrée sur :",
+      "options": [
+        "la Torah",
+        "le Code d’Hammourabi",
+        "les hiéroglyphes",
+        "le Coran"
+      ],
+      "correctIndex": 0,
+      "explanation": "Texte sacré du judaïsme."
+    },
+    {
+      "question": "Le judaïsme est :",
+      "options": [
+        "la première grande religion monothéiste",
+        "une religion polythéiste",
+        "une langue",
+        "un peuple de marins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il naît chez les Hébreux."
+    },
+    {
+      "question": "L’ajami est :",
+      "options": [
+        "l’écriture du wolof en caractères arabes",
+        "un dieu",
+        "un fleuve",
+        "un monument"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exemple d’un alphabet adapté."
+    }
+  ],
+  "fiche_memo": [
+    "Palestine : carrefour entre l’Égypte (Afrique) et la Mésopotamie (Asie).",
+    "Phéniciens : Tyr, Sidon, Byblos ; marins, marchands, colonies dont Carthage.",
+    "Alphabet phénicien : 22 signes, ancêtre de nos alphabets.",
+    "Hébreux : Jérusalem, David et Salomon (Xe siècle av. J.-C.), premier Temple.",
+    "Monothéisme : un seul Dieu ; polythéisme : plusieurs dieux.",
+    "Bible hébraïque et Torah : textes sacrés, source à croiser avec l’archéologie."
+  ],
+  "lexique": [
+    {
+      "terme": "Canaan",
+      "definition": "Ancien nom de la région de la Palestine."
+    },
+    {
+      "terme": "Phéniciens",
+      "definition": "Peuple de marins et de marchands de la côte."
+    },
+    {
+      "terme": "Alphabet",
+      "definition": "Ensemble de lettres notant les sons d’une langue."
+    },
+    {
+      "terme": "Monothéisme",
+      "definition": "Croyance en un Dieu unique."
+    },
+    {
+      "terme": "Polythéisme",
+      "definition": "Croyance en plusieurs dieux."
+    },
+    {
+      "terme": "Temple",
+      "definition": "Grand sanctuaire dédié à un dieu."
+    },
+    {
+      "terme": "Torah",
+      "definition": "Texte sacré central de la Bible hébraïque."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le monothéisme ?",
+      "back": "La croyance en un Dieu unique."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le polythéisme ?",
+      "back": "La croyance en plusieurs dieux."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où se trouve la Palestine ?",
+      "back": "Sur la côte orientale de la Méditerranée, entre Égypte et Mésopotamie."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Que transmettent les Phéniciens ?",
+      "back": "Un alphabet de 22 signes, ancêtre de nos alphabets."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle est la capitale des Hébreux ?",
+      "back": "Jérusalem, avec le premier Temple."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui sont David et Salomon ?",
+      "back": "Des rois des Hébreux vers le Xe siècle av. J.-C."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les civilisations antiques de l’Asie",
+  "resume_court": "Situer la Palestine, terre étroite entre l’Égypte et la Mésopotamie, comprendre pourquoi elle est convoitée, découvrir l’alphabet des Phéniciens et leurs voyages en Méditerranée, puis l’histoire des Hébreux, de Jérusalem et de leur religion monothéiste.",
+  "schemas": [
+    {
+      "id": "6h-14-palestine",
+      "titre": "La Palestine : carrefour, alphabet et monothéisme",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Palestine, carrefour entre l’Égypte à l’ouest-sud et la Mésopotamie à l’est ; deux héritages : l’alphabet phénicien de 22 lettres diffusé par Tyr, Sidon et Byblos, et le monothéisme des Hébreux autour de Jérusalem avec les rois David et Salomon vers le Xe siècle avant J.-C.\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Palestine : un carrefour entre Afrique et Asie</text>\n  <rect x=\"20\" y=\"50\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Égypte</text><text x=\"95\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Afrique</text><text x=\"95\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">hiéroglyphes</text>\n  <rect x=\"550\" y=\"50\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"625\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mésopotamie</text><text x=\"625\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Asie</text><text x=\"625\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cunéiforme</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Palestine (Canaan)</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">côte de la Méditerranée</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terre étroite entre deux mondes</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très convoitée</text>\n  <line x1=\"172\" y1=\"85\" x2=\"234\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"234,77 248,85 234,93\" fill=\"#0F172A\"/>\n  <line x1=\"550\" y1=\"85\" x2=\"472\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"486,77 472,85 486,93\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les Phéniciens (nord, sur la côte)</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cités : Tyr, Sidon, Byblos</text><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">navigateurs et marchands</text><text x=\"185\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">alphabet de 22 signes (consonnes)</text><text x=\"185\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transmis aux Grecs</text><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ancêtre de nos alphabets</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les Hébreux (autour de Jérusalem)</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un seul Dieu : monothéisme</text><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Xe siècle av. J.-C. : David, Salomon</text><text x=\"535\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premier Temple à Jérusalem</text><text x=\"535\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">textes réunis dans la Bible hébraïque</text><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">judaïsme</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La Palestine relie l’Égypte et la Mésopotamie."
+        },
+        {
+          "num": 2,
+          "label": "Les Phéniciens diffusent l’alphabet de 22 signes."
+        },
+        {
+          "num": 3,
+          "label": "Les Hébreux, autour de Jérusalem, pratiquent le monothéisme."
+        }
+      ]
+    }
+  ]
+}

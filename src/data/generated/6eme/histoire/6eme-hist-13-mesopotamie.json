@@ -1,0 +1,459 @@
+{
+  "id": "6eme-hist-13-mesopotamie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 13,
+  "titre_chapitre": "La Mésopotamie : cadre géographique et historique, civilisation",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer la Mésopotamie et expliquer le rôle du Tigre et de l’Euphrate.",
+    "Décrire l’écriture cunéiforme et la comparer aux hiéroglyphes.",
+    "Présenter les cités-États, les ziggourats et le Code d’Hammourabi.",
+    "Citer ce que nous devons aux savants mésopotamiens."
+  ],
+  "prerequis": [
+    "Connaître la civilisation égyptienne.",
+    "Savoir calculer une durée avant J.-C."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les deux fleuves de la Mésopotamie sont :",
+      "options": [
+        "le Tigre et l’Euphrate",
+        "le Nil et le Niger",
+        "le Sénégal et la Gambie",
+        "le Rhin et le Rhône"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mésopotamie veut dire « entre les fleuves »."
+    },
+    {
+      "question": "L’écriture cunéiforme est gravée sur :",
+      "options": [
+        "des tablettes d’argile",
+        "du papyrus",
+        "du papier",
+        "des écrans"
+      ],
+      "correctIndex": 0,
+      "explanation": "On appuie un roseau taillé dans l’argile fraîche."
+    },
+    {
+      "question": "Hammourabi est :",
+      "options": [
+        "un roi de Babylone",
+        "un pharaon",
+        "un dieu grec",
+        "un scribe égyptien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est connu pour son code de lois."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un pays entre deux fleuves",
+      "introduction": [
+        "En Asie occidentale, dans l’actuel **Irak**, deux grands fleuves coulent presque parallèlement : le **Tigre** et l’**Euphrate**. Les Grecs ont appelé ce pays la **Mésopotamie**, c’est-à-dire « le pays entre les fleuves ». C’est ici que naissent, en même temps qu’en Égypte, certaines des toutes premières villes et des premiers États du monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le Croissant fertile et l’irrigation",
+          "contenu": [
+            "La Mésopotamie fait partie du **Croissant fertile**, une bande de terres cultivables en forme d’arc qui va du Nil jusqu’au golfe Persique en passant par le Levant. Autour de cette bande s’étendent des steppes et des déserts. Entre le Tigre et l’Euphrate, la terre est riche en limon déposé par les crues, mais la pluie est rare. Pour vivre, les habitants doivent donc **irriguer** leurs champs.",
+            "Les paysans creusent des **canaux**, construisent des digues et des réservoirs, et répartissent l’eau entre les villages. Ce travail demande de s’organiser : il faut des chefs, des règles et des gens chargés de compter les récoltes. C’est ainsi que naissent des villes et des États. La situation est différente de celle de l’Égypte : le Nil déborde presque toujours à la même date, alors que les deux fleuves mésopotamiens sont plus capricieux. Leurs crues peuvent être trop fortes et détruire les digues, ou trop faibles et laisser les champs secs. Les habitants doivent donc surveiller sans cesse l’eau et réparer les canaux.",
+            "On retrouve une logique comparable au Sénégal, dans la vallée du fleuve : autour de Podor ou de Richard-Toll, le riz est cultivé grâce à l’eau du fleuve et à des aménagements d’irrigation. Dans les deux cas, la présence d’un grand fleuve permet de nourrir beaucoup de monde, à condition de s’organiser pour partager l’eau."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas la Mésopotamie (en Asie, avec deux fleuves) et l’Égypte (en Afrique, avec un seul fleuve). Pour comparer, fais toujours un tableau avec les mêmes critères pour les deux civilisations.",
+          "tableau": {
+            "titre": "Deux civilisations nées près de grands fleuves",
+            "headers": [
+              "Critère",
+              "Égypte",
+              "Mésopotamie"
+            ],
+            "rows": [
+              [
+                "Fleuve(s)",
+                "le Nil",
+                "le Tigre et l’Euphrate"
+              ],
+              [
+                "Crue",
+                "régulière, chaque année",
+                "irrégulière, parfois violente"
+              ],
+              [
+                "Écriture",
+                "hiéroglyphes sur papyrus et sur pierre",
+                "cunéiforme sur tablettes d’argile"
+              ],
+              [
+                "Pouvoir",
+                "un pharaon pour tout le pays",
+                "des cités-États dirigées chacune par un roi"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les Sumériens et l’invention de l’écriture",
+          "contenu": [
+            "Dans le sud de la Mésopotamie vivent les **Sumériens**. Vers **3 300 av. J.-C.**, dans des villes comme Uruk, ils inventent l’**écriture cunéiforme**. Le mot « cunéiforme » vient du latin et signifie « en forme de coin ». Le scribe prend un morceau d’argile fraîche, en fait une **tablette**, puis appuie dessus avec un roseau taillé. Chaque appui laisse une petite marque en forme de coin, et la combinaison de ces coins forme un signe. Une fois sèche, la tablette se conserve très longtemps, ce qui explique que l’on en ait retrouvé des centaines de milliers.",
+            "Au début, l’écriture sert surtout à **compter** : le nombre de sacs de grain, de moutons ou de jarres d’huile qui entrent dans les magasins du temple. Elle sert ensuite à noter des contrats, des lettres, des poèmes et des lois. Comme en Égypte, le métier de **scribe** est très important, mais il demande des années d’école : il faut apprendre des centaines de signes. L’écriture cunéiforme est utilisée pendant plus de trois mille ans, pour plusieurs langues différentes."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-13-mesopotamie"
+      ]
+    },
+    {
+      "titre": "Cités-États, lois et savoirs",
+      "introduction": [
+        "La Mésopotamie n’est pas un royaume unique comme l’Égypte pharaonique : elle est divisée en nombreuses cités indépendantes, souvent rivales."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les cités-États et les ziggourats",
+          "contenu": [
+            "Les principales cités sont **Ur**, **Uruk**, **Lagash** et plus tard **Babylone**. Chacune est une **cité-État** : une ville entourée de champs, avec son propre roi, son armée et son dieu protecteur. Le roi rend la justice, dirige les travaux d’irrigation et commande l’armée. Les cités se disputent l’eau et les terres, et l’une d’elles finit parfois par dominer les autres.",
+            "Au centre de la ville se dresse la **ziggourat**, un immense temple à étages, construit en briques d’argile, dédié au dieu protecteur de la cité. Les prêtres y célèbrent les cultes et y conservent des réserves. La ziggourat est visible de très loin : elle montre la puissance de la ville et le lien entre le roi et les dieux. Autour d’elle vivent les paysans, les artisans, les marchands et les scribes. Les marchands échangent de l’orge, de la laine, de l’argent et des tissus avec les régions voisines."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Hammourabi et son code de lois",
+          "contenu": [
+            "Vers **1792 av. J.-C.** monte sur le trône de Babylone le roi **Hammourabi**. Il conquiert une grande partie de la Mésopotamie et fait graver, vers **1750 av. J.-C.**, un ensemble de lois sur une haute **stèle** de pierre noire : c’est le **Code d’Hammourabi**, l’un des plus anciens codes de lois écrits que l’on connaisse. Il compte environ 280 articles qui règlent le commerce, les prêts, les mariages, l’héritage, les métiers, les dégâts causés aux voisins et les peines à appliquer.",
+            "Le texte est **public** : chacun peut savoir ce qui est permis et ce qui est puni. Le prologue explique que le roi reçoit sa mission des dieux, pour « faire régner la justice dans le pays ». Plusieurs règles utilisent le principe du talion, proche de « œil pour œil », mais les peines varient selon le rang de la victime et du coupable, ce qui nous paraît très injuste aujourd’hui. La stèle a été retrouvée en 1901-1902 à Suse, en Iran, et se trouve aujourd’hui au musée du Louvre, à Paris.",
+            "Une loi écrite et visible par tous limite l’arbitraire : un juge ne peut pas inventer une peine à sa guise. Dans la société sénégalaise, beaucoup de règles de la vie sociale ont longtemps été transmises oralement, par les anciens et les griots. Les deux systèmes ont leurs avantages : l’écrit se conserve sans changer, l’oral reste vivant et s’adapte à chaque situation."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mesurer le temps qui sépare deux inventions",
+              "enonce": "L’écriture cunéiforme apparaît vers 3 300 av. J.-C. et le Code d’Hammourabi est gravé vers 1 750 av. J.-C. Combien d’années les séparent ?",
+              "etapes": [
+                "Avant J.-C., plus le nombre est grand, plus la date est ancienne.",
+                "On soustrait : $3300 - 1750 = 1550$."
+              ],
+              "conclusion": "Il s’écoule environ 1 550 ans entre l’invention de l’écriture et le Code d’Hammourabi."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Un héritage scientifique",
+          "contenu": [
+            "Les astronomes et les mathématiciens mésopotamiens observent le ciel et comptent en **base 60**. Nous leur devons la division du cercle en **360 degrés**, de l’heure en **60 minutes** et de la minute en **60 secondes**. Quand tu lis l’heure sur une montre à Dakar, tu utilises donc encore un système inventé il y a plus de trois mille ans. Les Mésopotamiens savent aussi calculer des surfaces, prévoir des éclipses et dresser des tables de multiplication sur des tablettes d’argile."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Comparer deux écritures",
+      "enonce": "Compare l’écriture égyptienne et l’écriture mésopotamienne : donne le nom de chacune et son support habituel.",
+      "corrige_etapes": [
+        "Égypte : les hiéroglyphes, écrits sur papyrus ou gravés sur la pierre des monuments.",
+        "Mésopotamie : l’écriture cunéiforme, faite de signes en forme de coins, gravés avec un roseau sur des tablettes d’argile.",
+        "Dans les deux cas, l’écriture est apprise par des scribes et sert d’abord à compter et à administrer."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pourquoi près des fleuves ?",
+      "enonce": "Pourquoi les premières grandes civilisations (Égypte, Mésopotamie) sont-elles nées près de grands fleuves ?",
+      "corrige_etapes": [
+        "Les fleuves apportent l’eau et le limon fertile, donc de bonnes récoltes.",
+        "On peut nourrir beaucoup d’habitants, ce qui permet la naissance de villes.",
+        "Pour partager l’eau et creuser des canaux, il faut s’organiser : cela favorise l’apparition de chefs, de lois et d’écriture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Un code de lois écrit",
+      "enonce": "Pourquoi le Code d’Hammourabi était-il important ?",
+      "corrige_etapes": [
+        "C’est l’un des plus anciens codes de lois écrits connus, gravé vers 1750 av. J.-C.",
+        "Il est public et gravé sur une stèle : chacun peut connaître les règles et les peines.",
+        "Il montre que le roi se présente comme le garant de la justice et qu’un État organisé existe déjà."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Loi écrite et tradition orale",
+      "enonce": "Le Code d’Hammourabi est un code de lois gravé sur la pierre (vers 1750 av. J.-C., date donnée de mémoire). Au Sénégal, beaucoup de règles de la vie sociale ont longtemps été transmises à l’oral. 1) L’écriture cunéiforme est inventée vers 3 300 av. J.-C. Combien d’années la séparent du code d’Hammourabi ? 2) Donne un avantage d’une loi écrite et publiée. 3) Donne un avantage de la transmission orale.",
+      "corrige_etapes": [
+        "1) $3300 - 1750 = 1550$ : environ 1 550 ans séparent l’invention de l’écriture et le code.",
+        "2) Une loi écrite et publiée est identique pour tous et ne change pas selon la mémoire de celui qui la raconte ; chacun peut la consulter.",
+        "3) La transmission orale est vivante : elle s’adapte aux situations, se transmet en famille et ne demande pas de savoir lire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les degrés et les minutes",
+      "enonce": "Les Mésopotamiens comptent en base 60. 1) Combien de minutes y a-t-il dans 3 heures ? 2) Un quart de cercle mesure combien de degrés ? 3) Combien de secondes dans une minute et demie ?",
+      "corrige_etapes": [
+        "1) $3 \\times 60 = 180$ minutes.",
+        "2) $360 \\div 4 = 90$ degrés : c’est un angle droit.",
+        "3) Une minute et demie vaut $60 + 30 = 90$ secondes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la civilisation mésopotamienne",
+      "enonce": "Sujet : Située en Asie occidentale, la Mésopotamie est la région du Tigre et de l’Euphrate. a) Explique le nom « Mésopotamie ». b) Cite deux cités-États. c) Décris une ziggourat. d) Cite deux héritages des Mésopotamiens que nous utilisons encore.",
+      "corrige_etapes": [
+        "a) Mésopotamie signifie « pays entre les fleuves » : le Tigre et l’Euphrate.",
+        "b) Par exemple Ur, Uruk, Lagash ou Babylone.",
+        "c) Une ziggourat est un immense temple à étages, construit en briques d’argile, dédié au dieu protecteur de la cité.",
+        "d) L’écriture (cunéiforme, avec les premières lois écrites) et le calcul du temps et des angles : 60 minutes dans une heure, 360 degrés dans un cercle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La Mésopotamie se trouve dans l’actuel :",
+      "options": [
+        "Irak",
+        "Sénégal",
+        "Brésil",
+        "Canada"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Asie occidentale."
+    },
+    {
+      "question": "Mésopotamie signifie :",
+      "options": [
+        "pays entre les fleuves",
+        "pays du soleil",
+        "pays des pyramides",
+        "pays de l’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mot d’origine grecque."
+    },
+    {
+      "question": "Les Sumériens inventent :",
+      "options": [
+        "l’écriture cunéiforme",
+        "les hiéroglyphes",
+        "l’alphabet latin",
+        "le papier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 3 300 av. J.-C."
+    },
+    {
+      "question": "L’écriture cunéiforme est gravée avec :",
+      "options": [
+        "un roseau taillé",
+        "un marteau",
+        "un stylo",
+        "un couteau d’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "On appuie dans l’argile fraîche."
+    },
+    {
+      "question": "Une ziggourat est :",
+      "options": [
+        "un temple à étages",
+        "un tombeau pyramidal",
+        "un port",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dédié au dieu protecteur de la cité."
+    },
+    {
+      "question": "Ur, Uruk et Lagash sont :",
+      "options": [
+        "des cités-États",
+        "des fleuves",
+        "des montagnes",
+        "des dieux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chacune a son roi."
+    },
+    {
+      "question": "Hammourabi règne sur :",
+      "options": [
+        "Babylone",
+        "Axoum",
+        "Carthage",
+        "Thèbes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fait graver ses lois."
+    },
+    {
+      "question": "Le Code d’Hammourabi date d’environ :",
+      "options": [
+        "1750 av. J.-C.",
+        "1750 apr. J.-C.",
+        "300 av. J.-C.",
+        "2000 apr. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est gravé sur une stèle de pierre."
+    },
+    {
+      "question": "Le cercle compte :",
+      "options": [
+        "360 degrés",
+        "100 degrés",
+        "24 degrés",
+        "12 degrés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Héritage mésopotamien."
+    },
+    {
+      "question": "L’heure est divisée en :",
+      "options": [
+        "60 minutes",
+        "100 minutes",
+        "30 minutes",
+        "12 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Système de base 60."
+    },
+    {
+      "question": "Le Croissant fertile est :",
+      "options": [
+        "une bande de terres cultivables",
+        "un désert",
+        "une montagne",
+        "une mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il va du Nil au golfe Persique."
+    }
+  ],
+  "fiche_memo": [
+    "Mésopotamie : « pays entre les fleuves », Tigre et Euphrate, en Asie (actuel Irak).",
+    "Irrigation par canaux : elle favorise villes et États.",
+    "Sumériens : écriture cunéiforme vers 3 300 av. J.-C., sur tablettes d’argile.",
+    "Cités-États : Ur, Uruk, Lagash, Babylone ; ziggourat au centre.",
+    "Hammourabi, roi de Babylone : Code de lois gravé vers 1750 av. J.-C.",
+    "Héritage : 360 degrés dans un cercle, 60 minutes dans une heure."
+  ],
+  "lexique": [
+    {
+      "terme": "Mésopotamie",
+      "definition": "Pays entre le Tigre et l’Euphrate."
+    },
+    {
+      "terme": "Cunéiforme",
+      "definition": "Écriture en forme de coins sur argile."
+    },
+    {
+      "terme": "Cité-État",
+      "definition": "Ville indépendante avec son roi et son territoire."
+    },
+    {
+      "terme": "Ziggourat",
+      "definition": "Temple à étages de Mésopotamie."
+    },
+    {
+      "terme": "Stèle",
+      "definition": "Pierre dressée portant une inscription."
+    },
+    {
+      "terme": "Irrigation",
+      "definition": "Apport d’eau aux champs par des canaux."
+    },
+    {
+      "terme": "Code de lois",
+      "definition": "Ensemble de règles écrites."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que veut dire Mésopotamie ?",
+      "back": "Le pays entre les fleuves (Tigre et Euphrate)."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand apparaît l’écriture cunéiforme ?",
+      "back": "Vers 3 300 av. J.-C., chez les Sumériens."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une ziggourat ?",
+      "back": "Un temple à étages dédié au dieu de la cité."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Hammourabi ?",
+      "back": "Un roi de Babylone, auteur d’un code de lois."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand est gravé le Code d’Hammourabi ?",
+      "back": "Vers 1750 av. J.-C."
+    },
+    {
+      "tag": "Héritage",
+      "front": "Que devons-nous aux savants mésopotamiens ?",
+      "back": "Le cercle de 360 degrés et l’heure de 60 minutes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les civilisations antiques de l’Asie",
+  "resume_court": "Situer la Mésopotamie entre le Tigre et l’Euphrate, comprendre pourquoi une grande civilisation y est née, découvrir l’écriture cunéiforme des Sumériens, les cités-États et leurs ziggourats, le Code d’Hammourabi et l’héritage scientifique qui nous reste aujourd’hui.",
+  "schemas": [
+    {
+      "id": "6h-13-mesopotamie",
+      "titre": "La Mésopotamie : cadre et repères",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique de la Mésopotamie entre le Tigre et l’Euphrate avec les cités d’Ur, Uruk, Lagash et Babylone, et trois repères : écriture cunéiforme vers 3300 avant J.-C., Code d’Hammourabi vers 1750 avant J.-C., héritage de 360 degrés et 60 minutes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Mésopotamie : entre le Tigre et l’Euphrate</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"270\" rx=\"8\" fill=\"#FEF9C3\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M60 50 C 110 110, 160 130, 200 190 S 270 270, 300 300\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"5\"/>\n  <path d=\"M120 50 C 170 100, 215 140, 245 195 S 300 260, 320 300\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"5\"/>\n  <text x=\"52\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Euphrate</text><text x=\"205\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Tigre</text>\n  <circle cx=\"225\" cy=\"160\" r=\"6\" fill=\"#E85D3F\"/><text x=\"268\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Babylone</text>\n  <circle cx=\"232\" cy=\"215\" r=\"6\" fill=\"#E85D3F\"/><text x=\"262\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Uruk</text>\n  <circle cx=\"278\" cy=\"250\" r=\"6\" fill=\"#E85D3F\"/><text x=\"298\" y=\"267\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ur</text>\n  <circle cx=\"170\" cy=\"228\" r=\"6\" fill=\"#E85D3F\"/><text x=\"142\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lagash</text>\n  <text x=\"185\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">canaux d’irrigation entre les deux fleuves</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vers 3300 av. J.-C. : écriture cunéiforme</text><text x=\"537\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">signes en forme de coins</text><text x=\"537\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gravés dans l’argile avec un roseau taillé</text>\n  <rect x=\"375\" y=\"125\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vers 1750 av. J.-C. : Code d’Hammourabi</text><text x=\"537\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lois écrites gravées sur une stèle de pierre</text><text x=\"537\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">roi de Babylone</text>\n  <rect x=\"375\" y=\"210\" width=\"325\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"537\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un héritage scientifique</text><text x=\"537\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cercle : 360 degrés</text><text x=\"537\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">heure : 60 minutes</text><text x=\"537\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">minute : 60 secondes</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Tigre et l’Euphrate : deux fleuves, des canaux d’irrigation, des cités-États."
+        },
+        {
+          "num": 2,
+          "label": "Écriture cunéiforme vers 3 300 av. J.-C. et Code d’Hammourabi vers 1 750 av. J.-C."
+        },
+        {
+          "num": 3,
+          "label": "Un héritage encore utilisé : 360 degrés et 60 minutes."
+        }
+      ]
+    }
+  ]
+}
