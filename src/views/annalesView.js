@@ -68,7 +68,7 @@ const hasInlineCorrection = (value) =>
 
 /** Libellé « Corrigé disponible » : seulement si le sujet a vraiment un corrigé (PDF, serveur ou texte). */
 function correctionNote(paper) {
-  const has = paper.correctionPdfUrl || (paper.correctionPdfs && paper.correctionPdfs.length) || paper.corrigesServeur === true || hasInlineCorrection(paper.exercises);
+  const has = paper.hasCorrectionPdf || paper.corrigesServeur === true || hasInlineCorrection(paper.exercises);
   if (!has) return '';
   return paper.correctionKind === 'grille' ? 'Grille de correction disponible' : 'Corrigé disponible';
 }
@@ -175,10 +175,10 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
     const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).map(seriesLabel).join(' · ')}` : '';
     let status;
     if (!official) status = 'Entraînement · non officiel';
-    else if (pdf || paper.subjectPdfUrl) {
-      const hasCorr = paper.correctionPdfUrl || paper.correctionPdfs;
+    else if (pdf || paper.hasSubjectPdf) {
+      const hasCorr = paper.hasCorrectionPdf;
       const corr = paper.correctionKind === 'grille' ? 'grille de correction' : 'corrigé';
-      status = !paper.subjectPdfUrl && hasCorr ? `PDF officiel · ${corr} seul` : hasCorr ? `PDF officiel · sujet + ${corr}` : 'PDF officiel · sujet';
+      status = !paper.hasSubjectPdf && hasCorr ? `PDF officiel · ${corr} seul` : hasCorr ? `PDF officiel · sujet + ${corr}` : 'PDF officiel · sujet';
     }
     else status = 'Sujet officiel';
     const corrNote = /corrigé|correction/.test(status) ? '' : correctionNote(paper);

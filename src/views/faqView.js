@@ -33,7 +33,7 @@ const ITEMS = [
   {
     cat: 'pass',
     q: 'Qu’est-ce qui est gratuit, et qu’est-ce que le Pass débloque ?',
-    a: 'Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass Daradji débloque les TD corrigés, les corrigés des annales BFEM et BAC qui en ont un, et l’Assistant illimité.'
+    a: 'Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass Daradji débloque les TD corrigés, les annales BFEM et BAC (sujets et corrigés) et l’Assistant illimité.'
   },
   {
     cat: 'pass',

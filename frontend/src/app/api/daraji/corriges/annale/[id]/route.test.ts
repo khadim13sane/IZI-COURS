@@ -62,7 +62,8 @@ describe('GET /api/daraji/corriges/annale/[id]', () => {
     const body = await res.json();
     const onDisk = JSON.parse(readFileSync(join(CORRIGES_DIR, `${PAID_ID}.json`), 'utf8'));
     expect(body.paperId).toBe(PAID_ID);
-    expect(body.exercises).toEqual(onDisk);
+    expect(body.exercises).toEqual(onDisk.exercises);
+    expect(body.meta).toEqual(onDisk.meta);
   });
 
   it('vérifie le Pass côté base : période en cours et statut ACTIVE', async () => {

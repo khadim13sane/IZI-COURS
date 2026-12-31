@@ -1,5 +1,5 @@
 /**
- * Corrigés des annales payantes et des TD : servis par izikit
+ * Contenu des annales (énoncés, corrigés, PDF) et corrigés des TD : servis par izikit
  * (GET /api/daraji/corriges/annale/:id et /api/daraji/corriges/td/:id),
  * qui vérifie le Pass côté serveur. Ils ne sont plus dans les fichiers de données de Daraji.
  * Gardés en mémoire seulement (jamais en localStorage ni dans le cache du service worker).
@@ -11,7 +11,7 @@ const inflight = new Map();
 const tdCache = new Map();
 const tdInflight = new Map();
 
-/** Vrai si les corrigés de cette épreuve ne sont plus dans l'objet épreuve (épreuve payante). */
+/** Vrai si le contenu de cette épreuve n'est plus dans l'objet épreuve (toutes les annales). */
 export function needsServerCorrections(paper) {
   return paper?.corrigesServeur === true;
 }
@@ -27,7 +27,8 @@ export function withCorrections(paper) {
   if (!corriges) return paper;
   return {
     ...paper,
-    exercises: (paper.exercises || []).map((ex, i) => ({ ...ex, ...(corriges[i] || {}) }))
+    ...(corriges.meta || {}),
+    exercises: (paper.exercises || []).map((ex, i) => ({ ...ex, ...(corriges.exercises?.[i] || {}) }))
   };
 }
 
@@ -75,7 +76,7 @@ export function loadAnnaleCorrections(paperId) {
   const job = apiFetch(`/api/daraji/corriges/annale/${encodeURIComponent(paperId)}`)
     .then((res) => {
       if (res.ok && Array.isArray(res.data?.exercises)) {
-        cache.set(paperId, res.data.exercises);
+        cache.set(paperId, { exercises: res.data.exercises, meta: res.data.meta || {} });
         return 'ok';
       }
       if (res.status === 401) return 'login';

@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 /**
- * Sépare les corrigés des annales PAYANTES (isFree absent ou faux) des sujets.
+ * Retire des fichiers publics TOUT le contenu des annales (énoncés, corrigés, liens PDF) : il faut un
+ * Pass (ou un rôle admin) pour le lire. Seul le catalogue (titre, année, matière, durée) reste public.
  *
  * Entrée  : src/data/annales.source.js (sources complètes, corrigés compris)
  * Sorties :
- *  - src/data/annales-publiques.generated.js : épreuves servies à l'app. Pour une épreuve
- *    payante, les champs de corrigé de chaque exercice sont retirés (paper.corrigesServeur = true).
- *  - frontend/src/lib/server/corriges/annales/<id>.json : corrigés des épreuves payantes,
- *    un tableau aligné sur paper.exercises (même ordre), lu uniquement par le serveur.
+ *  - src/data/annales-publiques.generated.js : épreuves servies à l'app. Chaque exercice ne garde
+ *    que { id, title, points } ; les champs de sujet à la racine (liens PDF, en-tête, textes support)
+ *    sont retirés (paper.corrigesServeur = true, paper.hasSubjectPdf / hasCorrectionPdf).
+ *  - frontend/src/lib/server/corriges/annales/<id>.json : { exercises, meta }, lu uniquement par le
+ *    serveur. exercises est aligné sur paper.exercises (même ordre) et contient tout ce qui n'est pas
+ *    id/title/points (énoncé et corrigé) ; meta contient les champs racine retirés.
  *  - frontend/src/lib/server/corriges/annales/index.generated.ts : table id → import du JSON.
  *
  * À relancer après toute modification d'un fichier d'annales (comme generated/index.js) :
@@ -22,64 +25,71 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC_OUT = join(ROOT, 'src/data/annales-publiques.generated.js');
 const PRIVATE_DIR = join(ROOT, 'frontend/src/lib/server/corriges/annales');
 
-/** Champs d'un exercice qui appartiennent au corrigé (rendus par renderCorrectionExerciseBlock). */
-export const CORRECTION_FIELDS = [
-  'qcmCorrection',
-  'solutionTable',
-  'dissertationCorrection',
-  'inkSolution',
-  'erratum',
-  'docInterpretation',
-  'solutionSteps',
-  'grammarNotes',
-  'modelEssays',
-  'solution',
-  'synthesisBox',
-  'finalResult'
+/** Champs d'un exercice qui restent publics (catalogue et alignement) ; le reste part côté serveur. */
+export const PUBLIC_EXERCISE_FIELDS = ['id', 'title', 'points'];
+
+/** Champs racine d'une épreuve qui appartiennent au sujet (liens PDF, en-tête, textes support). */
+export const META_FIELDS = [
+  'subjectPdfUrl',
+  'correctionPdfUrl',
+  'correctionPdfs',
+  'officialHeader',
+  'supportText',
+  'readingText',
+  'sourceUrl'
 ];
 
-/** Sépare une épreuve payante en { publique, corriges }. Pure : ne modifie pas l'entrée. */
+/** Sépare une épreuve en { publique, contenu }. Pure : ne modifie pas l'entrée. */
 export function splitPaper(paper) {
-  const corriges = [];
+  const secretExercises = [];
   const exercises = (paper.exercises || []).map((ex) => {
     const kept = {};
     const secret = {};
     for (const [key, value] of Object.entries(ex)) {
-      if (CORRECTION_FIELDS.includes(key)) secret[key] = value;
-      else kept[key] = value;
+      if (PUBLIC_EXERCISE_FIELDS.includes(key)) kept[key] = value;
+      else secret[key] = value;
     }
-    corriges.push(secret);
+    secretExercises.push(secret);
     return kept;
   });
-  return { publique: { ...paper, exercises, corrigesServeur: true }, corriges };
+  const meta = {};
+  const rest = {};
+  for (const [key, value] of Object.entries(paper)) {
+    if (key === 'exercises') continue;
+    if (META_FIELDS.includes(key)) meta[key] = value;
+    else rest[key] = value;
+  }
+  const hasSubjectPdf = Boolean(paper.subjectPdfUrl);
+  const hasCorrectionPdf = Boolean(paper.correctionPdfUrl) || (Array.isArray(paper.correctionPdfs) && paper.correctionPdfs.length > 0);
+  const publique = { ...rest, exercises, corrigesServeur: true };
+  if (hasSubjectPdf) publique.hasSubjectPdf = true;
+  if (hasCorrectionPdf) publique.hasCorrectionPdf = true;
+  return { publique, contenu: { exercises: secretExercises, meta } };
 }
 
 export function buildOutputs(papers) {
   const publicPapers = [];
   const privateFiles = new Map();
   for (const paper of papers) {
-    if (paper.isFree && !paper.corrigesTranscritsPayants) {
-      publicPapers.push(paper);
-      continue;
-    }
-    const { publique, corriges } = splitPaper(paper);
+    const { publique, contenu } = splitPaper(paper);
     publicPapers.push(publique);
-    const hasContent = corriges.some((c) => Object.keys(c).length > 0);
-    if (hasContent) privateFiles.set(paper.id, corriges);
+    const hasContent =
+      contenu.exercises.some((c) => Object.keys(c).length > 0) || Object.keys(contenu.meta).length > 0;
+    if (hasContent) privateFiles.set(paper.id, contenu);
     else publique.corrigesServeur = false;
   }
 
   const publicJs =
     '// FICHIER GÉNÉRÉ par scripts/split-annales-corriges.mjs : ne pas éditer à la main.\n' +
-    '// Épreuves publiques ; les corrigés des épreuves payantes sont servis par izikit\n' +
+    '// Catalogue public ; énoncés, corrigés et liens PDF sont servis par izikit\n' +
     '// (GET /api/daraji/corriges/annale/:id, Pass actif exigé).\n' +
     `export const ANNALES_PAPERS = ${JSON.stringify(publicPapers, null, 1)};\n`;
 
   const ids = [...privateFiles.keys()].sort();
   const indexTs =
     '// FICHIER GÉNÉRÉ par scripts/split-annales-corriges.mjs : ne pas éditer à la main.\n' +
-    '// Chargeurs des corrigés d\'annales payantes (import dynamique : un JSON par épreuve).\n' +
-    'export const ANNALE_CORRIGES_LOADERS: Record<string, () => Promise<{ default: unknown[] }>> = {\n' +
+    '// Chargeurs du contenu des annales (import dynamique : un JSON par épreuve).\n' +
+    'export const ANNALE_CORRIGES_LOADERS: Record<string, () => Promise<{ default: { exercises: unknown[]; meta: Record<string, unknown> } }>> = {\n' +
     ids.map((id) => `  ${JSON.stringify(id)}: () => import(${JSON.stringify(`./${id}.json`)}),`).join('\n') +
     '\n};\n';
 
@@ -121,11 +131,7 @@ async function main() {
     if (f.endsWith('.json')) rmSync(join(PRIVATE_DIR, f));
   }
   for (const [file, text] of expected) writeFileSync(file, text);
-  const free = ANNALES_PAPERS.filter((p) => p.isFree).length;
-  console.log(
-    `Épreuves : ${ANNALES_PAPERS.length} (gratuites ${free}, payantes ${ANNALES_PAPERS.length - free}) ; ` +
-      `corrigés privés écrits : ${out.ids.length}.`
-  );
+  console.log(`Épreuves : ${ANNALES_PAPERS.length} ; contenus privés écrits : ${out.ids.length}.`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
