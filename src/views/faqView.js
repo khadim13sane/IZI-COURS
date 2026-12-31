@@ -28,7 +28,7 @@ const ITEMS = [
   {
     cat: 'site',
     q: 'Comment naviguer facilement sur ordinateur et sur téléphone ?',
-    a: 'Depuis l’accueil, clique sur « Choisir une classe », utilise la barre de recherche en haut de l’écran ou sers-toi de la barre de navigation rapide en bas sur téléphone (Ma classe, Ressources, Tarifs, Compte).'
+    a: 'Depuis l’accueil, clique sur « Choisir une classe », utilise la barre de recherche en haut de l’écran ou sers-toi de la barre de navigation rapide en bas sur téléphone (Ma classe, Annales, Ressources, Assistant, Compte).'
   },
   {
     cat: 'pass',
