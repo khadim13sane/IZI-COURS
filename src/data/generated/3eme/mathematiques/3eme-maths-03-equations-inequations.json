@@ -1,0 +1,543 @@
+{
+  "id": "3eme-maths-03-equations-inequations",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Équations et inéquations à une inconnue",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Résoudre $|ax + b| = c$, $|A| = |B|$ et $|ax + b| \\leqslant c$ en interprétant la valeur absolue comme une distance.",
+    "Factoriser puis appliquer la règle du produit nul.",
+    "Étudier le signe de $ax + b$ et résoudre une inéquation-produit avec un tableau de signes.",
+    "Mettre un problème en équation ou en inéquation et rédiger une réponse complète."
+  ],
+  "prerequis": [
+    "Les équations et inéquations du premier degré.",
+    "La factorisation et les identités remarquables.",
+    "La valeur absolue et les intervalles de $\\mathbb{R}$."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Résoudre $3x - 6 = 0$.",
+      "options": [
+        "$x = 2$",
+        "$x = -2$",
+        "$x = 3$",
+        "$x = 6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3x = 6$ donc $x = 2$."
+    },
+    {
+      "question": "Factoriser $x^2 - 9$.",
+      "options": [
+        "$(x - 3)(x + 3)$",
+        "$(x - 3)^2$",
+        "$(x + 3)^2$",
+        "$x(x - 9)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$A^2 - B^2 = (A - B)(A + B)$ avec $A = x$ et $B = 3$."
+    },
+    {
+      "question": "Que vaut $|-4|$ ?",
+      "options": [
+        "$4$",
+        "$-4$",
+        "$0$",
+        "$16$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La valeur absolue est la distance à zéro."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Équations et inéquations avec valeur absolue",
+      "introduction": [
+        "Sur une droite graduée, $|x - a|$ est la distance entre les points d'abscisses $x$ et $a$. En particulier $|X|$ est la distance de $X$ à $0$ : elle est toujours positive ou nulle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Équations $|ax + b| = c$ et $|A| = |B|$",
+          "contenu": [
+            "Le nombre de solutions de $|X| = c$ dépend du signe de $c$. Si $c > 0$, la distance de $X$ à $0$ vaut $c$ : $X = c$ ou $X = -c$. Si $c = 0$, on a seulement $X = 0$. Si $c < 0$, c'est impossible puisque $|X| \\geqslant 0$.",
+            "Deux nombres ont la même valeur absolue si et seulement s'ils sont égaux ou opposés : $|A| = |B| \\iff A = B$ ou $A = -B$.",
+            "Exemple : $|2x - 1| = 5$ donne $2x - 1 = 5$, soit $x = 3$, ou $2x - 1 = -5$, soit $x = -2$. Exemple avec deux valeurs absolues : $|2x - 3| = |x + 1|$ donne $2x - 3 = x + 1$, soit $x = 4$, ou $2x - 3 = -(x + 1)$, soit $3x = 2$ et $x = \\dfrac{2}{3}$."
+          ],
+          "formules": [
+            "|A| = |B| \\iff A = B \\ \\text{ ou } \\ A = -B"
+          ],
+          "tableau": {
+            "titre": "Résoudre $|X| = c$",
+            "headers": [
+              "Cas",
+              "Traduction",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "$c > 0$",
+                "$X = c$ ou $X = -c$",
+                "deux équations du premier degré"
+              ],
+              [
+                "$c = 0$",
+                "$X = 0$",
+                "une seule équation"
+              ],
+              [
+                "$c < 0$",
+                "impossible car $|X| \\geqslant 0$",
+                "$S = \\varnothing$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Inéquations $|X| \\leqslant c$ et $|X| \\geqslant c$",
+          "contenu": [
+            "Pour $c \\geqslant 0$, $|X| \\leqslant c$ signifie que $X$ est à une distance au plus $c$ de $0$ : $-c \\leqslant X \\leqslant c$, un intervalle borné. À l'inverse, $|X| \\geqslant c$ signifie $X \\leqslant -c$ ou $X \\geqslant c$, une réunion de deux demi-droites.",
+            "Pour $|x - 2| \\leqslant 5$, on lit $-5 \\leqslant x - 2 \\leqslant 5$, soit $-3 \\leqslant x \\leqslant 7$ : $S = [-3\\,;\\,7]$. Pour $|2x + 1| > 3$, on obtient $2x + 1 > 3$, soit $x > 1$, ou $2x + 1 < -3$, soit $x < -2$ : $S = ]-\\infty\\,;\\,-2[ \\cup ]1\\,;\\,+\\infty[$.",
+            "Application : un sac de riz vendu au marché de Dakar doit peser $50$ kg à $1$ kg près. Si $m$ est sa masse en kilogrammes, la condition s'écrit $|m - 50| \\leqslant 1$, soit $-1 \\leqslant m - 50 \\leqslant 1$, donc $49 \\leqslant m \\leqslant 51$. Un sac de $51{,}5$ kg est donc refusé, car sa masse est à $1{,}5$ kg de $50$ kg, plus que la tolérance permise."
+          ],
+          "attention": "Méthode et pièges fréquents : avec $\\leqslant$ et $\\geqslant$, les crochets sont fermés ; avec $<$ et $>$, ils sont ouverts. Pour $|X| \\leqslant c$ on obtient un seul intervalle, pour $|X| \\geqslant c$ deux intervalles.",
+          "formules": [
+            "|X| \\leqslant c \\iff -c \\leqslant X \\leqslant c \\qquad (c \\geqslant 0)",
+            "|X| \\geqslant c \\iff X \\leqslant -c \\ \\text{ ou } \\ X \\geqslant c \\qquad (c \\geqslant 0)"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "3e-maths-03-valeur-absolue"
+      ]
+    },
+    {
+      "titre": "Équations se ramenant au produit nul",
+      "introduction": [
+        "En 3ème, on ne résout pas une équation du second degré en la développant : on met tout dans le premier membre pour obtenir $\\ldots = 0$, puis on factorise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le produit nul et les stratégies de factorisation",
+          "contenu": [
+            "Un produit est nul si et seulement si l'un de ses facteurs au moins est nul : $A \\times B = 0 \\iff A = 0$ ou $B = 0$. Cette règle exige que le second membre soit $0$. Par exemple $(x - 1)(x + 2) = 4$ ne donne surtout pas $x - 1 = 4$ ou $x + 2 = 4$.",
+            "Trois situations reviennent au BFEM : le facteur commun apparent, le facteur commun caché (comme $6 - 2x = -2(x - 3)$) et la différence de deux carrés $A^2 - B^2 = (A - B)(A + B)$.",
+            "Exemple : $(2x + 1)^2 - (x - 3)^2 = 0$ s'écrit $(2x + 1 - x + 3)(2x + 1 + x - 3) = (x + 4)(3x - 2) = 0$, d'où $x = -4$ ou $x = \\dfrac{2}{3}$. Autre exemple avec facteur caché : $(x - 3)(2x + 1) + (6 - 2x) = (x - 3)(2x + 1) - 2(x - 3) = (x - 3)(2x - 1) = 0$, d'où $x = 3$ ou $x = \\dfrac{1}{2}$.",
+            "Autre exemple : $x^2 - 4x = 0$ se factorise en $x(x - 4) = 0$, donc $x = 0$ ou $x = 4$. Il serait faux de diviser par $x$ : on perdrait la solution $x = 0$. Quand un facteur commun est une inconnue, on factorise, on ne simplifie pas."
+          ],
+          "attention": "Méthode et pièges fréquents : ne développe pas $(2x + 1)(x - 3) = 0$, utilise directement le produit nul. Après un signe moins devant une parenthèse, change tous les signes : $-(x - 3) = -x + 3$.",
+          "formules": [
+            "A \\times B = 0 \\iff A = 0 \\ \\text{ ou } \\ B = 0"
+          ],
+          "methode": {
+            "titre": "Résoudre une équation-produit",
+            "etapes": [
+              "Rassembler tous les termes dans le premier membre pour obtenir $\\ldots = 0$.",
+              "Chercher un facteur commun, apparent ou caché, sinon reconnaître $A^2 - B^2$.",
+              "Appliquer le produit nul et conclure par l'ensemble $S$."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Signe de ax + b et inéquations-produits",
+      "introduction": [
+        "Le tableau de signes est la méthode universelle pour résoudre une inéquation-produit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Signe de $ax + b$",
+          "contenu": [
+            "Pour $a \\neq 0$, l'expression $ax + b$ s'annule en $x_0 = -\\dfrac{b}{a}$. Elle a le signe de $a$ à droite de $x_0$ et le signe contraire de $a$ à gauche. En effet, $ax + b = a(x - x_0)$, et $x - x_0$ est positif pour $x > x_0$."
+          ],
+          "tableau": {
+            "titre": "Signe de $ax + b$",
+            "headers": [
+              "$x$",
+              "$-\\infty$",
+              "$-\\dfrac{b}{a}$",
+              "$+\\infty$"
+            ],
+            "rows": [
+              [
+                "$ax + b$",
+                "signe de $-a$",
+                "$0$",
+                "signe de $a$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Tableau de signes d’un produit",
+          "contenu": [
+            "On range les racines dans l'ordre croissant sur la première ligne, on remplit une ligne par facteur, puis on applique la règle des signes pour la ligne du produit.",
+            "Pour $(-2x + 4)(x + 1) > 0$, les racines sont $-1$ et $2$. Le produit est positif entre elles : $S = ]-1\\,;\\,2[$. Pour une inéquation comme $x^2 - 9 \\leqslant 0$, on factorise d'abord : $(x - 3)(x + 3) \\leqslant 0$, ce qui donne $S = [-3\\,;\\,3]$.",
+            "Autre exemple : $(x - 3)(2x + 4) \\leqslant 0$ a pour racines $3$ et $-2$. Le produit a un coefficient dominant $2 > 0$ : il est négatif entre les racines et nul en elles, donc $S = [-2\\,;\\,3]$. On vérifie avec $x = 0$ : $(-3)(4) = -12 \\leqslant 0$, ce qui est bien dans l'intervalle."
+          ],
+          "attention": "Méthode et pièges fréquents : place les racines dans le bon ordre. Le produit est positif sur $]-1\\,;\\,2[$, négatif ailleurs, et il s'annule en $-1$ et en $2$ (valeurs exclues pour $>$).",
+          "tableau": {
+            "titre": "Signe de $(-2x + 4)(x + 1)$",
+            "headers": [
+              "Intervalle",
+              "$]-\\infty\\,;\\,-1[$",
+              "$]-1\\,;\\,2[$",
+              "$]2\\,;\\,+\\infty[$"
+            ],
+            "rows": [
+              [
+                "$-2x + 4$",
+                "$+$",
+                "$+$",
+                "$-$"
+              ],
+              [
+                "$x + 1$",
+                "$-$",
+                "$+$",
+                "$+$"
+              ],
+              [
+                "Produit",
+                "$-$",
+                "$+$",
+                "$-$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Mise en équation et problèmes",
+      "introduction": [
+        "Mettre un problème en équation permet de résoudre des questions de budget en FCFA, de géométrie ou d'âges."
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "La méthode en quatre étapes",
+          "contenu": [
+            "Une rédaction complète comporte quatre étapes : choisir l'inconnue avec son unité, traduire l'énoncé en équation ou inéquation, résoudre, puis vérifier la vraisemblance et conclure par une phrase.",
+            "Exemple à Kaolack : Moussa dispose de $5\\,000$ FCFA pour acheter un livre à $2\\,600$ FCFA et des cahiers à $350$ FCFA pièce. Avec $x$ cahiers, le prix total vaut $2\\,600 + 350x \\leqslant 5\\,000$, soit $350x \\leqslant 2\\,400$ et $x \\leqslant 6{,}86$. Comme $x$ est un entier, il peut acheter $6$ cahiers au maximum ; il dépense $2\\,600 + 2\\,100 = 4\\,700$ FCFA et il lui reste $300$ FCFA.",
+            "Second exemple : un menuisier de Thiès fabrique un enclos rectangulaire dont la longueur dépasse la largeur de $4$ m ; il dispose de $36$ m de grillage. Avec la largeur $x$, le périmètre vaut $2x + 2(x + 4) = 36$, donc $4x + 8 = 36$ et $x = 7$. L'enclos mesure $7$ m sur $11$ m, soit une aire de $77\\ \\text{m}^2$."
+          ],
+          "methode": {
+            "titre": "Résoudre un problème",
+            "etapes": [
+              "Choisir et nommer l’inconnue avec son unité.",
+              "Traduire l’énoncé en équation ou inéquation.",
+              "Résoudre, puis vérifier que la solution est vraisemblable (entier positif pour des objets).",
+              "Rédiger une phrase-réponse avec l’unité."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Équations avec valeur absolue",
+      "enonce": "Résoudre dans $\\mathbb{R}$ : a) $|3x - 2| = 7$ ; b) $|x + 1| = -2$ ; c) $|x - 4| = |2x + 1|$.",
+      "corrige_etapes": [
+        "a) $3x - 2 = 7$ donne $x = 3$ ; $3x - 2 = -7$ donne $x = -\\dfrac{5}{3}$. Donc $S = \\left\\{-\\dfrac{5}{3}\\,;\\,3\\right\\}$.",
+        "b) Une valeur absolue n'est jamais négative : $S = \\varnothing$.",
+        "c) $x - 4 = 2x + 1$ donne $x = -5$ ; $x - 4 = -(2x + 1)$ donne $3x = 3$, soit $x = 1$. Donc $S = \\{-5\\,;\\,1\\}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Produit nul",
+      "enonce": "Résoudre dans $\\mathbb{R}$ : a) $(x - 5)(2x + 3) = 0$ ; b) $9x^2 - 1 = 0$ ; c) $x^2 - 6x = 0$.",
+      "corrige_etapes": [
+        "a) $x - 5 = 0$ ou $2x + 3 = 0$, donc $S = \\left\\{-\\dfrac{3}{2}\\,;\\,5\\right\\}$.",
+        "b) $9x^2 - 1 = (3x - 1)(3x + 1) = 0$ donne $x = \\dfrac{1}{3}$ ou $x = -\\dfrac{1}{3}$.",
+        "c) $x^2 - 6x = x(x - 6) = 0$ donne $x = 0$ ou $x = 6$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Inéquations avec valeur absolue",
+      "enonce": "Résoudre dans $\\mathbb{R}$ : a) $|x - 1| \\leqslant 3$ ; b) $|x + 2| > 1$.",
+      "corrige_etapes": [
+        "a) $-3 \\leqslant x - 1 \\leqslant 3$ donne $-2 \\leqslant x \\leqslant 4$ : $S = [-2\\,;\\,4]$.",
+        "b) $x + 2 > 1$ donne $x > -1$ ; $x + 2 < -1$ donne $x < -3$.",
+        "Donc $S = ]-\\infty\\,;\\,-3[ \\cup ]-1\\,;\\,+\\infty[$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Inéquations-produits",
+      "enonce": "Résoudre dans $\\mathbb{R}$ : a) $(x - 2)(3 - x) \\geqslant 0$ ; b) $(x + 1)(x - 4) < 0$.",
+      "corrige_etapes": [
+        "a) Les racines sont $2$ et $3$. Pour $x < 2$ : $(-)(+) = -$ ; pour $2 < x < 3$ : $(+)(+) = +$ ; pour $x > 3$ : $(+)(-) = -$.",
+        "Le produit est positif ou nul sur $[2\\,;\\,3]$, donc $S = [2\\,;\\,3]$.",
+        "b) Les racines sont $-1$ et $4$ ; le produit, de coefficient dominant positif, est négatif entre elles : $S = ]-1\\,;\\,4[$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Factoriser puis résoudre",
+      "enonce": "Soit $E(x) = (2x - 3)^2 - (x + 1)^2$. 1) Factoriser $E(x)$. 2) Résoudre $E(x) = 0$ puis $E(x) < 0$.",
+      "corrige_etapes": [
+        "1) $E(x) = (2x - 3 - x - 1)(2x - 3 + x + 1) = (x - 4)(3x - 2)$.",
+        "2) $E(x) = 0$ donne $x = 4$ ou $x = \\dfrac{2}{3}$.",
+        "$E(x)$ est négatif entre ses racines, car le produit $(x - 4)(3x - 2)$ a un coefficient dominant $3 > 0$ : $S = \\left]\\dfrac{2}{3}\\,;\\,4\\right[$. Contrôle : $E(1) = 1 - 4 = -3 < 0$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un groupement de femmes de Kolda vend du miel",
+      "enonce": "Un groupement de Kolda vend des pots de miel à $2\\,500$ FCFA pièce. Il paie $40\\,000$ FCFA de location de stand et $1\\,500$ FCFA de production par pot (valeurs choisies pour l'exemple). Pour $x$ pots, on note $B(x)$ le bénéfice. 1) Exprimer $B(x)$. 2) Combien de pots faut-il vendre pour ne pas perdre d'argent ? 3) Le budget de production est de $112\\,000$ FCFA : combien de pots peut-on produire au maximum ? 4) Quel est alors le bénéfice ?",
+      "corrige_etapes": [
+        "1) Recette : $2\\,500x$. Dépenses : $40\\,000 + 1\\,500x$. Donc $B(x) = 2\\,500x - 40\\,000 - 1\\,500x = 1\\,000x - 40\\,000$.",
+        "2) $B(x) \\geqslant 0$ donne $1\\,000x \\geqslant 40\\,000$, soit $x \\geqslant 40$ : il faut vendre au moins $40$ pots.",
+        "3) $40\\,000 + 1\\,500x \\leqslant 112\\,000$ donne $1\\,500x \\leqslant 72\\,000$, soit $x \\leqslant 48$ : au maximum $48$ pots.",
+        "4) $B(48) = 48\\,000 - 40\\,000 = 8\\,000$ FCFA de bénéfice, si tous les pots sont vendus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L'équation $|x| = 4$ a pour solutions :",
+      "options": [
+        "$-4$ et $4$",
+        "$4$ seulement",
+        "$-4$ seulement",
+        "aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux nombres ont la valeur absolue 4."
+    },
+    {
+      "question": "L'équation $|x + 3| = -1$ :",
+      "options": [
+        "n’a pas de solution",
+        "a une solution",
+        "a deux solutions",
+        "a une infinité de solutions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une valeur absolue est toujours positive ou nulle."
+    },
+    {
+      "question": "$|x| \\leqslant 2$ équivaut à :",
+      "options": [
+        "$-2 \\leqslant x \\leqslant 2$",
+        "$x \\leqslant -2$ ou $x \\geqslant 2$",
+        "$x \\leqslant 2$",
+        "$x \\geqslant -2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On cherche les points à distance au plus 2 de 0."
+    },
+    {
+      "question": "$|x| > 3$ équivaut à :",
+      "options": [
+        "$x < -3$ ou $x > 3$",
+        "$-3 < x < 3$",
+        "$x > 3$",
+        "$x < 3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le point est à plus de 3 unités de 0."
+    },
+    {
+      "question": "$A \\times B = 0$ équivaut à :",
+      "options": [
+        "$A = 0$ ou $B = 0$",
+        "$A = 0$ et $B = 0$",
+        "$A = B$",
+        "$A + B = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un produit est nul si l’un des facteurs est nul."
+    },
+    {
+      "question": "Les solutions de $(x - 2)(x + 5) = 0$ sont :",
+      "options": [
+        "$2$ et $-5$",
+        "$-2$ et $5$",
+        "$2$ et $5$",
+        "$-2$ et $-5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$x - 2 = 0$ ou $x + 5 = 0$."
+    },
+    {
+      "question": "$x^2 - 25$ se factorise en :",
+      "options": [
+        "$(x - 5)(x + 5)$",
+        "$(x - 5)^2$",
+        "$(x + 5)^2$",
+        "$x(x - 25)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la différence de deux carrés."
+    },
+    {
+      "question": "L'expression $-3x + 6$ s'annule pour :",
+      "options": [
+        "$x = 2$",
+        "$x = -2$",
+        "$x = 3$",
+        "$x = 6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$-3x + 6 = 0$ donne $x = 2$."
+    },
+    {
+      "question": "$-3x + 6$ est positif pour :",
+      "options": [
+        "$x < 2$",
+        "$x > 2$",
+        "$x < -2$",
+        "$x > 6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le coefficient $a = -3$ est négatif : l'expression est positive à gauche de la racine."
+    },
+    {
+      "question": "L'ensemble des solutions de $x^2 - 9 \\leqslant 0$ est :",
+      "options": [
+        "$[-3\\,;\\,3]$",
+        "$]-3\\,;\\,3[$",
+        "$]-\\infty\\,;\\,-3] \\cup [3\\,;\\,+\\infty[$",
+        "$\\{-3\\,;\\,3\\}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le produit (x − 3)(x + 3) est négatif ou nul entre les racines."
+    },
+    {
+      "question": "Dans un problème, la dernière étape de la rédaction est :",
+      "options": [
+        "la phrase-réponse avec l’unité",
+        "le choix de l’inconnue",
+        "la mise en équation",
+        "le développement"
+      ],
+      "correctIndex": 0,
+      "explanation": "On vérifie puis on conclut par une phrase."
+    }
+  ],
+  "fiche_memo": [
+    "$|X| = c$ : deux solutions si $c > 0$, une si $c = 0$, aucune si $c < 0$.",
+    "$|X| \\leqslant c \\iff -c \\leqslant X \\leqslant c$ ; $|X| \\geqslant c \\iff X \\leqslant -c$ ou $X \\geqslant c$.",
+    "$|A| = |B| \\iff A = B$ ou $A = -B$.",
+    "$A \\times B = 0 \\iff A = 0$ ou $B = 0$, seulement si le second membre vaut $0$.",
+    "$ax + b$ a le signe de $a$ à droite de sa racine $-\\dfrac{b}{a}$.",
+    "Tableau de signes : racines rangées dans l'ordre, une ligne par facteur, règle des signes."
+  ],
+  "lexique": [
+    {
+      "terme": "Valeur absolue",
+      "definition": "Distance d’un nombre à zéro, toujours positive ou nulle."
+    },
+    {
+      "terme": "Produit nul",
+      "definition": "Règle : un produit est nul si l’un de ses facteurs est nul."
+    },
+    {
+      "terme": "Racine",
+      "definition": "Valeur de x qui annule une expression."
+    },
+    {
+      "terme": "Tableau de signes",
+      "definition": "Tableau qui donne le signe de chaque facteur puis du produit."
+    },
+    {
+      "terme": "Inéquation",
+      "definition": "Inégalité contenant une inconnue."
+    },
+    {
+      "terme": "Intervalle",
+      "definition": "Ensemble des réels compris entre deux bornes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Distance",
+      "front": "Que représente |x − a| ?",
+      "back": "La distance entre les points d’abscisses x et a."
+    },
+    {
+      "tag": "Inéquation",
+      "front": "Comment traduire |X| ≤ c ?",
+      "back": "−c ≤ X ≤ c."
+    },
+    {
+      "tag": "Produit nul",
+      "front": "Quand utilise-t-on le produit nul ?",
+      "back": "Quand le second membre est égal à 0."
+    },
+    {
+      "tag": "Factorisation",
+      "front": "Comment factoriser A² − B² ?",
+      "back": "(A − B)(A + B)."
+    },
+    {
+      "tag": "Signe",
+      "front": "Quel est le signe de ax + b à droite de sa racine ?",
+      "back": "Le signe de a."
+    },
+    {
+      "tag": "Problème",
+      "front": "Quelles sont les quatre étapes ?",
+      "back": "Inconnue, mise en équation, résolution, vérification et réponse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Résoudre équations et inéquations avec valeur absolue, utiliser le produit nul après factorisation, dresser un tableau de signes et mettre un problème en équation.",
+  "schemas": [
+    {
+      "id": "3e-maths-03-valeur-absolue",
+      "titre": "Valeur absolue, distance et règles de résolution",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée montrant que la valeur absolue de x moins 2 inférieure ou égale à 5 donne l intervalle de moins 3 à 7, et règles de résolution\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La valeur absolue est une distance</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"200\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">|x − 2| ≤ 5 : x est à 5 unités au plus de 2</text>\n  <line x1=\"50\" y1=\"170\" x2=\"350\" y2=\"170\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"84\" y1=\"170\" x2=\"324\" y2=\"170\" stroke=\"#E85D3F\" stroke-width=\"6\"/>\n  <circle cx=\"84\" cy=\"170\" r=\"5\" fill=\"#E85D3F\"/>\n  <circle cx=\"204\" cy=\"170\" r=\"5\" fill=\"#0F172A\"/>\n  <circle cx=\"324\" cy=\"170\" r=\"5\" fill=\"#E85D3F\"/>\n  <path d=\"M204,140 L84,140\" stroke=\"#3B82F6\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M204,140 L324,140\" stroke=\"#3B82F6\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"144\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">distance 5</text>\n  <text x=\"264\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">distance 5</text>\n  <text x=\"84\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">−3</text>\n  <text x=\"204\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2</text>\n  <text x=\"324\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">7</text>\n  <text x=\"200\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">S = [−3 ; 7]</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Règles à retenir</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">|X| = c, c &gt; 0 : X = c ou X = −c</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">|X| = c, c &lt; 0 : aucune solution</text>\n  <text x=\"540\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">|X| ≤ c ⇔ −c ≤ X ≤ c</text>\n  <text x=\"540\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">|X| ≥ c ⇔ X ≤ −c ou X ≥ c</text>\n  <text x=\"540\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A × B = 0 ⇔ A = 0 ou B = 0</text>\n  <text x=\"540\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(second membre égal à 0 obligatoire)</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ax + b a le signe de a à droite de sa racine</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$|x - 2| \\leqslant 5$ décrit les points à une distance au plus $5$ de $2$."
+        },
+        {
+          "num": 2,
+          "label": "La règle du produit nul demande un second membre égal à $0$."
+        },
+        {
+          "num": 3,
+          "label": "Le signe de $ax + b$ change à la racine $-\\dfrac{b}{a}$."
+        }
+      ]
+    }
+  ]
+}

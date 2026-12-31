@@ -28723,6 +28723,1704 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "3eme-maths-01-racine-carree",
+    "niveau": "3eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Racine carrée",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Définir $\\sqrt{a}$ pour $a \\geqslant 0$ et distinguer $(\\sqrt{a})^2 = a$ de $\\sqrt{a^2} = |a|$.",
+      "Appliquer les propriétés du produit et du quotient pour simplifier un radical sous la forme $a\\sqrt{b}$.",
+      "Développer avec les identités remarquables et rendre rationnel un dénominateur grâce à l'expression conjuguée.",
+      "Comparer et encadrer des réels contenant des radicaux, puis résoudre l'équation $x^2 = a$."
+    ],
+    "prerequis": [
+      "Les carrés parfaits de $1^2$ à $15^2$.",
+      "Les identités remarquables $(a+b)^2$, $(a-b)^2$ et $(a-b)(a+b)$.",
+      "Le calcul sur les fractions, les puissances et les inégalités."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le carré de $-7$ ?",
+        "options": [
+          "$49$",
+          "$-49$",
+          "$-14$",
+          "$14$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(-7)^2 = (-7) \\times (-7) = 49$ : un carré n'est jamais négatif."
+      },
+      {
+        "question": "À quoi est égal $(a - b)(a + b)$ ?",
+        "options": [
+          "$a^2 - b^2$",
+          "$a^2 + b^2$",
+          "$a^2 - 2ab + b^2$",
+          "$(a-b)^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la troisième identité remarquable : $(a-b)(a+b) = a^2 - b^2$."
+      },
+      {
+        "question": "Lequel de ces nombres est un carré parfait ?",
+        "options": [
+          "$144$",
+          "$48$",
+          "$72$",
+          "$125$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$144 = 12^2$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Définition et propriétés fondamentales",
+        "introduction": [
+          "Un carreleur de Dakar pose des carreaux sur une dalle carrée de $2\\ \\text{m}^2$. Quelle est la longueur exacte du côté ? Ni un entier ni une fraction ne répondent à la question : c'est pour cela qu'on introduit la **racine carrée**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition de $\\sqrt{a}$ et condition d'existence",
+            "contenu": [
+              "Soit $a$ un réel positif ou nul. La **racine carrée** de $a$, notée $\\sqrt{a}$, est l'unique réel **positif ou nul** dont le carré vaut $a$. Le nombre $a$ placé sous le radical s'appelle le **radicande**. Un carré étant toujours positif ou nul, un nombre strictement négatif n'a pas de racine carrée dans $\\mathbb{R}$ : $\\sqrt{-9}$ n'a aucun sens.",
+              "Sur une expression littérale, il faut vérifier la condition d'existence : $\\sqrt{x-3}$ existe si et seulement si $x - 3 \\geqslant 0$, c'est-à-dire $x \\geqslant 3$. Quand $a = n^2$, on dit que $a$ est un **carré parfait** et $\\sqrt{a} = n$ ; par exemple $\\sqrt{144} = 12$ et $\\sqrt{0} = 0$.",
+              "Quand $a$ n'est pas le carré d'un rationnel, $\\sqrt{a}$ est **irrationnel** : son écriture décimale est infinie et non périodique. Le côté de la dalle de $2\\ \\text{m}^2$ mesure exactement $\\sqrt{2}\\ \\text{m}$, soit environ $1{,}414\\ \\text{m}$. Au BFEM, on garde la valeur exacte pendant tout le calcul et on n'arrondit qu'à la dernière ligne."
+            ],
+            "attention": "Méthode et pièges fréquents : $\\sqrt{a}$ est toujours positif ou nul, donc $\\sqrt{25} = 5$ et non $\\pm 5$. Ne confonds pas $(\\sqrt{a})^2 = a$, qui exige $a \\geqslant 0$, avec $\\sqrt{a^2} = |a|$, valable pour tout réel $a$.",
+            "formules": [
+              "\\text{Pour } a \\geqslant 0 : \\quad \\sqrt{a} \\geqslant 0 \\quad \\text{et} \\quad (\\sqrt{a})^2 = a"
+            ],
+            "tableau": {
+              "titre": "Valeurs exactes et valeurs approchées",
+              "headers": [
+                "Valeur exacte",
+                "Approximation à $10^{-3}$",
+                "Encadrement au centième"
+              ],
+              "rows": [
+                [
+                  "$\\sqrt{2}$",
+                  "$1{,}414$",
+                  "$1{,}41 < \\sqrt{2} < 1{,}42$"
+                ],
+                [
+                  "$\\sqrt{3}$",
+                  "$1{,}732$",
+                  "$1{,}73 < \\sqrt{3} < 1{,}74$"
+                ],
+                [
+                  "$\\sqrt{5}$",
+                  "$2{,}236$",
+                  "$2{,}23 < \\sqrt{5} < 2{,}24$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Distinguer $(\\sqrt{a})^2$ et $\\sqrt{a^2}$",
+            "contenu": [
+              "Dans $(\\sqrt{a})^2 = a$, le réel $a$ doit être positif ou nul pour que $\\sqrt{a}$ existe. Dans $\\sqrt{a^2}$, le réel $a$ est quelconque, mais comme une racine carrée est toujours positive, le résultat est la **valeur absolue** de $a$.",
+              "Justification : si $a \\geqslant 0$, le nombre $a$ est positif et son carré vaut $a^2$, donc $\\sqrt{a^2} = a$. Si $a < 0$, alors $-a > 0$ et $(-a)^2 = a^2$, donc $\\sqrt{a^2} = -a = |a|$. Ainsi $\\sqrt{(-6)^2} = \\sqrt{36} = 6$."
+            ],
+            "formules": [
+              "\\sqrt{a^2} = |a| = \\begin{cases} a & \\text{si } a \\geqslant 0 \\\\ -a & \\text{si } a < 0 \\end{cases}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire sans radical",
+                "enonce": "Écrire sans radical $F = \\sqrt{(2 - \\sqrt{5})^2}$ et $G = \\sqrt{(3 - 2\\sqrt{2})^2}$.",
+                "etapes": [
+                  "Pour $F$ : $2^2 = 4$ et $(\\sqrt{5})^2 = 5$, donc $2 < \\sqrt{5}$ et $2 - \\sqrt{5} < 0$. Ainsi $F = |2 - \\sqrt{5}| = \\sqrt{5} - 2$.",
+                  "Pour $G$ : $3^2 = 9$ et $(2\\sqrt{2})^2 = 8$, donc $3 > 2\\sqrt{2}$ et $3 - 2\\sqrt{2} > 0$. Ainsi $G = 3 - 2\\sqrt{2}$."
+                ],
+                "conclusion": "$F = \\sqrt{5} - 2$ et $G = 3 - 2\\sqrt{2}$, deux nombres positifs comme il se doit."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "3e-maths-01-racine"
+        ]
+      },
+      {
+        "titre": "Propriétés opératoires sur les radicaux",
+        "introduction": [
+          "Les radicaux se combinent bien avec la multiplication et la division, mais jamais directement avec l'addition ni la soustraction."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Racine d’un produit et d’un quotient",
+            "contenu": [
+              "Pour $a \\geqslant 0$ et $b \\geqslant 0$, on a $\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}$. Preuve : $\\sqrt{a}\\sqrt{b}$ est positif et son carré vaut $(\\sqrt{a})^2(\\sqrt{b})^2 = ab$ ; or $\\sqrt{ab}$ est l'unique nombre positif de carré $ab$.",
+              "De même, pour $a \\geqslant 0$ et $b > 0$, on a $\\sqrt{\\dfrac{a}{b}} = \\dfrac{\\sqrt{a}}{\\sqrt{b}}$, car le carré de $\\dfrac{\\sqrt{a}}{\\sqrt{b}}$ vaut $\\dfrac{a}{b}$. Ces égalités se lisent dans les deux sens : on regroupe ($\\sqrt{2}\\times\\sqrt{18} = \\sqrt{36} = 6$) ou on sépare ($\\sqrt{25 \\times 9} = 5 \\times 3 = 15$).",
+              "Un nombre décimal se traite en le transformant en fraction : $\\sqrt{0{,}36} = \\sqrt{\\dfrac{36}{100}} = \\dfrac{6}{10} = 0{,}6$."
+            ],
+            "formules": [
+              "\\sqrt{ab} = \\sqrt{a}\\,\\sqrt{b} \\qquad \\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pourquoi $\\sqrt{a+b} \\neq \\sqrt{a} + \\sqrt{b}$",
+            "contenu": [
+              "La racine ne se distribue jamais sur une somme. Pour $a > 0$ et $b > 0$, comparons les carrés : $(\\sqrt{a+b})^2 = a + b$ alors que $(\\sqrt{a} + \\sqrt{b})^2 = a + b + 2\\sqrt{ab}$, qui est strictement plus grand. Donc $\\sqrt{a+b} < \\sqrt{a} + \\sqrt{b}$.",
+              "Contre-exemple : $\\sqrt{9 + 16} = \\sqrt{25} = 5$ alors que $\\sqrt{9} + \\sqrt{16} = 7$. On ne peut additionner que des radicaux identiques : $2\\sqrt{3} + 5\\sqrt{3} = 7\\sqrt{3}$, mais $\\sqrt{2} + \\sqrt{3}$ ne se simplifie pas."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Simplifier, développer et utiliser le conjugué",
+        "introduction": [
+          "Ces techniques reviennent chaque année au BFEM : écrire sous la forme $a\\sqrt{b}$, développer, puis supprimer un radical au dénominateur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Écrire sous la forme $a\\sqrt{b}$",
+            "contenu": [
+              "Simplifier $\\sqrt{N}$ consiste à extraire le plus grand carré parfait qui divise $N$ : $\\sqrt{k^2 \\times b} = k\\sqrt{b}$. Quand $N$ est grand, on le décompose en facteurs premiers : $180 = 2^2 \\times 3^2 \\times 5$, donc $\\sqrt{180} = 6\\sqrt{5}$. Une fois les radicaux ramenés au même $\\sqrt{b}$, on additionne les coefficients.",
+              "Sur le marché Sandaga, un menuisier découpe des plateaux carrés dont les aires valent $8$, $18$ et $50\\ \\text{dm}^2$. Leurs côtés sont $\\sqrt{8} = 2\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$ et $\\sqrt{50} = 5\\sqrt{2}$ décimètres, et leur somme vaut $10\\sqrt{2}\\ \\text{dm}$."
+            ],
+            "methode": {
+              "titre": "Réduire une somme de radicaux",
+              "etapes": [
+                "Repérer le radical commun $\\sqrt{b}$ demandé par la consigne.",
+                "Diviser chaque radicande par $b$ pour faire apparaître un carré parfait.",
+                "Appliquer $\\sqrt{k^2 b} = k\\sqrt{b}$ puis factoriser par $\\sqrt{b}$."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Somme de radicaux",
+                "enonce": "Écrire $A = 3\\sqrt{8} - 5\\sqrt{18} + \\sqrt{50} + 2\\sqrt{32}$ sous la forme $a\\sqrt{2}$.",
+                "etapes": [
+                  "$\\sqrt{8} = 2\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{50} = 5\\sqrt{2}$ et $\\sqrt{32} = 4\\sqrt{2}$.",
+                  "$A = 6\\sqrt{2} - 15\\sqrt{2} + 5\\sqrt{2} + 8\\sqrt{2} = (6 - 15 + 5 + 8)\\sqrt{2}$."
+                ],
+                "conclusion": "$A = 4\\sqrt{2}$."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Identités remarquables avec des radicaux",
+            "contenu": [
+              "Les trois identités remarquables restent valables avec des radicaux. Le point clé est que $(\\sqrt{a})^2 = a$ : le produit de deux conjugués élimine les radicaux.",
+              "À l'envers, reconnaître un carré permet de simplifier une double racine : comme $(2 + \\sqrt{3})^2 = 4 + 4\\sqrt{3} + 3 = 7 + 4\\sqrt{3}$, on obtient $\\sqrt{7 + 4\\sqrt{3}} = 2 + \\sqrt{3}$, car $2 + \\sqrt{3}$ est positif."
+            ],
+            "formules": [
+              "(\\sqrt{a} + \\sqrt{b})^2 = a + b + 2\\sqrt{ab}",
+              "(\\sqrt{a} - \\sqrt{b})^2 = a + b - 2\\sqrt{ab}",
+              "(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b"
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Rendre rationnel un dénominateur",
+            "contenu": [
+              "Rendre rationnel un dénominateur, c'est faire disparaître les radicaux du dénominateur sans changer la valeur de la fraction. Si le dénominateur est $\\sqrt{b}$, on multiplie le haut et le bas par $\\sqrt{b}$ : $\\dfrac{c}{\\sqrt{b}} = \\dfrac{c\\sqrt{b}}{b}$.",
+              "Si le dénominateur est un binôme comme $\\sqrt{a} - \\sqrt{b}$, on multiplie par son **expression conjuguée** $\\sqrt{a} + \\sqrt{b}$, ce qui donne $(\\sqrt{a})^2 - (\\sqrt{b})^2 = a - b$ au dénominateur."
+            ],
+            "formules": [
+              "\\frac{c}{\\sqrt{a} - \\sqrt{b}} = \\frac{c(\\sqrt{a} + \\sqrt{b})}{a - b}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Utiliser le conjugué",
+                "enonce": "Rendre rationnel le dénominateur de $B = \\dfrac{6}{\\sqrt{5} - \\sqrt{2}}$, puis calculer $S = \\dfrac{1}{\\sqrt{3} - \\sqrt{2}} + \\dfrac{1}{\\sqrt{3} + \\sqrt{2}}$.",
+                "etapes": [
+                  "$B = \\dfrac{6(\\sqrt{5} + \\sqrt{2})}{5 - 2} = \\dfrac{6(\\sqrt{5} + \\sqrt{2})}{3} = 2\\sqrt{5} + 2\\sqrt{2}$.",
+                  "$S = \\dfrac{(\\sqrt{3} + \\sqrt{2}) + (\\sqrt{3} - \\sqrt{2})}{3 - 2} = \\dfrac{2\\sqrt{3}}{1}$."
+                ],
+                "conclusion": "$B = 2\\sqrt{5} + 2\\sqrt{2}$ et $S = 2\\sqrt{3}$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Comparer, encadrer et résoudre x² = a",
+        "introduction": [
+          "L'ordre sur les réels permet de comparer sans calculatrice, d'encadrer une expression irrationnelle et de résoudre les équations du type $x^2 = a$."
+        ],
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Comparer et encadrer",
+            "contenu": [
+              "Deux réels **positifs** sont rangés dans le même ordre que leurs carrés : $0 \\leqslant x < y \\iff x^2 < y^2$. Pour comparer $3\\sqrt{5}$ et $2\\sqrt{11}$, on écrit $3\\sqrt{5} = \\sqrt{45}$ et $2\\sqrt{11} = \\sqrt{44}$ : comme $45 > 44$, on a $3\\sqrt{5} > 2\\sqrt{11}$.",
+              "Pour encadrer, on part d'un encadrement connu. Sachant que $1{,}732 < \\sqrt{3} < 1{,}733$, on multiplie par $2$ : $3{,}464 < 2\\sqrt{3} < 3{,}466$. Puis on multiplie par $-1$ en **inversant les inégalités** : $-3{,}466 < -2\\sqrt{3} < -3{,}464$. En ajoutant $5$ : $1{,}534 < 5 - 2\\sqrt{3} < 1{,}536$, donc $1{,}53 < 5 - 2\\sqrt{3} < 1{,}54$ à $10^{-2}$ près."
+            ],
+            "attention": "Méthode et pièges fréquents : multiplier un encadrement par un nombre négatif échange les bornes et change le sens des inégalités. Deux nombres négatifs sont rangés dans l'ordre inverse de leurs carrés."
+          },
+          {
+            "numero": "4.2",
+            "titre": "Résoudre $x^2 = a$",
+            "contenu": [
+              "Résoudre $x^2 = a$ dans $\\mathbb{R}$ revient à chercher les réels dont le carré vaut $a$. Tout dépend du signe de $a$. On se ramène à cette forme pour $3x^2 - 12 = 0$ (soit $x^2 = 4$) ou $(x - 1)^2 = 5$ (soit $x - 1 = \\sqrt{5}$ ou $x - 1 = -\\sqrt{5}$).",
+              "À Thiès, un jardin carré a une aire de $75\\ \\text{m}^2$. Son côté $c$ vérifie $c^2 = 75$ et $c > 0$, donc $c = \\sqrt{75} = 5\\sqrt{3}\\ \\text{m}$, soit environ $8{,}66\\ \\text{m}$. Son périmètre vaut $4c = 20\\sqrt{3} \\approx 34{,}6\\ \\text{m}$ : avec un grillage à $2\\,500$ FCFA le mètre, la clôture coûte environ $86\\,500$ FCFA."
+            ],
+            "attention": "Méthode et pièges fréquents : pour $x^2 = 9$, il y a deux solutions, $-3$ et $3$ ; oublier $-\\sqrt{a}$ est l'erreur la plus fréquente. La racine carrée, elle, est unique et positive : $\\sqrt{9} = 3$.",
+            "tableau": {
+              "titre": "Solutions de $x^2 = a$",
+              "headers": [
+                "Signe de $a$",
+                "Nombre de solutions",
+                "Ensemble des solutions"
+              ],
+              "rows": [
+                [
+                  "$a > 0$",
+                  "deux solutions opposées",
+                  "$S = \\{-\\sqrt{a}\\,;\\,\\sqrt{a}\\}$"
+                ],
+                [
+                  "$a = 0$",
+                  "une seule solution",
+                  "$S = \\{0\\}$"
+                ],
+                [
+                  "$a < 0$",
+                  "aucune solution réelle",
+                  "$S = \\varnothing$"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Réduire une somme de radicaux",
+        "enonce": "Écrire $A = 2\\sqrt{12} + 3\\sqrt{27} - \\sqrt{75}$ sous la forme $a\\sqrt{3}$.",
+        "corrige_etapes": [
+          "On extrait les carrés parfaits : $\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$, $\\sqrt{27} = \\sqrt{9 \\times 3} = 3\\sqrt{3}$ et $\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}$.",
+          "$A = 2 \\times 2\\sqrt{3} + 3 \\times 3\\sqrt{3} - 5\\sqrt{3} = 4\\sqrt{3} + 9\\sqrt{3} - 5\\sqrt{3}$.",
+          "On factorise : $A = (4 + 9 - 5)\\sqrt{3} = 8\\sqrt{3}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Supprimer un radical au dénominateur",
+        "enonce": "Rendre rationnel le dénominateur de $C = \\dfrac{10}{\\sqrt{5}}$ et de $D = \\dfrac{4}{3 - \\sqrt{5}}$.",
+        "corrige_etapes": [
+          "Pour $C$, on multiplie le haut et le bas par $\\sqrt{5}$ : $C = \\dfrac{10\\sqrt{5}}{5} = 2\\sqrt{5}$.",
+          "Pour $D$, le conjugué de $3 - \\sqrt{5}$ est $3 + \\sqrt{5}$ : $D = \\dfrac{4(3 + \\sqrt{5})}{3^2 - (\\sqrt{5})^2} = \\dfrac{4(3 + \\sqrt{5})}{9 - 5}$.",
+          "Le dénominateur vaut $4$ : $D = 3 + \\sqrt{5}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Résoudre des équations x² = a",
+        "enonce": "Résoudre dans $\\mathbb{R}$ : a) $x^2 = 49$ ; b) $x^2 = -4$ ; c) $(x - 1)^2 = 9$ ; d) $3x^2 - 12 = 0$.",
+        "corrige_etapes": [
+          "a) $49 > 0$ : $x = 7$ ou $x = -7$, donc $S = \\{-7\\,;\\,7\\}$.",
+          "b) $-4 < 0$ : un carré n'est jamais négatif, donc $S = \\varnothing$.",
+          "c) $x - 1 = 3$ ou $x - 1 = -3$, donc $x = 4$ ou $x = -2$ : $S = \\{-2\\,;\\,4\\}$.",
+          "d) $3x^2 = 12$ donc $x^2 = 4$ et $S = \\{-2\\,;\\,2\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comparer et encadrer",
+        "enonce": "1) Comparer $4\\sqrt{3}$ et $3\\sqrt{5}$. 2) Sachant que $1{,}414 < \\sqrt{2} < 1{,}415$, encadrer $3 - \\sqrt{2}$ à $10^{-2}$ près.",
+        "corrige_etapes": [
+          "1) $4\\sqrt{3} = \\sqrt{16 \\times 3} = \\sqrt{48}$ et $3\\sqrt{5} = \\sqrt{9 \\times 5} = \\sqrt{45}$. Comme $48 > 45$, $4\\sqrt{3} > 3\\sqrt{5}$.",
+          "2) On multiplie par $-1$ en inversant les inégalités : $-1{,}415 < -\\sqrt{2} < -1{,}414$.",
+          "On ajoute $3$ : $1{,}585 < 3 - \\sqrt{2} < 1{,}586$, donc $1{,}58 < 3 - \\sqrt{2} < 1{,}59$ à $10^{-2}$ près."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Reconnaître un carré sous un radical",
+        "enonce": "1) Calculer $(\\sqrt{7} - 2)^2$. 2) En déduire une écriture simple de $K = \\sqrt{11 - 4\\sqrt{7}}$.",
+        "corrige_etapes": [
+          "1) $(\\sqrt{7} - 2)^2 = 7 - 4\\sqrt{7} + 4 = 11 - 4\\sqrt{7}$.",
+          "2) Donc $K = \\sqrt{(\\sqrt{7} - 2)^2} = |\\sqrt{7} - 2|$.",
+          "Comme $7 > 4$, on a $\\sqrt{7} > 2$ et $\\sqrt{7} - 2 > 0$ : $K = \\sqrt{7} - 2$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un terrain carré à Sandaga",
+        "enonce": "Un commerçant de Sandaga (Dakar) loue un terrain carré d'aire $200\\ \\text{m}^2$. 1) Écrire le côté $c$ sous la forme $a\\sqrt{2}$. 2) Donner le périmètre exact, puis le coût d'une clôture à $1\\,500$ FCFA le mètre, avec $\\sqrt{2} \\approx 1{,}41$. 3) Montrer que $E = \\dfrac{1}{\\sqrt{2} - 1} + \\dfrac{1}{\\sqrt{2} + 1} = 2\\sqrt{2}$.",
+        "corrige_etapes": [
+          "1) $c^2 = 200$ et $c > 0$, donc $c = \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2}\\ \\text{m}$.",
+          "2) Le périmètre vaut $4c = 40\\sqrt{2}\\ \\text{m}$. Avec $\\sqrt{2} \\approx 1{,}41$, on obtient $40 \\times 1{,}41 = 56{,}4\\ \\text{m}$.",
+          "Le coût vaut $56{,}4 \\times 1\\,500 = 84\\,600$ FCFA environ.",
+          "3) On réduit au même dénominateur : $E = \\dfrac{(\\sqrt{2} + 1) + (\\sqrt{2} - 1)}{(\\sqrt{2} - 1)(\\sqrt{2} + 1)} = \\dfrac{2\\sqrt{2}}{2 - 1}$.",
+          "Le dénominateur vaut $1$ : $E = 2\\sqrt{2}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Combien vaut $\\sqrt{49}$ ?",
+        "options": [
+          "$7$",
+          "$-7$",
+          "$\\pm 7$",
+          "$24{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La racine carrée est positive : $\\sqrt{49} = 7$."
+      },
+      {
+        "question": "Pour quelle valeur de $x$ le nombre $\\sqrt{x - 3}$ existe-t-il ?",
+        "options": [
+          "$x \\geqslant 3$",
+          "$x \\leqslant 3$",
+          "$x > 0$",
+          "pour tout $x$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut $x - 3 \\geqslant 0$."
+      },
+      {
+        "question": "Combien vaut $\\sqrt{(-6)^2}$ ?",
+        "options": [
+          "$6$",
+          "$-6$",
+          "$36$",
+          "$\\pm 6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\sqrt{a^2} = |a|$, donc $\\sqrt{36} = 6$."
+      },
+      {
+        "question": "Quelle égalité est vraie pour $a \\geqslant 0$ et $b \\geqslant 0$ ?",
+        "options": [
+          "$\\sqrt{ab} = \\sqrt{a}\\sqrt{b}$",
+          "$\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}$",
+          "$\\sqrt{a - b} = \\sqrt{a} - \\sqrt{b}$",
+          "$\\sqrt{a^2 + b^2} = a + b$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La racine se distribue sur un produit, pas sur une somme."
+      },
+      {
+        "question": "Sous la forme $a\\sqrt{2}$, $\\sqrt{18}$ vaut :",
+        "options": [
+          "$3\\sqrt{2}$",
+          "$9\\sqrt{2}$",
+          "$2\\sqrt{3}$",
+          "$6\\sqrt{2}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}$."
+      },
+      {
+        "question": "Le conjugué de $\\sqrt{5} - \\sqrt{2}$ est :",
+        "options": [
+          "$\\sqrt{5} + \\sqrt{2}$",
+          "$\\sqrt{2} - \\sqrt{5}$",
+          "$-\\sqrt{5} - \\sqrt{2}$",
+          "$\\sqrt{10}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On change le signe entre les deux termes."
+      },
+      {
+        "question": "Combien vaut $(\\sqrt{7} - 2)(\\sqrt{7} + 2)$ ?",
+        "options": [
+          "$3$",
+          "$11$",
+          "$7 - 2\\sqrt{7}$",
+          "$9$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(\\sqrt{7})^2 - 2^2 = 7 - 4 = 3$."
+      },
+      {
+        "question": "L'équation $x^2 = 25$ a pour ensemble de solutions :",
+        "options": [
+          "$\\{-5\\,;\\,5\\}$",
+          "$\\{5\\}$",
+          "$\\{25\\}$",
+          "$\\varnothing$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux solutions opposées car 25 est strictement positif."
+      },
+      {
+        "question": "L'équation $x^2 = -9$ dans $\\mathbb{R}$ a :",
+        "options": [
+          "aucune solution",
+          "deux solutions",
+          "une solution",
+          "une infinité de solutions"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un carré n’est jamais négatif."
+      },
+      {
+        "question": "Entre $3\\sqrt{5}$ et $2\\sqrt{11}$, le plus grand est :",
+        "options": [
+          "$3\\sqrt{5}$",
+          "$2\\sqrt{11}$",
+          "ils sont égaux",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3\\sqrt{5} = \\sqrt{45}$ et $2\\sqrt{11} = \\sqrt{44}$."
+      },
+      {
+        "question": "Quand on multiplie un encadrement par $-1$ :",
+        "options": [
+          "les inégalités changent de sens",
+          "rien ne change",
+          "les bornes restent",
+          "on ajoute 1"
+        ],
+        "correctIndex": 0,
+        "explanation": "Multiplier par un négatif inverse l’ordre."
+      }
+    ],
+    "fiche_memo": [
+      "$\\sqrt{a}$ existe pour $a \\geqslant 0$ et est toujours positif ou nul.",
+      "$(\\sqrt{a})^2 = a$ mais $\\sqrt{a^2} = |a|$.",
+      "$\\sqrt{ab} = \\sqrt{a}\\sqrt{b}$ et $\\sqrt{a/b} = \\sqrt{a}/\\sqrt{b}$ ; jamais de distribution sur une somme.",
+      "Simplifier : extraire le plus grand carré parfait, $\\sqrt{k^2 b} = k\\sqrt{b}$.",
+      "Dénominateur : multiplier par $\\sqrt{b}$ ou par le conjugué.",
+      "$x^2 = a$ : deux solutions si $a > 0$, une si $a = 0$, aucune si $a < 0$."
+    ],
+    "lexique": [
+      {
+        "terme": "Racine carrée",
+        "definition": "Unique réel positif ou nul dont le carré est le nombre donné."
+      },
+      {
+        "terme": "Radicande",
+        "definition": "Nombre placé sous le signe radical."
+      },
+      {
+        "terme": "Carré parfait",
+        "definition": "Entier qui est le carré d’un entier, comme 36 ou 144."
+      },
+      {
+        "terme": "Nombre irrationnel",
+        "definition": "Nombre dont l’écriture décimale est infinie et non périodique."
+      },
+      {
+        "terme": "Expression conjuguée",
+        "definition": "Expression où l’on change le signe entre deux termes : le conjugué de a − b est a + b."
+      },
+      {
+        "terme": "Valeur absolue",
+        "definition": "Distance d’un réel à zéro ; |a| vaut a si a est positif, −a sinon."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que vaut (√a)² ?",
+        "back": "Il vaut a, à condition que a soit positif ou nul."
+      },
+      {
+        "tag": "Piège",
+        "front": "Que vaut √(a²) ?",
+        "back": "La valeur absolue de a, soit |a|."
+      },
+      {
+        "tag": "Produit",
+        "front": "Comment simplifier √50 ?",
+        "back": "√50 = √(25 × 2) = 5√2."
+      },
+      {
+        "tag": "Somme",
+        "front": "Est-ce que √(9 + 16) = √9 + √16 ?",
+        "back": "Non : √25 = 5 alors que 3 + 4 = 7."
+      },
+      {
+        "tag": "Conjugué",
+        "front": "Que vaut (√a − √b)(√a + √b) ?",
+        "back": "a − b : les radicaux disparaissent."
+      },
+      {
+        "tag": "Équation",
+        "front": "Combien de solutions pour x² = 9 ?",
+        "back": "Deux : −3 et 3."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Définir la racine carrée, distinguer (√a)² et √(a²), simplifier des radicaux, rendre un dénominateur rationnel avec le conjugué, comparer, encadrer et résoudre x² = a.",
+    "schemas": [
+      {
+        "id": "3e-maths-01-racine",
+        "titre": "La diagonale du carré unité et les règles sur les racines",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carré de côté 1 avec sa diagonale de longueur racine de 2, et les règles de calcul sur les racines carrées\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La racine carrée : longueur exacte et règles de calcul</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"100\" y=\"80\" width=\"150\" height=\"150\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <line x1=\"100\" y1=\"230\" x2=\"250\" y2=\"80\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"175\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">côté 1</text>\n  <text x=\"78\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1</text>\n  <text x=\"158\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#E85D3F\">√2</text>\n  <text x=\"300\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Aire</text>\n  <text x=\"300\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">= 1</text>\n  <text x=\"200\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Diagonale : √2 ≈ 1,414 (valeur exacte √2)</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Règles à retenir (a ≥ 0, b ≥ 0)</text>\n  <text x=\"540\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">(√a)² = a</text>\n  <text x=\"540\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">√(a²) = |a|</text>\n  <text x=\"540\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">√(ab) = √a × √b</text>\n  <text x=\"540\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">√(a/b) = √a / √b  (b &gt; 0)</text>\n  <text x=\"540\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Jamais : √(a + b) = √a + √b</text>\n  <text x=\"540\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">x² = a : deux solutions si a &gt; 0</text>\n  <text x=\"540\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">aucune solution si a &lt; 0</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le carré de côté 1 a une diagonale de longueur exacte $\\sqrt{2}$."
+          },
+          {
+            "num": 2,
+            "label": "Les règles du produit et du quotient valent pour $a \\geqslant 0$ et $b > 0$."
+          },
+          {
+            "num": 3,
+            "label": "La racine ne se distribue jamais sur une somme."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3eme-maths-02-applications-affines",
+    "niveau": "3eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Applications affines et applications affines par intervalles",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Reconnaître une application affine $f(x) = ax + b$, calculer des images et des antécédents.",
+      "Déduire le sens de variation du signe de $a$ et déterminer $a$ et $b$ à partir de deux points.",
+      "Tracer la droite représentative, résoudre graphiquement et comparer deux tarifs.",
+      "Écrire $|ax + b|$ et une somme de valeurs absolues par intervalles."
+    ],
+    "prerequis": [
+      "Les équations du premier degré à une inconnue.",
+      "Le repérage dans le plan et la proportionnalité.",
+      "La valeur absolue d’un réel et les inégalités."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Résoudre $2x + 3 = 11$.",
+        "options": [
+          "$x = 4$",
+          "$x = 7$",
+          "$x = 5$",
+          "$x = 14$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2x = 8$ donc $x = 4$."
+      },
+      {
+        "question": "Quelle est l'image de $3$ par $f(x) = 2x - 1$ ?",
+        "options": [
+          "$5$",
+          "$7$",
+          "$6$",
+          "$1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$f(3) = 2 \\times 3 - 1 = 5$."
+      },
+      {
+        "question": "Que vaut $|-5|$ ?",
+        "options": [
+          "$5$",
+          "$-5$",
+          "$0$",
+          "$25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La valeur absolue d’un réel est sa distance à zéro."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Définition, images, antécédents et variations",
+        "introduction": [
+          "Un abonnement mensuel plus un prix par unité, un salaire fixe plus une commission, une distance à vitesse constante : toutes ces situations évoluent de façon régulière à partir d'une valeur de départ. Elles sont modélisées par les **applications affines**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition de $f(x) = ax + b$",
+            "contenu": [
+              "Soient $a$ et $b$ deux réels fixés. L'application qui à tout réel $x$ associe $f(x) = ax + b$ est une **application affine**. Le réel $a$ est le **coefficient directeur** (la pente), et $b = f(0)$ est l'**ordonnée à l'origine**. La fonction $h(x) = \\dfrac{3x - 1}{2} = \\dfrac{3}{2}x - \\dfrac{1}{2}$ est affine, alors que $p(x) = x^2 + 1$ et $q(x) = \\dfrac{2}{x} + 3$ ne le sont pas.",
+              "Exemple concret : une vendeuse de téléphones à Dakar touche un salaire fixe de $60\\,000$ FCFA plus $2\\,000$ FCFA par téléphone vendu. Son revenu pour $x$ ventes est $R(x) = 2\\,000x + 60\\,000$ : c'est une application affine, de pente $2\\,000$ FCFA par vente et d'ordonnée à l'origine $60\\,000$ FCFA. Avec $15$ ventes, elle gagne $R(15) = 90\\,000$ FCFA.",
+              "Deux cas particuliers : si $b = 0$, $f(x) = ax$ est une application **linéaire** (droite passant par l'origine, situation de proportionnalité) ; si $a = 0$, $f(x) = b$ est une application **constante** (droite horizontale)."
+            ],
+            "formules": [
+              "f(x) = ax + b \\qquad (a,\\, b \\in \\mathbb{R})"
+            ],
+            "tableau": {
+              "titre": "Cas particuliers",
+              "headers": [
+                "Cas",
+                "Expression",
+                "Nom",
+                "Représentation"
+              ],
+              "rows": [
+                [
+                  "$b = 0$",
+                  "$f(x) = ax$",
+                  "application linéaire",
+                  "droite passant par l'origine"
+                ],
+                [
+                  "$a = 0$",
+                  "$f(x) = b$",
+                  "application constante",
+                  "droite horizontale"
+                ],
+                [
+                  "$a \\neq 0$ et $b \\neq 0$",
+                  "$f(x) = ax + b$",
+                  "application affine",
+                  "droite oblique qui coupe l'axe des ordonnées en $b$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Images, antécédents et sens de variation",
+            "contenu": [
+              "Pour calculer l'**image** de $x_0$, on remplace $x$ par $x_0$ dans $ax + b$. Pour trouver l'**antécédent** de $y_0$, on résout l'équation $ax + b = y_0$ ; si $a \\neq 0$, il est unique et vaut $\\dfrac{y_0 - b}{a}$.",
+              "Le sens de variation ne dépend que du signe de $a$. Si $a > 0$, $f$ est strictement **croissante** : elle conserve l'ordre. Si $a < 0$, elle est strictement **décroissante** : elle inverse l'ordre. Si $a = 0$, elle est constante. Pour $f(x) = -2x + 5$, comme $\\sqrt{3} < 2$ et que $f$ inverse l'ordre, on a $f(\\sqrt{3}) > f(2)$, sans rien calculer."
+            ],
+            "attention": "Méthode et pièges fréquents : le sens de variation dépend de $a$ seulement, jamais de $b$. Pour un antécédent, on résout une équation ; pour une image, on remplace. Ne confonds pas les deux.",
+            "exemples_resolus": [
+              {
+                "titre": "Images et antécédents avec une fraction",
+                "enonce": "Soit $f(x) = -\\dfrac{2}{3}x + 4$. 1) Calculer $f(6)$ et $f(3\\sqrt{2})$. 2) Trouver l'antécédent de $-2$.",
+                "etapes": [
+                  "$f(6) = -\\dfrac{2}{3} \\times 6 + 4 = -4 + 4 = 0$.",
+                  "$f(3\\sqrt{2}) = -\\dfrac{2}{3} \\times 3\\sqrt{2} + 4 = -2\\sqrt{2} + 4$.",
+                  "On résout $-\\dfrac{2}{3}x + 4 = -2$, soit $-\\dfrac{2}{3}x = -6$, donc $x = -6 \\times \\left(-\\dfrac{3}{2}\\right) = 9$."
+                ],
+                "conclusion": "$f(6) = 0$, $f(3\\sqrt{2}) = 4 - 2\\sqrt{2}$ et l'antécédent de $-2$ est $9$."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "3e-maths-02-affine"
+        ]
+      },
+      {
+        "titre": "Déterminer une application affine",
+        "introduction": [
+          "Deux nombres distincts et leurs images, ou deux points de la droite, suffisent à déterminer de façon unique une application affine."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le taux d'accroissement $a$",
+            "contenu": [
+              "Pour deux réels distincts $x_1$ et $x_2$, l'accroissement des images est proportionnel à celui des antécédents, et le coefficient est justement $a$ : $f(x_2) - f(x_1) = a(x_2 - x_1)$. D'où la formule du **taux d'accroissement**.",
+              "Graphiquement, $b$ se lit à l'intersection de la droite avec l'axe des ordonnées. Le coefficient $a$ se lit avec deux points à coordonnées entières : c'est le déplacement vertical divisé par le déplacement horizontal. Sur la droite du schéma, on avance de $1$ et on monte de $2$ : $a = 2$."
+            ],
+            "attention": "Méthode et pièges fréquents : les images $f(x)$ sont toujours au numérateur. Attention aux parenthèses sur les négatifs : $2 - (-1) = 3$ et non $1$.",
+            "formules": [
+              "a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1} \\qquad (x_1 \\neq x_2)"
+            ],
+            "methode": {
+              "titre": "Retrouver f(x) avec deux images",
+              "etapes": [
+                "Calculer $a = \\dfrac{f(x_2) - f(x_1)}{x_2 - x_1}$ en gardant le même ordre en haut et en bas.",
+                "Calculer $b = f(x_1) - a\\,x_1$.",
+                "Vérifier avec le second point que $a\\,x_2 + b = f(x_2)$."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "À partir de deux images",
+                "enonce": "Déterminer l'application affine $f$ telle que $f(-1) = 5$ et $f(2) = -4$.",
+                "etapes": [
+                  "$a = \\dfrac{f(2) - f(-1)}{2 - (-1)} = \\dfrac{-4 - 5}{3} = -3$.",
+                  "$b = f(-1) - a \\times (-1) = 5 - (-3)(-1) = 5 - 3 = 2$.",
+                  "Vérification : $f(2) = -3 \\times 2 + 2 = -4$. C'est correct."
+                ],
+                "conclusion": "$f(x) = -3x + 2$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Tracer la droite, appartenance et parallélisme",
+            "contenu": [
+              "La représentation graphique de $f(x) = ax + b$ est la droite $(D)$ d'équation $y = ax + b$. Un point $M(x_M\\,;\\,y_M)$ appartient à $(D)$ si et seulement si $y_M = a\\,x_M + b$. Pour la tracer, deux points suffisent : par exemple le point d'abscisse $0$ et un autre point.",
+              "Exemple : pour tracer $y = 2x + 2$, on calcule deux points. Pour $x = 0$, $y = 2$, d'où $A(0\\,;\\,2)$. Pour $x = 1$, $y = 4$, d'où $B(1\\,;\\,4)$. On place $A$ et $B$ dans le repère, puis on trace la droite $(AB)$ avec la règle. Un troisième point, par exemple $C(-1\\,;\\,0)$, sert à contrôler le tracé : s'il n'est pas aligné avec $A$ et $B$, il y a une erreur de calcul.",
+              "Deux droites $y = ax + b$ et $y = a'x + b'$ sont **parallèles** si et seulement si $a = a'$ ; si $a \\neq a'$, elles se coupent en un seul point."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Comparer des tarifs",
+        "introduction": [
+          "Les droites permettent de transformer une équation ou une inéquation en intersection et position relative de deux droites. Les problèmes de tarifs sont des classiques du BFEM."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Résoudre $f(x) = g(x)$ et $f(x) < g(x)$",
+            "contenu": [
+              "L'abscisse du point d'intersection des droites de $f$ et de $g$ est la solution de $f(x) = g(x)$. L'inéquation $f(x) < g(x)$ est vérifiée aux abscisses où la droite de $f$ est strictement au-dessous de celle de $g$.",
+              "Un cybercafé de Dakar propose deux formules. Formule A : $1\\,500$ FCFA d'abonnement mensuel puis $100$ FCFA l'heure. Formule B : $250$ FCFA l'heure sans abonnement. Pour $x$ heures, $C_A(x) = 100x + 1\\,500$ et $C_B(x) = 250x$.",
+              "On résout $C_A(x) = C_B(x)$ : $1\\,500 = 150x$, donc $x = 10$. Pour $10$ heures, les deux formules coûtent $2\\,500$ FCFA. Avant $10$ heures, B est moins chère ; après $10$ heures, A devient plus avantageuse."
+            ],
+            "tableau": {
+              "titre": "Coût selon le nombre d’heures",
+              "headers": [
+                "Heures $x$",
+                "$C_A(x)$ en FCFA",
+                "$C_B(x)$ en FCFA",
+                "Formule la moins chère"
+              ],
+              "rows": [
+                [
+                  "$4$",
+                  "$1\\,900$",
+                  "$1\\,000$",
+                  "B"
+                ],
+                [
+                  "$10$",
+                  "$2\\,500$",
+                  "$2\\,500$",
+                  "égalité"
+                ],
+                [
+                  "$16$",
+                  "$3\\,100$",
+                  "$4\\,000$",
+                  "A"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Applications affines par intervalles",
+        "introduction": [
+          "Certaines fonctions sont données par plusieurs formules affines, selon l'intervalle où se trouve $x$. En 3ème, on les rencontre surtout avec des valeurs absolues."
+        ],
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Écrire $|ax + b|$ sans barres",
+            "contenu": [
+              "On cherche d'abord la **valeur charnière** $x_0 = -\\dfrac{b}{a}$ qui annule l'intérieur, puis on applique $|u| = u$ là où $u \\geqslant 0$ et $|u| = -u$ là où $u \\leqslant 0$.",
+              "Pour $g(x) = |x - 2| + 1$ : si $x \\geqslant 2$, $g(x) = (x - 2) + 1 = x - 1$ ; si $x < 2$, $g(x) = -(x - 2) + 1 = -x + 3$. La courbe est formée de deux demi-droites en « V » de sommet $S(2\\,;\\,1)$."
+            ],
+            "formules": [
+              "|u| = u \\ \\text{ si } u \\geqslant 0 \\qquad ; \\qquad |u| = -u \\ \\text{ si } u \\leqslant 0"
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Somme de deux valeurs absolues",
+            "contenu": [
+              "Pour $k(x) = |x + 1| + |x - 3|$, les deux valeurs charnières $-1$ et $3$ découpent la droite en trois intervalles. Un tableau évite les erreurs de signe.",
+              "Vérification de la continuité : en $x = -1$, $-2(-1) + 2 = 4$ ; en $x = 3$, $2 \\times 3 - 2 = 4$. Les expressions se raccordent aux valeurs charnières."
+            ],
+            "attention": "Méthode et pièges fréquents : en retirant les barres sur l'intervalle négatif, change tous les signes : $-(x - 3) = -x + 3$ et non $-x - 3$. Vérifie toujours que les expressions coïncident aux valeurs charnières.",
+            "tableau": {
+              "titre": "Étude de $k(x) = |x+1| + |x-3|$",
+              "headers": [
+                "Intervalle",
+                "$]-\\infty\\,;\\,-1]$",
+                "$[-1\\,;\\,3]$",
+                "$[3\\,;\\,+\\infty[$"
+              ],
+              "rows": [
+                [
+                  "$|x + 1|$",
+                  "$-x - 1$",
+                  "$x + 1$",
+                  "$x + 1$"
+                ],
+                [
+                  "$|x - 3|$",
+                  "$-x + 3$",
+                  "$-x + 3$",
+                  "$x - 3$"
+                ],
+                [
+                  "$k(x)$",
+                  "$-2x + 2$",
+                  "$4$ (constante)",
+                  "$2x - 2$"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Retrouver une application affine",
+        "enonce": "Déterminer l'application affine $f$ telle que $f(1) = 7$ et $f(4) = -2$, puis l'antécédent de $0$.",
+        "corrige_etapes": [
+          "$a = \\dfrac{f(4) - f(1)}{4 - 1} = \\dfrac{-2 - 7}{3} = -3$.",
+          "$b = f(1) - a \\times 1 = 7 + 3 = 10$, donc $f(x) = -3x + 10$. Vérification : $f(4) = -12 + 10 = -2$.",
+          "L'antécédent de $0$ vérifie $-3x + 10 = 0$, donc $x = \\dfrac{10}{3}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Point et parallélisme",
+        "enonce": "Soit la droite $(D)$ d'équation $y = 2x - 3$. 1) Les points $A(2\\,;\\,1)$ et $B(-1\\,;\\,-4)$ appartiennent-ils à $(D)$ ? 2) La droite $y = 2x + 7$ est-elle parallèle à $(D)$ ?",
+        "corrige_etapes": [
+          "1) Pour $A$ : $2 \\times 2 - 3 = 1 = y_A$, donc $A \\in (D)$.",
+          "Pour $B$ : $2 \\times (-1) - 3 = -5 \\neq -4$, donc $B \\notin (D)$.",
+          "2) Les deux droites ont le même coefficient directeur $a = 2$ : elles sont parallèles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Écrire une valeur absolue par intervalles",
+        "enonce": "Écrire $|x + 4|$ sans barres, puis calculer sa valeur pour $x = -6$ et $x = 1$.",
+        "corrige_etapes": [
+          "La valeur charnière est $-4$, car $x + 4 = 0$ pour $x = -4$.",
+          "Si $x \\geqslant -4$, $|x + 4| = x + 4$ ; si $x < -4$, $|x + 4| = -(x + 4) = -x - 4$.",
+          "Pour $x = -6 < -4$ : $-(-6) - 4 = 2$. Pour $x = 1 \\geqslant -4$ : $1 + 4 = 5$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Deux taxis entre Dakar et Rufisque",
+        "enonce": "Un taxi A demande $500$ FCFA de prise en charge plus $250$ FCFA le kilomètre ; un taxi B demande $350$ FCFA le kilomètre sans prise en charge (tarifs choisis pour l'exemple). 1) Exprimer $C_A(x)$ et $C_B(x)$. 2) Pour quelle distance les prix sont-ils égaux ? 3) Quel taxi choisir pour $20$ km ?",
+        "corrige_etapes": [
+          "1) $C_A(x) = 250x + 500$ et $C_B(x) = 350x$, avec $x$ en kilomètres.",
+          "2) $250x + 500 = 350x$ donne $500 = 100x$, donc $x = 5$ km, avec un prix de $1\\,750$ FCFA pour les deux.",
+          "3) Pour $20$ km : $C_A(20) = 5\\,500$ FCFA et $C_B(20) = 7\\,000$ FCFA. Au-delà de $5$ km, le taxi A est moins cher."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Somme de deux valeurs absolues",
+        "enonce": "Soit $h(x) = |x - 1| + |x + 2|$. 1) Écrire $h(x)$ sans barres sur chaque intervalle. 2) Quelle est la plus petite valeur de $h$ ?",
+        "corrige_etapes": [
+          "1) Les valeurs charnières sont $-2$ et $1$. Si $x \\leqslant -2$ : $h(x) = -(x - 1) - (x + 2) = -2x - 1$.",
+          "Si $-2 \\leqslant x \\leqslant 1$ : $h(x) = -(x - 1) + (x + 2) = 3$. Si $x \\geqslant 1$ : $h(x) = (x - 1) + (x + 2) = 2x + 1$.",
+          "2) Aux bornes : $h(-2) = 4 - 1 = 3$ et $h(1) = 2 + 1 = 3$. La fonction décroît, reste constante puis croît : son minimum est $3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Bibliothèque de Saint-Louis",
+        "enonce": "Une bibliothèque de Saint-Louis propose deux formules (tarifs choisis pour l'exemple). Formule 1 : $2\\,000$ FCFA d'abonnement puis $100$ FCFA par livre emprunté. Formule 2 : $500$ FCFA par livre, sans abonnement. 1) Exprimer $f(x)$ et $g(x)$ pour $x$ livres. 2) Montrer que les deux formules coûtent autant pour $5$ livres. 3) Quelle formule choisir pour $8$ livres ? 4) Avec $3\\,600$ FCFA, combien de livres au maximum avec chaque formule ?",
+        "corrige_etapes": [
+          "1) $f(x) = 100x + 2\\,000$ et $g(x) = 500x$.",
+          "2) $f(5) = 500 + 2\\,000 = 2\\,500$ et $g(5) = 2\\,500$ : les prix sont égaux.",
+          "3) Pour $8$ livres : $f(8) = 2\\,800$ FCFA et $g(8) = 4\\,000$ FCFA, donc la formule 1 est la plus avantageuse.",
+          "4) Formule 1 : $100x + 2\\,000 \\leqslant 3\\,600$ donne $x \\leqslant 16$, soit $16$ livres. Formule 2 : $500x \\leqslant 3\\,600$ donne $x \\leqslant 7{,}2$, soit $7$ livres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Laquelle de ces fonctions est affine ?",
+        "options": [
+          "$f(x) = 3x - 1$",
+          "$f(x) = x^2 + 1$",
+          "$f(x) = \\dfrac{2}{x}$",
+          "$f(x) = \\sqrt{x}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une fonction affine s’écrit ax + b."
+      },
+      {
+        "question": "Pour $f(x) = 2x - 1$, l'image de $4$ est :",
+        "options": [
+          "$7$",
+          "$9$",
+          "$8$",
+          "$3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times 4 - 1 = 7$."
+      },
+      {
+        "question": "Pour $f(x) = 2x - 1$, l'antécédent de $5$ est :",
+        "options": [
+          "$3$",
+          "$9$",
+          "$2$",
+          "$11$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2x - 1 = 5$ donne $x = 3$."
+      },
+      {
+        "question": "Si $a < 0$, la fonction $f(x) = ax + b$ est :",
+        "options": [
+          "strictement décroissante",
+          "strictement croissante",
+          "constante",
+          "ni l’un ni l’autre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le signe de a donne le sens de variation."
+      },
+      {
+        "question": "L'ordonnée à l'origine de $y = -3x + 2$ est :",
+        "options": [
+          "$2$",
+          "$-3$",
+          "$3$",
+          "$0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est $f(0) = b = 2$."
+      },
+      {
+        "question": "Les droites $y = 3x + 1$ et $y = 3x - 5$ sont :",
+        "options": [
+          "parallèles",
+          "sécantes",
+          "confondues",
+          "perpendiculaires"
+        ],
+        "correctIndex": 0,
+        "explanation": "Même coefficient directeur, ordonnées différentes."
+      },
+      {
+        "question": "Une application linéaire est une application affine avec :",
+        "options": [
+          "$b = 0$",
+          "$a = 0$",
+          "$a = b$",
+          "$a = 1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$f(x) = ax$."
+      },
+      {
+        "question": "Si $f(1) = 3$ et $f(3) = 7$, alors $a$ vaut :",
+        "options": [
+          "$2$",
+          "$4$",
+          "$\\dfrac{1}{2}$",
+          "$5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$a = \\dfrac{7 - 3}{3 - 1} = 2$."
+      },
+      {
+        "question": "Pour $x < 2$, $|x - 2|$ vaut :",
+        "options": [
+          "$-x + 2$",
+          "$x - 2$",
+          "$x + 2$",
+          "$2 - x^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour $x - 2 < 0$, $|x - 2| = -(x - 2)$."
+      },
+      {
+        "question": "L'intersection de deux droites donne la solution de :",
+        "options": [
+          "$f(x) = g(x)$",
+          "$f(x) = 0$",
+          "$f(0) = g(0)$",
+          "$a = b$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aux abscisses d’intersection, les deux images sont égales."
+      },
+      {
+        "question": "Dans $y = ax + b$, le nombre $a$ s'appelle :",
+        "options": [
+          "le coefficient directeur",
+          "l’ordonnée à l’origine",
+          "l’antécédent",
+          "la valeur charnière"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la pente de la droite."
+      }
+    ],
+    "fiche_memo": [
+      "$f(x) = ax + b$ : $a$ est la pente, $b = f(0)$.",
+      "$a > 0$ croissante ; $a < 0$ décroissante ; $a = 0$ constante.",
+      "Image : on remplace. Antécédent : on résout $ax + b = y_0$.",
+      "$a = \\dfrac{f(x_2) - f(x_1)}{x_2 - x_1}$ puis $b = f(x_1) - a\\,x_1$.",
+      "Droites parallèles si même $a$ ; intersection pour $f(x) = g(x)$.",
+      "$|u| = u$ si $u \\geqslant 0$, $-u$ sinon ; on découpe aux valeurs charnières."
+    ],
+    "lexique": [
+      {
+        "terme": "Application affine",
+        "definition": "Fonction qui à x associe ax + b."
+      },
+      {
+        "terme": "Coefficient directeur",
+        "definition": "Nombre a, pente de la droite."
+      },
+      {
+        "terme": "Ordonnée à l’origine",
+        "definition": "Nombre b, image de 0."
+      },
+      {
+        "terme": "Antécédent",
+        "definition": "Nombre dont l’image est une valeur donnée."
+      },
+      {
+        "terme": "Taux d’accroissement",
+        "definition": "Quotient de la variation des images par la variation des antécédents."
+      },
+      {
+        "terme": "Valeur charnière",
+        "definition": "Valeur de x qui annule l’expression placée dans une valeur absolue."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une application affine ?",
+        "back": "Une fonction de la forme f(x) = ax + b."
+      },
+      {
+        "tag": "Variation",
+        "front": "De quoi dépend le sens de variation ?",
+        "back": "Uniquement du signe de a."
+      },
+      {
+        "tag": "Antécédent",
+        "front": "Comment trouver l’antécédent de y₀ ?",
+        "back": "On résout l’équation ax + b = y₀."
+      },
+      {
+        "tag": "Pente",
+        "front": "Comment calculer a avec deux points ?",
+        "back": "a = (f(x₂) − f(x₁)) / (x₂ − x₁)."
+      },
+      {
+        "tag": "Parallélisme",
+        "front": "Quand deux droites sont-elles parallèles ?",
+        "back": "Quand elles ont le même coefficient directeur."
+      },
+      {
+        "tag": "Valeur absolue",
+        "front": "Comment lever |u| ?",
+        "back": "On étudie le signe de u : |u| = u si u ≥ 0, −u sinon."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Reconnaître une application affine, calculer images et antécédents, déterminer son expression avec deux points, comparer des tarifs et écrire une valeur absolue par intervalles.",
+    "schemas": [
+      {
+        "id": "3e-maths-02-affine",
+        "titre": "La droite d’une application affine",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite représentant une application affine avec ordonnée à l origine et coefficient directeur, et règles de variation\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une application affine est représentée par une droite</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"150\" y1=\"262\" x2=\"150\" y2=\"60\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"200\" x2=\"195\" y2=\"50\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"150\" cy=\"200\" r=\"3.5\" fill=\"#0F172A\"/>\n  <circle cx=\"150\" cy=\"140\" r=\"5\" fill=\"#E85D3F\"/>\n  <polyline points=\"150,140 180,140 180,80\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <text x=\"162\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">O</text>\n  <text x=\"122\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">b = 2</text>\n  <text x=\"166\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">+1</text>\n  <text x=\"206\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">+2</text>\n  <text x=\"290\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">f(x) = 2x + 2</text>\n  <text x=\"290\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">a = 2 : on monte de 2</text>\n  <text x=\"290\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quand x augmente de 1</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Retenir</text>\n  <text x=\"540\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">f(x) = ax + b</text>\n  <text x=\"540\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">a &gt; 0 : f croissante</text>\n  <text x=\"540\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">a &lt; 0 : f décroissante</text>\n  <text x=\"540\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">a = 0 : f constante</text>\n  <text x=\"540\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">a = (f(x2) − f(x1)) / (x2 − x1)</text>\n  <text x=\"540\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">|u| = u si u ≥ 0 ; |u| = −u si u ≤ 0</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Deux points suffisent pour tracer la droite</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L'ordonnée à l'origine $b$ se lit sur l'axe des ordonnées."
+          },
+          {
+            "num": 2,
+            "label": "Le coefficient directeur $a$ est le rapport entre la montée et l'avancée."
+          },
+          {
+            "num": 3,
+            "label": "Le signe de $a$ donne le sens de variation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3eme-maths-03-equations-inequations",
+    "niveau": "3eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Équations et inéquations à une inconnue",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Résoudre $|ax + b| = c$, $|A| = |B|$ et $|ax + b| \\leqslant c$ en interprétant la valeur absolue comme une distance.",
+      "Factoriser puis appliquer la règle du produit nul.",
+      "Étudier le signe de $ax + b$ et résoudre une inéquation-produit avec un tableau de signes.",
+      "Mettre un problème en équation ou en inéquation et rédiger une réponse complète."
+    ],
+    "prerequis": [
+      "Les équations et inéquations du premier degré.",
+      "La factorisation et les identités remarquables.",
+      "La valeur absolue et les intervalles de $\\mathbb{R}$."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Résoudre $3x - 6 = 0$.",
+        "options": [
+          "$x = 2$",
+          "$x = -2$",
+          "$x = 3$",
+          "$x = 6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3x = 6$ donc $x = 2$."
+      },
+      {
+        "question": "Factoriser $x^2 - 9$.",
+        "options": [
+          "$(x - 3)(x + 3)$",
+          "$(x - 3)^2$",
+          "$(x + 3)^2$",
+          "$x(x - 9)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$A^2 - B^2 = (A - B)(A + B)$ avec $A = x$ et $B = 3$."
+      },
+      {
+        "question": "Que vaut $|-4|$ ?",
+        "options": [
+          "$4$",
+          "$-4$",
+          "$0$",
+          "$16$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La valeur absolue est la distance à zéro."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Équations et inéquations avec valeur absolue",
+        "introduction": [
+          "Sur une droite graduée, $|x - a|$ est la distance entre les points d'abscisses $x$ et $a$. En particulier $|X|$ est la distance de $X$ à $0$ : elle est toujours positive ou nulle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Équations $|ax + b| = c$ et $|A| = |B|$",
+            "contenu": [
+              "Le nombre de solutions de $|X| = c$ dépend du signe de $c$. Si $c > 0$, la distance de $X$ à $0$ vaut $c$ : $X = c$ ou $X = -c$. Si $c = 0$, on a seulement $X = 0$. Si $c < 0$, c'est impossible puisque $|X| \\geqslant 0$.",
+              "Deux nombres ont la même valeur absolue si et seulement s'ils sont égaux ou opposés : $|A| = |B| \\iff A = B$ ou $A = -B$.",
+              "Exemple : $|2x - 1| = 5$ donne $2x - 1 = 5$, soit $x = 3$, ou $2x - 1 = -5$, soit $x = -2$. Exemple avec deux valeurs absolues : $|2x - 3| = |x + 1|$ donne $2x - 3 = x + 1$, soit $x = 4$, ou $2x - 3 = -(x + 1)$, soit $3x = 2$ et $x = \\dfrac{2}{3}$."
+            ],
+            "formules": [
+              "|A| = |B| \\iff A = B \\ \\text{ ou } \\ A = -B"
+            ],
+            "tableau": {
+              "titre": "Résoudre $|X| = c$",
+              "headers": [
+                "Cas",
+                "Traduction",
+                "Conclusion"
+              ],
+              "rows": [
+                [
+                  "$c > 0$",
+                  "$X = c$ ou $X = -c$",
+                  "deux équations du premier degré"
+                ],
+                [
+                  "$c = 0$",
+                  "$X = 0$",
+                  "une seule équation"
+                ],
+                [
+                  "$c < 0$",
+                  "impossible car $|X| \\geqslant 0$",
+                  "$S = \\varnothing$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Inéquations $|X| \\leqslant c$ et $|X| \\geqslant c$",
+            "contenu": [
+              "Pour $c \\geqslant 0$, $|X| \\leqslant c$ signifie que $X$ est à une distance au plus $c$ de $0$ : $-c \\leqslant X \\leqslant c$, un intervalle borné. À l'inverse, $|X| \\geqslant c$ signifie $X \\leqslant -c$ ou $X \\geqslant c$, une réunion de deux demi-droites.",
+              "Pour $|x - 2| \\leqslant 5$, on lit $-5 \\leqslant x - 2 \\leqslant 5$, soit $-3 \\leqslant x \\leqslant 7$ : $S = [-3\\,;\\,7]$. Pour $|2x + 1| > 3$, on obtient $2x + 1 > 3$, soit $x > 1$, ou $2x + 1 < -3$, soit $x < -2$ : $S = ]-\\infty\\,;\\,-2[ \\cup ]1\\,;\\,+\\infty[$.",
+              "Application : un sac de riz vendu au marché de Dakar doit peser $50$ kg à $1$ kg près. Si $m$ est sa masse en kilogrammes, la condition s'écrit $|m - 50| \\leqslant 1$, soit $-1 \\leqslant m - 50 \\leqslant 1$, donc $49 \\leqslant m \\leqslant 51$. Un sac de $51{,}5$ kg est donc refusé, car sa masse est à $1{,}5$ kg de $50$ kg, plus que la tolérance permise."
+            ],
+            "attention": "Méthode et pièges fréquents : avec $\\leqslant$ et $\\geqslant$, les crochets sont fermés ; avec $<$ et $>$, ils sont ouverts. Pour $|X| \\leqslant c$ on obtient un seul intervalle, pour $|X| \\geqslant c$ deux intervalles.",
+            "formules": [
+              "|X| \\leqslant c \\iff -c \\leqslant X \\leqslant c \\qquad (c \\geqslant 0)",
+              "|X| \\geqslant c \\iff X \\leqslant -c \\ \\text{ ou } \\ X \\geqslant c \\qquad (c \\geqslant 0)"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "3e-maths-03-valeur-absolue"
+        ]
+      },
+      {
+        "titre": "Équations se ramenant au produit nul",
+        "introduction": [
+          "En 3ème, on ne résout pas une équation du second degré en la développant : on met tout dans le premier membre pour obtenir $\\ldots = 0$, puis on factorise."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le produit nul et les stratégies de factorisation",
+            "contenu": [
+              "Un produit est nul si et seulement si l'un de ses facteurs au moins est nul : $A \\times B = 0 \\iff A = 0$ ou $B = 0$. Cette règle exige que le second membre soit $0$. Par exemple $(x - 1)(x + 2) = 4$ ne donne surtout pas $x - 1 = 4$ ou $x + 2 = 4$.",
+              "Trois situations reviennent au BFEM : le facteur commun apparent, le facteur commun caché (comme $6 - 2x = -2(x - 3)$) et la différence de deux carrés $A^2 - B^2 = (A - B)(A + B)$.",
+              "Exemple : $(2x + 1)^2 - (x - 3)^2 = 0$ s'écrit $(2x + 1 - x + 3)(2x + 1 + x - 3) = (x + 4)(3x - 2) = 0$, d'où $x = -4$ ou $x = \\dfrac{2}{3}$. Autre exemple avec facteur caché : $(x - 3)(2x + 1) + (6 - 2x) = (x - 3)(2x + 1) - 2(x - 3) = (x - 3)(2x - 1) = 0$, d'où $x = 3$ ou $x = \\dfrac{1}{2}$.",
+              "Autre exemple : $x^2 - 4x = 0$ se factorise en $x(x - 4) = 0$, donc $x = 0$ ou $x = 4$. Il serait faux de diviser par $x$ : on perdrait la solution $x = 0$. Quand un facteur commun est une inconnue, on factorise, on ne simplifie pas."
+            ],
+            "attention": "Méthode et pièges fréquents : ne développe pas $(2x + 1)(x - 3) = 0$, utilise directement le produit nul. Après un signe moins devant une parenthèse, change tous les signes : $-(x - 3) = -x + 3$.",
+            "formules": [
+              "A \\times B = 0 \\iff A = 0 \\ \\text{ ou } \\ B = 0"
+            ],
+            "methode": {
+              "titre": "Résoudre une équation-produit",
+              "etapes": [
+                "Rassembler tous les termes dans le premier membre pour obtenir $\\ldots = 0$.",
+                "Chercher un facteur commun, apparent ou caché, sinon reconnaître $A^2 - B^2$.",
+                "Appliquer le produit nul et conclure par l'ensemble $S$."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Signe de ax + b et inéquations-produits",
+        "introduction": [
+          "Le tableau de signes est la méthode universelle pour résoudre une inéquation-produit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Signe de $ax + b$",
+            "contenu": [
+              "Pour $a \\neq 0$, l'expression $ax + b$ s'annule en $x_0 = -\\dfrac{b}{a}$. Elle a le signe de $a$ à droite de $x_0$ et le signe contraire de $a$ à gauche. En effet, $ax + b = a(x - x_0)$, et $x - x_0$ est positif pour $x > x_0$."
+            ],
+            "tableau": {
+              "titre": "Signe de $ax + b$",
+              "headers": [
+                "$x$",
+                "$-\\infty$",
+                "$-\\dfrac{b}{a}$",
+                "$+\\infty$"
+              ],
+              "rows": [
+                [
+                  "$ax + b$",
+                  "signe de $-a$",
+                  "$0$",
+                  "signe de $a$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Tableau de signes d’un produit",
+            "contenu": [
+              "On range les racines dans l'ordre croissant sur la première ligne, on remplit une ligne par facteur, puis on applique la règle des signes pour la ligne du produit.",
+              "Pour $(-2x + 4)(x + 1) > 0$, les racines sont $-1$ et $2$. Le produit est positif entre elles : $S = ]-1\\,;\\,2[$. Pour une inéquation comme $x^2 - 9 \\leqslant 0$, on factorise d'abord : $(x - 3)(x + 3) \\leqslant 0$, ce qui donne $S = [-3\\,;\\,3]$.",
+              "Autre exemple : $(x - 3)(2x + 4) \\leqslant 0$ a pour racines $3$ et $-2$. Le produit a un coefficient dominant $2 > 0$ : il est négatif entre les racines et nul en elles, donc $S = [-2\\,;\\,3]$. On vérifie avec $x = 0$ : $(-3)(4) = -12 \\leqslant 0$, ce qui est bien dans l'intervalle."
+            ],
+            "attention": "Méthode et pièges fréquents : place les racines dans le bon ordre. Le produit est positif sur $]-1\\,;\\,2[$, négatif ailleurs, et il s'annule en $-1$ et en $2$ (valeurs exclues pour $>$).",
+            "tableau": {
+              "titre": "Signe de $(-2x + 4)(x + 1)$",
+              "headers": [
+                "Intervalle",
+                "$]-\\infty\\,;\\,-1[$",
+                "$]-1\\,;\\,2[$",
+                "$]2\\,;\\,+\\infty[$"
+              ],
+              "rows": [
+                [
+                  "$-2x + 4$",
+                  "$+$",
+                  "$+$",
+                  "$-$"
+                ],
+                [
+                  "$x + 1$",
+                  "$-$",
+                  "$+$",
+                  "$+$"
+                ],
+                [
+                  "Produit",
+                  "$-$",
+                  "$+$",
+                  "$-$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Mise en équation et problèmes",
+        "introduction": [
+          "Mettre un problème en équation permet de résoudre des questions de budget en FCFA, de géométrie ou d'âges."
+        ],
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "La méthode en quatre étapes",
+            "contenu": [
+              "Une rédaction complète comporte quatre étapes : choisir l'inconnue avec son unité, traduire l'énoncé en équation ou inéquation, résoudre, puis vérifier la vraisemblance et conclure par une phrase.",
+              "Exemple à Kaolack : Moussa dispose de $5\\,000$ FCFA pour acheter un livre à $2\\,600$ FCFA et des cahiers à $350$ FCFA pièce. Avec $x$ cahiers, le prix total vaut $2\\,600 + 350x \\leqslant 5\\,000$, soit $350x \\leqslant 2\\,400$ et $x \\leqslant 6{,}86$. Comme $x$ est un entier, il peut acheter $6$ cahiers au maximum ; il dépense $2\\,600 + 2\\,100 = 4\\,700$ FCFA et il lui reste $300$ FCFA.",
+              "Second exemple : un menuisier de Thiès fabrique un enclos rectangulaire dont la longueur dépasse la largeur de $4$ m ; il dispose de $36$ m de grillage. Avec la largeur $x$, le périmètre vaut $2x + 2(x + 4) = 36$, donc $4x + 8 = 36$ et $x = 7$. L'enclos mesure $7$ m sur $11$ m, soit une aire de $77\\ \\text{m}^2$."
+            ],
+            "methode": {
+              "titre": "Résoudre un problème",
+              "etapes": [
+                "Choisir et nommer l’inconnue avec son unité.",
+                "Traduire l’énoncé en équation ou inéquation.",
+                "Résoudre, puis vérifier que la solution est vraisemblable (entier positif pour des objets).",
+                "Rédiger une phrase-réponse avec l’unité."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Équations avec valeur absolue",
+        "enonce": "Résoudre dans $\\mathbb{R}$ : a) $|3x - 2| = 7$ ; b) $|x + 1| = -2$ ; c) $|x - 4| = |2x + 1|$.",
+        "corrige_etapes": [
+          "a) $3x - 2 = 7$ donne $x = 3$ ; $3x - 2 = -7$ donne $x = -\\dfrac{5}{3}$. Donc $S = \\left\\{-\\dfrac{5}{3}\\,;\\,3\\right\\}$.",
+          "b) Une valeur absolue n'est jamais négative : $S = \\varnothing$.",
+          "c) $x - 4 = 2x + 1$ donne $x = -5$ ; $x - 4 = -(2x + 1)$ donne $3x = 3$, soit $x = 1$. Donc $S = \\{-5\\,;\\,1\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Produit nul",
+        "enonce": "Résoudre dans $\\mathbb{R}$ : a) $(x - 5)(2x + 3) = 0$ ; b) $9x^2 - 1 = 0$ ; c) $x^2 - 6x = 0$.",
+        "corrige_etapes": [
+          "a) $x - 5 = 0$ ou $2x + 3 = 0$, donc $S = \\left\\{-\\dfrac{3}{2}\\,;\\,5\\right\\}$.",
+          "b) $9x^2 - 1 = (3x - 1)(3x + 1) = 0$ donne $x = \\dfrac{1}{3}$ ou $x = -\\dfrac{1}{3}$.",
+          "c) $x^2 - 6x = x(x - 6) = 0$ donne $x = 0$ ou $x = 6$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Inéquations avec valeur absolue",
+        "enonce": "Résoudre dans $\\mathbb{R}$ : a) $|x - 1| \\leqslant 3$ ; b) $|x + 2| > 1$.",
+        "corrige_etapes": [
+          "a) $-3 \\leqslant x - 1 \\leqslant 3$ donne $-2 \\leqslant x \\leqslant 4$ : $S = [-2\\,;\\,4]$.",
+          "b) $x + 2 > 1$ donne $x > -1$ ; $x + 2 < -1$ donne $x < -3$.",
+          "Donc $S = ]-\\infty\\,;\\,-3[ \\cup ]-1\\,;\\,+\\infty[$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Inéquations-produits",
+        "enonce": "Résoudre dans $\\mathbb{R}$ : a) $(x - 2)(3 - x) \\geqslant 0$ ; b) $(x + 1)(x - 4) < 0$.",
+        "corrige_etapes": [
+          "a) Les racines sont $2$ et $3$. Pour $x < 2$ : $(-)(+) = -$ ; pour $2 < x < 3$ : $(+)(+) = +$ ; pour $x > 3$ : $(+)(-) = -$.",
+          "Le produit est positif ou nul sur $[2\\,;\\,3]$, donc $S = [2\\,;\\,3]$.",
+          "b) Les racines sont $-1$ et $4$ ; le produit, de coefficient dominant positif, est négatif entre elles : $S = ]-1\\,;\\,4[$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Factoriser puis résoudre",
+        "enonce": "Soit $E(x) = (2x - 3)^2 - (x + 1)^2$. 1) Factoriser $E(x)$. 2) Résoudre $E(x) = 0$ puis $E(x) < 0$.",
+        "corrige_etapes": [
+          "1) $E(x) = (2x - 3 - x - 1)(2x - 3 + x + 1) = (x - 4)(3x - 2)$.",
+          "2) $E(x) = 0$ donne $x = 4$ ou $x = \\dfrac{2}{3}$.",
+          "$E(x)$ est négatif entre ses racines, car le produit $(x - 4)(3x - 2)$ a un coefficient dominant $3 > 0$ : $S = \\left]\\dfrac{2}{3}\\,;\\,4\\right[$. Contrôle : $E(1) = 1 - 4 = -3 < 0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un groupement de femmes de Kolda vend du miel",
+        "enonce": "Un groupement de Kolda vend des pots de miel à $2\\,500$ FCFA pièce. Il paie $40\\,000$ FCFA de location de stand et $1\\,500$ FCFA de production par pot (valeurs choisies pour l'exemple). Pour $x$ pots, on note $B(x)$ le bénéfice. 1) Exprimer $B(x)$. 2) Combien de pots faut-il vendre pour ne pas perdre d'argent ? 3) Le budget de production est de $112\\,000$ FCFA : combien de pots peut-on produire au maximum ? 4) Quel est alors le bénéfice ?",
+        "corrige_etapes": [
+          "1) Recette : $2\\,500x$. Dépenses : $40\\,000 + 1\\,500x$. Donc $B(x) = 2\\,500x - 40\\,000 - 1\\,500x = 1\\,000x - 40\\,000$.",
+          "2) $B(x) \\geqslant 0$ donne $1\\,000x \\geqslant 40\\,000$, soit $x \\geqslant 40$ : il faut vendre au moins $40$ pots.",
+          "3) $40\\,000 + 1\\,500x \\leqslant 112\\,000$ donne $1\\,500x \\leqslant 72\\,000$, soit $x \\leqslant 48$ : au maximum $48$ pots.",
+          "4) $B(48) = 48\\,000 - 40\\,000 = 8\\,000$ FCFA de bénéfice, si tous les pots sont vendus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L'équation $|x| = 4$ a pour solutions :",
+        "options": [
+          "$-4$ et $4$",
+          "$4$ seulement",
+          "$-4$ seulement",
+          "aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux nombres ont la valeur absolue 4."
+      },
+      {
+        "question": "L'équation $|x + 3| = -1$ :",
+        "options": [
+          "n’a pas de solution",
+          "a une solution",
+          "a deux solutions",
+          "a une infinité de solutions"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une valeur absolue est toujours positive ou nulle."
+      },
+      {
+        "question": "$|x| \\leqslant 2$ équivaut à :",
+        "options": [
+          "$-2 \\leqslant x \\leqslant 2$",
+          "$x \\leqslant -2$ ou $x \\geqslant 2$",
+          "$x \\leqslant 2$",
+          "$x \\geqslant -2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On cherche les points à distance au plus 2 de 0."
+      },
+      {
+        "question": "$|x| > 3$ équivaut à :",
+        "options": [
+          "$x < -3$ ou $x > 3$",
+          "$-3 < x < 3$",
+          "$x > 3$",
+          "$x < 3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le point est à plus de 3 unités de 0."
+      },
+      {
+        "question": "$A \\times B = 0$ équivaut à :",
+        "options": [
+          "$A = 0$ ou $B = 0$",
+          "$A = 0$ et $B = 0$",
+          "$A = B$",
+          "$A + B = 0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un produit est nul si l’un des facteurs est nul."
+      },
+      {
+        "question": "Les solutions de $(x - 2)(x + 5) = 0$ sont :",
+        "options": [
+          "$2$ et $-5$",
+          "$-2$ et $5$",
+          "$2$ et $5$",
+          "$-2$ et $-5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$x - 2 = 0$ ou $x + 5 = 0$."
+      },
+      {
+        "question": "$x^2 - 25$ se factorise en :",
+        "options": [
+          "$(x - 5)(x + 5)$",
+          "$(x - 5)^2$",
+          "$(x + 5)^2$",
+          "$x(x - 25)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la différence de deux carrés."
+      },
+      {
+        "question": "L'expression $-3x + 6$ s'annule pour :",
+        "options": [
+          "$x = 2$",
+          "$x = -2$",
+          "$x = 3$",
+          "$x = 6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$-3x + 6 = 0$ donne $x = 2$."
+      },
+      {
+        "question": "$-3x + 6$ est positif pour :",
+        "options": [
+          "$x < 2$",
+          "$x > 2$",
+          "$x < -2$",
+          "$x > 6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le coefficient $a = -3$ est négatif : l'expression est positive à gauche de la racine."
+      },
+      {
+        "question": "L'ensemble des solutions de $x^2 - 9 \\leqslant 0$ est :",
+        "options": [
+          "$[-3\\,;\\,3]$",
+          "$]-3\\,;\\,3[$",
+          "$]-\\infty\\,;\\,-3] \\cup [3\\,;\\,+\\infty[$",
+          "$\\{-3\\,;\\,3\\}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le produit (x − 3)(x + 3) est négatif ou nul entre les racines."
+      },
+      {
+        "question": "Dans un problème, la dernière étape de la rédaction est :",
+        "options": [
+          "la phrase-réponse avec l’unité",
+          "le choix de l’inconnue",
+          "la mise en équation",
+          "le développement"
+        ],
+        "correctIndex": 0,
+        "explanation": "On vérifie puis on conclut par une phrase."
+      }
+    ],
+    "fiche_memo": [
+      "$|X| = c$ : deux solutions si $c > 0$, une si $c = 0$, aucune si $c < 0$.",
+      "$|X| \\leqslant c \\iff -c \\leqslant X \\leqslant c$ ; $|X| \\geqslant c \\iff X \\leqslant -c$ ou $X \\geqslant c$.",
+      "$|A| = |B| \\iff A = B$ ou $A = -B$.",
+      "$A \\times B = 0 \\iff A = 0$ ou $B = 0$, seulement si le second membre vaut $0$.",
+      "$ax + b$ a le signe de $a$ à droite de sa racine $-\\dfrac{b}{a}$.",
+      "Tableau de signes : racines rangées dans l'ordre, une ligne par facteur, règle des signes."
+    ],
+    "lexique": [
+      {
+        "terme": "Valeur absolue",
+        "definition": "Distance d’un nombre à zéro, toujours positive ou nulle."
+      },
+      {
+        "terme": "Produit nul",
+        "definition": "Règle : un produit est nul si l’un de ses facteurs est nul."
+      },
+      {
+        "terme": "Racine",
+        "definition": "Valeur de x qui annule une expression."
+      },
+      {
+        "terme": "Tableau de signes",
+        "definition": "Tableau qui donne le signe de chaque facteur puis du produit."
+      },
+      {
+        "terme": "Inéquation",
+        "definition": "Inégalité contenant une inconnue."
+      },
+      {
+        "terme": "Intervalle",
+        "definition": "Ensemble des réels compris entre deux bornes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Distance",
+        "front": "Que représente |x − a| ?",
+        "back": "La distance entre les points d’abscisses x et a."
+      },
+      {
+        "tag": "Inéquation",
+        "front": "Comment traduire |X| ≤ c ?",
+        "back": "−c ≤ X ≤ c."
+      },
+      {
+        "tag": "Produit nul",
+        "front": "Quand utilise-t-on le produit nul ?",
+        "back": "Quand le second membre est égal à 0."
+      },
+      {
+        "tag": "Factorisation",
+        "front": "Comment factoriser A² − B² ?",
+        "back": "(A − B)(A + B)."
+      },
+      {
+        "tag": "Signe",
+        "front": "Quel est le signe de ax + b à droite de sa racine ?",
+        "back": "Le signe de a."
+      },
+      {
+        "tag": "Problème",
+        "front": "Quelles sont les quatre étapes ?",
+        "back": "Inconnue, mise en équation, résolution, vérification et réponse."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Résoudre équations et inéquations avec valeur absolue, utiliser le produit nul après factorisation, dresser un tableau de signes et mettre un problème en équation.",
+    "schemas": [
+      {
+        "id": "3e-maths-03-valeur-absolue",
+        "titre": "Valeur absolue, distance et règles de résolution",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée montrant que la valeur absolue de x moins 2 inférieure ou égale à 5 donne l intervalle de moins 3 à 7, et règles de résolution\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La valeur absolue est une distance</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"200\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">|x − 2| ≤ 5 : x est à 5 unités au plus de 2</text>\n  <line x1=\"50\" y1=\"170\" x2=\"350\" y2=\"170\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"84\" y1=\"170\" x2=\"324\" y2=\"170\" stroke=\"#E85D3F\" stroke-width=\"6\"/>\n  <circle cx=\"84\" cy=\"170\" r=\"5\" fill=\"#E85D3F\"/>\n  <circle cx=\"204\" cy=\"170\" r=\"5\" fill=\"#0F172A\"/>\n  <circle cx=\"324\" cy=\"170\" r=\"5\" fill=\"#E85D3F\"/>\n  <path d=\"M204,140 L84,140\" stroke=\"#3B82F6\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M204,140 L324,140\" stroke=\"#3B82F6\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"144\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">distance 5</text>\n  <text x=\"264\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">distance 5</text>\n  <text x=\"84\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">−3</text>\n  <text x=\"204\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2</text>\n  <text x=\"324\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">7</text>\n  <text x=\"200\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">S = [−3 ; 7]</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Règles à retenir</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">|X| = c, c &gt; 0 : X = c ou X = −c</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">|X| = c, c &lt; 0 : aucune solution</text>\n  <text x=\"540\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">|X| ≤ c ⇔ −c ≤ X ≤ c</text>\n  <text x=\"540\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">|X| ≥ c ⇔ X ≤ −c ou X ≥ c</text>\n  <text x=\"540\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A × B = 0 ⇔ A = 0 ou B = 0</text>\n  <text x=\"540\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(second membre égal à 0 obligatoire)</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ax + b a le signe de a à droite de sa racine</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$|x - 2| \\leqslant 5$ décrit les points à une distance au plus $5$ de $2$."
+          },
+          {
+            "num": 2,
+            "label": "La règle du produit nul demande un second membre égal à $0$."
+          },
+          {
+            "num": 3,
+            "label": "Le signe de $ax + b$ change à la racine $-\\dfrac{b}{a}$."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "3eme-maths-05-systemes-inequations",
     "niveau": "3eme",
     "serie": "Tronc commun (BFEM)",
