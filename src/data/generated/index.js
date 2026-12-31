@@ -158326,6 +158326,2283 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-fr-09-verbe-complements",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Le verbe et ses compléments, relier les phrases",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer un verbe d’action d’un verbe d’état.",
+      "Identifier l’attribut du sujet, le COD et le COI.",
+      "Repérer les compléments circonstanciels de temps et de lieu.",
+      "Relier deux propositions par juxtaposition ou coordination."
+    ],
+    "prerequis": [
+      "Savoir trouver le sujet d’une phrase.",
+      "Connaître les types de phrases."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans « Awa est contente », que dit le verbe est ?",
+        "options": [
+          "Une action",
+          "Un état",
+          "Un lieu",
+          "Un temps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le verbe être exprime un état."
+      },
+      {
+        "question": "Dans « Moussa mange une mangue », « une mangue » répond à la question :",
+        "options": [
+          "Quoi ?",
+          "Où ?",
+          "Quand ?",
+          "Comment ?"
+        ],
+        "correctIndex": 0,
+        "explanation": "On trouve le COD avec « quoi ? » ou « qui ? » après le verbe."
+      },
+      {
+        "question": "Quel mot relie deux phrases ?",
+        "options": [
+          "mais",
+          "chat",
+          "vite",
+          "sous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mais est une conjonction de coordination."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le verbe et ses compléments",
+        "introduction": [
+          "Dans une phrase comme « Awa vend des mangues au marché de Thiès chaque samedi », le verbe est entouré de plusieurs groupes de mots qui le complètent : ce que vend Awa, où, quand. Chacun joue un rôle précis, que l’on appelle sa fonction. Savoir les reconnaître permet d’analyser une phrase, de mieux la comprendre et de mieux accorder les mots."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Verbe d’action, verbe d’état et attribut",
+            "contenu": [
+              "Un **verbe d’action** exprime ce que fait le sujet : manger, courir, vendre, écrire. Un **verbe d’état** exprime la manière d’être du sujet : **être, paraître, sembler, devenir, rester, demeurer**. Après un verbe d’état, le mot ou le groupe de mots qui indique comment est le sujet s’appelle l’**attribut du sujet**. Dans « Awa est contente », contente est l’attribut du sujet Awa. On peut remplacer le verbe d’état par « être » : « Awa semble contente » devient « Awa est contente ».",
+              "L’attribut du sujet est souvent un **adjectif** (« Le fleuve semble calme »), mais il peut être un **nom** (« Moussa est pêcheur ») ou un **pronom**. Il **s’accorde** avec le sujet en genre et en nombre : « Les mangues sont mûres », « La mangue est mûre ». C’est cet accord qui le distingue d’un complément du verbe, qui, lui, ne s’accorde jamais avec le sujet.",
+              "Pour repérer un verbe d’état, on essaie de le remplacer par « être » sans changer le sens. Si l’on peut le faire, il s’agit d’un verbe d’état et le mot qui suit est un attribut. Attention : « rester » peut être un verbe d’état (« Il reste calme ») ou un verbe d’action (« Il reste à la maison », c’est-à-dire il demeure à un endroit, ce qui est un complément de lieu)."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas l’attribut et le COD. L’attribut décrit le sujet et s’accorde avec lui : « Les élèves semblent fatigués ». Le COD désigne une autre personne ou chose : « Les élèves portent leurs cartables ». Pour vérifier, remplace le verbe par « être » : si la phrase garde son sens, c’est un attribut.",
+            "tableau": {
+              "titre": "Verbes d’action et verbes d’état",
+              "headers": [
+                "Type de verbe",
+                "Exemples",
+                "Ce qui suit"
+              ],
+              "rows": [
+                [
+                  "Verbe d’action",
+                  "manger, vendre, courir, écrire",
+                  "un complément (COD, COI, CC)"
+                ],
+                [
+                  "Verbe d’état",
+                  "être, sembler, paraître, devenir, rester",
+                  "un attribut du sujet"
+                ],
+                [
+                  "Exemple d’attribut",
+                  "Le marché devient animé.",
+                  "adjectif « animé »"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "COD, COI et compléments circonstanciels",
+            "contenu": [
+              "Le **complément d’objet direct** (COD) complète le verbe **sans préposition**. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : « Awa vend **des mangues**. Awa vend quoi ? Des mangues. » Le **complément d’objet indirect** (COI) est relié au verbe par une **préposition**, le plus souvent **à** ou **de** : « Awa parle **à sa mère**. Awa parle à qui ? À sa mère. » On pose les questions « à qui ? », « à quoi ? », « de qui ? », « de quoi ? ».",
+              "Les **compléments circonstanciels** (CC) donnent des précisions sur les circonstances de l’action : le **temps** (quand ? : « chaque samedi », « hier »), le **lieu** (où ? : « au marché de Thiès »), mais aussi la manière ou la cause. Ils sont **supprimables** (la phrase reste correcte sans eux) et **déplaçables** : « Hier, Awa a vendu des mangues au marché. » ou « Awa a vendu des mangues hier au marché. » C’est ce qui les distingue des COD et des COI, qui sont indispensables au verbe.",
+              "Pour analyser « Chaque samedi, Awa vend des mangues à ses voisines au marché », on cherche d’abord le verbe (vend), puis le sujet (Awa), puis les compléments. Awa vend quoi ? Des mangues : COD. Awa vend à qui ? À ses voisines : COI. Où ? Au marché : CC de lieu. Quand ? Chaque samedi : CC de temps. On peut déplacer ou supprimer les deux CC, mais pas le COD."
+            ],
+            "tableau": {
+              "titre": "Repérer les fonctions",
+              "headers": [
+                "Fonction",
+                "Comment la repérer ?",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "COD",
+                  "Après le verbe, sans préposition : qui ? quoi ?",
+                  "Awa vend des mangues."
+                ],
+                [
+                  "COI",
+                  "Avec à ou de : à qui ? de quoi ?",
+                  "Awa parle à sa mère."
+                ],
+                [
+                  "CC de temps",
+                  "Quand ? déplaçable, supprimable",
+                  "Chaque samedi, …"
+                ],
+                [
+                  "CC de lieu",
+                  "Où ? déplaçable, supprimable",
+                  "… au marché de Thiès."
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Analyser une phrase",
+                "enonce": "Analyse les compléments : « Hier, Moussa a offert un livre à sa sœur à la maison. »",
+                "etapes": [
+                  "Le verbe est « a offert » et le sujet est Moussa.",
+                  "Moussa a offert quoi ? Un livre : COD. À qui ? À sa sœur : COI.",
+                  "« Hier » répond à quand : CC de temps ; « à la maison » répond à où : CC de lieu."
+                ],
+                "conclusion": "COD : un livre ; COI : à sa sœur ; CC de temps : hier ; CC de lieu : à la maison."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-09-complements"
+        ]
+      },
+      {
+        "titre": "Relier deux phrases",
+        "introduction": [
+          "Une suite de phrases très courtes devient vite lourde à lire : « Awa arrive. Elle salue. Elle s’assoit. » Pour écrire de façon fluide, on relie des propositions entre elles. On peut le faire de deux façons : par la juxtaposition ou par la coordination."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Juxtaposition et coordination",
+            "contenu": [
+              "Une **proposition** contient un verbe conjugué. Deux propositions sont **juxtaposées** quand elles sont séparées par un signe de ponctuation (virgule, point-virgule, deux-points), sans mot de liaison : « Awa arrive, elle salue la classe. » Elles sont **coordonnées** quand elles sont reliées par une **conjonction de coordination**. Il y en a sept, faciles à retenir avec la phrase « **mais où est donc Ornicar ?** » : **mais, ou, et, donc, or, ni, car**.",
+              "Chaque conjonction a un sens précis. **Et** ajoute (Awa chante et Moussa danse). **Ou** propose un choix (Veux-tu du thé ou du café ?). **Mais** oppose (Il pleut, mais nous sortons). **Donc** exprime la conséquence (Il pleut, donc nous restons). **Car** donne la cause (Nous restons, car il pleut). **Ni** relie deux négations (Il ne mange ni ne boit). **Or** introduit un argument (Je voulais sortir ; or il pleuvait).",
+              "On ne met pas toujours de virgule devant une conjonction de coordination. On en met une devant **mais**, **donc**, **car**, **or** en général ; devant **et** et **ou**, la virgule est facultative sauf pour séparer deux propositions de sujets différents. Une bonne méthode pour vérifier consiste à relire à voix haute : si l’on s’arrête naturellement, une virgule est utile."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas « mais » (conjonction de coordination) et « mes » (déterminant possessif), ni « ou » (choix) et « où » (lieu). Ne mets pas de virgule entre le sujet et le verbe. Et n’abuse pas de « et » : en rédaction, varie les liaisons pour éviter les phrases interminables.",
+            "tableau": {
+              "titre": "Les conjonctions de coordination",
+              "headers": [
+                "Conjonction",
+                "Sens",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "mais",
+                  "Opposition",
+                  "Il est petit, mais il court vite."
+                ],
+                [
+                  "ou",
+                  "Choix",
+                  "Prends le car ou la pirogue."
+                ],
+                [
+                  "et",
+                  "Addition",
+                  "Awa chante et Moussa danse."
+                ],
+                [
+                  "donc",
+                  "Conséquence",
+                  "Il pleut, donc je reste."
+                ],
+                [
+                  "or",
+                  "Argument",
+                  "Je voulais partir ; or il pleuvait."
+                ],
+                [
+                  "ni",
+                  "Négation double",
+                  "Il ne mange ni ne boit."
+                ],
+                [
+                  "car",
+                  "Cause",
+                  "Je reste, car il pleut."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Relier pour mieux écrire",
+            "contenu": [
+              "Dans une rédaction, on utilise la juxtaposition et la coordination pour rendre le texte plus fluide. Plutôt que d’écrire « Il faisait chaud. Les élèves avaient soif. Ils buvaient de l’eau. », on peut écrire : « Il faisait chaud, les élèves avaient soif, donc ils buvaient de l’eau. » La phrase gagne en cohérence et le lecteur voit le lien logique entre les événements.",
+              "Le choix de la conjonction dépend du sens que l’on veut donner. Pour exprimer une cause, on emploie « car » : « Awa est en retard, car le car est tombé en panne. » Pour exprimer une conséquence : « Le car est tombé en panne, donc Awa est en retard. » Pour exprimer une opposition : « Awa est en retard, mais le professeur la laisse entrer. » Dans chaque cas, on vérifie que le sens est cohérent.",
+              "Quand on relie deux propositions qui ont le même sujet, on peut ne pas répéter le sujet : « Awa arrive et salue la classe. » Ici le sujet « Awa » sert pour les deux verbes. Cette façon d’écrire évite des répétitions et rend le texte plus élégant, à condition que le sujet soit bien le même."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "COD ou COI ?",
+        "enonce": "Dis si le complément entre guillemets est COD ou COI : a) Awa mange « une mangue ». b) Moussa parle « à son voisin ». c) Fatou rêve « de ses vacances ». d) Ibrahima lit « un livre ».",
+        "corrige_etapes": [
+          "a) COD : « Awa mange quoi ? » sans préposition.",
+          "b) COI : « Moussa parle à qui ? » avec la préposition à ; c) COI : « de ses vacances », avec la préposition de.",
+          "d) COD : « Ibrahima lit quoi ? Un livre ». Le COD n’a pas de préposition."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Verbe d’action ou d’état ?",
+        "enonce": "Classe les verbes et relève l’attribut quand il y en a un : a) Le fleuve semble calme. b) Les pêcheurs lancent leurs filets. c) Awa devient médecin.",
+        "corrige_etapes": [
+          "a) « semble » est un verbe d’état ; l’attribut du sujet est « calme ».",
+          "b) « lancent » est un verbe d’action ; « leurs filets » est un COD.",
+          "c) « devient » est un verbe d’état ; l’attribut du sujet est « médecin », un nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Choisir la conjonction",
+        "enonce": "Complète avec mais, ou, et, donc, car : a) Il pleut, ... je reste à la maison. b) Veux-tu du thé ... du café ? c) Awa est petite, ... elle court vite. d) Je reste, ... il pleut.",
+        "corrige_etapes": [
+          "a) donc : la pluie a pour conséquence de rester à la maison.",
+          "b) ou : on propose un choix ; c) mais : on oppose petite et rapide.",
+          "d) car : « il pleut » donne la cause de « je reste »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Relier deux phrases",
+        "enonce": "Relie chaque couple de phrases par juxtaposition, puis par une conjonction de coordination : a) Le car est en retard. Nous attendons. b) Moussa est fatigué. Il continue.",
+        "corrige_etapes": [
+          "a) Juxtaposition : « Le car est en retard, nous attendons. » Coordination : « Le car est en retard, donc nous attendons. »",
+          "b) Juxtaposition : « Moussa est fatigué, il continue. » Coordination : « Moussa est fatigué, mais il continue. »",
+          "On choisit la conjonction selon le sens : conséquence pour donc, opposition pour mais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Déplacer les compléments circonstanciels",
+        "enonce": "Déplace les compléments circonstanciels de la phrase « Les enfants jouent au ballon dans la cour de l’école après la classe » et dis lesquels sont supprimables.",
+        "corrige_etapes": [
+          "« Après la classe, les enfants jouent au ballon dans la cour de l’école. » ou « Dans la cour de l’école, les enfants jouent au ballon après la classe. »",
+          "« Après la classe » est un CC de temps, « dans la cour de l’école » un CC de lieu : on peut les supprimer.",
+          "« Au ballon » est un complément du verbe jouer, qui n’est pas un CC : on ne le déplace pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Analyser et écrire",
+        "enonce": "Sujet : analyse la phrase « Chaque matin, Awa porte de l’eau à sa grand-mère au village. » (verbe, sujet, COD, COI, CC). Puis écris une phrase de ton choix contenant un COD, un COI, un CC de temps, un CC de lieu et deux propositions reliées par une conjonction de coordination.",
+        "corrige_etapes": [
+          "Verbe : porte ; sujet : Awa ; COD : de l’eau ; COI : à sa grand-mère ; CC de temps : chaque matin ; CC de lieu : au village.",
+          "Modèle : « Hier, Moussa a donné un ballon à son frère dans la cour, et ils ont joué ensemble. »",
+          "Analyse du modèle : COD un ballon, COI à son frère, CC de temps hier, CC de lieu dans la cour, coordination avec « et »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un verbe d’état est par exemple :",
+        "options": [
+          "sembler",
+          "manger",
+          "courir",
+          "écrire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sembler exprime un état."
+      },
+      {
+        "question": "L’attribut du sujet s’accorde avec :",
+        "options": [
+          "le sujet",
+          "le COD",
+          "le verbe seulement",
+          "le COI"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il s’accorde avec le sujet."
+      },
+      {
+        "question": "Le COD répond aux questions :",
+        "options": [
+          "qui ? quoi ?",
+          "où ? quand ?",
+          "pourquoi ?",
+          "comment ?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qui ? quoi ? après le verbe."
+      },
+      {
+        "question": "Le COI est introduit par :",
+        "options": [
+          "à ou de",
+          "aucune préposition",
+          "et",
+          "car"
+        ],
+        "correctIndex": 0,
+        "explanation": "À ou de le relient au verbe."
+      },
+      {
+        "question": "Un complément circonstanciel est :",
+        "options": [
+          "déplaçable et supprimable",
+          "toujours indispensable",
+          "toujours un COD",
+          "un verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut le déplacer ou le supprimer."
+      },
+      {
+        "question": "« Hier » est un CC de :",
+        "options": [
+          "temps",
+          "lieu",
+          "cause",
+          "but"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il répond à quand ?"
+      },
+      {
+        "question": "« Au marché » est un CC de :",
+        "options": [
+          "lieu",
+          "temps",
+          "cause",
+          "manière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il répond à où ?"
+      },
+      {
+        "question": "Deux propositions séparées par une virgule sont :",
+        "options": [
+          "juxtaposées",
+          "coordonnées",
+          "subordonnées",
+          "inversées"
+        ],
+        "correctIndex": 0,
+        "explanation": "La juxtaposition utilise la ponctuation."
+      },
+      {
+        "question": "« Mais, ou, et, donc, or, ni, car » sont :",
+        "options": [
+          "des conjonctions de coordination",
+          "des noms",
+          "des verbes",
+          "des adjectifs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont les sept conjonctions de coordination."
+      },
+      {
+        "question": "Pour exprimer la cause, on emploie :",
+        "options": [
+          "car",
+          "donc",
+          "ou",
+          "ni"
+        ],
+        "correctIndex": 0,
+        "explanation": "Car introduit la cause."
+      },
+      {
+        "question": "Pour exprimer la conséquence, on emploie :",
+        "options": [
+          "donc",
+          "car",
+          "mais",
+          "ou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Donc introduit la conséquence."
+      }
+    ],
+    "fiche_memo": [
+      "Verbe d’état : être, sembler, paraître, devenir, rester ; il est suivi d’un attribut.",
+      "COD : sans préposition (qui ? quoi ?) ; COI : avec à ou de.",
+      "CC : temps, lieu ; déplaçables et supprimables.",
+      "Juxtaposition : ponctuation sans mot de liaison.",
+      "Coordination : mais, ou, et, donc, or, ni, car.",
+      "On choisit la conjonction selon le sens : cause, conséquence, opposition."
+    ],
+    "lexique": [
+      {
+        "terme": "Verbe d’état",
+        "definition": "Verbe qui indique la manière d’être du sujet."
+      },
+      {
+        "terme": "Attribut du sujet",
+        "definition": "Mot qui qualifie le sujet après un verbe d’état."
+      },
+      {
+        "terme": "COD",
+        "definition": "Complément d’objet direct, sans préposition."
+      },
+      {
+        "terme": "COI",
+        "definition": "Complément d’objet indirect, avec à ou de."
+      },
+      {
+        "terme": "Complément circonstanciel",
+        "definition": "Complément déplaçable qui précise temps, lieu, manière…"
+      },
+      {
+        "terme": "Juxtaposition",
+        "definition": "Liaison de deux propositions par la ponctuation."
+      },
+      {
+        "terme": "Coordination",
+        "definition": "Liaison de deux propositions par mais, ou, et, donc, or, ni, car."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un attribut du sujet ?",
+        "back": "Un mot qui qualifie le sujet après un verbe d’état."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver le COD ?",
+        "back": "Avec « qui ? » ou « quoi ? » après le verbe."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment reconnaître un COI ?",
+        "back": "Il est introduit par à ou de."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un CC ?",
+        "back": "Un complément déplaçable et supprimable (temps, lieu…)."
+      },
+      {
+        "tag": "Liste",
+        "front": "Les sept conjonctions de coordination ?",
+        "back": "Mais, ou, et, donc, or, ni, car."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la juxtaposition ?",
+        "back": "Deux propositions séparées par la ponctuation seule."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Distinguer verbes d’action et verbes d’état, identifier l’attribut du sujet, le COD, le COI et les compléments circonstanciels de temps et de lieu, puis relier deux propositions par juxtaposition ou coordination.",
+    "schemas": [
+      {
+        "id": "6f-09-complements",
+        "titre": "Schéma : fonctions autour du verbe et mots de liaison",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des fonctions dans le groupe verbal : attribut du sujet après un verbe d’état, COD sans préposition, COI avec à ou de, compléments circonstanciels de temps et de lieu déplaçables, et mots de coordination mais ou et donc or ni car\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le verbe et ses compléments</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">COD</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complément d’objet direct</text><text x=\"127\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Awa mange une mangue.</text><text x=\"127\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pas de préposition</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">COI</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complément d’objet indirect</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Awa parle à sa mère.</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">préposition à ou de</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Attribut du sujet</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après un verbe d’état</text><text x=\"592\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Awa est contente.</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">être, sembler, devenir…</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Compléments circonstanciels</text><text x=\"185\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">temps (quand ?) et lieu (où ?)</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">déplaçables et supprimables</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Relier deux phrases</text><text x=\"535\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juxtaposition : une virgule</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">coordination : mais ou et donc or ni car</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Mnémotechnique : mais, ou, et, donc, or, ni, car</text>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le CC se déplace : « Hier, Awa a mangé une mangue au marché. »</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le COD se construit sans préposition, le COI avec à ou de."
+          },
+          {
+            "num": 2,
+            "label": "L’attribut du sujet suit un verbe d’état et s’accorde avec le sujet."
+          },
+          {
+            "num": 3,
+            "label": "Mais, ou, et, donc, or, ni, car relient deux propositions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-10-conjugaison-temps",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Conjuguer : groupes, modes et temps",
+    "duree_heures": 9,
+    "objectifs_pedagogiques": [
+      "Classer un verbe dans son groupe à partir de l’infinitif.",
+      "Conjuguer être et avoir et les verbes courants au présent de l’indicatif.",
+      "Former l’imparfait, le futur, le passé simple et le passé composé.",
+      "Reconnaître l’impératif, le conditionnel et le subjonctif présents."
+    ],
+    "prerequis": [
+      "Savoir reconnaître un verbe et son sujet.",
+      "Connaître le rôle des pronoms personnels sujets."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "À quel groupe appartient le verbe « chanter » ?",
+        "options": [
+          "1er groupe",
+          "2e groupe",
+          "3e groupe",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son infinitif se termine en -er : c’est un verbe du 1er groupe."
+      },
+      {
+        "question": "Quelle forme est un futur ?",
+        "options": [
+          "il mangera",
+          "il mangeait",
+          "il a mangé",
+          "il mange"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le futur se reconnaît à la terminaison -ra après le radical."
+      },
+      {
+        "question": "Quel est l’auxiliaire de « Awa est partie » ?",
+        "options": [
+          "être",
+          "avoir",
+          "aller",
+          "faire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Partir se conjugue avec être au passé composé."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les groupes et les auxiliaires",
+        "introduction": [
+          "Chaque jour, tu emploies des dizaines de verbes sans y penser : « Awa mange, Moussa part, nous finissons. » Pourtant chaque forme obéit à des règles. Pour ne pas apprendre mille verbes un par un, on les range en **trois groupes** selon leur infinitif et leur manière de se conjuguer. Deux verbes jouent un rôle à part : **être** et **avoir**, appelés auxiliaires, car ils aident à former les temps composés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les trois groupes de verbes",
+            "contenu": [
+              "Le **1er groupe** réunit les verbes dont l’infinitif se termine en **-er** : chanter, manger, jouer, parler. Il est de loin le plus nombreux. Un seul verbe en -er n’en fait pas partie : **aller**, qui est du 3e groupe. Le **2e groupe** réunit les verbes en **-ir** dont le participe présent fait **-issant** : finir (nous finissons), grandir (nous grandissons), réussir (nous réussissons). Le **3e groupe** rassemble tous les autres : aller, prendre, faire, venir, voir, pouvoir, dire, courir.",
+              "Pour classer un verbe, on lit d’abord son **infinitif**, puis, si le verbe se termine en -ir, on le conjugue avec « nous » : si l’on entend **-issons**, il est du 2e groupe (nous finissons), sinon il est du 3e groupe (nous courons, nous partons). Cette astuce évite de confondre « grandir » (2e groupe) avec « courir » (3e groupe).",
+              "Connaître le groupe permet de savoir quelles **terminaisons** employer. Au présent, les verbes du 1er groupe se terminent par -e, -es, -e, -ons, -ez, -ent ; ceux du 2e groupe par -is, -is, -it, -issons, -issez, -issent. Les verbes du 3e groupe sont irréguliers, il faut les apprendre, mais beaucoup suivent des modèles proches (prendre, apprendre, comprendre)."
+            ],
+            "attention": "Méthode et pièges fréquents : « aller » se termine en -er mais appartient au 3e groupe (je vais, nous allons). Et ne classe pas un verbe en -ir sans le test : « courir » donne « nous courons », il est donc du 3e groupe, alors que « grandir » donne « nous grandissons », du 2e groupe.",
+            "tableau": {
+              "titre": "Classer un verbe",
+              "headers": [
+                "Groupe",
+                "Infinitif",
+                "Exemples",
+                "Test"
+              ],
+              "rows": [
+                [
+                  "1er groupe",
+                  "en -er (sauf aller)",
+                  "chanter, manger, jouer",
+                  "je chante, nous chantons"
+                ],
+                [
+                  "2e groupe",
+                  "en -ir",
+                  "finir, grandir, réussir",
+                  "nous finissons"
+                ],
+                [
+                  "3e groupe",
+                  "tous les autres",
+                  "aller, prendre, faire, venir",
+                  "verbes irréguliers"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Être et avoir",
+            "contenu": [
+              "Les verbes **être** et **avoir** sont à la fois des verbes à part entière (« Awa est contente », « Moussa a un frère ») et des **auxiliaires** (« Awa est partie », « Moussa a mangé »). Ils sont irréguliers : il faut connaître leurs formes par cœur. Au présent : je **suis**, tu **es**, il **est**, nous **sommes**, vous **êtes**, ils **sont** ; j’**ai**, tu **as**, il **a**, nous **avons**, vous **avez**, ils **ont**.",
+              "À l’imparfait : j’étais, tu étais, il était, nous étions, vous étiez, ils étaient ; j’avais, tu avais, il avait, nous avions, vous aviez, ils avaient. Au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront ; j’aurai, tu auras, il aura, nous aurons, vous aurez, ils auront. On les utilise sans cesse : savoir les écrire sans faute est indispensable pour tous les temps composés."
+            ],
+            "tableau": {
+              "titre": "Être et avoir à l’indicatif",
+              "headers": [
+                "Pronom",
+                "Être présent",
+                "Avoir présent",
+                "Être imparfait",
+                "Avoir futur"
+              ],
+              "rows": [
+                [
+                  "je",
+                  "suis",
+                  "ai",
+                  "étais",
+                  "aurai"
+                ],
+                [
+                  "tu",
+                  "es",
+                  "as",
+                  "étais",
+                  "auras"
+                ],
+                [
+                  "il, elle",
+                  "est",
+                  "a",
+                  "était",
+                  "aura"
+                ],
+                [
+                  "nous",
+                  "sommes",
+                  "avons",
+                  "étions",
+                  "aurons"
+                ],
+                [
+                  "vous",
+                  "êtes",
+                  "avez",
+                  "étiez",
+                  "aurez"
+                ],
+                [
+                  "ils, elles",
+                  "sont",
+                  "ont",
+                  "étaient",
+                  "auront"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6f-10-conjugaison"
+        ]
+      },
+      {
+        "titre": "Les temps de l’indicatif",
+        "introduction": [
+          "Le **mode indicatif** exprime des faits réels, certains. Il comprend des temps simples (une seule forme verbale) et des temps composés (auxiliaire plus participe passé). Pour situer une action, on choisit le temps : maintenant, avant ou après."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Présent, imparfait et futur",
+            "contenu": [
+              "Le **présent** exprime une action qui a lieu maintenant ou une vérité générale : « Awa chante », « Le soleil se lève à l’est ». L’**imparfait** décrit une action passée qui dure ou se répète, ou plante le décor : « Il faisait chaud, les pêcheurs préparaient leurs filets. » Le **futur** annonce une action à venir : « Demain, nous partirons pour Saint-Louis. »",
+              "L’imparfait se forme à partir du radical de « nous » au présent (nous chantons, donc je chantais), avec les terminaisons **-ais, -ais, -ait, -ions, -iez, -aient**. Le futur se forme à partir de l’infinitif, avec les terminaisons **-rai, -ras, -ra, -rons, -rez, -ront** : je chanterai, tu finiras, ils prendront. Attention aux futurs irréguliers : j’irai, je ferai, je viendrai, je verrai.",
+              "Pour trouver le temps d’un verbe, on observe sa terminaison : -ait ou -aient évoque l’imparfait, -ra ou -ront le futur. Pour choisir le bon temps en rédaction, on se demande si l’action a lieu avant, pendant ou après le moment où l’on parle."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas « je chanterai » (futur, terminaison -rai) avec « je chantais » (imparfait, terminaison -ais) : à l’oral, le r du futur s’entend. Au présent des verbes du 1er groupe, « tu chantes » prend un s mais « il chante » n’en prend pas. Relis toujours la terminaison à voix haute.",
+            "tableau": {
+              "titre": "Chanter, finir et prendre",
+              "headers": [
+                "Pronom",
+                "Présent",
+                "Imparfait",
+                "Futur"
+              ],
+              "rows": [
+                [
+                  "je",
+                  "chante, finis, prends",
+                  "chantais",
+                  "chanterai"
+                ],
+                [
+                  "tu",
+                  "chantes, finis, prends",
+                  "chantais",
+                  "chanteras"
+                ],
+                [
+                  "il, elle",
+                  "chante, finit, prend",
+                  "chantait",
+                  "chantera"
+                ],
+                [
+                  "nous",
+                  "chantons, finissons, prenons",
+                  "chantions",
+                  "chanterons"
+                ],
+                [
+                  "vous",
+                  "chantez, finissez, prenez",
+                  "chantiez",
+                  "chanterez"
+                ],
+                [
+                  "ils, elles",
+                  "chantent, finissent, prennent",
+                  "chantaient",
+                  "chanteront"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Passé simple et passé composé",
+            "contenu": [
+              "Le **passé composé** exprime une action passée terminée, souvent proche du présent : « Awa a mangé une mangue. » Il se forme avec l’**auxiliaire avoir ou être au présent** suivi du **participe passé**. La plupart des verbes prennent avoir ; les verbes de mouvement comme aller, venir, partir, arriver, entrer, sortir, tomber, naître, mourir, et tous les verbes pronominaux prennent être. Avec être, le participe s’accorde avec le sujet : « Awa est partie », « Les élèves sont arrivés ».",
+              "Le **passé simple** s’emploie surtout à l’écrit, dans les récits, les contes et les romans. Il exprime des actions de premier plan, brèves et terminées : « Soudain, le lion rugit et les animaux s’enfuirent. » En 6ème, on apprend surtout à reconnaître et à écrire les **troisièmes personnes** : il chanta, ils chantèrent ; il finit, ils finirent ; il prit, ils prirent ; il fut, ils furent ; il eut, ils eurent ; il alla, ils allèrent.",
+              "Dans un récit au passé, on associe souvent l’**imparfait** (décor, habitudes, descriptions) et le **passé simple** (actions principales) : « Il faisait nuit. Soudain, un bruit retentit. » Dans la conversation, on remplace le passé simple par le passé composé : « Il a plu toute la nuit. »"
+            ],
+            "tableau": {
+              "titre": "Passé composé et passé simple",
+              "headers": [
+                "Verbe",
+                "Passé composé",
+                "Passé simple (il, ils)"
+              ],
+              "rows": [
+                [
+                  "chanter",
+                  "j’ai chanté",
+                  "il chanta, ils chantèrent"
+                ],
+                [
+                  "finir",
+                  "j’ai fini",
+                  "il finit, ils finirent"
+                ],
+                [
+                  "prendre",
+                  "j’ai pris",
+                  "il prit, ils prirent"
+                ],
+                [
+                  "partir",
+                  "je suis parti(e)",
+                  "il partit, ils partirent"
+                ],
+                [
+                  "être",
+                  "j’ai été",
+                  "il fut, ils furent"
+                ],
+                [
+                  "avoir",
+                  "j’ai eu",
+                  "il eut, ils eurent"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les autres modes",
+        "introduction": [
+          "À côté de l’indicatif, trois autres modes s’emploient souvent : l’impératif pour donner un ordre, le conditionnel pour imaginer ou poliment demander, le subjonctif pour exprimer un souhait, une obligation ou un doute."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Impératif, conditionnel et subjonctif présents",
+            "contenu": [
+              "L’**impératif présent** sert à donner un ordre, un conseil ou une interdiction. Il n’a que trois personnes (tu, nous, vous) et s’emploie **sans pronom sujet** : « Chante », « Chantons », « Chantez ». Au 1er groupe, la 2e personne du singulier **n’a pas de s** : « Mange ta soupe », « Va au marché ». Les verbes être et avoir ont des formes particulières : sois, soyons, soyez ; aie, ayons, ayez.",
+              "Le **conditionnel présent** exprime une action possible ou imaginée, ou une demande polie : « Je mangerais volontiers du mafé », « Pourriez-vous m’aider ? ». Il se forme avec le **radical du futur** et les terminaisons de l’**imparfait** : je chanterais, tu finirais, il prendrait, nous irions. Le **subjonctif présent** s’emploie après des expressions de souhait, d’obligation ou de doute : « Il faut que tu viennes », « Je voudrais que vous finissiez. » Il se reconnaît à « que » devant le sujet : que je chante, que tu chantes, qu’il chante, que nous chantions, que vous chantiez, qu’ils chantent.",
+              "Pour reconnaître un mode, on observe le contexte : un ordre sans sujet exprimé indique l’impératif ; une hypothèse ou une demande polie le conditionnel ; une construction avec « il faut que » ou « je veux que » le subjonctif ; un fait réel l’indicatif."
+            ],
+            "attention": "Méthode et pièges fréquents : le conditionnel « je chanterais » se distingue du futur « je chanterai » par la terminaison : -ais (imparfait) pour le conditionnel, -ai pour le futur. À l’impératif, ne mets pas de s à « mange » ni à « va », sauf devant « y » ou « en » : « Vas-y », « Manges-en ».",
+            "tableau": {
+              "titre": "Les modes et leurs emplois",
+              "headers": [
+                "Mode",
+                "Emploi",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Indicatif",
+                  "fait réel",
+                  "Awa chante."
+                ],
+                [
+                  "Impératif",
+                  "ordre, conseil",
+                  "Chante plus fort !"
+                ],
+                [
+                  "Conditionnel",
+                  "hypothèse, demande polie",
+                  "Je chanterais volontiers."
+                ],
+                [
+                  "Subjonctif",
+                  "souhait, obligation, doute",
+                  "Il faut que tu chantes."
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les verbes",
+        "enonce": "Donne le groupe de chaque verbe : a) manger b) grandir c) prendre d) aller e) réussir f) courir.",
+        "corrige_etapes": [
+          "a) manger : 1er groupe (infinitif en -er) ; d) aller : 3e groupe, car c’est la seule exception en -er.",
+          "b) grandir : 2e groupe, car « nous grandissons » ; e) réussir : 2e groupe, car « nous réussissons ».",
+          "c) prendre : 3e groupe ; f) courir : 3e groupe, car « nous courons » (pas de -issons)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Conjuguer au présent",
+        "enonce": "Conjugue au présent de l’indicatif : a) nous (finir) b) vous (prendre) c) ils (faire) d) tu (être) e) elles (avoir).",
+        "corrige_etapes": [
+          "a) nous finissons (2e groupe) ; b) vous prenez ; c) ils font (3e groupe, forme irrégulière).",
+          "d) tu es ; e) elles ont : ce sont les auxiliaires être et avoir.",
+          "Méthode : on repère le groupe, on cherche le radical, puis on ajoute la terminaison de la personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Imparfait et futur",
+        "enonce": "Mets le verbe au temps demandé : a) Hier, nous (jouer) à l’imparfait. b) Demain, tu (finir) au futur. c) Autrefois, elle (avoir) à l’imparfait. d) Dans un an, ils (être) au futur.",
+        "corrige_etapes": [
+          "a) nous jouions (radical de « nous jouons » plus -ions) ; c) elle avait (radical av- plus -ait).",
+          "b) tu finiras (infinitif plus -as) ; d) ils seront (futur irrégulier de être).",
+          "Vérification : -ait et -ions marquent l’imparfait, -ras et -ront marquent le futur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Passé composé",
+        "enonce": "Mets les verbes au passé composé : a) Awa (partir) hier. b) Les enfants (manger) la mangue. c) Nous (arriver) à Dakar. d) Moussa (prendre) le car.",
+        "corrige_etapes": [
+          "a) Awa est partie : partir se conjugue avec être, le participe s’accorde avec Awa (féminin singulier).",
+          "b) Les enfants ont mangé : manger prend avoir ; d) Moussa a pris le car : prendre prend avoir.",
+          "c) Nous sommes arrivés (ou arrivées si le sujet est féminin) : arriver prend être, accord avec le sujet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Reconnaître le mode",
+        "enonce": "Donne le mode de chaque verbe : a) « Prends ton cahier. » b) « Je mangerais volontiers du mafé. » c) « Il faut que tu viennes. » d) « Nous mangeons du riz. »",
+        "corrige_etapes": [
+          "a) « Prends » : impératif présent (ordre, sans pronom sujet).",
+          "b) « mangerais » : conditionnel présent (désir poli), formé sur le radical du futur plus -ais.",
+          "c) « viennes » : subjonctif présent, après « il faut que » ; d) « mangeons » : indicatif présent (fait réel)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Transposer un récit",
+        "enonce": "Sujet : récris ce récit à l’imparfait et au passé simple, puis au futur : « Le pêcheur lance son filet. Il attend. Soudain, un poisson mord. »",
+        "corrige_etapes": [
+          "Passé : « Le pêcheur lançait son filet. Il attendait. Soudain, un poisson mordit. » On emploie l’imparfait pour le décor et la durée, le passé simple pour l’événement soudain.",
+          "Futur : « Le pêcheur lancera son filet. Il attendra. Soudain, un poisson mordra. » On utilise les terminaisons -ra et on garde l’infinitif entier (lancer, attendre, mordre).",
+          "Barème conseillé : la reconnaissance du temps, l’accord des terminaisons et la cohérence du récit comptent chacune pour un tiers de la note."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le verbe « chanter » est du :",
+        "options": [
+          "1er groupe",
+          "2e groupe",
+          "3e groupe",
+          "groupe des auxiliaires"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son infinitif se termine en -er."
+      },
+      {
+        "question": "Le verbe « finir » est du :",
+        "options": [
+          "2e groupe",
+          "1er groupe",
+          "3e groupe",
+          "aucun groupe"
+        ],
+        "correctIndex": 0,
+        "explanation": "On dit nous finissons, donc 2e groupe."
+      },
+      {
+        "question": "Le verbe « aller » est du :",
+        "options": [
+          "3e groupe",
+          "1er groupe",
+          "2e groupe",
+          "groupe des auxiliaires"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’exception : il est du 3e groupe."
+      },
+      {
+        "question": "« Ils ont » est le présent de :",
+        "options": [
+          "avoir",
+          "être",
+          "aller",
+          "faire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils ont est le présent du verbe avoir."
+      },
+      {
+        "question": "L’imparfait de « nous chantons » donne :",
+        "options": [
+          "je chantais",
+          "je chanterai",
+          "je chantai",
+          "je chanterais"
+        ],
+        "correctIndex": 0,
+        "explanation": "On prend le radical de nous et on ajoute -ais."
+      },
+      {
+        "question": "Le futur de « finir » à la 3e personne du pluriel :",
+        "options": [
+          "ils finiront",
+          "ils finissaient",
+          "ils ont fini",
+          "ils finirent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Futur : infinitif plus -ont."
+      },
+      {
+        "question": "« Awa est partie » est au :",
+        "options": [
+          "passé composé",
+          "passé simple",
+          "futur",
+          "conditionnel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Être au présent plus participe passé."
+      },
+      {
+        "question": "« Il chanta » est au :",
+        "options": [
+          "passé simple",
+          "passé composé",
+          "imparfait",
+          "futur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le passé simple de chanter à la 3e personne est chanta."
+      },
+      {
+        "question": "L’impératif de « chanter » à tu :",
+        "options": [
+          "chante",
+          "chantes",
+          "chanter",
+          "chantais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au 1er groupe, pas de s à l’impératif singulier."
+      },
+      {
+        "question": "Le conditionnel présent de « manger » à je :",
+        "options": [
+          "je mangerais",
+          "je mangerai",
+          "je mangeais",
+          "je mangeai"
+        ],
+        "correctIndex": 0,
+        "explanation": "Radical du futur et terminaison -ais."
+      },
+      {
+        "question": "« Il faut que tu viennes » est au :",
+        "options": [
+          "subjonctif",
+          "impératif",
+          "conditionnel",
+          "passé simple"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut que est suivi du subjonctif."
+      }
+    ],
+    "fiche_memo": [
+      "1er groupe : -er (sauf aller). 2e groupe : -ir avec nous -issons. 3e groupe : les autres.",
+      "Être et avoir : à connaître par cœur, ils servent d’auxiliaires.",
+      "Imparfait : -ais, -ais, -ait, -ions, -iez, -aient.",
+      "Futur : -rai, -ras, -ra, -rons, -rez, -ront après l’infinitif.",
+      "Passé composé : être ou avoir au présent plus participe passé ; passé simple surtout à l’écrit.",
+      "Impératif sans pronom, conditionnel (radical du futur plus -ais), subjonctif après il faut que."
+    ],
+    "lexique": [
+      {
+        "terme": "Infinitif",
+        "definition": "Forme du verbe qui n’est pas conjuguée (chanter)."
+      },
+      {
+        "terme": "Groupe",
+        "definition": "Classe de verbes qui se conjuguent de la même façon."
+      },
+      {
+        "terme": "Auxiliaire",
+        "definition": "Verbe être ou avoir qui aide à former les temps composés."
+      },
+      {
+        "terme": "Participe passé",
+        "definition": "Forme du verbe utilisée avec un auxiliaire (chanté, fini, pris)."
+      },
+      {
+        "terme": "Terminaison",
+        "definition": "Fin du verbe qui change avec la personne et le temps."
+      },
+      {
+        "terme": "Mode",
+        "definition": "Manière dont l’action est présentée : indicatif, impératif, conditionnel, subjonctif."
+      },
+      {
+        "terme": "Temps",
+        "definition": "Moment de l’action : présent, passé ou futur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le 2e groupe ?",
+        "back": "Les verbes en -ir dont le pluriel fait -issons (finir, grandir)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment classer un verbe en -ir ?",
+        "back": "On le conjugue avec nous : -issons donne le 2e groupe, sinon le 3e."
+      },
+      {
+        "tag": "Liste",
+        "front": "Terminaisons de l’imparfait ?",
+        "back": "-ais, -ais, -ait, -ions, -iez, -aient."
+      },
+      {
+        "tag": "Liste",
+        "front": "Terminaisons du futur ?",
+        "back": "-rai, -ras, -ra, -rons, -rez, -ront."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment former le passé composé ?",
+        "back": "Auxiliaire être ou avoir au présent plus participe passé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quand emploie-t-on le subjonctif ?",
+        "back": "Après il faut que, je veux que, pour un souhait, une obligation ou un doute."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Classer les verbes en trois groupes, connaître être et avoir, conjuguer à l’indicatif (présent, imparfait, futur, passé simple, passé composé) puis reconnaître l’impératif, le conditionnel et le subjonctif présents.",
+    "schemas": [
+      {
+        "id": "6f-10-conjugaison",
+        "titre": "Schéma : groupes, temps et modes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la conjugaison : trois groupes de verbes, trois modes principaux, et les temps de l’indicatif avec leurs terminaisons : imparfait ais ais ait ions iez aient, futur rai ras ra rons rez ront, passé composé auxiliaire plus participe passé\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Conjuguer : groupes, modes et temps</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1er groupe</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">infinitif en -er</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chanter, manger</text><text x=\"127\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sauf aller</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2e groupe</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">infinitif en -ir</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nous finissons</text><text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">finir, grandir, réussir</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3e groupe</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tous les autres verbes</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">aller, prendre, faire</text><text x=\"592\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">venir, voir, pouvoir</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Imparfait</text><text x=\"127\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-ais -ais -ait</text><text x=\"127\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-ions -iez -aient</text><text x=\"127\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">je chantais</text>\n  <rect x=\"252\" y=\"150\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Futur</text><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-rai -ras -ra</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-rons -rez -ront</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">je chanterai</text>\n  <rect x=\"484\" y=\"150\" width=\"216\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Passé composé</text><text x=\"592\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">être ou avoir au présent</text><text x=\"592\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">+ participe passé</text><text x=\"592\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">j’ai chanté</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Modes : indicatif, impératif, conditionnel, subjonctif</text>\n  <text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le présent de l’indicatif sert de base à tous les autres temps.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois groupes de verbes : -er, -ir avec -issons, et tous les autres."
+          },
+          {
+            "num": 2,
+            "label": "L’imparfait et le futur ont des terminaisons propres à retenir."
+          },
+          {
+            "num": 3,
+            "label": "Le passé composé associe être ou avoir au présent et le participe passé."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-11-orthographe-accords",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Écrire sans fautes : accords, accents, ponctuation, homophones",
+    "duree_heures": 9,
+    "objectifs_pedagogiques": [
+      "Accorder déterminant, nom et adjectif, puis le verbe avec son sujet.",
+      "Accorder le participe passé employé avec être.",
+      "Utiliser les accents et la ponctuation de base.",
+      "Distinguer les homophones grammaticaux fréquents par un test de remplacement."
+    ],
+    "prerequis": [
+      "Savoir trouver le sujet et le verbe.",
+      "Connaître le groupe nominal et les temps du chapitre précédent."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "Les élèves chantent.",
+          "Les élèves chante.",
+          "Les élève chantent.",
+          "Le élèves chantent."
+        ],
+        "correctIndex": 0,
+        "explanation": "Le verbe s’accorde avec son sujet pluriel et le nom prend un s."
+      },
+      {
+        "question": "Quel mot complète « Il ... un frère » ?",
+        "options": [
+          "a",
+          "à",
+          "as",
+          "ah"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut dire « il avait un frère » : on écrit a sans accent."
+      },
+      {
+        "question": "Quel est le pluriel de « cheval » ?",
+        "options": [
+          "chevaux",
+          "chevals",
+          "chevaus",
+          "chevales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les noms en -al font leur pluriel en -aux."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les accords",
+        "introduction": [
+          "En français, beaucoup de mots **changent de forme** pour s’accorder avec d’autres. Une phrase comme « Les petites filles chantent » contient quatre marques de pluriel. L’oral n’en fait entendre qu’une ou deux, mais à l’écrit, elles sont toutes nécessaires. Pour ne rien oublier, on suit toujours la même démarche : on cherche le mot qui commande l’accord, puis on accorde ceux qui en dépendent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’accord dans le groupe nominal",
+            "contenu": [
+              "Dans un groupe nominal, le **nom** commande l’accord : le **déterminant** et l’**adjectif** prennent son genre (masculin ou féminin) et son nombre (singulier ou pluriel). On écrit « un grand fleuve » mais « une grande rivière » ; « de beaux arbres » mais « de belles fleurs ». Le **pluriel** s’obtient en général en ajoutant **s** : un livre, des livres.",
+              "Quelques cas particuliers sont à connaître. Les noms et adjectifs en **-al** font leur pluriel en **-aux** (un cheval, des chevaux ; un journal, des journaux), sauf quelques-uns comme bal, festival, carnaval (des festivals). Ceux en **-eau** et **-eu** prennent un **x** (un bateau, des bateaux ; un jeu, des jeux). Ceux qui se terminent par **s, x ou z** ne changent pas (un pays, des pays ; un prix, des prix).",
+              "Pour le **féminin**, on ajoute en général un **e** (un ami, une amie). Mais certains mots changent davantage : -er devient -ère (boulanger, boulangère), -eur devient -euse (danseur, danseuse) ou -trice (acteur, actrice), -on devient -onne (lion, lionne), -f devient -ve (neuf, neuve), -c devient -che (blanc, blanche)."
+            ],
+            "attention": "Méthode et pièges fréquents : l’adjectif s’accorde avec le nom qu’il qualifie, pas avec le mot qui est juste avant. Dans « des tas de mangues mûres », mûres s’accorde avec mangues. Relis chaque groupe nominal en demandant : de quel nom parle ce mot ?",
+            "tableau": {
+              "titre": "Pluriels et féminins à connaître",
+              "headers": [
+                "Règle",
+                "Singulier",
+                "Pluriel ou féminin"
+              ],
+              "rows": [
+                [
+                  "-al devient -aux",
+                  "un cheval",
+                  "des chevaux"
+                ],
+                [
+                  "-eau, -eu prennent x",
+                  "un bateau",
+                  "des bateaux"
+                ],
+                [
+                  "s, x, z invariables",
+                  "un prix",
+                  "des prix"
+                ],
+                [
+                  "-er devient -ère",
+                  "un boulanger",
+                  "une boulangère"
+                ],
+                [
+                  "-eur devient -euse",
+                  "un danseur",
+                  "une danseuse"
+                ],
+                [
+                  "-c devient -che",
+                  "un mur blanc",
+                  "une maison blanche"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Sujet, verbe et participe passé",
+            "contenu": [
+              "Le **verbe** s’accorde avec son **sujet** en personne et en nombre : « Les élèves chantent », « Awa et Moussa vont au marché ». Pour trouver le sujet, on pose la question « qui est-ce qui ? » devant le verbe, ou on encadre par « c’est… qui ». Le sujet peut être éloigné du verbe (« Les élèves de la classe de 6ème chantent ») ou placé après lui (« Où vont tes cousins ? ») : on cherche toujours le vrai sujet avant d’accorder. Un nom collectif suivi d’un complément s’accorde avec le nom principal : « Le troupeau de vaches traverse la route. »",
+              "Le **participe passé** employé avec l’auxiliaire **être** s’accorde avec le **sujet** : « Awa est partie », « Les élèves sont arrivés », « Les mangues sont cueillies ». Employé avec **avoir**, il ne s’accorde pas avec le sujet : « Awa a mangé une mangue ». Il s’accorde seulement avec un COD placé **avant** le verbe : « La mangue que j’ai mangée. » En 6ème, retiens surtout la règle de l’accord avec être.",
+              "Pour ne pas se tromper sur un participe en -é, on remplace le verbe par un verbe du 3e groupe comme « prendre » ou « vendre » : si l’on entend « pris » ou « vendu », on écrit le participe en -é ; si l’on entend « prendre » ou « vendre », on écrit l’infinitif en -er. Ainsi « Il va chanter » (il va prendre) mais « Il a chanté » (il a pris)."
+            ],
+            "tableau": {
+              "titre": "Accord du participe passé",
+              "headers": [
+                "Auxiliaire",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "être",
+                  "accord avec le sujet",
+                  "Awa est partie."
+                ],
+                [
+                  "être",
+                  "accord avec le sujet pluriel",
+                  "Les élèves sont arrivés."
+                ],
+                [
+                  "avoir",
+                  "pas d’accord avec le sujet",
+                  "Awa a mangé une mangue."
+                ],
+                [
+                  "avoir",
+                  "accord avec le COD placé avant",
+                  "La mangue qu’elle a mangée."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6f-11-orthographe"
+        ]
+      },
+      {
+        "titre": "Accents et ponctuation",
+        "introduction": [
+          "Un accent oublié ou une virgule mal placée peut changer le sens d’une phrase : « Il mange du poisson à Dakar » n’est pas « Il mange du poisson a Dakar ». Les accents et la ponctuation font partie de l’orthographe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les accents et les signes",
+            "contenu": [
+              "Le français emploie plusieurs signes sur les voyelles. L’**accent aigu** ne se place que sur e : é (été, fée). L’**accent grave** se place sur e, a et u : è (père), à (à Thiès), ù (où). L’**accent circonflexe** se place sur a, e, i, o, u : â, ê, î, ô, û (château, fête, île, hôpital, sûr). Le **tréma** se place sur e, i, u : ë, ï (Noël, naïf). La **cédille** donne au c le son [s] devant a, o, u : ç (garçon, leçon). L’**apostrophe** marque une élision : l’école, j’ai, d’abord.",
+              "La **ponctuation** organise le texte. Le **point** termine la phrase, la **virgule** sépare des éléments ou un groupe de mots déplacé. Le **point-virgule** sépare deux propositions liées, les **deux-points** introduisent une explication, une énumération ou une parole. Le **point d’interrogation** et le **point d’exclamation** terminent les phrases interrogatives et exclamatives. Les **guillemets** encadrent les paroles rapportées : Awa demande : « Tu viens au marché ? »",
+              "Après un point, on met toujours une **majuscule**. On ne met pas de virgule entre le sujet et son verbe. Devant ? ! : ; on laisse une espace dans un texte soigné. Quand tu relis, ajoute les accents oubliés, vérifie chaque point et chaque virgule, puis recompte tes majuscules."
+            ],
+            "attention": "Méthode et pièges fréquents : ne place jamais d’accent sur un e devant une consonne double (elle, belle, terre) ni sur le a de « a » (verbe avoir). Et n’écris pas « ça va » avec un accent sur le a : « ça » prend une cédille sur le c, pas un accent.",
+            "tableau": {
+              "titre": "Les signes à connaître",
+              "headers": [
+                "Signe",
+                "Rôle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "é, è, à",
+                  "accents aigu et grave",
+                  "été, père, à Thiès"
+                ],
+                [
+                  "ê, ô, û",
+                  "accent circonflexe",
+                  "fête, hôpital, sûr"
+                ],
+                [
+                  "ç",
+                  "cédille",
+                  "garçon, leçon"
+                ],
+                [
+                  "« »",
+                  "paroles rapportées",
+                  "Awa dit : « Bonjour ! »"
+                ],
+                [
+                  ", ; :",
+                  "séparer ou introduire",
+                  "Il pleut, nous restons."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les homophones grammaticaux",
+        "introduction": [
+          "Des mots qui se prononcent de la même manière mais s’écrivent différemment sont des **homophones**. Ils sont très fréquents et provoquent beaucoup de fautes. Heureusement, un simple **test de remplacement** suffit pour choisir la bonne forme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le test de remplacement",
+            "contenu": [
+              "Pour **a** et **à** : si l’on peut remplacer par **avait**, on écrit **a** (verbe avoir) : « Awa a une sœur » (Awa avait une sœur). Sinon, on écrit **à** (préposition) : « Awa va à Thiès. » Pour **et** et **est** : si l’on peut remplacer par **était**, on écrit **est** (verbe être) : « Moussa est content » (Moussa était content). Sinon, **et** est une conjonction qui relie deux éléments : « Moussa et Awa ».",
+              "Pour **son** et **sont** : si l’on peut remplacer par **étaient**, on écrit **sont** : « Les élèves sont en classe » (les élèves étaient en classe). Sinon, **son** est un déterminant possessif : « Son frère arrive. » Pour **on** et **ont** : si l’on peut remplacer par **avaient**, on écrit **ont** : « Ils ont des livres » (ils avaient des livres). **On** est un pronom qu’on peut remplacer par « il » : « On mange » (il mange).",
+              "Pour **ou** et **où** : **ou** exprime un choix et se remplace par « ou bien » : « Veux-tu du thé ou du café ? » ; **où** pose une question de lieu ou de temps : « Où vas-tu ? ». Enfin **ce** (déterminant ou pronom : ce livre, ce sont) s’oppose à **se** (pronom réfléchi devant un verbe : il se lave). Pour **ces** et **ses**, on remplace par « mes » : ses livres (mes livres) pour appartenir à quelqu’un ; ces livres (ces livres-là) pour montrer."
+            ],
+            "attention": "Méthode et pièges fréquents : fais toujours le test en relisant la phrase entière, et pas seulement le mot. Si le remplacement donne une phrase correcte, tu as la bonne forme. Si tu hésites, écris la phrase au passé ou à une autre personne, et l’homophone se révèle.",
+            "tableau": {
+              "titre": "Homophones et tests",
+              "headers": [
+                "Paire",
+                "Test",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "a / à",
+                  "avait",
+                  "Il a un frère. Il va à Thiès."
+                ],
+                [
+                  "et / est",
+                  "était",
+                  "Awa est là et Moussa aussi."
+                ],
+                [
+                  "son / sont",
+                  "étaient",
+                  "Ses amis sont arrivés."
+                ],
+                [
+                  "on / ont",
+                  "avaient",
+                  "On joue ; ils ont fini."
+                ],
+                [
+                  "ou / où",
+                  "ou bien",
+                  "Où vas-tu ? Au marché ou à l’école ?"
+                ],
+                [
+                  "ce / se",
+                  "me, te",
+                  "Il se lave ; ce livre est beau."
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Accorder le groupe nominal",
+        "enonce": "Accorde les mots entre parenthèses : a) une (petit) maison (blanc) b) des (cheval) (rapide) c) les (nouveau) (journal) d) un (beau) bateau, des (beau) (bateau).",
+        "corrige_etapes": [
+          "a) une petite maison blanche : les deux adjectifs prennent le féminin (petite, blanche).",
+          "b) des chevaux rapides : cheval fait chevaux (-al devient -aux) et l’adjectif prend un s.",
+          "c) les nouveaux journaux ; d) un beau bateau, de beaux bateaux : -eau prend x au pluriel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Accorder sujet et verbe",
+        "enonce": "Conjugue au présent : a) Les élèves du quartier (jouer) dans la cour. b) Awa et Moussa (aller) au marché. c) Le troupeau de vaches (traverser) la route. d) Dans la classe, les enfants (rire).",
+        "corrige_etapes": [
+          "a) jouent : le sujet est « les élèves », au pluriel, et non « quartier ».",
+          "b) vont : deux sujets coordonnés par et donnent un pluriel ; c) traverse : le sujet est « troupeau », au singulier.",
+          "d) rient : le sujet « les enfants » est pluriel, rire fait ils rient au présent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Participes passés",
+        "enonce": "Complète avec le participe passé qui convient : a) Les mangues sont (cueillir). b) Awa a (manger) une mangue. c) Les élèves sont (arriver) en retard. d) Moussa a (finir) ses devoirs.",
+        "corrige_etapes": [
+          "a) cueillies : avec être, on accorde avec le sujet « les mangues » (féminin pluriel).",
+          "b) mangé et d) fini : avec avoir, le participe reste invariable car il n’y a pas de COD placé avant.",
+          "c) arrivés : avec être, accord avec « les élèves » (masculin pluriel)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Homophones",
+        "enonce": "Complète : a) Il ... un frère ... Thiès (a, à). b) Awa ... contente ... elle chante (et, est). c) ... a fini : ils ... leurs cahiers (on, ont). d) ... vas-tu ? Au marché ... à l’école ? (ou, où). e) ... frère et ses amis ... arrivés (son, sont).",
+        "corrige_etapes": [
+          "a) a, à : « il avait un frère » fonctionne pour le premier, pas pour le second qui indique un lieu.",
+          "b) est, et : « Awa était contente » fonctionne ; le second relie deux phrases. c) On, ont : « il a fini », « ils avaient leurs cahiers ».",
+          "d) Où, ou : question de lieu puis choix ; e) Son, sont : « Son frère » (déterminant) et « ses amis étaient arrivés »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Accents et ponctuation",
+        "enonce": "Ajoute les accents et la ponctuation : « Le pere de Fatou prepare le the a la maison ». Puis écris correctement : Awa demande tu viens au marche.",
+        "corrige_etapes": [
+          "« Le père de Fatou prépare le thé à la maison. » : accent grave sur père, accent aigu sur prépare, accent aigu sur thé, accent grave sur à, et point final.",
+          "« Awa demande : « Tu viens au marché ? » » : on met deux-points, des guillemets, une majuscule à Tu, un accent aigu sur marché et un point d’interrogation.",
+          "On relit en dernier pour vérifier chaque signe et chaque majuscule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Corriger un texte",
+        "enonce": "Sujet : relève et corrige les erreurs du texte : « Hier les enfants son allés au marché. Il on acheté des mangue et des orange. Awa et heureuse. »",
+        "corrige_etapes": [
+          "Texte corrigé : « Hier, les enfants sont allés au marché. Ils ont acheté des mangues et des oranges. Awa est heureuse. »",
+          "Erreurs : « son » devient sont (étaient), « il on » devient ils ont (sujet pluriel, avaient), « des mangue » et « des orange » prennent un s, « et heureuse » devient est heureuse (était), et la virgule après Hier.",
+          "Barème conseillé : un point par erreur corrigée et justifiée, avec la règle ou le test employé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le pluriel de « cheval » est :",
+        "options": [
+          "chevaux",
+          "chevals",
+          "chevales",
+          "chevaus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les noms en -al font -aux."
+      },
+      {
+        "question": "Le pluriel de « bateau » est :",
+        "options": [
+          "bateaux",
+          "bateaus",
+          "bateaues",
+          "bateau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les noms en -eau prennent un x."
+      },
+      {
+        "question": "Le féminin de « danseur » est :",
+        "options": [
+          "danseuse",
+          "danseure",
+          "danseuze",
+          "danseuvre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les mots en -eur font -euse."
+      },
+      {
+        "question": "Dans « Les élèves chantent », « chantent » s’accorde avec :",
+        "options": [
+          "élèves",
+          "chanter",
+          "les",
+          "phrase"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le verbe s’accorde avec son sujet."
+      },
+      {
+        "question": "« Awa est (partir) » donne :",
+        "options": [
+          "partie",
+          "parti",
+          "partis",
+          "partir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Accord avec Awa, féminin singulier."
+      },
+      {
+        "question": "Dans « Il ... un frère », on écrit :",
+        "options": [
+          "a",
+          "à",
+          "as",
+          "ah"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut dire avait : a sans accent."
+      },
+      {
+        "question": "Dans « Moussa ... content », on écrit :",
+        "options": [
+          "est",
+          "et",
+          "ai",
+          "es"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut dire était : est."
+      },
+      {
+        "question": "Dans « Les enfants ... arrivés », on écrit :",
+        "options": [
+          "sont",
+          "son",
+          "sons",
+          "sonts"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut dire étaient : sont."
+      },
+      {
+        "question": "Dans « Ils ... fini », on écrit :",
+        "options": [
+          "ont",
+          "on",
+          "ons",
+          "ond"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut dire avaient : ont."
+      },
+      {
+        "question": "Dans « Il ... lave », le pronom réfléchi est :",
+        "options": [
+          "se",
+          "ce",
+          "ces",
+          "ses"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se accompagne un verbe pronominal."
+      },
+      {
+        "question": "« Garçon » s’écrit avec :",
+        "options": [
+          "une cédille",
+          "un tréma",
+          "un accent aigu",
+          "un accent grave"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cédille donne le son s devant o."
+      }
+    ],
+    "fiche_memo": [
+      "Le nom commande l’accord du déterminant et de l’adjectif.",
+      "Le verbe s’accorde avec son sujet ; on cherche le sujet avec « qui est-ce qui ? ».",
+      "Avec être, le participe passé s’accorde avec le sujet ; avec avoir, pas avec le sujet.",
+      "Pluriels : -al devient -aux, -eau et -eu prennent x, s x z ne changent pas.",
+      "Accents : é è ê ë ç ; ponctuation : point, virgule, deux-points, guillemets.",
+      "Homophones : a avait, et était, sont étaient, ont avaient, ou ou bien."
+    ],
+    "lexique": [
+      {
+        "terme": "Accord",
+        "definition": "Marque de genre, de nombre ou de personne portée par un mot."
+      },
+      {
+        "terme": "Homophone",
+        "definition": "Mot qui se prononce comme un autre mais s’écrit autrement."
+      },
+      {
+        "terme": "Participe passé",
+        "definition": "Forme du verbe employée avec un auxiliaire (mangé, partie)."
+      },
+      {
+        "terme": "Pluriel",
+        "definition": "Forme qui indique plusieurs êtres ou choses."
+      },
+      {
+        "terme": "Accent",
+        "definition": "Signe placé sur une voyelle (é, è, ê)."
+      },
+      {
+        "terme": "Cédille",
+        "definition": "Signe sous le c qui donne le son s (ç)."
+      },
+      {
+        "terme": "Majuscule",
+        "definition": "Lettre capitale placée au début d’une phrase ou d’un nom propre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver le sujet ?",
+        "back": "En posant la question « qui est-ce qui ? » devant le verbe."
+      },
+      {
+        "tag": "Règle",
+        "front": "Pluriel des noms en -al ?",
+        "back": "On remplace -al par -aux : cheval, chevaux."
+      },
+      {
+        "tag": "Règle",
+        "front": "Participe passé avec être ?",
+        "back": "Il s’accorde avec le sujet : Awa est partie."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Test pour a et à ?",
+        "back": "On remplace par avait : si cela marche, on écrit a."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Test pour et et est ?",
+        "back": "On remplace par était : si cela marche, on écrit est."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un homophone ?",
+        "back": "Un mot qui se prononce comme un autre mais s’écrit différemment."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Accorder les mots dans le groupe nominal, avec le verbe et avec le participe passé, placer accents et ponctuation, et distinguer les homophones courants (a et à, et et est, son et sont, on et ont, ou et où, ce et se).",
+    "schemas": [
+      {
+        "id": "6f-11-orthographe",
+        "titre": "Schéma : accords, accents, ponctuation et homophones",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’orthographe : accords dans le groupe nominal et entre sujet et verbe, accents et ponctuation, et tests de remplacement pour les homophones a à, et est, son sont, on ont, ou où\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Écrire sans fautes</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les accords</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">GN : déterminant, nom, adjectif</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sujet et verbe : Les élèves chantent</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">participe passé avec être</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Qui fait l’action ?</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Accents et ponctuation</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">é è ê ë ç à â î ô û</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">point, virgule, deux-points</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">? ! guillemets</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Majuscule après le point</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les homophones</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">a ou à ? avait</text><text x=\"592\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et ou est ? était</text><text x=\"592\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">son ou sont ? étaient</text><text x=\"592\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">on ou ont ? avaient</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Méthode : le test de remplacement</text><text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Il a un frère. Il avait un frère.  Il va à Thiès. Pas de remplacement.</text><text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Si le remplacement par avait fonctionne, on écrit a sans accent.</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Relire en dernier : accords, accents, homophones, ponctuation</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le nom commande l’accord du déterminant et de l’adjectif."
+          },
+          {
+            "num": 2,
+            "label": "Les accents et la ponctuation font partie de l’orthographe."
+          },
+          {
+            "num": 3,
+            "label": "Le test de remplacement permet de choisir entre deux homophones."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-12-formation-sens-mot",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Le mot : formation, sens et dictionnaire",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Décomposer un mot en préfixe, radical et suffixe.",
+      "Construire une famille de mots.",
+      "Distinguer synonymes, antonymes, sens propre et sens figuré.",
+      "Utiliser un dictionnaire et repérer un champ lexical."
+    ],
+    "prerequis": [
+      "Connaître la nature des mots.",
+      "Savoir ranger des mots dans l’ordre alphabétique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans « impossible », le préfixe est :",
+        "options": [
+          "im-",
+          "possible",
+          "-ible",
+          "poss-"
+        ],
+        "correctIndex": 0,
+        "explanation": "Im- se place avant le radical et exprime le contraire."
+      },
+      {
+        "question": "Quel mot est un synonyme de « joli » ?",
+        "options": [
+          "beau",
+          "laid",
+          "petit",
+          "lent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beau a un sens proche de joli."
+      },
+      {
+        "question": "Quel est l’antonyme de « grand » ?",
+        "options": [
+          "petit",
+          "large",
+          "haut",
+          "long"
+        ],
+        "correctIndex": 0,
+        "explanation": "Petit s’oppose à grand."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La formation des mots",
+        "introduction": [
+          "Le français compte des centaines de milliers de mots, mais on n’a pas besoin de les apprendre un par un. Beaucoup sont construits à partir de **briques** que l’on reconnaît : un radical, auquel on ajoute des préfixes ou des suffixes. Savoir les repérer permet de **comprendre** un mot inconnu et de **mieux l’orthographier**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Radical, préfixe et suffixe",
+            "contenu": [
+              "Le **radical** est la partie du mot qui porte le sens principal : dans « chanter », « chanteur » et « chanson », on retrouve le radical **chant-**. Le **préfixe** est placé **avant** le radical et en modifie le sens : **im-** exprime le contraire (possible, impossible), **dé-** aussi (faire, défaire), **re-** la répétition (lire, relire), **pré-** l’idée d’avant (histoire, préhistoire). Le **suffixe** est placé **après** le radical et indique souvent la nature du mot : **-eur** forme un nom de métier (chant-eur), **-tion** une action (construc-tion), **-able** une possibilité (mange-able), **-ment** un adverbe (lente-ment).",
+              "Un mot peut avoir à la fois un préfixe et un suffixe : « im-possible » n’a qu’un préfixe, alors que « mal-heur-eux » en réunit plusieurs éléments. Pour décomposer un mot, on enlève d’abord le suffixe, puis le préfixe, jusqu’à retrouver le radical. Un **mot composé** réunit deux mots : un porte-monnaie, un chou-fleur, un arc-en-ciel, un grand-père.",
+              "Un préfixe change le sens du mot, alors qu’un suffixe change souvent la **classe grammaticale**. Ainsi « lent » est un adjectif, « lentement » un adverbe, « lenteur » un nom. Savoir cela t’aide à enrichir tes rédactions en passant d’un mot à son dérivé."
+            ],
+            "attention": "Méthode et pièges fréquents : le préfixe in- devient im- devant b, m, p (impossible) et il- devant l (illisible). Ne confonds pas un faux préfixe avec un vrai : dans « refus », re- n’est pas un préfixe de répétition. Vérifie en cherchant si le radical existe seul.",
+            "tableau": {
+              "titre": "Préfixes et suffixes courants",
+              "headers": [
+                "Élément",
+                "Sens",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "im- in- il- ir-",
+                  "contraire",
+                  "impossible, illisible"
+                ],
+                [
+                  "dé- dés-",
+                  "contraire, action inverse",
+                  "défaire, désobéir"
+                ],
+                [
+                  "re-",
+                  "répétition",
+                  "relire, refaire"
+                ],
+                [
+                  "-eur",
+                  "nom d’agent",
+                  "chanteur, vendeur"
+                ],
+                [
+                  "-tion",
+                  "action, résultat",
+                  "construction"
+                ],
+                [
+                  "-able",
+                  "possibilité",
+                  "mangeable, lisible"
+                ],
+                [
+                  "-ment",
+                  "adverbe de manière",
+                  "lentement"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "La famille de mots",
+            "contenu": [
+              "Une **famille de mots** réunit tous les mots construits sur le **même radical**. La famille du mot « terre » comprend : terrain, terrasse, territoire, terrestre, enterrer, atterrir, souterrain. Tous ces mots ont un rapport de sens avec la terre. Connaître la famille d’un mot aide à l’orthographe : on écrit « le **t** de chant » parce qu’on entend le t dans « chanter » ; on écrit « un **d** à lourd » parce qu’on l’entend dans « lourdeur ».",
+              "Pour construire une famille, on cherche des mots qui contiennent le même radical, avec ou sans préfixe, avec ou sans suffixe, mais toujours avec un sens lié. Attention aux **faux amis** : « mer » et « mère » se prononcent de la même façon mais n’appartiennent pas à la même famille. Il faut qu’il existe un lien de sens."
+            ],
+            "tableau": {
+              "titre": "Une famille de mots",
+              "headers": [
+                "Mot de base",
+                "Mots de la famille",
+                "Intrus"
+              ],
+              "rows": [
+                [
+                  "terre",
+                  "terrain, terrasse, enterrer, atterrir",
+                  "terrible"
+                ],
+                [
+                  "dent",
+                  "dentiste, dentaire, dentier, édenté",
+                  "dedans"
+                ],
+                [
+                  "chant",
+                  "chanter, chanteur, chanson, enchanter",
+                  "champ"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6f-12-mot"
+        ]
+      },
+      {
+        "titre": "Le sens des mots",
+        "introduction": [
+          "Un même mot peut avoir plusieurs sens, deux mots différents peuvent avoir le même sens, et des mots peuvent s’opposer. Le sens d’un mot dépend toujours du **contexte**, c’est-à-dire de la phrase dans laquelle il apparaît."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Synonymes, antonymes et sens du mot",
+            "contenu": [
+              "Les **synonymes** sont des mots de sens proche qui appartiennent à la même classe grammaticale : joli, beau, magnifique ; rapide, vif, prompt. Deux synonymes ne sont jamais parfaitement identiques, car chacun a une nuance : « grand » et « immense » n’ont pas la même force. Les **antonymes** sont des mots de sens contraire : grand et petit, rapide et lent, joyeux et triste. On peut aussi former un antonyme avec un préfixe : possible, impossible ; lisible, illisible.",
+              "Un mot a souvent plusieurs sens : on parle de **polysémie**. Le mot « pied » désigne la partie du corps, mais aussi le pied d’un lit ou d’un arbre. Le **sens propre** est le sens concret, de base : « Il tient une tasse dans sa main. » Le **sens figuré** est une image : « Awa a le cœur sur la main » (elle est généreuse). On rencontre le sens figuré dans les expressions, les proverbes et la poésie.",
+              "Pour utiliser des synonymes, on s’assure qu’ils conviennent au contexte et au registre de langue (familier, courant, soutenu). Dans une rédaction, remplacer une répétition par un synonyme rend le texte plus riche, à condition de rester précis. Un **champ lexical** est l’ensemble des mots qui se rapportent à un même thème : pour le marché, on trouve étal, vendeur, client, prix, acheter, marchander. Le repérer aide à comprendre le thème d’un texte."
+            ],
+            "attention": "Méthode et pièges fréquents : un synonyme doit appartenir à la même classe grammaticale que le mot remplacé et convenir au contexte. « Une grande difficulté » et « une difficulté énorme » conviennent, mais « un grand effort » ne devient pas « un effort large ». Vérifie toujours en relisant la phrase.",
+            "tableau": {
+              "titre": "Les relations entre les mots",
+              "headers": [
+                "Notion",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Synonyme",
+                  "sens proche",
+                  "joli, beau"
+                ],
+                [
+                  "Antonyme",
+                  "sens contraire",
+                  "grand, petit"
+                ],
+                [
+                  "Sens propre",
+                  "sens concret de base",
+                  "une main qui tient une tasse"
+                ],
+                [
+                  "Sens figuré",
+                  "image",
+                  "avoir le cœur sur la main"
+                ],
+                [
+                  "Champ lexical",
+                  "mots d’un même thème",
+                  "étal, prix, client"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Le dictionnaire",
+        "introduction": [
+          "Le dictionnaire est l’outil de l’élève pour comprendre un mot inconnu, vérifier une orthographe, une conjugaison ou le sens exact d’un terme. Savoir le lire vite et bien est une compétence essentielle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Lire un article de dictionnaire",
+            "contenu": [
+              "Les mots sont classés dans l’**ordre alphabétique** : on regarde la première lettre, puis la deuxième, puis la troisième si besoin. Les **mots-guides** en haut de la page indiquent le premier et le dernier mot de la page, ce qui permet de trouver rapidement. Le mot recherché s’appelle l’**entrée**. Pour un verbe, on le cherche à l’**infinitif** ; pour un nom ou un adjectif, au **singulier**, et au **masculin** pour l’adjectif.",
+              "Chaque article donne la **nature** du mot (abréviations : **n.** nom, **adj.** adjectif, **v.** verbe, **adv.** adverbe), le **genre** (**m.** masculin, **f.** féminin), la **définition**, souvent un **exemple** et parfois l’origine du mot. Exemple d’article : « **pirogue** n. f. Embarcation longue et étroite, taillée dans un tronc d’arbre ou en bois, utilisée pour la pêche. » Quand un mot a plusieurs sens, ils sont numérotés ; on choisit celui qui convient au contexte de la phrase.",
+              "On utilise aussi le dictionnaire pour trouver des synonymes (rubrique « synonymes »), vérifier la conjugaison ou la prononciation. Quand on lit un texte, on essaie d’abord de deviner le sens d’un mot grâce au contexte et aux éléments qui le composent, avant d’ouvrir le dictionnaire pour vérifier."
+            ],
+            "tableau": {
+              "titre": "Lire un article",
+              "headers": [
+                "Élément",
+                "Exemple",
+                "Information"
+              ],
+              "rows": [
+                [
+                  "Entrée",
+                  "pirogue",
+                  "le mot cherché"
+                ],
+                [
+                  "Nature et genre",
+                  "n. f.",
+                  "nom féminin"
+                ],
+                [
+                  "Définition",
+                  "embarcation longue et étroite",
+                  "le sens du mot"
+                ],
+                [
+                  "Exemple",
+                  "Les pêcheurs partent en pirogue.",
+                  "le mot dans une phrase"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Décomposer les mots",
+        "enonce": "Décompose chaque mot en préfixe, radical, suffixe : a) impossible b) refaire c) chanteur d) lentement.",
+        "corrige_etapes": [
+          "a) im- + possible : préfixe im-, radical possible, sens contraire de possible.",
+          "b) re- + faire : préfixe re- qui indique la répétition ; c) chant + -eur : suffixe -eur, nom de métier ou d’agent.",
+          "d) lente + -ment : suffixe -ment qui forme un adverbe de manière, sur le radical lent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Famille de mots",
+        "enonce": "Trouve quatre mots de la famille de « dent » et l’intrus dans la liste : dentiste, dedans, dentaire, dentier.",
+        "corrige_etapes": [
+          "Les mots de la famille de dent : dentiste, dentaire, dentier, édenté, dentifrice (tous contiennent le radical dent- et ont un lien de sens avec les dents).",
+          "L’intrus est « dedans » : il se prononce presque comme dent, mais n’a aucun lien de sens avec les dents.",
+          "Méthode : on vérifie à chaque fois le radical et le sens, pas seulement la ressemblance sonore."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Synonymes et antonymes",
+        "enonce": "Donne un synonyme et un antonyme : a) rapide b) joyeux c) grand d) courageux.",
+        "corrige_etapes": [
+          "a) rapide : synonyme vif ; antonyme lent. b) joyeux : synonyme gai ; antonyme triste.",
+          "c) grand : synonyme immense (avec plus de force) ; antonyme petit.",
+          "d) courageux : synonyme brave ; antonyme lâche ou peureux. Plusieurs réponses sont acceptées si elles respectent le sens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Sens propre ou figuré",
+        "enonce": "Dis si le sens est propre ou figuré : a) Il tient une tasse dans sa main. b) Awa a le cœur sur la main. c) Moussa a un appétit d’ogre. d) Le fleuve coule vers la mer.",
+        "corrige_etapes": [
+          "a) Sens propre : la main tient réellement une tasse. d) Sens propre : l’eau coule vraiment.",
+          "b) Sens figuré : avoir le cœur sur la main signifie être généreux ; on ne voit pas un cœur sur une main.",
+          "c) Sens figuré : un appétit d’ogre signifie un très gros appétit ; l’ogre est un monstre de conte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Champ lexical",
+        "enonce": "a) Relève l’intrus du champ lexical du marché : étal, vendeur, prix, mer, client. b) Donne quatre mots du champ lexical de la mer.",
+        "corrige_etapes": [
+          "a) L’intrus est « mer » : étal, vendeur, prix et client appartiennent tous au thème du marché.",
+          "b) Champ lexical de la mer : vague, plage, pirogue, pêcheur, filet, rivage, sable, écume.",
+          "Ces mots se rapportent au même thème ; les repérer dans un texte permet d’en trouver le sujet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Lire un article de dictionnaire",
+        "enonce": "Sujet : lis l’article « pirogue, n. f. Embarcation longue et étroite, taillée dans un tronc d’arbre ou en bois, utilisée pour la pêche. » Donne la nature et le genre du mot, un synonyme, un mot de la même famille, puis écris une phrase avec ce mot.",
+        "corrige_etapes": [
+          "Nature et genre : nom féminin (n. f.). Synonyme : embarcation ou barque.",
+          "Mot de la famille : piroguier (celui qui conduit une pirogue).",
+          "Phrase possible : « Les pêcheurs de Saint-Louis partent en pirogue à l’aube. » On vérifie que le mot est employé avec le bon sens et le bon genre (une pirogue)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le préfixe de « refaire » est :",
+        "options": [
+          "re-",
+          "faire",
+          "-aire",
+          "fa-"
+        ],
+        "correctIndex": 0,
+        "explanation": "Re- indique la répétition."
+      },
+      {
+        "question": "Le suffixe de « chanteur » est :",
+        "options": [
+          "-eur",
+          "chant-",
+          "-ant",
+          "cha-"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le suffixe -eur forme un nom d’agent."
+      },
+      {
+        "question": "Le radical de « chanteur » est :",
+        "options": [
+          "chant",
+          "eur",
+          "chanteu",
+          "chante-eur"
+        ],
+        "correctIndex": 0,
+        "explanation": "On retrouve chant dans chanter et chanson."
+      },
+      {
+        "question": "« Impossible » exprime :",
+        "options": [
+          "le contraire de possible",
+          "la répétition",
+          "la manière",
+          "la quantité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Im- exprime le contraire."
+      },
+      {
+        "question": "Un mot composé est :",
+        "options": [
+          "porte-monnaie",
+          "chanteur",
+          "impossible",
+          "lentement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un mot composé réunit deux mots."
+      },
+      {
+        "question": "Un synonyme de « joli » :",
+        "options": [
+          "beau",
+          "laid",
+          "petit",
+          "rapide"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beau a un sens proche."
+      },
+      {
+        "question": "Un antonyme de « rapide » :",
+        "options": [
+          "lent",
+          "vif",
+          "prompt",
+          "véloce"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lent s’oppose à rapide."
+      },
+      {
+        "question": "« Avoir le cœur sur la main » est un sens :",
+        "options": [
+          "figuré",
+          "propre",
+          "étymologique",
+          "littéral"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une expression imagée."
+      },
+      {
+        "question": "Un champ lexical réunit :",
+        "options": [
+          "des mots d’un même thème",
+          "des mots de même radical",
+          "des mots contraires",
+          "des mots de même nature"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les mots se rapportent au même thème."
+      },
+      {
+        "question": "Dans un dictionnaire, « n. f. » signifie :",
+        "options": [
+          "nom féminin",
+          "nom fixe",
+          "nombre fini",
+          "nature fixe"
+        ],
+        "correctIndex": 0,
+        "explanation": "n. pour nom, f. pour féminin."
+      },
+      {
+        "question": "On cherche un verbe dans le dictionnaire :",
+        "options": [
+          "à l’infinitif",
+          "à l’imparfait",
+          "au futur",
+          "au pluriel"
+        ],
+        "correctIndex": 0,
+        "explanation": "On cherche le verbe à l’infinitif."
+      }
+    ],
+    "fiche_memo": [
+      "Un mot = préfixe + radical + suffixe ; le radical porte le sens principal.",
+      "Préfixes : im-, dé-, re-, pré- ; suffixes : -eur, -tion, -able, -ment.",
+      "Une famille de mots réunit les mots de même radical et de sens lié.",
+      "Synonymes : sens proche ; antonymes : sens contraire.",
+      "Sens propre : concret ; sens figuré : image ; polysémie : plusieurs sens.",
+      "Dictionnaire : ordre alphabétique, entrée, nature, genre, définition, exemple."
+    ],
+    "lexique": [
+      {
+        "terme": "Radical",
+        "definition": "Partie du mot qui porte le sens principal."
+      },
+      {
+        "terme": "Préfixe",
+        "definition": "Élément placé avant le radical."
+      },
+      {
+        "terme": "Suffixe",
+        "definition": "Élément placé après le radical."
+      },
+      {
+        "terme": "Synonyme",
+        "definition": "Mot de sens proche."
+      },
+      {
+        "terme": "Antonyme",
+        "definition": "Mot de sens contraire."
+      },
+      {
+        "terme": "Champ lexical",
+        "definition": "Ensemble de mots qui se rapportent à un même thème."
+      },
+      {
+        "terme": "Polysémie",
+        "definition": "Fait qu’un mot ait plusieurs sens."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un radical ?",
+        "back": "La partie du mot qui porte le sens principal."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un préfixe ?",
+        "back": "Un élément placé avant le radical qui modifie le sens."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un suffixe ?",
+        "back": "Un élément placé après le radical, souvent lié à la nature du mot."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver une famille de mots ?",
+        "back": "On cherche les mots de même radical et de sens lié."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle différence entre sens propre et figuré ?",
+        "back": "Propre : sens concret ; figuré : sens imagé."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Dans quel ordre classe-t-on les mots ?",
+        "back": "Dans l’ordre alphabétique, lettre après lettre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Décomposer un mot en radical, préfixe et suffixe, trouver sa famille, distinguer synonymes, antonymes, sens propre et sens figuré, repérer un champ lexical et lire un article de dictionnaire.",
+    "schemas": [
+      {
+        "id": "6f-12-mot",
+        "titre": "Schéma : formation et sens des mots",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la formation des mots : préfixe, radical et suffixe, par exemple im plus possible et chant plus eur, famille de mots, synonymes, antonymes, champ lexical et lecture d’un article de dictionnaire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le mot : formation et sens</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Préfixe</text><text x=\"95\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avant le radical</text><text x=\"95\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">im-possible</text>\n  <line x1=\"172\" y1=\"75\" x2=\"186\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"186,67 200,75 186,83\" fill=\"#0F172A\"/>\n  <rect x=\"205\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Radical</text><text x=\"280\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cœur du mot</text><text x=\"280\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">possible, chant</text>\n  <line x1=\"357\" y1=\"75\" x2=\"371\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"371,67 385,75 371,83\" fill=\"#0F172A\"/>\n  <rect x=\"390\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"465\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Suffixe</text><text x=\"465\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après le radical</text><text x=\"465\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chant-eur</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Famille</text><text x=\"630\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">même radical</text><text x=\"630\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">terre, terrain</text>\n  <rect x=\"20\" y=\"135\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Synonymes</text><text x=\"127\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">même sens</text><text x=\"127\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">joli, beau</text>\n  <rect x=\"252\" y=\"135\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Antonymes</text><text x=\"360\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sens contraire</text><text x=\"360\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">grand, petit</text>\n  <rect x=\"484\" y=\"135\" width=\"216\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champ lexical</text><text x=\"592\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">même thème</text><text x=\"592\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">étal, prix, client</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Dictionnaire : mot, nature, genre, définition, exemple</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">pirogue, n. f. : embarcation longue et étroite</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le préfixe se place avant le radical, le suffixe après."
+          },
+          {
+            "num": 2,
+            "label": "Les mots d’une même famille partagent le même radical."
+          },
+          {
+            "num": 3,
+            "label": "Synonymes, antonymes et champ lexical décrivent les relations de sens."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

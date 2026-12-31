@@ -1,0 +1,630 @@
+{
+  "id": "6eme-fr-10-conjugaison-temps",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Conjuguer : groupes, modes et temps",
+  "duree_heures": 9,
+  "objectifs_pedagogiques": [
+    "Classer un verbe dans son groupe à partir de l’infinitif.",
+    "Conjuguer être et avoir et les verbes courants au présent de l’indicatif.",
+    "Former l’imparfait, le futur, le passé simple et le passé composé.",
+    "Reconnaître l’impératif, le conditionnel et le subjonctif présents."
+  ],
+  "prerequis": [
+    "Savoir reconnaître un verbe et son sujet.",
+    "Connaître le rôle des pronoms personnels sujets."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À quel groupe appartient le verbe « chanter » ?",
+      "options": [
+        "1er groupe",
+        "2e groupe",
+        "3e groupe",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son infinitif se termine en -er : c’est un verbe du 1er groupe."
+    },
+    {
+      "question": "Quelle forme est un futur ?",
+      "options": [
+        "il mangera",
+        "il mangeait",
+        "il a mangé",
+        "il mange"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le futur se reconnaît à la terminaison -ra après le radical."
+    },
+    {
+      "question": "Quel est l’auxiliaire de « Awa est partie » ?",
+      "options": [
+        "être",
+        "avoir",
+        "aller",
+        "faire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Partir se conjugue avec être au passé composé."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les groupes et les auxiliaires",
+      "introduction": [
+        "Chaque jour, tu emploies des dizaines de verbes sans y penser : « Awa mange, Moussa part, nous finissons. » Pourtant chaque forme obéit à des règles. Pour ne pas apprendre mille verbes un par un, on les range en **trois groupes** selon leur infinitif et leur manière de se conjuguer. Deux verbes jouent un rôle à part : **être** et **avoir**, appelés auxiliaires, car ils aident à former les temps composés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les trois groupes de verbes",
+          "contenu": [
+            "Le **1er groupe** réunit les verbes dont l’infinitif se termine en **-er** : chanter, manger, jouer, parler. Il est de loin le plus nombreux. Un seul verbe en -er n’en fait pas partie : **aller**, qui est du 3e groupe. Le **2e groupe** réunit les verbes en **-ir** dont le participe présent fait **-issant** : finir (nous finissons), grandir (nous grandissons), réussir (nous réussissons). Le **3e groupe** rassemble tous les autres : aller, prendre, faire, venir, voir, pouvoir, dire, courir.",
+            "Pour classer un verbe, on lit d’abord son **infinitif**, puis, si le verbe se termine en -ir, on le conjugue avec « nous » : si l’on entend **-issons**, il est du 2e groupe (nous finissons), sinon il est du 3e groupe (nous courons, nous partons). Cette astuce évite de confondre « grandir » (2e groupe) avec « courir » (3e groupe).",
+            "Connaître le groupe permet de savoir quelles **terminaisons** employer. Au présent, les verbes du 1er groupe se terminent par -e, -es, -e, -ons, -ez, -ent ; ceux du 2e groupe par -is, -is, -it, -issons, -issez, -issent. Les verbes du 3e groupe sont irréguliers, il faut les apprendre, mais beaucoup suivent des modèles proches (prendre, apprendre, comprendre)."
+          ],
+          "attention": "Méthode et pièges fréquents : « aller » se termine en -er mais appartient au 3e groupe (je vais, nous allons). Et ne classe pas un verbe en -ir sans le test : « courir » donne « nous courons », il est donc du 3e groupe, alors que « grandir » donne « nous grandissons », du 2e groupe.",
+          "tableau": {
+            "titre": "Classer un verbe",
+            "headers": [
+              "Groupe",
+              "Infinitif",
+              "Exemples",
+              "Test"
+            ],
+            "rows": [
+              [
+                "1er groupe",
+                "en -er (sauf aller)",
+                "chanter, manger, jouer",
+                "je chante, nous chantons"
+              ],
+              [
+                "2e groupe",
+                "en -ir",
+                "finir, grandir, réussir",
+                "nous finissons"
+              ],
+              [
+                "3e groupe",
+                "tous les autres",
+                "aller, prendre, faire, venir",
+                "verbes irréguliers"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Être et avoir",
+          "contenu": [
+            "Les verbes **être** et **avoir** sont à la fois des verbes à part entière (« Awa est contente », « Moussa a un frère ») et des **auxiliaires** (« Awa est partie », « Moussa a mangé »). Ils sont irréguliers : il faut connaître leurs formes par cœur. Au présent : je **suis**, tu **es**, il **est**, nous **sommes**, vous **êtes**, ils **sont** ; j’**ai**, tu **as**, il **a**, nous **avons**, vous **avez**, ils **ont**.",
+            "À l’imparfait : j’étais, tu étais, il était, nous étions, vous étiez, ils étaient ; j’avais, tu avais, il avait, nous avions, vous aviez, ils avaient. Au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront ; j’aurai, tu auras, il aura, nous aurons, vous aurez, ils auront. On les utilise sans cesse : savoir les écrire sans faute est indispensable pour tous les temps composés."
+          ],
+          "tableau": {
+            "titre": "Être et avoir à l’indicatif",
+            "headers": [
+              "Pronom",
+              "Être présent",
+              "Avoir présent",
+              "Être imparfait",
+              "Avoir futur"
+            ],
+            "rows": [
+              [
+                "je",
+                "suis",
+                "ai",
+                "étais",
+                "aurai"
+              ],
+              [
+                "tu",
+                "es",
+                "as",
+                "étais",
+                "auras"
+              ],
+              [
+                "il, elle",
+                "est",
+                "a",
+                "était",
+                "aura"
+              ],
+              [
+                "nous",
+                "sommes",
+                "avons",
+                "étions",
+                "aurons"
+              ],
+              [
+                "vous",
+                "êtes",
+                "avez",
+                "étiez",
+                "aurez"
+              ],
+              [
+                "ils, elles",
+                "sont",
+                "ont",
+                "étaient",
+                "auront"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6f-10-conjugaison"
+      ]
+    },
+    {
+      "titre": "Les temps de l’indicatif",
+      "introduction": [
+        "Le **mode indicatif** exprime des faits réels, certains. Il comprend des temps simples (une seule forme verbale) et des temps composés (auxiliaire plus participe passé). Pour situer une action, on choisit le temps : maintenant, avant ou après."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Présent, imparfait et futur",
+          "contenu": [
+            "Le **présent** exprime une action qui a lieu maintenant ou une vérité générale : « Awa chante », « Le soleil se lève à l’est ». L’**imparfait** décrit une action passée qui dure ou se répète, ou plante le décor : « Il faisait chaud, les pêcheurs préparaient leurs filets. » Le **futur** annonce une action à venir : « Demain, nous partirons pour Saint-Louis. »",
+            "L’imparfait se forme à partir du radical de « nous » au présent (nous chantons, donc je chantais), avec les terminaisons **-ais, -ais, -ait, -ions, -iez, -aient**. Le futur se forme à partir de l’infinitif, avec les terminaisons **-rai, -ras, -ra, -rons, -rez, -ront** : je chanterai, tu finiras, ils prendront. Attention aux futurs irréguliers : j’irai, je ferai, je viendrai, je verrai.",
+            "Pour trouver le temps d’un verbe, on observe sa terminaison : -ait ou -aient évoque l’imparfait, -ra ou -ront le futur. Pour choisir le bon temps en rédaction, on se demande si l’action a lieu avant, pendant ou après le moment où l’on parle."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas « je chanterai » (futur, terminaison -rai) avec « je chantais » (imparfait, terminaison -ais) : à l’oral, le r du futur s’entend. Au présent des verbes du 1er groupe, « tu chantes » prend un s mais « il chante » n’en prend pas. Relis toujours la terminaison à voix haute.",
+          "tableau": {
+            "titre": "Chanter, finir et prendre",
+            "headers": [
+              "Pronom",
+              "Présent",
+              "Imparfait",
+              "Futur"
+            ],
+            "rows": [
+              [
+                "je",
+                "chante, finis, prends",
+                "chantais",
+                "chanterai"
+              ],
+              [
+                "tu",
+                "chantes, finis, prends",
+                "chantais",
+                "chanteras"
+              ],
+              [
+                "il, elle",
+                "chante, finit, prend",
+                "chantait",
+                "chantera"
+              ],
+              [
+                "nous",
+                "chantons, finissons, prenons",
+                "chantions",
+                "chanterons"
+              ],
+              [
+                "vous",
+                "chantez, finissez, prenez",
+                "chantiez",
+                "chanterez"
+              ],
+              [
+                "ils, elles",
+                "chantent, finissent, prennent",
+                "chantaient",
+                "chanteront"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Passé simple et passé composé",
+          "contenu": [
+            "Le **passé composé** exprime une action passée terminée, souvent proche du présent : « Awa a mangé une mangue. » Il se forme avec l’**auxiliaire avoir ou être au présent** suivi du **participe passé**. La plupart des verbes prennent avoir ; les verbes de mouvement comme aller, venir, partir, arriver, entrer, sortir, tomber, naître, mourir, et tous les verbes pronominaux prennent être. Avec être, le participe s’accorde avec le sujet : « Awa est partie », « Les élèves sont arrivés ».",
+            "Le **passé simple** s’emploie surtout à l’écrit, dans les récits, les contes et les romans. Il exprime des actions de premier plan, brèves et terminées : « Soudain, le lion rugit et les animaux s’enfuirent. » En 6ème, on apprend surtout à reconnaître et à écrire les **troisièmes personnes** : il chanta, ils chantèrent ; il finit, ils finirent ; il prit, ils prirent ; il fut, ils furent ; il eut, ils eurent ; il alla, ils allèrent.",
+            "Dans un récit au passé, on associe souvent l’**imparfait** (décor, habitudes, descriptions) et le **passé simple** (actions principales) : « Il faisait nuit. Soudain, un bruit retentit. » Dans la conversation, on remplace le passé simple par le passé composé : « Il a plu toute la nuit. »"
+          ],
+          "tableau": {
+            "titre": "Passé composé et passé simple",
+            "headers": [
+              "Verbe",
+              "Passé composé",
+              "Passé simple (il, ils)"
+            ],
+            "rows": [
+              [
+                "chanter",
+                "j’ai chanté",
+                "il chanta, ils chantèrent"
+              ],
+              [
+                "finir",
+                "j’ai fini",
+                "il finit, ils finirent"
+              ],
+              [
+                "prendre",
+                "j’ai pris",
+                "il prit, ils prirent"
+              ],
+              [
+                "partir",
+                "je suis parti(e)",
+                "il partit, ils partirent"
+              ],
+              [
+                "être",
+                "j’ai été",
+                "il fut, ils furent"
+              ],
+              [
+                "avoir",
+                "j’ai eu",
+                "il eut, ils eurent"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les autres modes",
+      "introduction": [
+        "À côté de l’indicatif, trois autres modes s’emploient souvent : l’impératif pour donner un ordre, le conditionnel pour imaginer ou poliment demander, le subjonctif pour exprimer un souhait, une obligation ou un doute."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Impératif, conditionnel et subjonctif présents",
+          "contenu": [
+            "L’**impératif présent** sert à donner un ordre, un conseil ou une interdiction. Il n’a que trois personnes (tu, nous, vous) et s’emploie **sans pronom sujet** : « Chante », « Chantons », « Chantez ». Au 1er groupe, la 2e personne du singulier **n’a pas de s** : « Mange ta soupe », « Va au marché ». Les verbes être et avoir ont des formes particulières : sois, soyons, soyez ; aie, ayons, ayez.",
+            "Le **conditionnel présent** exprime une action possible ou imaginée, ou une demande polie : « Je mangerais volontiers du mafé », « Pourriez-vous m’aider ? ». Il se forme avec le **radical du futur** et les terminaisons de l’**imparfait** : je chanterais, tu finirais, il prendrait, nous irions. Le **subjonctif présent** s’emploie après des expressions de souhait, d’obligation ou de doute : « Il faut que tu viennes », « Je voudrais que vous finissiez. » Il se reconnaît à « que » devant le sujet : que je chante, que tu chantes, qu’il chante, que nous chantions, que vous chantiez, qu’ils chantent.",
+            "Pour reconnaître un mode, on observe le contexte : un ordre sans sujet exprimé indique l’impératif ; une hypothèse ou une demande polie le conditionnel ; une construction avec « il faut que » ou « je veux que » le subjonctif ; un fait réel l’indicatif."
+          ],
+          "attention": "Méthode et pièges fréquents : le conditionnel « je chanterais » se distingue du futur « je chanterai » par la terminaison : -ais (imparfait) pour le conditionnel, -ai pour le futur. À l’impératif, ne mets pas de s à « mange » ni à « va », sauf devant « y » ou « en » : « Vas-y », « Manges-en ».",
+          "tableau": {
+            "titre": "Les modes et leurs emplois",
+            "headers": [
+              "Mode",
+              "Emploi",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Indicatif",
+                "fait réel",
+                "Awa chante."
+              ],
+              [
+                "Impératif",
+                "ordre, conseil",
+                "Chante plus fort !"
+              ],
+              [
+                "Conditionnel",
+                "hypothèse, demande polie",
+                "Je chanterais volontiers."
+              ],
+              [
+                "Subjonctif",
+                "souhait, obligation, doute",
+                "Il faut que tu chantes."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les verbes",
+      "enonce": "Donne le groupe de chaque verbe : a) manger b) grandir c) prendre d) aller e) réussir f) courir.",
+      "corrige_etapes": [
+        "a) manger : 1er groupe (infinitif en -er) ; d) aller : 3e groupe, car c’est la seule exception en -er.",
+        "b) grandir : 2e groupe, car « nous grandissons » ; e) réussir : 2e groupe, car « nous réussissons ».",
+        "c) prendre : 3e groupe ; f) courir : 3e groupe, car « nous courons » (pas de -issons)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Conjuguer au présent",
+      "enonce": "Conjugue au présent de l’indicatif : a) nous (finir) b) vous (prendre) c) ils (faire) d) tu (être) e) elles (avoir).",
+      "corrige_etapes": [
+        "a) nous finissons (2e groupe) ; b) vous prenez ; c) ils font (3e groupe, forme irrégulière).",
+        "d) tu es ; e) elles ont : ce sont les auxiliaires être et avoir.",
+        "Méthode : on repère le groupe, on cherche le radical, puis on ajoute la terminaison de la personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Imparfait et futur",
+      "enonce": "Mets le verbe au temps demandé : a) Hier, nous (jouer) à l’imparfait. b) Demain, tu (finir) au futur. c) Autrefois, elle (avoir) à l’imparfait. d) Dans un an, ils (être) au futur.",
+      "corrige_etapes": [
+        "a) nous jouions (radical de « nous jouons » plus -ions) ; c) elle avait (radical av- plus -ait).",
+        "b) tu finiras (infinitif plus -as) ; d) ils seront (futur irrégulier de être).",
+        "Vérification : -ait et -ions marquent l’imparfait, -ras et -ront marquent le futur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Passé composé",
+      "enonce": "Mets les verbes au passé composé : a) Awa (partir) hier. b) Les enfants (manger) la mangue. c) Nous (arriver) à Dakar. d) Moussa (prendre) le car.",
+      "corrige_etapes": [
+        "a) Awa est partie : partir se conjugue avec être, le participe s’accorde avec Awa (féminin singulier).",
+        "b) Les enfants ont mangé : manger prend avoir ; d) Moussa a pris le car : prendre prend avoir.",
+        "c) Nous sommes arrivés (ou arrivées si le sujet est féminin) : arriver prend être, accord avec le sujet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Reconnaître le mode",
+      "enonce": "Donne le mode de chaque verbe : a) « Prends ton cahier. » b) « Je mangerais volontiers du mafé. » c) « Il faut que tu viennes. » d) « Nous mangeons du riz. »",
+      "corrige_etapes": [
+        "a) « Prends » : impératif présent (ordre, sans pronom sujet).",
+        "b) « mangerais » : conditionnel présent (désir poli), formé sur le radical du futur plus -ais.",
+        "c) « viennes » : subjonctif présent, après « il faut que » ; d) « mangeons » : indicatif présent (fait réel)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Transposer un récit",
+      "enonce": "Sujet : récris ce récit à l’imparfait et au passé simple, puis au futur : « Le pêcheur lance son filet. Il attend. Soudain, un poisson mord. »",
+      "corrige_etapes": [
+        "Passé : « Le pêcheur lançait son filet. Il attendait. Soudain, un poisson mordit. » On emploie l’imparfait pour le décor et la durée, le passé simple pour l’événement soudain.",
+        "Futur : « Le pêcheur lancera son filet. Il attendra. Soudain, un poisson mordra. » On utilise les terminaisons -ra et on garde l’infinitif entier (lancer, attendre, mordre).",
+        "Barème conseillé : la reconnaissance du temps, l’accord des terminaisons et la cohérence du récit comptent chacune pour un tiers de la note."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le verbe « chanter » est du :",
+      "options": [
+        "1er groupe",
+        "2e groupe",
+        "3e groupe",
+        "groupe des auxiliaires"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son infinitif se termine en -er."
+    },
+    {
+      "question": "Le verbe « finir » est du :",
+      "options": [
+        "2e groupe",
+        "1er groupe",
+        "3e groupe",
+        "aucun groupe"
+      ],
+      "correctIndex": 0,
+      "explanation": "On dit nous finissons, donc 2e groupe."
+    },
+    {
+      "question": "Le verbe « aller » est du :",
+      "options": [
+        "3e groupe",
+        "1er groupe",
+        "2e groupe",
+        "groupe des auxiliaires"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’exception : il est du 3e groupe."
+    },
+    {
+      "question": "« Ils ont » est le présent de :",
+      "options": [
+        "avoir",
+        "être",
+        "aller",
+        "faire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils ont est le présent du verbe avoir."
+    },
+    {
+      "question": "L’imparfait de « nous chantons » donne :",
+      "options": [
+        "je chantais",
+        "je chanterai",
+        "je chantai",
+        "je chanterais"
+      ],
+      "correctIndex": 0,
+      "explanation": "On prend le radical de nous et on ajoute -ais."
+    },
+    {
+      "question": "Le futur de « finir » à la 3e personne du pluriel :",
+      "options": [
+        "ils finiront",
+        "ils finissaient",
+        "ils ont fini",
+        "ils finirent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Futur : infinitif plus -ont."
+    },
+    {
+      "question": "« Awa est partie » est au :",
+      "options": [
+        "passé composé",
+        "passé simple",
+        "futur",
+        "conditionnel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Être au présent plus participe passé."
+    },
+    {
+      "question": "« Il chanta » est au :",
+      "options": [
+        "passé simple",
+        "passé composé",
+        "imparfait",
+        "futur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le passé simple de chanter à la 3e personne est chanta."
+    },
+    {
+      "question": "L’impératif de « chanter » à tu :",
+      "options": [
+        "chante",
+        "chantes",
+        "chanter",
+        "chantais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au 1er groupe, pas de s à l’impératif singulier."
+    },
+    {
+      "question": "Le conditionnel présent de « manger » à je :",
+      "options": [
+        "je mangerais",
+        "je mangerai",
+        "je mangeais",
+        "je mangeai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Radical du futur et terminaison -ais."
+    },
+    {
+      "question": "« Il faut que tu viennes » est au :",
+      "options": [
+        "subjonctif",
+        "impératif",
+        "conditionnel",
+        "passé simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut que est suivi du subjonctif."
+    }
+  ],
+  "fiche_memo": [
+    "1er groupe : -er (sauf aller). 2e groupe : -ir avec nous -issons. 3e groupe : les autres.",
+    "Être et avoir : à connaître par cœur, ils servent d’auxiliaires.",
+    "Imparfait : -ais, -ais, -ait, -ions, -iez, -aient.",
+    "Futur : -rai, -ras, -ra, -rons, -rez, -ront après l’infinitif.",
+    "Passé composé : être ou avoir au présent plus participe passé ; passé simple surtout à l’écrit.",
+    "Impératif sans pronom, conditionnel (radical du futur plus -ais), subjonctif après il faut que."
+  ],
+  "lexique": [
+    {
+      "terme": "Infinitif",
+      "definition": "Forme du verbe qui n’est pas conjuguée (chanter)."
+    },
+    {
+      "terme": "Groupe",
+      "definition": "Classe de verbes qui se conjuguent de la même façon."
+    },
+    {
+      "terme": "Auxiliaire",
+      "definition": "Verbe être ou avoir qui aide à former les temps composés."
+    },
+    {
+      "terme": "Participe passé",
+      "definition": "Forme du verbe utilisée avec un auxiliaire (chanté, fini, pris)."
+    },
+    {
+      "terme": "Terminaison",
+      "definition": "Fin du verbe qui change avec la personne et le temps."
+    },
+    {
+      "terme": "Mode",
+      "definition": "Manière dont l’action est présentée : indicatif, impératif, conditionnel, subjonctif."
+    },
+    {
+      "terme": "Temps",
+      "definition": "Moment de l’action : présent, passé ou futur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le 2e groupe ?",
+      "back": "Les verbes en -ir dont le pluriel fait -issons (finir, grandir)."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment classer un verbe en -ir ?",
+      "back": "On le conjugue avec nous : -issons donne le 2e groupe, sinon le 3e."
+    },
+    {
+      "tag": "Liste",
+      "front": "Terminaisons de l’imparfait ?",
+      "back": "-ais, -ais, -ait, -ions, -iez, -aient."
+    },
+    {
+      "tag": "Liste",
+      "front": "Terminaisons du futur ?",
+      "back": "-rai, -ras, -ra, -rons, -rez, -ront."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment former le passé composé ?",
+      "back": "Auxiliaire être ou avoir au présent plus participe passé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quand emploie-t-on le subjonctif ?",
+      "back": "Après il faut que, je veux que, pour un souhait, une obligation ou un doute."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Classer les verbes en trois groupes, connaître être et avoir, conjuguer à l’indicatif (présent, imparfait, futur, passé simple, passé composé) puis reconnaître l’impératif, le conditionnel et le subjonctif présents.",
+  "schemas": [
+    {
+      "id": "6f-10-conjugaison",
+      "titre": "Schéma : groupes, temps et modes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la conjugaison : trois groupes de verbes, trois modes principaux, et les temps de l’indicatif avec leurs terminaisons : imparfait ais ais ait ions iez aient, futur rai ras ra rons rez ront, passé composé auxiliaire plus participe passé\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Conjuguer : groupes, modes et temps</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1er groupe</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">infinitif en -er</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chanter, manger</text><text x=\"127\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sauf aller</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2e groupe</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">infinitif en -ir</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nous finissons</text><text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">finir, grandir, réussir</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3e groupe</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tous les autres verbes</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">aller, prendre, faire</text><text x=\"592\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">venir, voir, pouvoir</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Imparfait</text><text x=\"127\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-ais -ais -ait</text><text x=\"127\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-ions -iez -aient</text><text x=\"127\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">je chantais</text>\n  <rect x=\"252\" y=\"150\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Futur</text><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-rai -ras -ra</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-rons -rez -ront</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">je chanterai</text>\n  <rect x=\"484\" y=\"150\" width=\"216\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Passé composé</text><text x=\"592\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">être ou avoir au présent</text><text x=\"592\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">+ participe passé</text><text x=\"592\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">j’ai chanté</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Modes : indicatif, impératif, conditionnel, subjonctif</text>\n  <text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le présent de l’indicatif sert de base à tous les autres temps.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois groupes de verbes : -er, -ir avec -issons, et tous les autres."
+        },
+        {
+          "num": 2,
+          "label": "L’imparfait et le futur ont des terminaisons propres à retenir."
+        },
+        {
+          "num": 3,
+          "label": "Le passé composé associe être ou avoir au présent et le participe passé."
+        }
+      ]
+    }
+  ]
+}

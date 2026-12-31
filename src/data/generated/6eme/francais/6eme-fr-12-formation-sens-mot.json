@@ -1,0 +1,555 @@
+{
+  "id": "6eme-fr-12-formation-sens-mot",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Le mot : formation, sens et dictionnaire",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Décomposer un mot en préfixe, radical et suffixe.",
+    "Construire une famille de mots.",
+    "Distinguer synonymes, antonymes, sens propre et sens figuré.",
+    "Utiliser un dictionnaire et repérer un champ lexical."
+  ],
+  "prerequis": [
+    "Connaître la nature des mots.",
+    "Savoir ranger des mots dans l’ordre alphabétique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans « impossible », le préfixe est :",
+      "options": [
+        "im-",
+        "possible",
+        "-ible",
+        "poss-"
+      ],
+      "correctIndex": 0,
+      "explanation": "Im- se place avant le radical et exprime le contraire."
+    },
+    {
+      "question": "Quel mot est un synonyme de « joli » ?",
+      "options": [
+        "beau",
+        "laid",
+        "petit",
+        "lent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beau a un sens proche de joli."
+    },
+    {
+      "question": "Quel est l’antonyme de « grand » ?",
+      "options": [
+        "petit",
+        "large",
+        "haut",
+        "long"
+      ],
+      "correctIndex": 0,
+      "explanation": "Petit s’oppose à grand."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La formation des mots",
+      "introduction": [
+        "Le français compte des centaines de milliers de mots, mais on n’a pas besoin de les apprendre un par un. Beaucoup sont construits à partir de **briques** que l’on reconnaît : un radical, auquel on ajoute des préfixes ou des suffixes. Savoir les repérer permet de **comprendre** un mot inconnu et de **mieux l’orthographier**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Radical, préfixe et suffixe",
+          "contenu": [
+            "Le **radical** est la partie du mot qui porte le sens principal : dans « chanter », « chanteur » et « chanson », on retrouve le radical **chant-**. Le **préfixe** est placé **avant** le radical et en modifie le sens : **im-** exprime le contraire (possible, impossible), **dé-** aussi (faire, défaire), **re-** la répétition (lire, relire), **pré-** l’idée d’avant (histoire, préhistoire). Le **suffixe** est placé **après** le radical et indique souvent la nature du mot : **-eur** forme un nom de métier (chant-eur), **-tion** une action (construc-tion), **-able** une possibilité (mange-able), **-ment** un adverbe (lente-ment).",
+            "Un mot peut avoir à la fois un préfixe et un suffixe : « im-possible » n’a qu’un préfixe, alors que « mal-heur-eux » en réunit plusieurs éléments. Pour décomposer un mot, on enlève d’abord le suffixe, puis le préfixe, jusqu’à retrouver le radical. Un **mot composé** réunit deux mots : un porte-monnaie, un chou-fleur, un arc-en-ciel, un grand-père.",
+            "Un préfixe change le sens du mot, alors qu’un suffixe change souvent la **classe grammaticale**. Ainsi « lent » est un adjectif, « lentement » un adverbe, « lenteur » un nom. Savoir cela t’aide à enrichir tes rédactions en passant d’un mot à son dérivé."
+          ],
+          "attention": "Méthode et pièges fréquents : le préfixe in- devient im- devant b, m, p (impossible) et il- devant l (illisible). Ne confonds pas un faux préfixe avec un vrai : dans « refus », re- n’est pas un préfixe de répétition. Vérifie en cherchant si le radical existe seul.",
+          "tableau": {
+            "titre": "Préfixes et suffixes courants",
+            "headers": [
+              "Élément",
+              "Sens",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "im- in- il- ir-",
+                "contraire",
+                "impossible, illisible"
+              ],
+              [
+                "dé- dés-",
+                "contraire, action inverse",
+                "défaire, désobéir"
+              ],
+              [
+                "re-",
+                "répétition",
+                "relire, refaire"
+              ],
+              [
+                "-eur",
+                "nom d’agent",
+                "chanteur, vendeur"
+              ],
+              [
+                "-tion",
+                "action, résultat",
+                "construction"
+              ],
+              [
+                "-able",
+                "possibilité",
+                "mangeable, lisible"
+              ],
+              [
+                "-ment",
+                "adverbe de manière",
+                "lentement"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "La famille de mots",
+          "contenu": [
+            "Une **famille de mots** réunit tous les mots construits sur le **même radical**. La famille du mot « terre » comprend : terrain, terrasse, territoire, terrestre, enterrer, atterrir, souterrain. Tous ces mots ont un rapport de sens avec la terre. Connaître la famille d’un mot aide à l’orthographe : on écrit « le **t** de chant » parce qu’on entend le t dans « chanter » ; on écrit « un **d** à lourd » parce qu’on l’entend dans « lourdeur ».",
+            "Pour construire une famille, on cherche des mots qui contiennent le même radical, avec ou sans préfixe, avec ou sans suffixe, mais toujours avec un sens lié. Attention aux **faux amis** : « mer » et « mère » se prononcent de la même façon mais n’appartiennent pas à la même famille. Il faut qu’il existe un lien de sens."
+          ],
+          "tableau": {
+            "titre": "Une famille de mots",
+            "headers": [
+              "Mot de base",
+              "Mots de la famille",
+              "Intrus"
+            ],
+            "rows": [
+              [
+                "terre",
+                "terrain, terrasse, enterrer, atterrir",
+                "terrible"
+              ],
+              [
+                "dent",
+                "dentiste, dentaire, dentier, édenté",
+                "dedans"
+              ],
+              [
+                "chant",
+                "chanter, chanteur, chanson, enchanter",
+                "champ"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6f-12-mot"
+      ]
+    },
+    {
+      "titre": "Le sens des mots",
+      "introduction": [
+        "Un même mot peut avoir plusieurs sens, deux mots différents peuvent avoir le même sens, et des mots peuvent s’opposer. Le sens d’un mot dépend toujours du **contexte**, c’est-à-dire de la phrase dans laquelle il apparaît."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Synonymes, antonymes et sens du mot",
+          "contenu": [
+            "Les **synonymes** sont des mots de sens proche qui appartiennent à la même classe grammaticale : joli, beau, magnifique ; rapide, vif, prompt. Deux synonymes ne sont jamais parfaitement identiques, car chacun a une nuance : « grand » et « immense » n’ont pas la même force. Les **antonymes** sont des mots de sens contraire : grand et petit, rapide et lent, joyeux et triste. On peut aussi former un antonyme avec un préfixe : possible, impossible ; lisible, illisible.",
+            "Un mot a souvent plusieurs sens : on parle de **polysémie**. Le mot « pied » désigne la partie du corps, mais aussi le pied d’un lit ou d’un arbre. Le **sens propre** est le sens concret, de base : « Il tient une tasse dans sa main. » Le **sens figuré** est une image : « Awa a le cœur sur la main » (elle est généreuse). On rencontre le sens figuré dans les expressions, les proverbes et la poésie.",
+            "Pour utiliser des synonymes, on s’assure qu’ils conviennent au contexte et au registre de langue (familier, courant, soutenu). Dans une rédaction, remplacer une répétition par un synonyme rend le texte plus riche, à condition de rester précis. Un **champ lexical** est l’ensemble des mots qui se rapportent à un même thème : pour le marché, on trouve étal, vendeur, client, prix, acheter, marchander. Le repérer aide à comprendre le thème d’un texte."
+          ],
+          "attention": "Méthode et pièges fréquents : un synonyme doit appartenir à la même classe grammaticale que le mot remplacé et convenir au contexte. « Une grande difficulté » et « une difficulté énorme » conviennent, mais « un grand effort » ne devient pas « un effort large ». Vérifie toujours en relisant la phrase.",
+          "tableau": {
+            "titre": "Les relations entre les mots",
+            "headers": [
+              "Notion",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Synonyme",
+                "sens proche",
+                "joli, beau"
+              ],
+              [
+                "Antonyme",
+                "sens contraire",
+                "grand, petit"
+              ],
+              [
+                "Sens propre",
+                "sens concret de base",
+                "une main qui tient une tasse"
+              ],
+              [
+                "Sens figuré",
+                "image",
+                "avoir le cœur sur la main"
+              ],
+              [
+                "Champ lexical",
+                "mots d’un même thème",
+                "étal, prix, client"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le dictionnaire",
+      "introduction": [
+        "Le dictionnaire est l’outil de l’élève pour comprendre un mot inconnu, vérifier une orthographe, une conjugaison ou le sens exact d’un terme. Savoir le lire vite et bien est une compétence essentielle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Lire un article de dictionnaire",
+          "contenu": [
+            "Les mots sont classés dans l’**ordre alphabétique** : on regarde la première lettre, puis la deuxième, puis la troisième si besoin. Les **mots-guides** en haut de la page indiquent le premier et le dernier mot de la page, ce qui permet de trouver rapidement. Le mot recherché s’appelle l’**entrée**. Pour un verbe, on le cherche à l’**infinitif** ; pour un nom ou un adjectif, au **singulier**, et au **masculin** pour l’adjectif.",
+            "Chaque article donne la **nature** du mot (abréviations : **n.** nom, **adj.** adjectif, **v.** verbe, **adv.** adverbe), le **genre** (**m.** masculin, **f.** féminin), la **définition**, souvent un **exemple** et parfois l’origine du mot. Exemple d’article : « **pirogue** n. f. Embarcation longue et étroite, taillée dans un tronc d’arbre ou en bois, utilisée pour la pêche. » Quand un mot a plusieurs sens, ils sont numérotés ; on choisit celui qui convient au contexte de la phrase.",
+            "On utilise aussi le dictionnaire pour trouver des synonymes (rubrique « synonymes »), vérifier la conjugaison ou la prononciation. Quand on lit un texte, on essaie d’abord de deviner le sens d’un mot grâce au contexte et aux éléments qui le composent, avant d’ouvrir le dictionnaire pour vérifier."
+          ],
+          "tableau": {
+            "titre": "Lire un article",
+            "headers": [
+              "Élément",
+              "Exemple",
+              "Information"
+            ],
+            "rows": [
+              [
+                "Entrée",
+                "pirogue",
+                "le mot cherché"
+              ],
+              [
+                "Nature et genre",
+                "n. f.",
+                "nom féminin"
+              ],
+              [
+                "Définition",
+                "embarcation longue et étroite",
+                "le sens du mot"
+              ],
+              [
+                "Exemple",
+                "Les pêcheurs partent en pirogue.",
+                "le mot dans une phrase"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Décomposer les mots",
+      "enonce": "Décompose chaque mot en préfixe, radical, suffixe : a) impossible b) refaire c) chanteur d) lentement.",
+      "corrige_etapes": [
+        "a) im- + possible : préfixe im-, radical possible, sens contraire de possible.",
+        "b) re- + faire : préfixe re- qui indique la répétition ; c) chant + -eur : suffixe -eur, nom de métier ou d’agent.",
+        "d) lente + -ment : suffixe -ment qui forme un adverbe de manière, sur le radical lent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Famille de mots",
+      "enonce": "Trouve quatre mots de la famille de « dent » et l’intrus dans la liste : dentiste, dedans, dentaire, dentier.",
+      "corrige_etapes": [
+        "Les mots de la famille de dent : dentiste, dentaire, dentier, édenté, dentifrice (tous contiennent le radical dent- et ont un lien de sens avec les dents).",
+        "L’intrus est « dedans » : il se prononce presque comme dent, mais n’a aucun lien de sens avec les dents.",
+        "Méthode : on vérifie à chaque fois le radical et le sens, pas seulement la ressemblance sonore."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Synonymes et antonymes",
+      "enonce": "Donne un synonyme et un antonyme : a) rapide b) joyeux c) grand d) courageux.",
+      "corrige_etapes": [
+        "a) rapide : synonyme vif ; antonyme lent. b) joyeux : synonyme gai ; antonyme triste.",
+        "c) grand : synonyme immense (avec plus de force) ; antonyme petit.",
+        "d) courageux : synonyme brave ; antonyme lâche ou peureux. Plusieurs réponses sont acceptées si elles respectent le sens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Sens propre ou figuré",
+      "enonce": "Dis si le sens est propre ou figuré : a) Il tient une tasse dans sa main. b) Awa a le cœur sur la main. c) Moussa a un appétit d’ogre. d) Le fleuve coule vers la mer.",
+      "corrige_etapes": [
+        "a) Sens propre : la main tient réellement une tasse. d) Sens propre : l’eau coule vraiment.",
+        "b) Sens figuré : avoir le cœur sur la main signifie être généreux ; on ne voit pas un cœur sur une main.",
+        "c) Sens figuré : un appétit d’ogre signifie un très gros appétit ; l’ogre est un monstre de conte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Champ lexical",
+      "enonce": "a) Relève l’intrus du champ lexical du marché : étal, vendeur, prix, mer, client. b) Donne quatre mots du champ lexical de la mer.",
+      "corrige_etapes": [
+        "a) L’intrus est « mer » : étal, vendeur, prix et client appartiennent tous au thème du marché.",
+        "b) Champ lexical de la mer : vague, plage, pirogue, pêcheur, filet, rivage, sable, écume.",
+        "Ces mots se rapportent au même thème ; les repérer dans un texte permet d’en trouver le sujet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Lire un article de dictionnaire",
+      "enonce": "Sujet : lis l’article « pirogue, n. f. Embarcation longue et étroite, taillée dans un tronc d’arbre ou en bois, utilisée pour la pêche. » Donne la nature et le genre du mot, un synonyme, un mot de la même famille, puis écris une phrase avec ce mot.",
+      "corrige_etapes": [
+        "Nature et genre : nom féminin (n. f.). Synonyme : embarcation ou barque.",
+        "Mot de la famille : piroguier (celui qui conduit une pirogue).",
+        "Phrase possible : « Les pêcheurs de Saint-Louis partent en pirogue à l’aube. » On vérifie que le mot est employé avec le bon sens et le bon genre (une pirogue)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le préfixe de « refaire » est :",
+      "options": [
+        "re-",
+        "faire",
+        "-aire",
+        "fa-"
+      ],
+      "correctIndex": 0,
+      "explanation": "Re- indique la répétition."
+    },
+    {
+      "question": "Le suffixe de « chanteur » est :",
+      "options": [
+        "-eur",
+        "chant-",
+        "-ant",
+        "cha-"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le suffixe -eur forme un nom d’agent."
+    },
+    {
+      "question": "Le radical de « chanteur » est :",
+      "options": [
+        "chant",
+        "eur",
+        "chanteu",
+        "chante-eur"
+      ],
+      "correctIndex": 0,
+      "explanation": "On retrouve chant dans chanter et chanson."
+    },
+    {
+      "question": "« Impossible » exprime :",
+      "options": [
+        "le contraire de possible",
+        "la répétition",
+        "la manière",
+        "la quantité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Im- exprime le contraire."
+    },
+    {
+      "question": "Un mot composé est :",
+      "options": [
+        "porte-monnaie",
+        "chanteur",
+        "impossible",
+        "lentement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un mot composé réunit deux mots."
+    },
+    {
+      "question": "Un synonyme de « joli » :",
+      "options": [
+        "beau",
+        "laid",
+        "petit",
+        "rapide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beau a un sens proche."
+    },
+    {
+      "question": "Un antonyme de « rapide » :",
+      "options": [
+        "lent",
+        "vif",
+        "prompt",
+        "véloce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lent s’oppose à rapide."
+    },
+    {
+      "question": "« Avoir le cœur sur la main » est un sens :",
+      "options": [
+        "figuré",
+        "propre",
+        "étymologique",
+        "littéral"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une expression imagée."
+    },
+    {
+      "question": "Un champ lexical réunit :",
+      "options": [
+        "des mots d’un même thème",
+        "des mots de même radical",
+        "des mots contraires",
+        "des mots de même nature"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les mots se rapportent au même thème."
+    },
+    {
+      "question": "Dans un dictionnaire, « n. f. » signifie :",
+      "options": [
+        "nom féminin",
+        "nom fixe",
+        "nombre fini",
+        "nature fixe"
+      ],
+      "correctIndex": 0,
+      "explanation": "n. pour nom, f. pour féminin."
+    },
+    {
+      "question": "On cherche un verbe dans le dictionnaire :",
+      "options": [
+        "à l’infinitif",
+        "à l’imparfait",
+        "au futur",
+        "au pluriel"
+      ],
+      "correctIndex": 0,
+      "explanation": "On cherche le verbe à l’infinitif."
+    }
+  ],
+  "fiche_memo": [
+    "Un mot = préfixe + radical + suffixe ; le radical porte le sens principal.",
+    "Préfixes : im-, dé-, re-, pré- ; suffixes : -eur, -tion, -able, -ment.",
+    "Une famille de mots réunit les mots de même radical et de sens lié.",
+    "Synonymes : sens proche ; antonymes : sens contraire.",
+    "Sens propre : concret ; sens figuré : image ; polysémie : plusieurs sens.",
+    "Dictionnaire : ordre alphabétique, entrée, nature, genre, définition, exemple."
+  ],
+  "lexique": [
+    {
+      "terme": "Radical",
+      "definition": "Partie du mot qui porte le sens principal."
+    },
+    {
+      "terme": "Préfixe",
+      "definition": "Élément placé avant le radical."
+    },
+    {
+      "terme": "Suffixe",
+      "definition": "Élément placé après le radical."
+    },
+    {
+      "terme": "Synonyme",
+      "definition": "Mot de sens proche."
+    },
+    {
+      "terme": "Antonyme",
+      "definition": "Mot de sens contraire."
+    },
+    {
+      "terme": "Champ lexical",
+      "definition": "Ensemble de mots qui se rapportent à un même thème."
+    },
+    {
+      "terme": "Polysémie",
+      "definition": "Fait qu’un mot ait plusieurs sens."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un radical ?",
+      "back": "La partie du mot qui porte le sens principal."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un préfixe ?",
+      "back": "Un élément placé avant le radical qui modifie le sens."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un suffixe ?",
+      "back": "Un élément placé après le radical, souvent lié à la nature du mot."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver une famille de mots ?",
+      "back": "On cherche les mots de même radical et de sens lié."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle différence entre sens propre et figuré ?",
+      "back": "Propre : sens concret ; figuré : sens imagé."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Dans quel ordre classe-t-on les mots ?",
+      "back": "Dans l’ordre alphabétique, lettre après lettre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Décomposer un mot en radical, préfixe et suffixe, trouver sa famille, distinguer synonymes, antonymes, sens propre et sens figuré, repérer un champ lexical et lire un article de dictionnaire.",
+  "schemas": [
+    {
+      "id": "6f-12-mot",
+      "titre": "Schéma : formation et sens des mots",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la formation des mots : préfixe, radical et suffixe, par exemple im plus possible et chant plus eur, famille de mots, synonymes, antonymes, champ lexical et lecture d’un article de dictionnaire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le mot : formation et sens</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Préfixe</text><text x=\"95\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avant le radical</text><text x=\"95\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">im-possible</text>\n  <line x1=\"172\" y1=\"75\" x2=\"186\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"186,67 200,75 186,83\" fill=\"#0F172A\"/>\n  <rect x=\"205\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Radical</text><text x=\"280\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cœur du mot</text><text x=\"280\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">possible, chant</text>\n  <line x1=\"357\" y1=\"75\" x2=\"371\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"371,67 385,75 371,83\" fill=\"#0F172A\"/>\n  <rect x=\"390\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"465\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Suffixe</text><text x=\"465\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après le radical</text><text x=\"465\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chant-eur</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Famille</text><text x=\"630\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">même radical</text><text x=\"630\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">terre, terrain</text>\n  <rect x=\"20\" y=\"135\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Synonymes</text><text x=\"127\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">même sens</text><text x=\"127\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">joli, beau</text>\n  <rect x=\"252\" y=\"135\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Antonymes</text><text x=\"360\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sens contraire</text><text x=\"360\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">grand, petit</text>\n  <rect x=\"484\" y=\"135\" width=\"216\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champ lexical</text><text x=\"592\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">même thème</text><text x=\"592\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">étal, prix, client</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Dictionnaire : mot, nature, genre, définition, exemple</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">pirogue, n. f. : embarcation longue et étroite</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le préfixe se place avant le radical, le suffixe après."
+        },
+        {
+          "num": 2,
+          "label": "Les mots d’une même famille partagent le même radical."
+        },
+        {
+          "num": 3,
+          "label": "Synonymes, antonymes et champ lexical décrivent les relations de sens."
+        }
+      ]
+    }
+  ]
+}

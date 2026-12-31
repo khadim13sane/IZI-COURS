@@ -1,0 +1,567 @@
+{
+  "id": "6eme-fr-11-orthographe-accords",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Écrire sans fautes : accords, accents, ponctuation, homophones",
+  "duree_heures": 9,
+  "objectifs_pedagogiques": [
+    "Accorder déterminant, nom et adjectif, puis le verbe avec son sujet.",
+    "Accorder le participe passé employé avec être.",
+    "Utiliser les accents et la ponctuation de base.",
+    "Distinguer les homophones grammaticaux fréquents par un test de remplacement."
+  ],
+  "prerequis": [
+    "Savoir trouver le sujet et le verbe.",
+    "Connaître le groupe nominal et les temps du chapitre précédent."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "Les élèves chantent.",
+        "Les élèves chante.",
+        "Les élève chantent.",
+        "Le élèves chantent."
+      ],
+      "correctIndex": 0,
+      "explanation": "Le verbe s’accorde avec son sujet pluriel et le nom prend un s."
+    },
+    {
+      "question": "Quel mot complète « Il ... un frère » ?",
+      "options": [
+        "a",
+        "à",
+        "as",
+        "ah"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut dire « il avait un frère » : on écrit a sans accent."
+    },
+    {
+      "question": "Quel est le pluriel de « cheval » ?",
+      "options": [
+        "chevaux",
+        "chevals",
+        "chevaus",
+        "chevales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les noms en -al font leur pluriel en -aux."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les accords",
+      "introduction": [
+        "En français, beaucoup de mots **changent de forme** pour s’accorder avec d’autres. Une phrase comme « Les petites filles chantent » contient quatre marques de pluriel. L’oral n’en fait entendre qu’une ou deux, mais à l’écrit, elles sont toutes nécessaires. Pour ne rien oublier, on suit toujours la même démarche : on cherche le mot qui commande l’accord, puis on accorde ceux qui en dépendent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’accord dans le groupe nominal",
+          "contenu": [
+            "Dans un groupe nominal, le **nom** commande l’accord : le **déterminant** et l’**adjectif** prennent son genre (masculin ou féminin) et son nombre (singulier ou pluriel). On écrit « un grand fleuve » mais « une grande rivière » ; « de beaux arbres » mais « de belles fleurs ». Le **pluriel** s’obtient en général en ajoutant **s** : un livre, des livres.",
+            "Quelques cas particuliers sont à connaître. Les noms et adjectifs en **-al** font leur pluriel en **-aux** (un cheval, des chevaux ; un journal, des journaux), sauf quelques-uns comme bal, festival, carnaval (des festivals). Ceux en **-eau** et **-eu** prennent un **x** (un bateau, des bateaux ; un jeu, des jeux). Ceux qui se terminent par **s, x ou z** ne changent pas (un pays, des pays ; un prix, des prix).",
+            "Pour le **féminin**, on ajoute en général un **e** (un ami, une amie). Mais certains mots changent davantage : -er devient -ère (boulanger, boulangère), -eur devient -euse (danseur, danseuse) ou -trice (acteur, actrice), -on devient -onne (lion, lionne), -f devient -ve (neuf, neuve), -c devient -che (blanc, blanche)."
+          ],
+          "attention": "Méthode et pièges fréquents : l’adjectif s’accorde avec le nom qu’il qualifie, pas avec le mot qui est juste avant. Dans « des tas de mangues mûres », mûres s’accorde avec mangues. Relis chaque groupe nominal en demandant : de quel nom parle ce mot ?",
+          "tableau": {
+            "titre": "Pluriels et féminins à connaître",
+            "headers": [
+              "Règle",
+              "Singulier",
+              "Pluriel ou féminin"
+            ],
+            "rows": [
+              [
+                "-al devient -aux",
+                "un cheval",
+                "des chevaux"
+              ],
+              [
+                "-eau, -eu prennent x",
+                "un bateau",
+                "des bateaux"
+              ],
+              [
+                "s, x, z invariables",
+                "un prix",
+                "des prix"
+              ],
+              [
+                "-er devient -ère",
+                "un boulanger",
+                "une boulangère"
+              ],
+              [
+                "-eur devient -euse",
+                "un danseur",
+                "une danseuse"
+              ],
+              [
+                "-c devient -che",
+                "un mur blanc",
+                "une maison blanche"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Sujet, verbe et participe passé",
+          "contenu": [
+            "Le **verbe** s’accorde avec son **sujet** en personne et en nombre : « Les élèves chantent », « Awa et Moussa vont au marché ». Pour trouver le sujet, on pose la question « qui est-ce qui ? » devant le verbe, ou on encadre par « c’est… qui ». Le sujet peut être éloigné du verbe (« Les élèves de la classe de 6ème chantent ») ou placé après lui (« Où vont tes cousins ? ») : on cherche toujours le vrai sujet avant d’accorder. Un nom collectif suivi d’un complément s’accorde avec le nom principal : « Le troupeau de vaches traverse la route. »",
+            "Le **participe passé** employé avec l’auxiliaire **être** s’accorde avec le **sujet** : « Awa est partie », « Les élèves sont arrivés », « Les mangues sont cueillies ». Employé avec **avoir**, il ne s’accorde pas avec le sujet : « Awa a mangé une mangue ». Il s’accorde seulement avec un COD placé **avant** le verbe : « La mangue que j’ai mangée. » En 6ème, retiens surtout la règle de l’accord avec être.",
+            "Pour ne pas se tromper sur un participe en -é, on remplace le verbe par un verbe du 3e groupe comme « prendre » ou « vendre » : si l’on entend « pris » ou « vendu », on écrit le participe en -é ; si l’on entend « prendre » ou « vendre », on écrit l’infinitif en -er. Ainsi « Il va chanter » (il va prendre) mais « Il a chanté » (il a pris)."
+          ],
+          "tableau": {
+            "titre": "Accord du participe passé",
+            "headers": [
+              "Auxiliaire",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "être",
+                "accord avec le sujet",
+                "Awa est partie."
+              ],
+              [
+                "être",
+                "accord avec le sujet pluriel",
+                "Les élèves sont arrivés."
+              ],
+              [
+                "avoir",
+                "pas d’accord avec le sujet",
+                "Awa a mangé une mangue."
+              ],
+              [
+                "avoir",
+                "accord avec le COD placé avant",
+                "La mangue qu’elle a mangée."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6f-11-orthographe"
+      ]
+    },
+    {
+      "titre": "Accents et ponctuation",
+      "introduction": [
+        "Un accent oublié ou une virgule mal placée peut changer le sens d’une phrase : « Il mange du poisson à Dakar » n’est pas « Il mange du poisson a Dakar ». Les accents et la ponctuation font partie de l’orthographe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les accents et les signes",
+          "contenu": [
+            "Le français emploie plusieurs signes sur les voyelles. L’**accent aigu** ne se place que sur e : é (été, fée). L’**accent grave** se place sur e, a et u : è (père), à (à Thiès), ù (où). L’**accent circonflexe** se place sur a, e, i, o, u : â, ê, î, ô, û (château, fête, île, hôpital, sûr). Le **tréma** se place sur e, i, u : ë, ï (Noël, naïf). La **cédille** donne au c le son [s] devant a, o, u : ç (garçon, leçon). L’**apostrophe** marque une élision : l’école, j’ai, d’abord.",
+            "La **ponctuation** organise le texte. Le **point** termine la phrase, la **virgule** sépare des éléments ou un groupe de mots déplacé. Le **point-virgule** sépare deux propositions liées, les **deux-points** introduisent une explication, une énumération ou une parole. Le **point d’interrogation** et le **point d’exclamation** terminent les phrases interrogatives et exclamatives. Les **guillemets** encadrent les paroles rapportées : Awa demande : « Tu viens au marché ? »",
+            "Après un point, on met toujours une **majuscule**. On ne met pas de virgule entre le sujet et son verbe. Devant ? ! : ; on laisse une espace dans un texte soigné. Quand tu relis, ajoute les accents oubliés, vérifie chaque point et chaque virgule, puis recompte tes majuscules."
+          ],
+          "attention": "Méthode et pièges fréquents : ne place jamais d’accent sur un e devant une consonne double (elle, belle, terre) ni sur le a de « a » (verbe avoir). Et n’écris pas « ça va » avec un accent sur le a : « ça » prend une cédille sur le c, pas un accent.",
+          "tableau": {
+            "titre": "Les signes à connaître",
+            "headers": [
+              "Signe",
+              "Rôle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "é, è, à",
+                "accents aigu et grave",
+                "été, père, à Thiès"
+              ],
+              [
+                "ê, ô, û",
+                "accent circonflexe",
+                "fête, hôpital, sûr"
+              ],
+              [
+                "ç",
+                "cédille",
+                "garçon, leçon"
+              ],
+              [
+                "« »",
+                "paroles rapportées",
+                "Awa dit : « Bonjour ! »"
+              ],
+              [
+                ", ; :",
+                "séparer ou introduire",
+                "Il pleut, nous restons."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les homophones grammaticaux",
+      "introduction": [
+        "Des mots qui se prononcent de la même manière mais s’écrivent différemment sont des **homophones**. Ils sont très fréquents et provoquent beaucoup de fautes. Heureusement, un simple **test de remplacement** suffit pour choisir la bonne forme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le test de remplacement",
+          "contenu": [
+            "Pour **a** et **à** : si l’on peut remplacer par **avait**, on écrit **a** (verbe avoir) : « Awa a une sœur » (Awa avait une sœur). Sinon, on écrit **à** (préposition) : « Awa va à Thiès. » Pour **et** et **est** : si l’on peut remplacer par **était**, on écrit **est** (verbe être) : « Moussa est content » (Moussa était content). Sinon, **et** est une conjonction qui relie deux éléments : « Moussa et Awa ».",
+            "Pour **son** et **sont** : si l’on peut remplacer par **étaient**, on écrit **sont** : « Les élèves sont en classe » (les élèves étaient en classe). Sinon, **son** est un déterminant possessif : « Son frère arrive. » Pour **on** et **ont** : si l’on peut remplacer par **avaient**, on écrit **ont** : « Ils ont des livres » (ils avaient des livres). **On** est un pronom qu’on peut remplacer par « il » : « On mange » (il mange).",
+            "Pour **ou** et **où** : **ou** exprime un choix et se remplace par « ou bien » : « Veux-tu du thé ou du café ? » ; **où** pose une question de lieu ou de temps : « Où vas-tu ? ». Enfin **ce** (déterminant ou pronom : ce livre, ce sont) s’oppose à **se** (pronom réfléchi devant un verbe : il se lave). Pour **ces** et **ses**, on remplace par « mes » : ses livres (mes livres) pour appartenir à quelqu’un ; ces livres (ces livres-là) pour montrer."
+          ],
+          "attention": "Méthode et pièges fréquents : fais toujours le test en relisant la phrase entière, et pas seulement le mot. Si le remplacement donne une phrase correcte, tu as la bonne forme. Si tu hésites, écris la phrase au passé ou à une autre personne, et l’homophone se révèle.",
+          "tableau": {
+            "titre": "Homophones et tests",
+            "headers": [
+              "Paire",
+              "Test",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "a / à",
+                "avait",
+                "Il a un frère. Il va à Thiès."
+              ],
+              [
+                "et / est",
+                "était",
+                "Awa est là et Moussa aussi."
+              ],
+              [
+                "son / sont",
+                "étaient",
+                "Ses amis sont arrivés."
+              ],
+              [
+                "on / ont",
+                "avaient",
+                "On joue ; ils ont fini."
+              ],
+              [
+                "ou / où",
+                "ou bien",
+                "Où vas-tu ? Au marché ou à l’école ?"
+              ],
+              [
+                "ce / se",
+                "me, te",
+                "Il se lave ; ce livre est beau."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Accorder le groupe nominal",
+      "enonce": "Accorde les mots entre parenthèses : a) une (petit) maison (blanc) b) des (cheval) (rapide) c) les (nouveau) (journal) d) un (beau) bateau, des (beau) (bateau).",
+      "corrige_etapes": [
+        "a) une petite maison blanche : les deux adjectifs prennent le féminin (petite, blanche).",
+        "b) des chevaux rapides : cheval fait chevaux (-al devient -aux) et l’adjectif prend un s.",
+        "c) les nouveaux journaux ; d) un beau bateau, de beaux bateaux : -eau prend x au pluriel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Accorder sujet et verbe",
+      "enonce": "Conjugue au présent : a) Les élèves du quartier (jouer) dans la cour. b) Awa et Moussa (aller) au marché. c) Le troupeau de vaches (traverser) la route. d) Dans la classe, les enfants (rire).",
+      "corrige_etapes": [
+        "a) jouent : le sujet est « les élèves », au pluriel, et non « quartier ».",
+        "b) vont : deux sujets coordonnés par et donnent un pluriel ; c) traverse : le sujet est « troupeau », au singulier.",
+        "d) rient : le sujet « les enfants » est pluriel, rire fait ils rient au présent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Participes passés",
+      "enonce": "Complète avec le participe passé qui convient : a) Les mangues sont (cueillir). b) Awa a (manger) une mangue. c) Les élèves sont (arriver) en retard. d) Moussa a (finir) ses devoirs.",
+      "corrige_etapes": [
+        "a) cueillies : avec être, on accorde avec le sujet « les mangues » (féminin pluriel).",
+        "b) mangé et d) fini : avec avoir, le participe reste invariable car il n’y a pas de COD placé avant.",
+        "c) arrivés : avec être, accord avec « les élèves » (masculin pluriel)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Homophones",
+      "enonce": "Complète : a) Il ... un frère ... Thiès (a, à). b) Awa ... contente ... elle chante (et, est). c) ... a fini : ils ... leurs cahiers (on, ont). d) ... vas-tu ? Au marché ... à l’école ? (ou, où). e) ... frère et ses amis ... arrivés (son, sont).",
+      "corrige_etapes": [
+        "a) a, à : « il avait un frère » fonctionne pour le premier, pas pour le second qui indique un lieu.",
+        "b) est, et : « Awa était contente » fonctionne ; le second relie deux phrases. c) On, ont : « il a fini », « ils avaient leurs cahiers ».",
+        "d) Où, ou : question de lieu puis choix ; e) Son, sont : « Son frère » (déterminant) et « ses amis étaient arrivés »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Accents et ponctuation",
+      "enonce": "Ajoute les accents et la ponctuation : « Le pere de Fatou prepare le the a la maison ». Puis écris correctement : Awa demande tu viens au marche.",
+      "corrige_etapes": [
+        "« Le père de Fatou prépare le thé à la maison. » : accent grave sur père, accent aigu sur prépare, accent aigu sur thé, accent grave sur à, et point final.",
+        "« Awa demande : « Tu viens au marché ? » » : on met deux-points, des guillemets, une majuscule à Tu, un accent aigu sur marché et un point d’interrogation.",
+        "On relit en dernier pour vérifier chaque signe et chaque majuscule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Corriger un texte",
+      "enonce": "Sujet : relève et corrige les erreurs du texte : « Hier les enfants son allés au marché. Il on acheté des mangue et des orange. Awa et heureuse. »",
+      "corrige_etapes": [
+        "Texte corrigé : « Hier, les enfants sont allés au marché. Ils ont acheté des mangues et des oranges. Awa est heureuse. »",
+        "Erreurs : « son » devient sont (étaient), « il on » devient ils ont (sujet pluriel, avaient), « des mangue » et « des orange » prennent un s, « et heureuse » devient est heureuse (était), et la virgule après Hier.",
+        "Barème conseillé : un point par erreur corrigée et justifiée, avec la règle ou le test employé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le pluriel de « cheval » est :",
+      "options": [
+        "chevaux",
+        "chevals",
+        "chevales",
+        "chevaus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les noms en -al font -aux."
+    },
+    {
+      "question": "Le pluriel de « bateau » est :",
+      "options": [
+        "bateaux",
+        "bateaus",
+        "bateaues",
+        "bateau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les noms en -eau prennent un x."
+    },
+    {
+      "question": "Le féminin de « danseur » est :",
+      "options": [
+        "danseuse",
+        "danseure",
+        "danseuze",
+        "danseuvre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les mots en -eur font -euse."
+    },
+    {
+      "question": "Dans « Les élèves chantent », « chantent » s’accorde avec :",
+      "options": [
+        "élèves",
+        "chanter",
+        "les",
+        "phrase"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le verbe s’accorde avec son sujet."
+    },
+    {
+      "question": "« Awa est (partir) » donne :",
+      "options": [
+        "partie",
+        "parti",
+        "partis",
+        "partir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Accord avec Awa, féminin singulier."
+    },
+    {
+      "question": "Dans « Il ... un frère », on écrit :",
+      "options": [
+        "a",
+        "à",
+        "as",
+        "ah"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut dire avait : a sans accent."
+    },
+    {
+      "question": "Dans « Moussa ... content », on écrit :",
+      "options": [
+        "est",
+        "et",
+        "ai",
+        "es"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut dire était : est."
+    },
+    {
+      "question": "Dans « Les enfants ... arrivés », on écrit :",
+      "options": [
+        "sont",
+        "son",
+        "sons",
+        "sonts"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut dire étaient : sont."
+    },
+    {
+      "question": "Dans « Ils ... fini », on écrit :",
+      "options": [
+        "ont",
+        "on",
+        "ons",
+        "ond"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut dire avaient : ont."
+    },
+    {
+      "question": "Dans « Il ... lave », le pronom réfléchi est :",
+      "options": [
+        "se",
+        "ce",
+        "ces",
+        "ses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se accompagne un verbe pronominal."
+    },
+    {
+      "question": "« Garçon » s’écrit avec :",
+      "options": [
+        "une cédille",
+        "un tréma",
+        "un accent aigu",
+        "un accent grave"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cédille donne le son s devant o."
+    }
+  ],
+  "fiche_memo": [
+    "Le nom commande l’accord du déterminant et de l’adjectif.",
+    "Le verbe s’accorde avec son sujet ; on cherche le sujet avec « qui est-ce qui ? ».",
+    "Avec être, le participe passé s’accorde avec le sujet ; avec avoir, pas avec le sujet.",
+    "Pluriels : -al devient -aux, -eau et -eu prennent x, s x z ne changent pas.",
+    "Accents : é è ê ë ç ; ponctuation : point, virgule, deux-points, guillemets.",
+    "Homophones : a avait, et était, sont étaient, ont avaient, ou ou bien."
+  ],
+  "lexique": [
+    {
+      "terme": "Accord",
+      "definition": "Marque de genre, de nombre ou de personne portée par un mot."
+    },
+    {
+      "terme": "Homophone",
+      "definition": "Mot qui se prononce comme un autre mais s’écrit autrement."
+    },
+    {
+      "terme": "Participe passé",
+      "definition": "Forme du verbe employée avec un auxiliaire (mangé, partie)."
+    },
+    {
+      "terme": "Pluriel",
+      "definition": "Forme qui indique plusieurs êtres ou choses."
+    },
+    {
+      "terme": "Accent",
+      "definition": "Signe placé sur une voyelle (é, è, ê)."
+    },
+    {
+      "terme": "Cédille",
+      "definition": "Signe sous le c qui donne le son s (ç)."
+    },
+    {
+      "terme": "Majuscule",
+      "definition": "Lettre capitale placée au début d’une phrase ou d’un nom propre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver le sujet ?",
+      "back": "En posant la question « qui est-ce qui ? » devant le verbe."
+    },
+    {
+      "tag": "Règle",
+      "front": "Pluriel des noms en -al ?",
+      "back": "On remplace -al par -aux : cheval, chevaux."
+    },
+    {
+      "tag": "Règle",
+      "front": "Participe passé avec être ?",
+      "back": "Il s’accorde avec le sujet : Awa est partie."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Test pour a et à ?",
+      "back": "On remplace par avait : si cela marche, on écrit a."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Test pour et et est ?",
+      "back": "On remplace par était : si cela marche, on écrit est."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un homophone ?",
+      "back": "Un mot qui se prononce comme un autre mais s’écrit différemment."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Accorder les mots dans le groupe nominal, avec le verbe et avec le participe passé, placer accents et ponctuation, et distinguer les homophones courants (a et à, et et est, son et sont, on et ont, ou et où, ce et se).",
+  "schemas": [
+    {
+      "id": "6f-11-orthographe",
+      "titre": "Schéma : accords, accents, ponctuation et homophones",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’orthographe : accords dans le groupe nominal et entre sujet et verbe, accents et ponctuation, et tests de remplacement pour les homophones a à, et est, son sont, on ont, ou où\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Écrire sans fautes</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les accords</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">GN : déterminant, nom, adjectif</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sujet et verbe : Les élèves chantent</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">participe passé avec être</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Qui fait l’action ?</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Accents et ponctuation</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">é è ê ë ç à â î ô û</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">point, virgule, deux-points</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">? ! guillemets</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Majuscule après le point</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les homophones</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">a ou à ? avait</text><text x=\"592\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et ou est ? était</text><text x=\"592\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">son ou sont ? étaient</text><text x=\"592\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">on ou ont ? avaient</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Méthode : le test de remplacement</text><text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Il a un frère. Il avait un frère.  Il va à Thiès. Pas de remplacement.</text><text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Si le remplacement par avait fonctionne, on écrit a sans accent.</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Relire en dernier : accords, accents, homophones, ponctuation</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le nom commande l’accord du déterminant et de l’adjectif."
+        },
+        {
+          "num": 2,
+          "label": "Les accents et la ponctuation font partie de l’orthographe."
+        },
+        {
+          "num": 3,
+          "label": "Le test de remplacement permet de choisir entre deux homophones."
+        }
+      ]
+    }
+  ]
+}

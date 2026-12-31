@@ -1,0 +1,525 @@
+{
+  "id": "6eme-fr-09-verbe-complements",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Le verbe et ses compléments, relier les phrases",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer un verbe d’action d’un verbe d’état.",
+    "Identifier l’attribut du sujet, le COD et le COI.",
+    "Repérer les compléments circonstanciels de temps et de lieu.",
+    "Relier deux propositions par juxtaposition ou coordination."
+  ],
+  "prerequis": [
+    "Savoir trouver le sujet d’une phrase.",
+    "Connaître les types de phrases."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans « Awa est contente », que dit le verbe est ?",
+      "options": [
+        "Une action",
+        "Un état",
+        "Un lieu",
+        "Un temps"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe être exprime un état."
+    },
+    {
+      "question": "Dans « Moussa mange une mangue », « une mangue » répond à la question :",
+      "options": [
+        "Quoi ?",
+        "Où ?",
+        "Quand ?",
+        "Comment ?"
+      ],
+      "correctIndex": 0,
+      "explanation": "On trouve le COD avec « quoi ? » ou « qui ? » après le verbe."
+    },
+    {
+      "question": "Quel mot relie deux phrases ?",
+      "options": [
+        "mais",
+        "chat",
+        "vite",
+        "sous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mais est une conjonction de coordination."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le verbe et ses compléments",
+      "introduction": [
+        "Dans une phrase comme « Awa vend des mangues au marché de Thiès chaque samedi », le verbe est entouré de plusieurs groupes de mots qui le complètent : ce que vend Awa, où, quand. Chacun joue un rôle précis, que l’on appelle sa fonction. Savoir les reconnaître permet d’analyser une phrase, de mieux la comprendre et de mieux accorder les mots."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Verbe d’action, verbe d’état et attribut",
+          "contenu": [
+            "Un **verbe d’action** exprime ce que fait le sujet : manger, courir, vendre, écrire. Un **verbe d’état** exprime la manière d’être du sujet : **être, paraître, sembler, devenir, rester, demeurer**. Après un verbe d’état, le mot ou le groupe de mots qui indique comment est le sujet s’appelle l’**attribut du sujet**. Dans « Awa est contente », contente est l’attribut du sujet Awa. On peut remplacer le verbe d’état par « être » : « Awa semble contente » devient « Awa est contente ».",
+            "L’attribut du sujet est souvent un **adjectif** (« Le fleuve semble calme »), mais il peut être un **nom** (« Moussa est pêcheur ») ou un **pronom**. Il **s’accorde** avec le sujet en genre et en nombre : « Les mangues sont mûres », « La mangue est mûre ». C’est cet accord qui le distingue d’un complément du verbe, qui, lui, ne s’accorde jamais avec le sujet.",
+            "Pour repérer un verbe d’état, on essaie de le remplacer par « être » sans changer le sens. Si l’on peut le faire, il s’agit d’un verbe d’état et le mot qui suit est un attribut. Attention : « rester » peut être un verbe d’état (« Il reste calme ») ou un verbe d’action (« Il reste à la maison », c’est-à-dire il demeure à un endroit, ce qui est un complément de lieu)."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas l’attribut et le COD. L’attribut décrit le sujet et s’accorde avec lui : « Les élèves semblent fatigués ». Le COD désigne une autre personne ou chose : « Les élèves portent leurs cartables ». Pour vérifier, remplace le verbe par « être » : si la phrase garde son sens, c’est un attribut.",
+          "tableau": {
+            "titre": "Verbes d’action et verbes d’état",
+            "headers": [
+              "Type de verbe",
+              "Exemples",
+              "Ce qui suit"
+            ],
+            "rows": [
+              [
+                "Verbe d’action",
+                "manger, vendre, courir, écrire",
+                "un complément (COD, COI, CC)"
+              ],
+              [
+                "Verbe d’état",
+                "être, sembler, paraître, devenir, rester",
+                "un attribut du sujet"
+              ],
+              [
+                "Exemple d’attribut",
+                "Le marché devient animé.",
+                "adjectif « animé »"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "COD, COI et compléments circonstanciels",
+          "contenu": [
+            "Le **complément d’objet direct** (COD) complète le verbe **sans préposition**. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : « Awa vend **des mangues**. Awa vend quoi ? Des mangues. » Le **complément d’objet indirect** (COI) est relié au verbe par une **préposition**, le plus souvent **à** ou **de** : « Awa parle **à sa mère**. Awa parle à qui ? À sa mère. » On pose les questions « à qui ? », « à quoi ? », « de qui ? », « de quoi ? ».",
+            "Les **compléments circonstanciels** (CC) donnent des précisions sur les circonstances de l’action : le **temps** (quand ? : « chaque samedi », « hier »), le **lieu** (où ? : « au marché de Thiès »), mais aussi la manière ou la cause. Ils sont **supprimables** (la phrase reste correcte sans eux) et **déplaçables** : « Hier, Awa a vendu des mangues au marché. » ou « Awa a vendu des mangues hier au marché. » C’est ce qui les distingue des COD et des COI, qui sont indispensables au verbe.",
+            "Pour analyser « Chaque samedi, Awa vend des mangues à ses voisines au marché », on cherche d’abord le verbe (vend), puis le sujet (Awa), puis les compléments. Awa vend quoi ? Des mangues : COD. Awa vend à qui ? À ses voisines : COI. Où ? Au marché : CC de lieu. Quand ? Chaque samedi : CC de temps. On peut déplacer ou supprimer les deux CC, mais pas le COD."
+          ],
+          "tableau": {
+            "titre": "Repérer les fonctions",
+            "headers": [
+              "Fonction",
+              "Comment la repérer ?",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "COD",
+                "Après le verbe, sans préposition : qui ? quoi ?",
+                "Awa vend des mangues."
+              ],
+              [
+                "COI",
+                "Avec à ou de : à qui ? de quoi ?",
+                "Awa parle à sa mère."
+              ],
+              [
+                "CC de temps",
+                "Quand ? déplaçable, supprimable",
+                "Chaque samedi, …"
+              ],
+              [
+                "CC de lieu",
+                "Où ? déplaçable, supprimable",
+                "… au marché de Thiès."
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Analyser une phrase",
+              "enonce": "Analyse les compléments : « Hier, Moussa a offert un livre à sa sœur à la maison. »",
+              "etapes": [
+                "Le verbe est « a offert » et le sujet est Moussa.",
+                "Moussa a offert quoi ? Un livre : COD. À qui ? À sa sœur : COI.",
+                "« Hier » répond à quand : CC de temps ; « à la maison » répond à où : CC de lieu."
+              ],
+              "conclusion": "COD : un livre ; COI : à sa sœur ; CC de temps : hier ; CC de lieu : à la maison."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-09-complements"
+      ]
+    },
+    {
+      "titre": "Relier deux phrases",
+      "introduction": [
+        "Une suite de phrases très courtes devient vite lourde à lire : « Awa arrive. Elle salue. Elle s’assoit. » Pour écrire de façon fluide, on relie des propositions entre elles. On peut le faire de deux façons : par la juxtaposition ou par la coordination."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Juxtaposition et coordination",
+          "contenu": [
+            "Une **proposition** contient un verbe conjugué. Deux propositions sont **juxtaposées** quand elles sont séparées par un signe de ponctuation (virgule, point-virgule, deux-points), sans mot de liaison : « Awa arrive, elle salue la classe. » Elles sont **coordonnées** quand elles sont reliées par une **conjonction de coordination**. Il y en a sept, faciles à retenir avec la phrase « **mais où est donc Ornicar ?** » : **mais, ou, et, donc, or, ni, car**.",
+            "Chaque conjonction a un sens précis. **Et** ajoute (Awa chante et Moussa danse). **Ou** propose un choix (Veux-tu du thé ou du café ?). **Mais** oppose (Il pleut, mais nous sortons). **Donc** exprime la conséquence (Il pleut, donc nous restons). **Car** donne la cause (Nous restons, car il pleut). **Ni** relie deux négations (Il ne mange ni ne boit). **Or** introduit un argument (Je voulais sortir ; or il pleuvait).",
+            "On ne met pas toujours de virgule devant une conjonction de coordination. On en met une devant **mais**, **donc**, **car**, **or** en général ; devant **et** et **ou**, la virgule est facultative sauf pour séparer deux propositions de sujets différents. Une bonne méthode pour vérifier consiste à relire à voix haute : si l’on s’arrête naturellement, une virgule est utile."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas « mais » (conjonction de coordination) et « mes » (déterminant possessif), ni « ou » (choix) et « où » (lieu). Ne mets pas de virgule entre le sujet et le verbe. Et n’abuse pas de « et » : en rédaction, varie les liaisons pour éviter les phrases interminables.",
+          "tableau": {
+            "titre": "Les conjonctions de coordination",
+            "headers": [
+              "Conjonction",
+              "Sens",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "mais",
+                "Opposition",
+                "Il est petit, mais il court vite."
+              ],
+              [
+                "ou",
+                "Choix",
+                "Prends le car ou la pirogue."
+              ],
+              [
+                "et",
+                "Addition",
+                "Awa chante et Moussa danse."
+              ],
+              [
+                "donc",
+                "Conséquence",
+                "Il pleut, donc je reste."
+              ],
+              [
+                "or",
+                "Argument",
+                "Je voulais partir ; or il pleuvait."
+              ],
+              [
+                "ni",
+                "Négation double",
+                "Il ne mange ni ne boit."
+              ],
+              [
+                "car",
+                "Cause",
+                "Je reste, car il pleut."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Relier pour mieux écrire",
+          "contenu": [
+            "Dans une rédaction, on utilise la juxtaposition et la coordination pour rendre le texte plus fluide. Plutôt que d’écrire « Il faisait chaud. Les élèves avaient soif. Ils buvaient de l’eau. », on peut écrire : « Il faisait chaud, les élèves avaient soif, donc ils buvaient de l’eau. » La phrase gagne en cohérence et le lecteur voit le lien logique entre les événements.",
+            "Le choix de la conjonction dépend du sens que l’on veut donner. Pour exprimer une cause, on emploie « car » : « Awa est en retard, car le car est tombé en panne. » Pour exprimer une conséquence : « Le car est tombé en panne, donc Awa est en retard. » Pour exprimer une opposition : « Awa est en retard, mais le professeur la laisse entrer. » Dans chaque cas, on vérifie que le sens est cohérent.",
+            "Quand on relie deux propositions qui ont le même sujet, on peut ne pas répéter le sujet : « Awa arrive et salue la classe. » Ici le sujet « Awa » sert pour les deux verbes. Cette façon d’écrire évite des répétitions et rend le texte plus élégant, à condition que le sujet soit bien le même."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "COD ou COI ?",
+      "enonce": "Dis si le complément entre guillemets est COD ou COI : a) Awa mange « une mangue ». b) Moussa parle « à son voisin ». c) Fatou rêve « de ses vacances ». d) Ibrahima lit « un livre ».",
+      "corrige_etapes": [
+        "a) COD : « Awa mange quoi ? » sans préposition.",
+        "b) COI : « Moussa parle à qui ? » avec la préposition à ; c) COI : « de ses vacances », avec la préposition de.",
+        "d) COD : « Ibrahima lit quoi ? Un livre ». Le COD n’a pas de préposition."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Verbe d’action ou d’état ?",
+      "enonce": "Classe les verbes et relève l’attribut quand il y en a un : a) Le fleuve semble calme. b) Les pêcheurs lancent leurs filets. c) Awa devient médecin.",
+      "corrige_etapes": [
+        "a) « semble » est un verbe d’état ; l’attribut du sujet est « calme ».",
+        "b) « lancent » est un verbe d’action ; « leurs filets » est un COD.",
+        "c) « devient » est un verbe d’état ; l’attribut du sujet est « médecin », un nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Choisir la conjonction",
+      "enonce": "Complète avec mais, ou, et, donc, car : a) Il pleut, ... je reste à la maison. b) Veux-tu du thé ... du café ? c) Awa est petite, ... elle court vite. d) Je reste, ... il pleut.",
+      "corrige_etapes": [
+        "a) donc : la pluie a pour conséquence de rester à la maison.",
+        "b) ou : on propose un choix ; c) mais : on oppose petite et rapide.",
+        "d) car : « il pleut » donne la cause de « je reste »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Relier deux phrases",
+      "enonce": "Relie chaque couple de phrases par juxtaposition, puis par une conjonction de coordination : a) Le car est en retard. Nous attendons. b) Moussa est fatigué. Il continue.",
+      "corrige_etapes": [
+        "a) Juxtaposition : « Le car est en retard, nous attendons. » Coordination : « Le car est en retard, donc nous attendons. »",
+        "b) Juxtaposition : « Moussa est fatigué, il continue. » Coordination : « Moussa est fatigué, mais il continue. »",
+        "On choisit la conjonction selon le sens : conséquence pour donc, opposition pour mais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Déplacer les compléments circonstanciels",
+      "enonce": "Déplace les compléments circonstanciels de la phrase « Les enfants jouent au ballon dans la cour de l’école après la classe » et dis lesquels sont supprimables.",
+      "corrige_etapes": [
+        "« Après la classe, les enfants jouent au ballon dans la cour de l’école. » ou « Dans la cour de l’école, les enfants jouent au ballon après la classe. »",
+        "« Après la classe » est un CC de temps, « dans la cour de l’école » un CC de lieu : on peut les supprimer.",
+        "« Au ballon » est un complément du verbe jouer, qui n’est pas un CC : on ne le déplace pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Analyser et écrire",
+      "enonce": "Sujet : analyse la phrase « Chaque matin, Awa porte de l’eau à sa grand-mère au village. » (verbe, sujet, COD, COI, CC). Puis écris une phrase de ton choix contenant un COD, un COI, un CC de temps, un CC de lieu et deux propositions reliées par une conjonction de coordination.",
+      "corrige_etapes": [
+        "Verbe : porte ; sujet : Awa ; COD : de l’eau ; COI : à sa grand-mère ; CC de temps : chaque matin ; CC de lieu : au village.",
+        "Modèle : « Hier, Moussa a donné un ballon à son frère dans la cour, et ils ont joué ensemble. »",
+        "Analyse du modèle : COD un ballon, COI à son frère, CC de temps hier, CC de lieu dans la cour, coordination avec « et »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un verbe d’état est par exemple :",
+      "options": [
+        "sembler",
+        "manger",
+        "courir",
+        "écrire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sembler exprime un état."
+    },
+    {
+      "question": "L’attribut du sujet s’accorde avec :",
+      "options": [
+        "le sujet",
+        "le COD",
+        "le verbe seulement",
+        "le COI"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il s’accorde avec le sujet."
+    },
+    {
+      "question": "Le COD répond aux questions :",
+      "options": [
+        "qui ? quoi ?",
+        "où ? quand ?",
+        "pourquoi ?",
+        "comment ?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qui ? quoi ? après le verbe."
+    },
+    {
+      "question": "Le COI est introduit par :",
+      "options": [
+        "à ou de",
+        "aucune préposition",
+        "et",
+        "car"
+      ],
+      "correctIndex": 0,
+      "explanation": "À ou de le relient au verbe."
+    },
+    {
+      "question": "Un complément circonstanciel est :",
+      "options": [
+        "déplaçable et supprimable",
+        "toujours indispensable",
+        "toujours un COD",
+        "un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut le déplacer ou le supprimer."
+    },
+    {
+      "question": "« Hier » est un CC de :",
+      "options": [
+        "temps",
+        "lieu",
+        "cause",
+        "but"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il répond à quand ?"
+    },
+    {
+      "question": "« Au marché » est un CC de :",
+      "options": [
+        "lieu",
+        "temps",
+        "cause",
+        "manière"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il répond à où ?"
+    },
+    {
+      "question": "Deux propositions séparées par une virgule sont :",
+      "options": [
+        "juxtaposées",
+        "coordonnées",
+        "subordonnées",
+        "inversées"
+      ],
+      "correctIndex": 0,
+      "explanation": "La juxtaposition utilise la ponctuation."
+    },
+    {
+      "question": "« Mais, ou, et, donc, or, ni, car » sont :",
+      "options": [
+        "des conjonctions de coordination",
+        "des noms",
+        "des verbes",
+        "des adjectifs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont les sept conjonctions de coordination."
+    },
+    {
+      "question": "Pour exprimer la cause, on emploie :",
+      "options": [
+        "car",
+        "donc",
+        "ou",
+        "ni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Car introduit la cause."
+    },
+    {
+      "question": "Pour exprimer la conséquence, on emploie :",
+      "options": [
+        "donc",
+        "car",
+        "mais",
+        "ou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Donc introduit la conséquence."
+    }
+  ],
+  "fiche_memo": [
+    "Verbe d’état : être, sembler, paraître, devenir, rester ; il est suivi d’un attribut.",
+    "COD : sans préposition (qui ? quoi ?) ; COI : avec à ou de.",
+    "CC : temps, lieu ; déplaçables et supprimables.",
+    "Juxtaposition : ponctuation sans mot de liaison.",
+    "Coordination : mais, ou, et, donc, or, ni, car.",
+    "On choisit la conjonction selon le sens : cause, conséquence, opposition."
+  ],
+  "lexique": [
+    {
+      "terme": "Verbe d’état",
+      "definition": "Verbe qui indique la manière d’être du sujet."
+    },
+    {
+      "terme": "Attribut du sujet",
+      "definition": "Mot qui qualifie le sujet après un verbe d’état."
+    },
+    {
+      "terme": "COD",
+      "definition": "Complément d’objet direct, sans préposition."
+    },
+    {
+      "terme": "COI",
+      "definition": "Complément d’objet indirect, avec à ou de."
+    },
+    {
+      "terme": "Complément circonstanciel",
+      "definition": "Complément déplaçable qui précise temps, lieu, manière…"
+    },
+    {
+      "terme": "Juxtaposition",
+      "definition": "Liaison de deux propositions par la ponctuation."
+    },
+    {
+      "terme": "Coordination",
+      "definition": "Liaison de deux propositions par mais, ou, et, donc, or, ni, car."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un attribut du sujet ?",
+      "back": "Un mot qui qualifie le sujet après un verbe d’état."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver le COD ?",
+      "back": "Avec « qui ? » ou « quoi ? » après le verbe."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment reconnaître un COI ?",
+      "back": "Il est introduit par à ou de."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un CC ?",
+      "back": "Un complément déplaçable et supprimable (temps, lieu…)."
+    },
+    {
+      "tag": "Liste",
+      "front": "Les sept conjonctions de coordination ?",
+      "back": "Mais, ou, et, donc, or, ni, car."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la juxtaposition ?",
+      "back": "Deux propositions séparées par la ponctuation seule."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Distinguer verbes d’action et verbes d’état, identifier l’attribut du sujet, le COD, le COI et les compléments circonstanciels de temps et de lieu, puis relier deux propositions par juxtaposition ou coordination.",
+  "schemas": [
+    {
+      "id": "6f-09-complements",
+      "titre": "Schéma : fonctions autour du verbe et mots de liaison",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des fonctions dans le groupe verbal : attribut du sujet après un verbe d’état, COD sans préposition, COI avec à ou de, compléments circonstanciels de temps et de lieu déplaçables, et mots de coordination mais ou et donc or ni car\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le verbe et ses compléments</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">COD</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complément d’objet direct</text><text x=\"127\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Awa mange une mangue.</text><text x=\"127\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pas de préposition</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">COI</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complément d’objet indirect</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Awa parle à sa mère.</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">préposition à ou de</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Attribut du sujet</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après un verbe d’état</text><text x=\"592\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Awa est contente.</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">être, sembler, devenir…</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Compléments circonstanciels</text><text x=\"185\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">temps (quand ?) et lieu (où ?)</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">déplaçables et supprimables</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Relier deux phrases</text><text x=\"535\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juxtaposition : une virgule</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">coordination : mais ou et donc or ni car</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Mnémotechnique : mais, ou, et, donc, or, ni, car</text>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le CC se déplace : « Hier, Awa a mangé une mangue au marché. »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le COD se construit sans préposition, le COI avec à ou de."
+        },
+        {
+          "num": 2,
+          "label": "L’attribut du sujet suit un verbe d’état et s’accorde avec le sujet."
+        },
+        {
+          "num": 3,
+          "label": "Mais, ou, et, donc, or, ni, car relient deux propositions."
+        }
+      ]
+    }
+  ]
+}
