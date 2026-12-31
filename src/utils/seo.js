@@ -8,7 +8,7 @@ import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../data/curriculum.js';
 const SITE = 'DaradjiSN';
 const DEFAULT_TITLE = `${SITE} — Cours, révisions, BFEM et Bac au Sénégal`;
 const DEFAULT_DESC =
-  'DaradjiSN aide les élèves du collège et du lycée au Sénégal à trouver leurs cours, réviser avec des quiz et préparer le BFEM, le Bac et les concours.';
+  'Cours du programme sénégalais de la 6ème à la Terminale (séries S1, S2, L1, L2), accessibles hors ligne : TD, exercices corrigés, quiz et annales du BFEM et du Bac pour réviser et réussir tes examens.';
 
 const STATIC_TITLES = {
   tarifs: 'Pass DaradjiSN : tarifs et avantages',
