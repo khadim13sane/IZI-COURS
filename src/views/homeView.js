@@ -3,16 +3,11 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
-import { PASS_PLANS, HOME_FREE_BENEFITS, HOME_PASS_BENEFITS, renderChecks } from './passView.js';
+import { renderPassBanner, bindPassBanner } from '../components/passBanner.js';
 import { renderAnnouncementSlot, bindAnnouncements } from '../components/announcementBanner.js';
-import { isAdminMode, isAdminBypassActive } from './adminView.js';
+import { isAdminMode } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
-import {
-  isCloudPassActive,
-  getPassRenewalInfo,
-  formatPassDate,
-  getCachedCloudFeatured
-} from '../lib/cloud.js';
+import { getCachedCloudFeatured } from '../lib/cloud.js';
 
 
 function cleanFeaturedTag(tag) {
@@ -355,55 +350,7 @@ export function renderHomeView(store) {
       </div>
     </section>
 
-    <section class="section pr-section pass-home" id="bloc-tarifs" tabindex="-1" aria-labelledby="pr-title">
-      <div class="container">
-        <header class="pr-hero">
-          <div class="pr-trust" role="group" aria-label="Paiement sécurisé avec Wave et Orange Money">
-            <span class="pr-trust-label">Paiement sécurisé avec</span>
-            <span class="pr-trust-badge pr-trust-badge--wave"><span class="pr-dot" aria-hidden="true"></span>Wave</span>
-            <span class="pr-trust-badge pr-trust-badge--orange"><span class="pr-dot" aria-hidden="true"></span>Orange Money</span>
-          </div>
-          <h2 class="pr-title" id="pr-title">Débloque tout <span class="pr-title-accent">DaradjiSN</span></h2>
-          <p class="pr-subtitle">Commence gratuitement, ou active le Pass Daradji sans engagement ni renouvellement automatique.</p>
-        </header>
-
-        <div class="pass-grid">
-          <article class="pass-card pass-card--pro" aria-labelledby="home-pass-title">
-            ${
-              isAdminBypassActive()
-                ? '<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Actif (Mode Admin)</span>'
-                : isCloudPassActive()
-                  ? `<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Pass actif jusqu’au ${formatPassDate(getPassRenewalInfo().expiresAt)}</span>`
-                  : ''
-            }
-            <h3 id="home-pass-title" class="pass-card-name">Pass Daradji</h3>
-            <p class="pass-card-desc">Tous les corrigés, tout hors ligne, zéro pub.</p>
-            <p class="pass-price"><span class="pass-price-amount">${PASS_PLANS[0].price} F</span><span class="pass-price-unit">/ ${PASS_PLANS[0].unit}</span></p>
-            <div class="pass-periods" role="list" aria-label="Durées du Pass Daradji">
-              ${PASS_PLANS.map(
-                (pl) => `
-                <div class="pass-period pass-period--static" role="listitem">
-                  <span class="pass-period-label">${pl.label}</span>
-                  <span class="pass-period-price">${pl.price} F</span>
-                  ${pl.tag ? `<span class="pass-period-tag">${pl.tag}</span>` : ''}
-                </div>`
-              ).join('')}
-            </div>
-            ${renderChecks(HOME_PASS_BENEFITS)}
-            <a href="#/tarifs" class="pass-cta">Choisir mon Pass</a>
-            <p class="pass-note">Activation immédiate · Sans abonnement automatique</p>
-          </article>
-
-          <article class="pass-card pass-card--free" aria-labelledby="home-free-title">
-            <h3 id="home-free-title" class="pass-card-name">Gratuit</h3>
-            <p class="pass-card-desc">Pour apprendre chaque jour.</p>
-            <p class="pass-price"><span class="pass-price-amount">0 F</span></p>
-            ${renderChecks(HOME_FREE_BENEFITS)}
-            <a href="#choisis-ta-classe" class="pass-cta pass-cta--outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
-          </article>
-        </div>
-      </div>
-    </section>
+    ${renderPassBanner({ id: 'bloc-tarifs', freeHref: '#choisis-ta-classe', freeAttrs: ' data-scroll-target="choisis-ta-classe"' })}
 
     <section class="section" id="bloc-faq" tabindex="-1" style="background:var(--bg-lavender-soft);border-block:1px solid var(--indigo-100);">
       <div class="container">
@@ -430,7 +377,7 @@ export function renderHomeView(store) {
 
           <details class="card faq-item">
             <summary>Comment fonctionnent les tarifs de DaradjiSN ?</summary>
-            <p class="muted">DaradjiSN est un service payant. Les montants, durées et formules d’abonnement n’ont pas encore été arrêtés : ils sont affichés comme « Tarif à définir » en attendant leur confirmation officielle.</p>
+            <p class="muted">Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass Daradji débloque les TD corrigés, les annales BFEM et BAC corrigées et l’Assistant illimité. Tu choisis la durée (mois, trimestre ou, à la rentrée, année scolaire), tu paies par Wave ou Orange Money, et rien n’est prélevé automatiquement. Les prix à jour sont sur la page <a href="#/tarifs">Tarifs</a>.</p>
           </details>
         </div>
       </div>
@@ -478,6 +425,7 @@ export function bindHomeEvents(container) {
   bindAnimatedHeadline(container, { startDelayMs: 250 });
   bindPwaInstallCard(container);
   bindAnnouncements(container);
+  bindPassBanner(container);
 
   const scrollButtons = [
     { trigger: '#cta-choose-class', target: '#choisis-ta-classe' },

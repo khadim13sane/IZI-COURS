@@ -53,7 +53,7 @@ Objectifs clés :
 - **Défi entre amis WhatsApp** (`#/defi`, `challengeView.js`) : partage d'un lien léger contenant le score et les 5 mêmes questions, écran comparatif face-à-face sans inscription.
 - **Espace Prof · Devoir en 1 clic** (`#/prof`, `#/devoir`, `teacherView.js`) : création d'un devoir en 30 s, partage sur le groupe WhatsApp de la classe, tableau de bord résultats.
 - **Compte, Espace Parent & Hors-ligne** (`#/compte`, `accountView.js`) : résumé WhatsApp pour les parents (leçons terminées, moyenne aux quiz, série de jours), gestionnaire de leçons hors ligne avec poids estimé et bouton « Tout nettoyer », toggle **Mode Économiseur de data**, carte d'installation PWA (`beforeinstallprompt` + guide iOS 2 étapes).
-- **Tarifs Sénégal** (`homeView.js`) : Gratuit (0 FCFA) vs Pass Daraji (2 000 F/mois, 5 000 F/trimestre, 15 000 F/an sans renouvellement auto) + badges Wave & Orange Money reliés à `api/payment-checkout.js` et `api/payment-webhook.js`.
+- **Tarifs Sénégal** (bandeau `components/passBanner.js` sur l’accueil, cartes dans `passView.js` à `#/tarifs`) : Gratuit (0 FCFA) vs Pass Daraji (2 000 F/mois, 5 000 F/trimestre, « Année scolaire » à 14 000 F jusqu’à une date de fin fixe, vendue de la rentrée à fin février ; sans renouvellement auto) + badges Wave & Orange Money reliés à `api/payment-checkout.js` et `api/payment-webhook.js`.
 - **Espace Admin & Mode Admin sans restriction** (`#/admin`, `/admin`, `adminView.js`) :
   - Accès : `/#/admin`, `Cmd+Shift+A` / `Ctrl+Shift+A`, double-clic sur `© 2026 Daraji`, lien discret `Admin` dans le footer.
   - PIN par défaut local : `2026` (modifiable via « Changer mon PIN » en hash SHA-256 local, ou via `window.__DARAJI_ADMIN_PIN` / backend auth).

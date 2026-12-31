@@ -7,7 +7,7 @@ import { renderFeaturesSection } from '../components/landing/FeaturesSection.js'
 import { renderHowItWorksSection } from '../components/landing/HowItWorksSection.js';
 import { renderTestimonialsSection } from '../components/landing/TestimonialsSection.js';
 import { renderPassBannerSection } from '../components/landing/PassBannerSection.js';
-import { renderPricingSection, bindPricingSection } from '../components/landing/PricingSection.js';
+import { renderPassBanner, bindPassBanner } from '../components/passBanner.js';
 import { renderFinalCtaSection } from '../components/landing/FinalCtaSection.js';
 import { renderLandingFooter } from '../components/landing/LandingFooter.js';
 import { renderCoursePreviewModal, bindCoursePreviewModal } from '../components/landing/CoursePreviewModal.js';
@@ -28,7 +28,7 @@ export function renderLandingView(store) {
         ${renderHowItWorksSection()}
         ${renderTestimonialsSection()}
         ${renderPassBannerSection()}
-        ${renderPricingSection(store)}
+        ${renderPassBanner({ id: 'tarifs', freeHref: `#/classe/${store.getState().profile?.classId || '3eme'}` })}
         ${renderFinalCtaSection(store)}
       </main>
       ${renderLandingFooter()}
@@ -50,7 +50,7 @@ export function renderLandingView(store) {
 
 export function bindLandingView(container) {
   bindLandingHeader(container);
-  bindPricingSection(container);
+  bindPassBanner(container);
   bindHeroSection(container);
   bindStatsPwaSection(container);
   bindCoursePreviewModal(container);
