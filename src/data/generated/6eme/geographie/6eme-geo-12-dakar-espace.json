@@ -1,0 +1,463 @@
+{
+  "id": "6eme-geo-12-dakar-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "L’organisation de l’espace",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Distinguer les grands types de quartiers de Dakar.",
+    "Citer les villes de la banlieue et les départements de la région.",
+    "Présenter les moyens de transport de l’agglomération.",
+    "Expliquer le rôle de Diamniadio dans la décongestion de Dakar."
+  ],
+  "prerequis": [
+    "Connaître la situation de Dakar.",
+    "Savoir lire un tableau."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le centre administratif et d’affaires de Dakar s’appelle :",
+      "options": [
+        "le Plateau",
+        "Matam",
+        "les Niayes",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y trouve la présidence, les ministères et les banques."
+    },
+    {
+      "question": "Le TER est :",
+      "options": [
+        "un train express régional",
+        "un bateau",
+        "un avion",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il relie Dakar à Diamniadio."
+    },
+    {
+      "question": "Pikine est :",
+      "options": [
+        "une grande ville de banlieue",
+        "un village du Ferlo",
+        "une île",
+        "un parc naturel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est située à l’est du centre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des quartiers très différents",
+      "introduction": [
+        "Dakar n’est pas une ville uniforme. Selon que l’on se trouve au Plateau, aux Almadies ou à Pikine, les rues, les maisons, les magasins et le rythme de vie ne sont pas les mêmes. Les géographes décrivent cette organisation en **quartiers** et en **auréoles** successives, du centre vers la périphérie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le centre : Plateau et Médina",
+          "contenu": [
+            "Le **Plateau** est le centre historique, administratif et économique de Dakar. On y trouve le palais de la République, les ministères, les banques, les grandes entreprises, le port et les grands hôtels. Ses immeubles sont hauts, ses rues sont rectilignes et pleines de bureaux. Beaucoup de personnes y travaillent le jour, mais peu y habitent.",
+            "À côté s’étend la **Médina**, un quartier populaire ancien, créé au début du XXe siècle pour loger les habitants africains. Les rues y sont étroites, les maisons serrées, les commerces nombreux. Plateau et Médina forment le cœur de la ville : tout converge vers eux, chaque matin, quand des milliers de travailleurs arrivent par les routes et les transports en commun."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Quartiers résidentiels, populaires et banlieue",
+          "contenu": [
+            "Autour du centre se trouvent des quartiers très variés. Les **quartiers résidentiels**, comme les Almadies, Mermoz, Fann ou Point E, sont faits de villas avec jardin, d’ambassades, d’hôtels et de résidences. Les rues sont larges et les services nombreux, mais le terrain est cher.",
+            "Les **quartiers populaires**, comme Grand Yoff, les Parcelles Assainies ou Grand Dakar, accueillent des familles à revenus modestes. Les maisons y sont plus petites et plus proches les unes des autres ; les marchés et les ateliers y animent les rues. Plus à l’est commence la **banlieue** : Pikine, Guédiawaye, Keur Massar. C’est là que vivent la majorité des habitants de l’agglomération. Certaines zones sont construites sans plan, dans des terrains bas, et les services y sont plus rares : eau courante, assainissement, écoles."
+          ],
+          "attention": "Méthode et pièges fréquents : pour caractériser un quartier, regarde sa fonction (bureaux, logements, commerces), son habitat (immeubles, villas, maisons serrées) et sa situation (centre ou périphérie). Ne confonds pas la région de Dakar (tout l’ensemble, avec Rufisque) et la ville de Dakar (le Plateau et ses environs immédiats), ni la banlieue et les quartiers populaires du centre.",
+          "exemples_resolus": [
+            {
+              "titre": "Classer des quartiers",
+              "enonce": "Classe ces quartiers : Plateau, Almadies, Pikine, Grand Yoff. Pour chacun, indique s’il s’agit du centre, d’un quartier résidentiel, d’un quartier populaire ou de la banlieue.",
+              "etapes": [
+                "Le Plateau est le centre administratif et d’affaires.",
+                "Les Almadies sont un quartier résidentiel de villas et d’hôtels.",
+                "Pikine est une ville de banlieue, à l’est ; Grand Yoff est un quartier populaire dense."
+              ],
+              "conclusion": "Chaque quartier a une fonction et un paysage différents, ce qui montre l’organisation de l’espace urbain en auréoles."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Marchés, villages lébous et espaces publics",
+          "contenu": [
+            "Dans toute l’agglomération, des lieux particuliers structurent la vie des quartiers. Les **marchés** sont les plus visibles : Sandaga, au centre, vend de tout, des tissus aux téléphones ; HLM et Colobane sont des marchés très fréquentés ; Soumbédioune, au bord de l’océan, est connu pour son artisanat et son poisson frais. Chaque quartier a aussi son marché de proximité, où les habitants font leurs courses du quotidien.",
+            "Au milieu des immeubles survivent les anciens **villages lébous**, avec leur place centrale, leur mosquée et leurs maisons basses. Les plages, la corniche, les stades et les terrains de quartier servent d’espaces publics, où l’on se retrouve pour se promener, jouer au football ou faire du sport. Ces lieux sont rares dans les quartiers très denses : leur protection est un enjeu important pour la qualité de vie des habitants."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-12-espace"
+      ]
+    },
+    {
+      "titre": "Les transports et la décongestion",
+      "introduction": [
+        "Une agglomération de plusieurs millions d’habitants a besoin de moyens de transport efficaces. À Dakar, ils sont nombreux, mais souvent saturés aux heures de pointe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les moyens de transport",
+          "contenu": [
+            "La presqu’île est reliée par plusieurs grands axes : la **route nationale 1**, qui va vers Rufisque et Thiès, la **corniche**, le long de l’océan, et l’**autoroute à péage** qui rejoint Diamniadio et l’aéroport de Diass. Sur ces routes circulent des voitures, des bus, des **cars rapides** peints de couleurs vives, des **taxis** et des mini-bus. Beaucoup d’habitants prennent aussi des **bateaux** pour aller à Gorée ou à Yoff.",
+            "Ces dernières années, de nouveaux transports collectifs ont été construits. Le **TER**, Train Express Régional, relie Dakar à Diamniadio, puis à l’aéroport, en moins d’une heure. Le **BRT**, un bus rapide qui roule sur une voie réservée, relie Guédiawaye au centre. Ces transports modernes réduisent les embouteillages, car un seul train peut transporter des milliers de personnes. Mais ils ne suffisent pas encore : beaucoup d’habitants doivent d’abord prendre un taxi ou un bus pour atteindre la gare ou la station, ce qui allonge le trajet."
+          ],
+          "tableau": {
+            "titre": "Les moyens de transport de Dakar",
+            "headers": [
+              "Moyen",
+              "Liaison principale",
+              "Avantage"
+            ],
+            "rows": [
+              [
+                "TER",
+                "Dakar – Diamniadio – aéroport",
+                "Rapide, ne subit pas les embouteillages"
+              ],
+              [
+                "BRT",
+                "Guédiawaye – centre-ville",
+                "Bus sur voie réservée, ponctuel"
+              ],
+              [
+                "Autoroute à péage",
+                "Dakar – Diamniadio – Diass",
+                "Voie rapide payante"
+              ],
+              [
+                "Cars rapides et taxis",
+                "Tous les quartiers",
+                "Très souples, mais lents et polluants"
+              ],
+              [
+                "Bateaux",
+                "Dakar – Gorée",
+                "Accès aux îles"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Rufisque, Diamniadio et la décongestion",
+          "contenu": [
+            "Pour désengorger le centre, les autorités ont décidé de créer de nouveaux pôles. **Rufisque**, ville ancienne à l’est, reprend une partie des activités industrielles et commerciales. Plus loin, **Diamniadio** est une ville nouvelle, avec un centre de conférences, des ministères, une université, un stade et des zones industrielles. Le TER et l’autoroute la relient directement à Dakar.",
+            "L’idée est de rapprocher les emplois et les logements des habitants de la banlieue, afin qu’ils n’aient plus besoin de traverser toute l’agglomération chaque jour. Ce mouvement s’appelle la **décongestion**. Il demande de grands investissements : routes, transports, eau, électricité, écoles. Il est encore en cours, et il montre qu’une ville peut être organisée et pas seulement subie."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer quartier et fonction",
+      "enonce": "Associe : a) Plateau ; b) Almadies ; c) Pikine. Fonctions : 1) banlieue très peuplée ; 2) centre administratif et d’affaires ; 3) quartier résidentiel de villas et d’hôtels.",
+      "corrige_etapes": [
+        "a) Plateau : 2) centre administratif et d’affaires, avec les ministères et les banques.",
+        "b) Almadies : 3) quartier résidentiel de villas, d’ambassades et d’hôtels.",
+        "c) Pikine : 1) grande ville de banlieue très peuplée, à l’est du centre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Transports",
+      "enonce": "Cite trois moyens de transport utilisés à Dakar et indique pour chacun un avantage ou un inconvénient.",
+      "corrige_etapes": [
+        "Le TER est rapide et ne subit pas les embouteillages, mais il ne dessert pas tous les quartiers.",
+        "Le car rapide est très souple et bon marché, mais il est lent, bruyant et pollue.",
+        "Le BRT roule sur une voie réservée, il est ponctuel, mais il ne dessert qu’un seul axe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pourquoi Diamniadio ?",
+      "enonce": "Explique en deux phrases pourquoi on a construit Diamniadio.",
+      "corrige_etapes": [
+        "Dakar est saturée : les embouteillages, le manque de logements et la concentration des emplois au Plateau rendent la vie difficile.",
+        "Diamniadio, ville nouvelle reliée par le TER et l’autoroute, permet de déplacer des bureaux, des écoles et des activités loin du centre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer un gain de temps",
+      "enonce": "Un employé habite à Keur Massar et travaille au Plateau. En car rapide, le trajet dure 2 h 30 aux heures de pointe. Avec le TER et un bus, il ne met plus que 1 h 20. 1) Combien de temps gagne-t-il par trajet ? 2) Combien par jour (aller et retour) ? 3) Combien par semaine de 5 jours ?",
+      "corrige_etapes": [
+        "1) $2\\,\\text{h}\\,30 - 1\\,\\text{h}\\,20 = 1\\,\\text{h}\\,10$ gagnée par trajet.",
+        "2) Aller et retour : $2 \\times 1\\,\\text{h}\\,10 = 2\\,\\text{h}\\,20$ par jour.",
+        "3) Sur 5 jours : $5 \\times 2\\,\\text{h}\\,20 = 11\\,\\text{h}\\,40$ gagnées par semaine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un quartier de banlieue",
+      "enonce": "Décris en quelques lignes un quartier de banlieue comme Pikine : paysage, habitants, problèmes, et propose une amélioration.",
+      "corrige_etapes": [
+        "Le paysage est fait de maisons basses, serrées, de marchés animés et de rues parfois non goudronnées.",
+        "Les habitants sont nombreux, souvent à revenus modestes, et beaucoup travaillent au centre ou dans le secteur informel.",
+        "Les problèmes sont les inondations, les embouteillages et le manque d’équipements ; on peut améliorer le drainage, les routes et les transports collectifs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’organisation de l’espace de Dakar",
+      "enonce": "Sujet : a) Décris le centre de Dakar. b) Distingue un quartier résidentiel d’un quartier populaire. c) Cite deux grands projets de transport. d) Pourquoi a-t-on créé Diamniadio ?",
+      "corrige_etapes": [
+        "a) Le Plateau est le centre administratif et économique, avec la présidence, les ministères, les banques et le port.",
+        "b) Le quartier résidentiel (Almadies, Mermoz) est fait de villas, avec des rues larges et des services ; le quartier populaire (Grand Yoff, Parcelles) est dense et animé.",
+        "c) Le TER, entre Dakar et Diamniadio, et le BRT, entre Guédiawaye et le centre.",
+        "d) Diamniadio décongestionne Dakar en déplaçant des emplois, des services et des logements vers un pôle moderne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le centre administratif de Dakar est :",
+      "options": [
+        "le Plateau",
+        "Matam",
+        "Rufisque",
+        "Gorée"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y trouve les ministères et les banques."
+    },
+    {
+      "question": "La Médina est :",
+      "options": [
+        "un quartier populaire ancien",
+        "un aéroport",
+        "une île",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est née au début du XXe siècle."
+    },
+    {
+      "question": "Les Almadies sont un quartier :",
+      "options": [
+        "résidentiel",
+        "industriel",
+        "rural",
+        "minier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Villas, hôtels et ambassades."
+    },
+    {
+      "question": "Pikine et Guédiawaye sont :",
+      "options": [
+        "des villes de banlieue",
+        "des îles",
+        "des montagnes",
+        "des déserts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles sont très peuplées."
+    },
+    {
+      "question": "Le TER relie Dakar à :",
+      "options": [
+        "Diamniadio et l’aéroport",
+        "Saint-Louis",
+        "Kédougou",
+        "Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un train express régional."
+    },
+    {
+      "question": "Le BRT est :",
+      "options": [
+        "un bus rapide sur voie réservée",
+        "un bateau",
+        "un avion",
+        "un camion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il relie Guédiawaye au centre."
+    },
+    {
+      "question": "Les cars rapides sont :",
+      "options": [
+        "des mini-bus colorés",
+        "des trains",
+        "des avions",
+        "des tracteurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils circulent dans tous les quartiers."
+    },
+    {
+      "question": "Diamniadio est :",
+      "options": [
+        "une ville nouvelle",
+        "un village de pêcheurs",
+        "un fleuve",
+        "une réserve naturelle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle décongestionne Dakar."
+    },
+    {
+      "question": "Rufisque est :",
+      "options": [
+        "une ville ancienne à l’est de la région",
+        "un quartier du Plateau",
+        "une île",
+        "un lac"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est à l’entrée de la presqu’île."
+    },
+    {
+      "question": "La décongestion consiste à :",
+      "options": [
+        "réduire la concentration d’activités au centre",
+        "fermer les routes",
+        "supprimer les écoles",
+        "agrandir seulement le port"
+      ],
+      "correctIndex": 0,
+      "explanation": "On crée de nouveaux pôles."
+    },
+    {
+      "question": "Les bateaux relient Dakar à :",
+      "options": [
+        "l’île de Gorée",
+        "Matam",
+        "Kédougou",
+        "Tambacounda"
+      ],
+      "correctIndex": 0,
+      "explanation": "La traversée dure environ vingt minutes."
+    }
+  ],
+  "fiche_memo": [
+    "Le Plateau est le centre administratif et d’affaires ; la Médina est un quartier populaire ancien.",
+    "Quartiers résidentiels : Almadies, Mermoz, Fann, Point E ; populaires : Grand Yoff, Parcelles Assainies.",
+    "La banlieue : Pikine, Guédiawaye, Keur Massar, très peuplées et parfois inondables.",
+    "Transports : autoroute à péage, TER, BRT, cars rapides, taxis, bateaux.",
+    "Diamniadio, ville nouvelle, et Rufisque sont des pôles de décongestion.",
+    "L’agglomération s’organise en auréoles autour du centre."
+  ],
+  "lexique": [
+    {
+      "terme": "Plateau",
+      "definition": "Centre administratif et d’affaires de Dakar."
+    },
+    {
+      "terme": "Banlieue",
+      "definition": "Zones habitées situées autour d’une grande ville."
+    },
+    {
+      "terme": "Quartier résidentiel",
+      "definition": "Quartier de villas et de résidences, souvent aisé."
+    },
+    {
+      "terme": "TER",
+      "definition": "Train Express Régional entre Dakar, Diamniadio et l’aéroport."
+    },
+    {
+      "terme": "BRT",
+      "definition": "Bus rapide qui roule sur une voie réservée."
+    },
+    {
+      "terme": "Décongestion",
+      "definition": "Action de réduire l’encombrement d’une ville."
+    },
+    {
+      "terme": "Auréole",
+      "definition": "Zone en forme d’anneau autour du centre d’une ville."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Quel est le centre administratif de Dakar ?",
+      "back": "Le Plateau."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la banlieue ?",
+      "back": "Les zones habitées qui entourent une grande ville, comme Pikine et Guédiawaye."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le TER ?",
+      "back": "Le Train Express Régional entre Dakar, Diamniadio et l’aéroport."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le BRT ?",
+      "back": "Un bus rapide sur voie réservée entre Guédiawaye et le centre."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle ville nouvelle décongestionne Dakar ?",
+      "back": "Diamniadio."
+    },
+    {
+      "tag": "Exemple",
+      "front": "Cite un quartier résidentiel de Dakar.",
+      "back": "Les Almadies, Mermoz, Fann ou Point E."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Dakar et le littoral central",
+  "resume_court": "Décrire l’organisation de l’agglomération de Dakar en quartiers (centre, résidentiels, populaires, banlieue), citer les grands axes de transport (autoroute, TER, BRT) et expliquer la création de pôles comme Diamniadio.",
+  "schemas": [
+    {
+      "id": "6g-12-espace",
+      "titre": "L’organisation de l’espace de Dakar",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace de Dakar : centre administratif du Plateau et de la Médina, quartiers résidentiels des Almadies et de Mermoz, quartiers populaires, banlieue de Pikine et Guédiawaye, Rufisque et Diamniadio, avec le TER, le BRT et l’autoroute\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une ville organisée en auréoles</text>\n  <rect x=\"20\" y=\"40\" width=\"660\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"350\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Centre : Plateau et Médina</text><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ministères, banques, port, grands commerces</text>\n  <rect x=\"20\" y=\"106\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Quartiers résidentiels</text><text x=\"182\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almadies, Mermoz, Fann, Point E</text><text x=\"182\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villas, ambassades, hôtels</text>\n  <rect x=\"355\" y=\"106\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"517\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Quartiers populaires</text><text x=\"517\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand Yoff, Parcelles Assainies</text><text x=\"517\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">habitat dense, marchés, ateliers</text>\n  <rect x=\"20\" y=\"186\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"182\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Banlieue</text><text x=\"182\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pikine, Guédiawaye, Keur Massar</text><text x=\"182\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très peuplée, parfois inondable</text>\n  <rect x=\"355\" y=\"186\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"517\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rufisque et Diamniadio</text><text x=\"517\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ville ancienne et ville nouvelle</text><text x=\"517\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pôles de décongestion</text>\n  <rect x=\"20\" y=\"268\" width=\"660\" height=\"48\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"350\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Transports : autoroute à péage, TER, BRT, cars rapides, taxis, bateaux vers Gorée</text><text x=\"350\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ils relient les auréoles entre elles</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au centre, le Plateau et la Médina ; autour, des quartiers résidentiels et populaires."
+        },
+        {
+          "num": 2,
+          "label": "Plus loin, la banlieue de Pikine, Guédiawaye et Keur Massar, puis Rufisque et Diamniadio."
+        },
+        {
+          "num": 3,
+          "label": "L’autoroute, le TER et le BRT relient les différentes parties de l’agglomération."
+        }
+      ]
+    }
+  ]
+}

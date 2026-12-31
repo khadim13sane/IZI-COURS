@@ -1,0 +1,454 @@
+{
+  "id": "6eme-geo-13-dakar-economie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Les activités économiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Distinguer les trois secteurs d’activité.",
+    "Présenter le rôle du port autonome de Dakar.",
+    "Citer les principales industries et services de la région.",
+    "Expliquer l’importance de la pêche et du maraîchage pour la ville."
+  ],
+  "prerequis": [
+    "Connaître la situation et la population de Dakar.",
+    "Savoir calculer un pourcentage simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La pêche appartient au secteur :",
+      "options": [
+        "primaire",
+        "secondaire",
+        "tertiaire",
+        "aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "On exploite directement une ressource naturelle."
+    },
+    {
+      "question": "Une usine qui transforme des produits appartient au secteur :",
+      "options": [
+        "secondaire",
+        "primaire",
+        "tertiaire",
+        "aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "On fabrique ou on transforme."
+    },
+    {
+      "question": "Le commerce et les banques appartiennent au secteur :",
+      "options": [
+        "tertiaire",
+        "primaire",
+        "secondaire",
+        "minier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont des services."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les trois secteurs d’activité",
+      "introduction": [
+        "Dakar est le cœur économique du Sénégal. Pour étudier ses activités, on les classe en trois **secteurs** : ceux qui prélèvent une ressource dans la nature, ceux qui la transforment, et ceux qui rendent des services. Ce classement permet de comprendre ce qui fait vivre la ville."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le secteur primaire : pêche et maraîchage",
+          "contenu": [
+            "Le **secteur primaire** regroupe les activités qui exploitent directement la nature : l’agriculture, l’élevage, la pêche. Même si Dakar est une grande ville, ce secteur y reste actif. La **pêche artisanale** occupe des milliers de pêcheurs dans les anciens villages lébous comme Soumbédioune, Yoff, Hann, Ouakam, ainsi qu’à Rufisque. Les pirogues colorées partent à l’aube et reviennent le soir, chargées de sardinelles, de thiofs, de capitaines et de dorades. Les femmes achètent le poisson sur la plage, le vendent frais ou le transforment par fumage et séchage.",
+            "Dans les **Niayes**, au nord de la région, des milliers de maraîchers cultivent des légumes qui nourrissent Dakar : oignons, tomates, choux, carottes, piments, laitues. Cette agriculture proche de la ville a un grand avantage : les produits frais arrivent rapidement sur les marchés. Mais elle est menacée par l’extension de la ville, qui prend peu à peu les terres cultivables, et par le manque d’eau douce."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le secteur secondaire : les industries",
+          "contenu": [
+            "Le **secteur secondaire** regroupe les activités qui transforment les matières premières en produits : les usines, les ateliers, le bâtiment. Dakar concentre la grande majorité des usines du Sénégal. La **zone industrielle** de Dakar, près du port, abrite des industries agroalimentaires (huile, conserves de poisson, boissons, biscuiterie), des industries chimiques, des imprimeries, des industries textiles et des ateliers de mécanique. À Mbao se trouve la **raffinerie** qui traite le pétrole importé, et à Rufisque et Bargny, des **cimenteries** produisent le ciment pour les chantiers.",
+            "Le **bâtiment et les travaux publics** emploient beaucoup d’ouvriers : maisons, immeubles, routes, ponts, TER et nouvelles villes comme Diamniadio. Ces industries créent des emplois, mais elles sont aussi sources de pollution, notamment dans la baie de Hann, où les rejets d’usines et les eaux usées abîment l’eau et les poissons."
+          ],
+          "attention": "Méthode et pièges fréquents : pour classer une activité, pose-toi trois questions : prélève-t-on une ressource dans la nature (primaire) ? la transforme-t-on (secondaire) ? rend-on un service (tertiaire) ? Un même produit passe par les trois secteurs : le poisson est pêché (primaire), mis en conserve (secondaire), puis vendu (tertiaire).",
+          "exemples_resolus": [
+            {
+              "titre": "Classer des activités par secteur",
+              "enonce": "Classe ces activités : a) un pêcheur de Yoff ; b) un ouvrier de la zone industrielle ; c) une caissière de banque ; d) un maraîcher des Niayes.",
+              "etapes": [
+                "a) La pêche exploite une ressource naturelle : secteur primaire.",
+                "b) L’ouvrier transforme des produits en usine : secteur secondaire.",
+                "c) La caissière rend un service : secteur tertiaire. d) Le maraîcher cultive : secteur primaire."
+              ],
+              "conclusion": "Pêcheur et maraîcher relèvent du secteur primaire, l’ouvrier du secondaire, la caissière du tertiaire."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-13-economie"
+      ]
+    },
+    {
+      "titre": "Le secteur tertiaire et le rôle du port",
+      "introduction": [
+        "À Dakar, c’est le secteur des services qui domine. Il fait travailler la majorité des habitants qui ont un emploi."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le port, le commerce et les services",
+          "contenu": [
+            "Le **port autonome de Dakar** est la grande porte maritime du pays. Chaque année, des milliers de navires y déchargent des conteneurs, du riz, des produits pétroliers, des véhicules et des machines, et y chargent du poisson, des produits chimiques ou de l’arachide. Une grande partie des marchandises est destinée au **Mali**, qui n’a pas de port. Le port emploie des dockers, des transporteurs, des douaniers et des commerçants, et fait vivre de nombreuses entreprises.",
+            "Le **commerce** est partout : grands magasins du centre, marchés comme Sandaga ou HLM, boutiques de quartier et vendeurs ambulants. Les **banques** et les **assurances** financent les entreprises. L’**administration** emploie des milliers de fonctionnaires, car Dakar est la capitale. Les **télécommunications**, l’enseignement supérieur et la santé sont aussi très développés. Le **tourisme** profite des plages, de l’île de Gorée, du lac Rose et des festivals de musique et d’art, qui attirent des visiteurs du monde entier."
+          ],
+          "tableau": {
+            "titre": "Les trois secteurs à Dakar",
+            "headers": [
+              "Secteur",
+              "Exemples d’activités",
+              "Lieux"
+            ],
+            "rows": [
+              [
+                "Primaire",
+                "Pêche artisanale, maraîchage",
+                "Soumbédioune, Yoff, Niayes"
+              ],
+              [
+                "Secondaire",
+                "Usines, raffinerie, ciment, bâtiment",
+                "Zone industrielle, Mbao, Rufisque"
+              ],
+              [
+                "Tertiaire",
+                "Port, commerce, banques, tourisme, administration",
+                "Plateau, Sandaga, aéroport, Gorée"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pourquoi Dakar concentre les emplois",
+          "contenu": [
+            "Dakar attire les entreprises pour de bonnes raisons : le port, l’aéroport, une main-d’œuvre nombreuse et formée, des clients en grand nombre, des banques et des administrations proches. Quand une entreprise s’installe, elle crée des emplois directs et indirects, et d’autres entreprises viennent autour d’elle. C’est ce qu’on appelle l’**effet d’entraînement**.",
+            "Mais cette concentration a un inconvénient : le reste du pays reste moins équipé, et les jeunes des régions viennent chercher du travail à Dakar. Beaucoup n’en trouvent pas dans le secteur moderne et travaillent dans le **secteur informel**, comme vendeurs, réparateurs ou conducteurs. L’un des grands objectifs du Sénégal est donc de développer d’autres pôles économiques et de créer plus d’emplois stables dans les régions."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Du poisson à l’assiette : une filière complète",
+          "contenu": [
+            "La pêche à Dakar montre bien comment les trois secteurs s’enchaînent. Le matin, les pêcheurs débarquent leur poisson sur la plage (secteur primaire). Une partie est fumée ou séchée par les femmes, une autre est mise en conserve ou congelée dans les usines du port (secteur secondaire). Le reste est vendu frais par les mareyeurs, les poissonnières et les restaurants, ou exporté vers l’Europe et vers les pays voisins (secteur tertiaire). Une seule pirogue fait donc vivre des dizaines de personnes : pêcheurs, réparateurs de filets, transporteurs, vendeuses.",
+            "Cette filière est fragile : les stocks de poisson diminuent à cause de la pêche trop intensive, et les grands bateaux étrangers concurrencent les pirogues. Pour protéger la ressource, on établit des périodes de repos biologique et des zones protégées, comme les îles de la Madeleine, où la pêche est interdite."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les activités",
+      "enonce": "Classe chaque activité dans le secteur primaire, secondaire ou tertiaire : a) vendre du poisson au marché ; b) pêcher en pirogue ; c) fabriquer des conserves ; d) enseigner dans un collège.",
+      "corrige_etapes": [
+        "a) Vendre du poisson : secteur tertiaire (commerce).",
+        "b) Pêcher en pirogue : secteur primaire.",
+        "c) Fabriquer des conserves : secteur secondaire. d) Enseigner : secteur tertiaire, c’est un service."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le port de Dakar",
+      "enonce": "Cite deux types de marchandises qui passent par le port de Dakar et un pays voisin qui l’utilise.",
+      "corrige_etapes": [
+        "Des conteneurs, du riz, des produits pétroliers, des véhicules ou des machines arrivent par le port.",
+        "Le poisson, les produits chimiques ou l’arachide en repartent.",
+        "Le Mali, pays enclavé, utilise le port de Dakar pour ses importations et ses exportations."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les Niayes",
+      "enonce": "Pourquoi le maraîchage des Niayes est-il important pour Dakar ? Cite deux légumes qu’on y cultive.",
+      "corrige_etapes": [
+        "Les Niayes fournissent des légumes frais aux marchés de Dakar, tout près de la ville.",
+        "On y cultive des oignons, des tomates, des choux ou des carottes.",
+        "L’avantage est la proximité : les produits arrivent vite et frais, et les maraîchers vendent facilement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer une part",
+      "enonce": "Dans une zone industrielle, sur 2 000 emplois, 300 sont dans le secteur primaire, 500 dans le secondaire et le reste dans le tertiaire. 1) Combien d’emplois dans le tertiaire ? 2) Quel pourcentage cela représente-t-il ? 3) Que conclus-tu ?",
+      "corrige_etapes": [
+        "1) $2\\,000 - 300 - 500 = 1\\,200$ emplois dans le tertiaire.",
+        "2) $1\\,200 \\div 2\\,000 = 0{,}6$, soit 60 % des emplois.",
+        "3) Le tertiaire domine : c’est le secteur le plus important, comme dans l’ensemble de l’économie de Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pollution et industrie",
+      "enonce": "La baie de Hann est polluée. 1) Cite deux causes de cette pollution. 2) Quelles conséquences pour les pêcheurs ? 3) Propose une solution.",
+      "corrige_etapes": [
+        "1) Les rejets d’usines de la zone industrielle et les eaux usées de la ville qui coulent dans la mer.",
+        "2) Les poissons sont moins nombreux ou impropres à la consommation : les pêcheurs gagnent moins.",
+        "3) Installer des stations d’épuration, contrôler les rejets des usines et sensibiliser les habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’économie de Dakar",
+      "enonce": "Sujet : a) Définis les trois secteurs d’activité. b) Cite deux activités du secteur primaire à Dakar. c) Pourquoi le port est-il si important ? d) Explique pourquoi Dakar concentre l’essentiel des emplois modernes du Sénégal.",
+      "corrige_etapes": [
+        "a) Le primaire exploite la nature, le secondaire transforme les produits, le tertiaire rend des services.",
+        "b) La pêche artisanale et le maraîchage des Niayes.",
+        "c) Il permet d’importer et d’exporter des marchandises, il fait vivre de nombreuses entreprises et il dessert le Mali.",
+        "d) Dakar possède le port, l’aéroport, les usines, les banques et l’administration, ce qui attire entreprises et travailleurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La pêche appartient au secteur :",
+      "options": [
+        "primaire",
+        "secondaire",
+        "tertiaire",
+        "minier"
+      ],
+      "correctIndex": 0,
+      "explanation": "On prélève une ressource dans la nature."
+    },
+    {
+      "question": "Une usine appartient au secteur :",
+      "options": [
+        "secondaire",
+        "primaire",
+        "tertiaire",
+        "agricole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle transforme des produits."
+    },
+    {
+      "question": "Une banque appartient au secteur :",
+      "options": [
+        "tertiaire",
+        "primaire",
+        "secondaire",
+        "minier"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un service."
+    },
+    {
+      "question": "Les Niayes produisent surtout :",
+      "options": [
+        "des légumes",
+        "du pétrole",
+        "du coton",
+        "de l’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oignons, tomates, choux."
+    },
+    {
+      "question": "La pêche artisanale se pratique avec :",
+      "options": [
+        "des pirogues",
+        "des paquebots",
+        "des avions",
+        "des trains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les pirogues sont colorées."
+    },
+    {
+      "question": "Le port de Dakar sert aussi :",
+      "options": [
+        "au Mali",
+        "à l’Australie",
+        "au Groenland",
+        "à la Lune"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Mali est un pays enclavé."
+    },
+    {
+      "question": "La raffinerie de Mbao traite :",
+      "options": [
+        "du pétrole importé",
+        "du riz",
+        "du poisson",
+        "du coton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle produit des carburants."
+    },
+    {
+      "question": "Le secteur le plus important à Dakar est :",
+      "options": [
+        "le tertiaire",
+        "le primaire",
+        "le minier",
+        "aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Commerce, services, administration."
+    },
+    {
+      "question": "Le secteur informel regroupe :",
+      "options": [
+        "de petits métiers sans contrat",
+        "les grandes usines",
+        "les ministères",
+        "les banques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vendeurs, réparateurs, conducteurs."
+    },
+    {
+      "question": "La baie de Hann est menacée par :",
+      "options": [
+        "la pollution",
+        "la neige",
+        "un volcan",
+        "la sécheresse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rejets d’usines et eaux usées."
+    },
+    {
+      "question": "Le tourisme à Dakar profite de :",
+      "options": [
+        "Gorée et du lac Rose",
+        "des glaciers",
+        "des volcans",
+        "des pyramides"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plages, histoire et culture."
+    }
+  ],
+  "fiche_memo": [
+    "Primaire : pêche artisanale (Soumbédioune, Yoff, Hann) et maraîchage des Niayes.",
+    "Secondaire : zone industrielle, raffinerie de Mbao, cimenteries de Rufisque, bâtiment.",
+    "Tertiaire : port, commerce, banques, administration, tourisme, télécommunications.",
+    "Le port autonome de Dakar dessert le Sénégal et le Mali.",
+    "Dakar concentre la plupart des usines et des emplois modernes du pays.",
+    "Beaucoup de jeunes travaillent dans le secteur informel."
+  ],
+  "lexique": [
+    {
+      "terme": "Secteur primaire",
+      "definition": "Activités qui exploitent la nature : agriculture, pêche, élevage."
+    },
+    {
+      "terme": "Secteur secondaire",
+      "definition": "Activités qui transforment les produits : industries, bâtiment."
+    },
+    {
+      "terme": "Secteur tertiaire",
+      "definition": "Activités de services : commerce, banques, transport, administration."
+    },
+    {
+      "terme": "Pêche artisanale",
+      "definition": "Pêche en pirogue, avec des moyens modestes."
+    },
+    {
+      "terme": "Port autonome",
+      "definition": "Port géré par une société publique indépendante."
+    },
+    {
+      "terme": "Maraîchage",
+      "definition": "Culture de légumes."
+    },
+    {
+      "terme": "Effet d’entraînement",
+      "definition": "Création d’activités nouvelles autour d’une activité principale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le secteur primaire ?",
+      "back": "Les activités qui exploitent la nature : agriculture, pêche, élevage."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le secteur secondaire ?",
+      "back": "Les activités qui transforment les produits : industries et bâtiment."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le secteur tertiaire ?",
+      "back": "Les activités de services : commerce, banque, transport, tourisme."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où se trouve la raffinerie de pétrole ?",
+      "back": "À Mbao, dans la région de Dakar."
+    },
+    {
+      "tag": "Fonction",
+      "front": "À quoi sert le port de Dakar ?",
+      "back": "À importer et exporter des marchandises pour le Sénégal et le Mali."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel marché est célèbre au centre de Dakar ?",
+      "back": "Sandaga."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Dakar et le littoral central",
+  "resume_court": "Classer les activités de Dakar en secteurs primaire, secondaire et tertiaire, décrire le rôle du port, des industries, de la pêche et du maraîchage, et expliquer pourquoi la capitale concentre l’essentiel des emplois modernes du Sénégal.",
+  "schemas": [
+    {
+      "id": "6g-13-economie",
+      "titre": "Les trois secteurs d’activité de Dakar",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des activités économiques de Dakar : secteur primaire (pêche, maraîchage des Niayes), secteur secondaire (industries de la zone industrielle, Mbao et Rufisque), secteur tertiaire dominant (port, commerce, banques, tourisme, administration)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les activités économiques de la région de Dakar</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Secteur primaire</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nature et ressources</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêche artisanale</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soumbédioune, Yoff, Hann</text><text x=\"127\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maraîchage des Niayes</text><text x=\"127\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oignons, tomates, choux</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Secteur secondaire</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">transformation</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">zone industrielle de Dakar</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agroalimentaire, chimie</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">raffinerie de Mbao</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cimenteries, bâtiment</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Secteur tertiaire</text><text x=\"593\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">services : le plus important</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port et aéroport</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce, banques</text><text x=\"593\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">administration, tourisme</text><text x=\"593\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">télécommunications</text>\n  <rect x=\"20\" y=\"196\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Port autonome de Dakar</text><text x=\"185\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conteneurs, hydrocarbures, transit pour le Mali</text>\n  <rect x=\"370\" y=\"196\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tourisme et culture</text><text x=\"535\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gorée, lac Rose, musées, festivals</text>\n  <rect x=\"20\" y=\"268\" width=\"680\" height=\"48\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dakar concentre la plupart des usines et des emplois modernes du Sénégal</text><text x=\"360\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mais beaucoup de jeunes travaillent encore dans le secteur informel</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Secteur primaire : pêche artisanale et maraîchage des Niayes."
+        },
+        {
+          "num": 2,
+          "label": "Secteur secondaire : usines de la zone industrielle, raffinerie de Mbao, cimenteries."
+        },
+        {
+          "num": 3,
+          "label": "Secteur tertiaire : port, commerce, banques, administration, tourisme."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "6eme-geo-14-dakar-problemes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Les problèmes et les perspectives",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les grands problèmes de la région de Dakar.",
+    "Relier chaque problème à une cause.",
+    "Présenter des solutions concrètes.",
+    "Réfléchir à la place de chacun dans la protection de la ville."
+  ],
+  "prerequis": [
+    "Connaître la population et l’organisation de Dakar.",
+    "Savoir distinguer cause et conséquence."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Une inondation en banlieue est due :",
+      "options": [
+        "à de fortes pluies et à une nappe proche de la surface",
+        "à la neige",
+        "à un volcan",
+        "à un tremblement de terre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les cuvettes se remplissent en hivernage."
+    },
+    {
+      "question": "Le recyclage permet de :",
+      "options": [
+        "réutiliser des déchets",
+        "brûler tous les déchets",
+        "créer des déchets",
+        "fermer les usines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Papier, plastique et métal peuvent être récupérés."
+    },
+    {
+      "question": "Le TER aide à :",
+      "options": [
+        "réduire les embouteillages",
+        "fermer le port",
+        "supprimer les routes",
+        "arrêter la pêche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un train transporte beaucoup de voyageurs."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes de la ville",
+      "introduction": [
+        "Dakar est une ville dynamique, mais elle grandit très vite sur une petite presqu’île. Cette croissance met à rude épreuve ses routes, ses logements, ses quartiers bas et ses côtes. Les habitants, les entreprises et les autorités sont confrontés à des défis qu’il faut comprendre pour mieux agir."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Embouteillages, logement et chômage",
+          "contenu": [
+            "Chaque jour, des centaines de milliers de personnes se rendent au Plateau pour travailler ou étudier, par une poignée de routes seulement. Les **embouteillages** sont donc quotidiens : un trajet de quelques kilomètres peut durer deux heures. Les transports en commun anciens sont insuffisants et polluent l’air. Les conséquences sont lourdes : fatigue, retards, perte d’argent et de temps.",
+            "Le **logement** est un autre problème. Comme la ville grandit plus vite que la construction, les loyers sont chers et beaucoup de familles s’entassent dans de petites maisons, ou construisent dans des zones non autorisées. Enfin, le **chômage des jeunes** est important : chaque année, des milliers de jeunes arrivent sur le marché du travail, mais les emplois stables sont moins nombreux. Beaucoup travaillent dans le secteur informel, avec des revenus irréguliers."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Inondations, pollution et érosion",
+          "contenu": [
+            "Pendant l’hivernage, de fortes pluies tombent en quelques heures sur des quartiers bâtis dans des cuvettes basses. Le sol, déjà imbibé d’eau, ne peut plus absorber l’eau supplémentaire : la nappe souterraine remonte et les rues se transforment en lacs. C’est l’**inondation**. Elle détruit des biens, interrompt l’école et favorise des maladies comme le paludisme et le choléra, car l’eau stagnante attire les moustiques et mélange les eaux usées.",
+            "La **pollution** est un autre grand défi. La décharge de **Mbeubeuss**, à l’est de Dakar, reçoit des milliers de tonnes de déchets chaque jour, et les fumées gênent les habitants proches. Dans la **baie de Hann**, les rejets d’usines et les eaux usées salissent la mer. L’air des grands axes est pollué par les gaz des véhicules. Enfin, sur la côte, la mer ronge les plages et les falaises : c’est l’**érosion côtière**, qui menace des maisons à Rufisque, à Bargny ou à Saint-Louis."
+          ],
+          "attention": "Méthode et pièges fréquents : pour chaque problème, distingue la cause (par exemple une cuvette basse et des pluies fortes), la conséquence (des maisons inondées) et la solution (un système de drainage). Dans un calcul de durée, convertis d’abord les heures et les minutes séparément. N’explique pas tous les problèmes par une seule cause : ils s’enchaînent.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée de trajet",
+              "enonce": "Un travailleur met 1 h 45 pour aller de Pikine au Plateau en car rapide, matin et soir. Combien d’heures passe-t-il dans les transports en une semaine de 5 jours ?",
+              "etapes": [
+                "Par jour (aller et retour) : $2 \\times 1\\,\\text{h}\\,45 = 3\\,\\text{h}\\,30$.",
+                "Par semaine : $5 \\times 3\\,\\text{h}\\,30 = 17\\,\\text{h}\\,30$."
+              ],
+              "conclusion": "Ce travailleur passe 17 h 30 par semaine dans les transports, ce qui illustre le coût des embouteillages."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Des services de base sous pression",
+          "contenu": [
+            "La croissance rapide met aussi sous pression les services dont chaque habitant a besoin. Dans certains quartiers de banlieue, l’**eau potable** arrive de façon irrégulière, et l’on doit parfois s’approvisionner à une borne-fontaine. Les coupures d’**électricité** perturbent les commerces, les ateliers et les études des élèves. Les **écoles** sont surchargées : il arrive que des classes comptent plus de soixante élèves. Les **hôpitaux** et les centres de santé reçoivent beaucoup de malades, et les familles les plus modestes doivent parfois attendre longtemps pour être soignées.",
+            "Ces difficultés ne sont pas une fatalité. Elles montrent que la planification doit suivre la croissance : avant d’ouvrir un nouveau quartier, il faut prévoir l’eau, l’électricité, les routes, les écoles et les dispensaires."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-14-problemes"
+      ]
+    },
+    {
+      "titre": "Les solutions et les perspectives",
+      "introduction": [
+        "Face à ces défis, les habitants, l’État et les associations agissent. Les solutions sont nombreuses, mais elles demandent du temps et de l’argent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Aménager la ville et décongestionner",
+          "contenu": [
+            "Pour les transports, la priorité est de développer les transports collectifs : le **TER**, le **BRT**, des bus modernes, ainsi que des voies réservées. L’autoroute à péage et de nouvelles routes aident à fluidifier la circulation. Pour le logement et l’emploi, on construit des **villes nouvelles** comme Diamniadio et des quartiers planifiés, en y installant des écoles, des administrations et des entreprises.",
+            "Pour lutter contre les inondations, on creuse des **canaux de drainage**, on installe des stations de **pompage** qui évacuent l’eau des cuvettes, et on **relogue** les familles qui vivent dans les zones les plus dangereuses, dans de nouveaux quartiers comme Jaxaay. Pour les déchets, on organise la collecte, le **tri** et le **recyclage** du plastique, du papier et du métal, et on aménage la décharge. Pour les côtes, on construit des **digues** et on protège les dunes et les arbres."
+          ],
+          "tableau": {
+            "titre": "Problèmes, causes et solutions à Dakar",
+            "headers": [
+              "Problème",
+              "Cause principale",
+              "Solution"
+            ],
+            "rows": [
+              [
+                "Embouteillages",
+                "Trop de véhicules et peu de routes",
+                "TER, BRT, voies réservées"
+              ],
+              [
+                "Manque de logements",
+                "Croissance trop rapide",
+                "Villes nouvelles, logements sociaux"
+              ],
+              [
+                "Inondations",
+                "Cuvettes basses, nappe proche",
+                "Drainage, pompage, relogement"
+              ],
+              [
+                "Déchets et pollution",
+                "Production de déchets, rejets",
+                "Collecte, tri, recyclage, épuration"
+              ],
+              [
+                "Érosion côtière",
+                "Vagues, construction sur le littoral",
+                "Digues, protection des dunes"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le rôle de chacun",
+          "contenu": [
+            "L’État et les communes ne peuvent pas tout faire seuls. Chaque habitant peut agir à son niveau : jeter ses déchets dans les bacs, ne pas construire dans les zones inondables, participer aux journées de nettoyage du quartier (les **Set Setal**), préférer le transport collectif, planter des arbres. Les associations de quartier, les écoles et les groupes de jeunes jouent un rôle précieux dans la sensibilisation.",
+            "L’avenir de Dakar dépend aussi de l’équilibre avec le reste du pays : en développant des emplois, des écoles et des hôpitaux dans les régions, on réduit l’exode rural qui alimente la croissance de la capitale. Une ville bien organisée, propre et accueillante est une richesse pour tous les Sénégalais."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Cause ou conséquence",
+      "enonce": "Classe en cause ou conséquence : a) les cuvettes sont basses ; b) des maisons sont inondées ; c) la ville grandit trop vite ; d) les loyers sont chers.",
+      "corrige_etapes": [
+        "a) Cause des inondations : l’eau s’accumule dans les cuvettes basses.",
+        "b) Conséquence des inondations : des maisons sont envahies par l’eau.",
+        "c) Cause du manque de logements. d) Conséquence : les loyers augmentent, car il y a moins de logements que de familles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer problème et solution",
+      "enonce": "Associe : a) embouteillages ; b) érosion côtière ; c) déchets. Solutions : 1) construire des digues ; 2) trier et recycler ; 3) développer le TER et le BRT.",
+      "corrige_etapes": [
+        "a) Embouteillages : 3) développer le TER et le BRT, qui transportent beaucoup de voyageurs.",
+        "b) Érosion côtière : 1) construire des digues et protéger les dunes.",
+        "c) Déchets : 2) trier et recycler pour réduire les décharges."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Un geste citoyen",
+      "enonce": "Cite deux gestes que tu peux faire pour garder ton quartier propre et réduire les risques d’inondation.",
+      "corrige_etapes": [
+        "Jeter les déchets dans les bacs et ne pas boucher les canaux ni les caniveaux avec des sachets plastiques.",
+        "Participer aux journées de nettoyage du quartier (Set Setal) et ne pas construire dans les zones inondables."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le temps perdu dans les transports",
+      "enonce": "Un élève met 1 h 20 pour aller à son lycée et autant pour rentrer. 1) Combien de temps passe-t-il dans les transports chaque jour ? 2) Et sur une semaine de 5 jours ? 3) Propose une solution pour réduire ce temps.",
+      "corrige_etapes": [
+        "1) Par jour : $2 \\times 1\\,\\text{h}\\,20 = 2\\,\\text{h}\\,40$.",
+        "2) Par semaine : $5 \\times 2\\,\\text{h}\\,40 = 13\\,\\text{h}\\,20$.",
+        "3) Prendre le TER ou le BRT, quand c’est possible, ou rapprocher les lycées des quartiers d’habitation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les inondations",
+      "enonce": "Explique en quelques lignes pourquoi certains quartiers de Pikine sont inondés chaque année, et propose deux solutions.",
+      "corrige_etapes": [
+        "Ces quartiers sont dans des cuvettes basses et la nappe d’eau est proche de la surface ; en hivernage, l’eau ne s’infiltre plus et s’accumule.",
+        "Certaines maisons sont construites sans plan, dans des zones non adaptées, et les canaux sont parfois bouchés par les déchets.",
+        "Solutions : creuser et entretenir des canaux de drainage, installer des stations de pompage ou reloger les familles dans de nouveaux quartiers."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les défis de Dakar",
+      "enonce": "Sujet : a) Cite quatre problèmes de la région de Dakar. b) Explique les causes des embouteillages. c) Décris deux solutions pour les inondations. d) Pourquoi développer les régions aide-t-il Dakar ?",
+      "corrige_etapes": [
+        "a) Les embouteillages, le manque de logements, les inondations, la pollution des déchets, l’érosion côtière et le chômage des jeunes.",
+        "b) Trop de véhicules, peu de routes, transports collectifs insuffisants et concentration des emplois au Plateau.",
+        "c) Le drainage par des canaux et le pompage de l’eau, ou le relogement des familles dans de nouveaux quartiers.",
+        "d) Si les régions offrent des emplois, des écoles et des soins, moins de personnes quittent leur village pour Dakar et la capitale est moins surchargée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les embouteillages sont dus surtout à :",
+      "options": [
+        "trop de véhicules et peu de routes",
+        "trop de neige",
+        "un volcan",
+        "une sécheresse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les routes menant au Plateau sont saturées."
+    },
+    {
+      "question": "Les inondations touchent surtout :",
+      "options": [
+        "les cuvettes de la banlieue",
+        "les Mamelles",
+        "les sommets",
+        "les glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles se produisent en hivernage."
+    },
+    {
+      "question": "La décharge de Mbeubeuss reçoit :",
+      "options": [
+        "les déchets de Dakar",
+        "le sel du lac Rose",
+        "le poisson",
+        "des légumes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est située à l’est de la région."
+    },
+    {
+      "question": "L’érosion côtière est :",
+      "options": [
+        "le recul du trait de côte sous l’effet de la mer",
+        "la croissance des plages",
+        "un type de vent",
+        "une fête"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle menace Rufisque et Bargny."
+    },
+    {
+      "question": "Le tri des déchets permet de :",
+      "options": [
+        "recycler certains matériaux",
+        "brûler tout",
+        "jeter dans la mer",
+        "fermer les écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plastique, papier, métal."
+    },
+    {
+      "question": "Une ville nouvelle construite près de Dakar est :",
+      "options": [
+        "Diamniadio",
+        "Matam",
+        "Podor",
+        "Bakel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est reliée par le TER."
+    },
+    {
+      "question": "Les Set Setal sont :",
+      "options": [
+        "des journées de nettoyage des quartiers",
+        "des fêtes de la pluie",
+        "des marchés",
+        "des trains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles mobilisent les jeunes."
+    },
+    {
+      "question": "Le chômage des jeunes touche :",
+      "options": [
+        "beaucoup de jeunes à Dakar",
+        "personne",
+        "seulement les agriculteurs",
+        "seulement les marins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup travaillent dans l’informel."
+    },
+    {
+      "question": "Le drainage consiste à :",
+      "options": [
+        "évacuer l’eau",
+        "retenir l’eau",
+        "polluer l’eau",
+        "chauffer l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "On creuse des canaux."
+    },
+    {
+      "question": "Planter des arbres aide à :",
+      "options": [
+        "protéger le sol et rafraîchir la ville",
+        "agrandir le port",
+        "fermer les usines",
+        "brûler des déchets"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils réduisent l’érosion et la chaleur."
+    },
+    {
+      "question": "Pour réduire l’exode rural, il faut :",
+      "options": [
+        "développer les régions",
+        "fermer les écoles rurales",
+        "arrêter la pluie",
+        "détruire les routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Offrir emplois et services ailleurs."
+    }
+  ],
+  "fiche_memo": [
+    "Embouteillages : trop de véhicules et des routes saturées vers le Plateau.",
+    "Logement : la ville grandit plus vite que la construction ; loyers chers.",
+    "Inondations : cuvettes basses, nappe proche de la surface, pluies fortes en hivernage.",
+    "Pollution : décharge de Mbeubeuss, baie de Hann, gaz des véhicules.",
+    "Érosion côtière : la mer ronge les plages et menace des quartiers.",
+    "Solutions : TER, BRT, Diamniadio, drainage, tri et recyclage, digues, développement des régions."
+  ],
+  "lexique": [
+    {
+      "terme": "Embouteillage",
+      "definition": "Ralentissement ou arrêt de la circulation par excès de véhicules."
+    },
+    {
+      "terme": "Inondation",
+      "definition": "Envahissement d’un espace habité par l’eau."
+    },
+    {
+      "terme": "Drainage",
+      "definition": "Évacuation de l’eau en excès par des canaux ou des tuyaux."
+    },
+    {
+      "terme": "Érosion côtière",
+      "definition": "Recul du littoral sous l’action de la mer."
+    },
+    {
+      "terme": "Recyclage",
+      "definition": "Réutilisation de matériaux issus des déchets."
+    },
+    {
+      "terme": "Relogement",
+      "definition": "Installation d’une famille dans un nouveau logement."
+    },
+    {
+      "terme": "Set Setal",
+      "definition": "Journée de nettoyage collectif des quartiers, née à Dakar."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une inondation en banlieue ?",
+      "back": "L’envahissement des quartiers bas par l’eau de pluie, quand la nappe est proche de la surface."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’érosion côtière ?",
+      "back": "Le recul du littoral sous l’action de la mer."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle décharge reçoit les déchets de Dakar ?",
+      "back": "Mbeubeuss."
+    },
+    {
+      "tag": "Solution",
+      "front": "Quelle solution pour les embouteillages ?",
+      "back": "Le TER, le BRT et des transports collectifs."
+    },
+    {
+      "tag": "Solution",
+      "front": "Que peut-on faire des déchets ?",
+      "back": "Les trier et recycler le plastique, le papier et le métal."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont les Set Setal ?",
+      "back": "Des journées de nettoyage collectif des quartiers."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Dakar et le littoral central",
+  "resume_court": "Identifier les principaux défis de la région de Dakar (embouteillages, logement, inondations, pollution, érosion côtière, chômage), comprendre leurs causes et présenter les solutions envisagées : transports collectifs, villes nouvelles, drainage, gestion des déchets, protection du littoral.",
+  "schemas": [
+    {
+      "id": "6g-14-problemes",
+      "titre": "Problèmes et solutions à Dakar",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de Dakar et de leurs solutions : embouteillages et TER, logement et villes nouvelles, inondations et drainage, déchets et pollution et recyclage, érosion côtière et protection du littoral, chômage et formation\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les défis de Dakar et les réponses possibles</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : embouteillages</text>\n  <line x1=\"340\" y1=\"59\" x2=\"366\" y2=\"59\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,51 380,59 366,67\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"40\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : TER, BRT, autoroute</text>\n  <rect x=\"20\" y=\"88\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : logement cher et insuffisant</text>\n  <line x1=\"340\" y1=\"107\" x2=\"366\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,99 380,107 366,115\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"88\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : villes nouvelles, Diamniadio</text>\n  <rect x=\"20\" y=\"136\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : inondations en banlieue</text>\n  <line x1=\"340\" y1=\"155\" x2=\"366\" y2=\"155\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,147 380,155 366,163\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"136\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : drainage, pompage, relogement</text>\n  <rect x=\"20\" y=\"184\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : déchets et pollution</text>\n  <line x1=\"340\" y1=\"203\" x2=\"366\" y2=\"203\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,195 380,203 366,211\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"184\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : tri, recyclage, épuration</text>\n  <rect x=\"20\" y=\"232\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : érosion de la côte</text>\n  <line x1=\"340\" y1=\"251\" x2=\"366\" y2=\"251\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,243 380,251 366,259\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"232\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : digues, protection des dunes</text>\n  <rect x=\"20\" y=\"280\" width=\"680\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"303\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Chômage des jeunes → formation, emplois dans les régions, entrepreneuriat</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Chaque problème (embouteillages, logement, inondations, déchets, érosion) a des causes précises."
+        },
+        {
+          "num": 2,
+          "label": "Les solutions combinent transports collectifs, villes nouvelles, drainage, recyclage et digues."
+        },
+        {
+          "num": 3,
+          "label": "Les habitants jouent aussi un rôle : propreté, respect des règles de construction, plantation d’arbres."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "id": "6eme-geo-10-dakar-physique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Les conditions physiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire le relief et les côtes de la presqu’île du Cap-Vert.",
+    "Expliquer l’influence de l’océan sur le climat.",
+    "Distinguer l’alizé maritime de l’harmattan.",
+    "Présenter les Niayes et leur importance pour l’agriculture."
+  ],
+  "prerequis": [
+    "Savoir situer Dakar sur une carte.",
+    "Connaître les saisons du Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le vent frais qui vient de l’océan s’appelle :",
+      "options": [
+        "l’alizé maritime",
+        "l’harmattan",
+        "la mousson du sud",
+        "le blizzard"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il adoucit la chaleur à Dakar."
+    },
+    {
+      "question": "Les Mamelles sont :",
+      "options": [
+        "des collines volcaniques",
+        "des îles",
+        "des villages de pêcheurs",
+        "des fleuves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles dominent Ouakam."
+    },
+    {
+      "question": "Les Niayes sont :",
+      "options": [
+        "des cuvettes humides entre des dunes",
+        "des montagnes",
+        "des villes",
+        "des ports"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y cultive des légumes."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un relief bas, des côtes variées",
+      "introduction": [
+        "Le milieu physique de Dakar est marqué par la présence permanente de l’océan Atlantique. Presque partout, la mer n’est qu’à quelques kilomètres, et elle influence le relief, le climat, la végétation et même la façon de vivre des habitants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le relief : collines et plaines basses",
+          "contenu": [
+            "La presqu’île du Cap-Vert est une région de faible altitude. Presque tout son territoire se situe à moins de 100 mètres au-dessus du niveau de la mer. Les points les plus hauts sont les **Mamelles**, deux collines d’origine volcanique situées à Ouakam, qui s’élèvent à une centaine de mètres. Elles portent un phare, d’où l’on aperçoit toute la baie. Le cap Manuel et la corniche de Dakar sont eux aussi formés de roches dures.",
+            "Le reste de la presqu’île est une plaine sableuse, parsemée de dunes anciennes et de **cuvettes**. Dans ces cuvettes, comme à Pikine ou à Guédiawaye, la nappe d’eau souterraine est proche de la surface, parfois à quelques mètres. Cette situation joue un rôle majeur dans la vie des quartiers de banlieue, comme on le verra à propos des inondations."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les côtes et les Niayes",
+          "contenu": [
+            "Les côtes de la région sont variées. Au sud et à l’ouest, le littoral est rocheux, avec des falaises basses battues par les vagues, comme à la pointe des Almadies et à la corniche. Plus au nord et à l’est s’étendent de longues **plages de sable**, comme celles de Yoff, de Ngor et de Rufisque, très fréquentées. L’**île de Gorée** et les îles de la Madeleine sont des petits morceaux de roche au large.",
+            "Vers le nord, le long de la **Grande Côte** qui mène à Saint-Louis, les dunes littorales alternent avec des dépressions humides : ce sont les **Niayes**. L’eau de la nappe y affleure presque, et la terre est noire et riche. Elles forment une zone de maraîchage importante, qui produit des oignons, des tomates, des choux et des carottes pour toute la région. Le **lac Rose**, ou lac Retba, situé près de Dakar, est célèbre pour son eau très salée, qui prend une teinte rose à certaines saisons, et pour l’extraction du sel."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire un relief, donne toujours une altitude approximative et cite des lieux précis (Mamelles, Niayes, Pikine). Ne confonds pas une presqu’île (grande avancée de terre) avec une île (terre entièrement entourée d’eau), et ne confonds pas les Niayes (cuvettes fertiles) avec les dunes (monticules de sable).",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une différence d’altitude",
+              "enonce": "Les Mamelles culminent à environ 105 mètres. Un quartier de Pikine est à 5 mètres d’altitude. Quelle est la différence d’altitude entre les deux ?",
+              "etapes": [
+                "On soustrait la plus petite altitude à la plus grande : $105 - 5 = 100$.",
+                "On donne l’unité : mètres."
+              ],
+              "conclusion": "La différence d’altitude est de 100 mètres : Pikine est dans une cuvette beaucoup plus basse que les collines des Mamelles."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-10-physique"
+      ]
+    },
+    {
+      "titre": "Le climat et la végétation",
+      "introduction": [
+        "Dakar se trouve à la même latitude que la savane sahélienne de l’intérieur, mais le climat y est plus doux grâce à l’océan."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un climat sahélien adouci par l’océan",
+          "contenu": [
+            "Le climat de Dakar est dit **sahélo-soudanien à influence maritime**. Comme dans le reste du pays, il y a deux saisons : la **saison sèche**, de novembre à juin, et l’**hivernage**, de juillet à octobre, où tombent la plupart des pluies. Il pleut environ 400 à 500 mm par an à Dakar, un peu plus que dans le nord du pays, mais bien moins qu’en Casamance.",
+            "Mais l’océan change tout. Un vent frais et humide venu du nord-ouest, l’**alizé maritime**, souffle presque toute l’année sur la presqu’île. Il rafraîchit l’air : à Dakar, les températures sont plus douces qu’à l’intérieur du pays, avec une moyenne d’environ 24 à 30 degrés, et l’air est plus humide. De décembre à février, la période est assez fraîche. À l’inverse, l’**harmattan**, un vent chaud, sec et poussiéreux venu du désert, souffle en saison sèche et peut apporter une brume de poussière qui réduit la visibilité."
+          ],
+          "tableau": {
+            "titre": "Alizé maritime et harmattan",
+            "headers": [
+              "Critère",
+              "Alizé maritime",
+              "Harmattan"
+            ],
+            "rows": [
+              [
+                "Origine",
+                "Océan Atlantique (nord-ouest)",
+                "Désert du Sahara (nord-est)"
+              ],
+              [
+                "Caractère",
+                "Frais et humide",
+                "Chaud, sec et poussiéreux"
+              ],
+              [
+                "Saison",
+                "Presque toute l’année",
+                "Surtout en saison sèche"
+              ],
+              [
+                "Effet sur Dakar",
+                "Adoucit la température",
+                "Brume de poussière, air sec"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "La végétation et l’eau",
+          "contenu": [
+            "La végétation naturelle de la presqu’île est une savane arbustive, mais elle a beaucoup reculé sous l’effet de l’urbanisation. Il reste des arbres le long de la corniche, des **filaos** plantés sur les dunes pour les fixer, des **cocotiers** et des **manguiers** dans les Niayes. Plus au sud, la réserve de Bandia protège des baobabs, des acacias et des animaux sauvages.",
+            "L’eau douce provient surtout de la **nappe phréatique**, une réserve d’eau souterraine proche de la surface, et de forages. Mais la nappe est menacée : elle est parfois polluée par les eaux usées, et le **sel de la mer** peut s’y infiltrer quand on la pompe trop. Dans les Niayes, les maraîchers creusent des puits peu profonds, ce qui montre le lien entre l’eau, le sol et l’agriculture."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Des risques naturels : inondations et érosion",
+          "contenu": [
+            "Le milieu physique de Dakar présente aussi des risques. Pendant l’hivernage, de fortes pluies tombent en peu de temps. Comme les cuvettes de la banlieue sont basses et que la nappe d’eau est proche de la surface, l’eau ne s’infiltre plus et monte dans les rues et dans les maisons : ce sont les **inondations**. Elles touchent chaque année des quartiers de Pikine, de Guédiawaye et de Keur Massar : des familles doivent alors quitter leur logement, et les enfants peuvent manquer l’école pendant plusieurs jours.",
+            "Sur le littoral, la mer ronge certaines plages et certaines falaises : c’est l’**érosion côtière**. Elle menace des maisons, des routes et des villages de pêcheurs, par exemple à Rufisque et à Bargny. Pour mieux se protéger, il faut tenir compte du relief et de l’eau avant de construire, éviter les zones basses, drainer les eaux de pluie et protéger les dunes et la végétation."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Relief et côtes",
+      "enonce": "Cite deux lieux de la région de Dakar au relief élevé ou rocheux et deux lieux au littoral sableux.",
+      "corrige_etapes": [
+        "Relief élevé ou rocheux : les Mamelles à Ouakam, le cap Manuel, la corniche ou la pointe des Almadies.",
+        "Littoral sableux : les plages de Yoff, de Ngor ou de Rufisque.",
+        "Le relief reste bas : presque partout, l’altitude est inférieure à 100 mètres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les vents",
+      "enonce": "Complète le tableau : alizé maritime ou harmattan ? a) vent frais venu de l’océan ; b) vent sec venu du désert ; c) vent qui adoucit les températures de Dakar ; d) vent qui apporte une brume de poussière.",
+      "corrige_etapes": [
+        "a) Alizé maritime : il est frais et humide, venu de l’océan.",
+        "b) Harmattan : il vient du désert du Sahara et il est sec.",
+        "c) Alizé maritime : il rafraîchit la presqu’île presque toute l’année. d) Harmattan : il transporte de la poussière en saison sèche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les Niayes",
+      "enonce": "Que sont les Niayes ? Cite deux légumes qu’on y cultive et explique pourquoi on peut les cultiver.",
+      "corrige_etapes": [
+        "Les Niayes sont des cuvettes humides situées entre des dunes, le long de la Grande Côte.",
+        "On y cultive des oignons, des tomates, des choux ou des carottes.",
+        "La nappe d’eau est proche de la surface et le sol est riche : le maraîchage est donc possible presque toute l’année."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Lire des températures",
+      "enonce": "À Dakar, la température moyenne est de 24 °C en janvier et de 29 °C en septembre. À Kaffrine, elle est de 27 °C en janvier et de 30 °C en septembre. 1) Calcule l’écart entre janvier et septembre à Dakar. 2) Même question à Kaffrine. 3) Que remarques-tu ?",
+      "corrige_etapes": [
+        "1) À Dakar : $29 - 24 = 5$ °C d’écart.",
+        "2) À Kaffrine : $30 - 27 = 3$ °C d’écart.",
+        "3) Dakar est plus fraîche en janvier à cause de l’alizé maritime ; les écarts sont des moyennes et ne montrent pas tous les jours chauds ou frais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le lac Rose",
+      "enonce": "Le lac Rose est un lac très salé près de Dakar. 1) Pourquoi son eau est-elle salée ? 2) Quelle activité y pratique-t-on ? 3) Pourquoi cette activité est-elle utile ?",
+      "corrige_etapes": [
+        "1) Il est proche de l’océan et l’eau qui s’y évapore laisse beaucoup de sel ; sa concentration en sel est très élevée.",
+        "2) On y récolte du sel : des ouvriers prélèvent le sel du fond du lac.",
+        "3) Le sel sert à la cuisine et à la conservation du poisson, et la récolte donne un revenu à de nombreuses familles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le milieu physique de Dakar",
+      "enonce": "Sujet : a) Décris le relief de la presqu’île du Cap-Vert. b) Pourquoi le climat de Dakar est-il plus doux que celui de l’intérieur ? c) Distingue l’alizé maritime de l’harmattan. d) Pourquoi les Niayes sont-elles utiles aux habitants de Dakar ?",
+      "corrige_etapes": [
+        "a) Le relief est bas : des collines volcaniques comme les Mamelles, des côtes rocheuses et sableuses, des dunes et des cuvettes.",
+        "b) L’océan et l’alizé maritime rafraîchissent l’air et le rendent plus humide.",
+        "c) L’alizé est frais et humide, il vient de l’océan ; l’harmattan est chaud et sec, il vient du désert.",
+        "d) Les Niayes sont fertiles et humides : on y cultive des légumes qui approvisionnent Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les Mamelles sont :",
+      "options": [
+        "des collines volcaniques",
+        "des îles",
+        "des plages",
+        "des lacs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles se trouvent à Ouakam."
+    },
+    {
+      "question": "Le relief de la presqu’île est :",
+      "options": [
+        "bas",
+        "très élevé",
+        "couvert de glaciers",
+        "montagneux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins de 100 mètres presque partout."
+    },
+    {
+      "question": "L’alizé maritime est un vent :",
+      "options": [
+        "frais et humide",
+        "chaud et sec",
+        "glacial",
+        "sans effet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il vient de l’océan."
+    },
+    {
+      "question": "L’harmattan souffle surtout :",
+      "options": [
+        "en saison sèche",
+        "en hivernage",
+        "jamais",
+        "seulement la nuit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il vient du désert."
+    },
+    {
+      "question": "Les pluies à Dakar tombent surtout :",
+      "options": [
+        "de juillet à octobre",
+        "de décembre à février",
+        "en avril",
+        "toute l’année"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’hivernage."
+    },
+    {
+      "question": "La Grande Côte va de Dakar à :",
+      "options": [
+        "Saint-Louis",
+        "Ziguinchor",
+        "Tambacounda",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Niayes la longent."
+    },
+    {
+      "question": "Le lac Rose est célèbre pour :",
+      "options": [
+        "son eau très salée",
+        "ses poissons géants",
+        "sa glace",
+        "son volcan"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y récolte du sel."
+    },
+    {
+      "question": "Le filao est planté sur les dunes pour :",
+      "options": [
+        "les fixer",
+        "les agrandir",
+        "les brûler",
+        "les vendre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ses racines retiennent le sable."
+    },
+    {
+      "question": "La nappe phréatique est :",
+      "options": [
+        "une réserve d’eau souterraine",
+        "un lac de surface",
+        "un fleuve",
+        "un puits en métal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est proche de la surface à Pikine."
+    },
+    {
+      "question": "Les cuvettes de Pikine sont :",
+      "options": [
+        "basses, avec une nappe proche",
+        "très hautes",
+        "couvertes de forêt",
+        "des îles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles sont sujettes aux inondations."
+    },
+    {
+      "question": "Dakar est plus fraîche que l’intérieur grâce :",
+      "options": [
+        "à l’océan",
+        "au désert",
+        "aux montagnes",
+        "aux glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’océan adoucit les températures."
+    }
+  ],
+  "fiche_memo": [
+    "Relief bas : les Mamelles (collines volcaniques) sont le point le plus haut, environ 105 m.",
+    "Côtes rocheuses (Almadies, corniche) et plages sableuses (Yoff, Rufisque).",
+    "Les Niayes : cuvettes humides entre les dunes, maraîchage, de Dakar à Saint-Louis.",
+    "Climat sahélien adouci par l’alizé maritime : saison fraîche en décembre–février.",
+    "Hivernage de juillet à octobre : environ 400 à 500 mm de pluie.",
+    "Nappe phréatique proche de la surface dans les cuvettes de la banlieue."
+  ],
+  "lexique": [
+    {
+      "terme": "Alizé maritime",
+      "definition": "Vent frais et humide venu de l’océan."
+    },
+    {
+      "terme": "Harmattan",
+      "definition": "Vent chaud, sec et poussiéreux venu du désert."
+    },
+    {
+      "terme": "Niayes",
+      "definition": "Cuvettes humides entre des dunes du littoral nord."
+    },
+    {
+      "terme": "Nappe phréatique",
+      "definition": "Réserve d’eau souterraine proche de la surface."
+    },
+    {
+      "terme": "Dune",
+      "definition": "Colline de sable formée par le vent."
+    },
+    {
+      "terme": "Littoral",
+      "definition": "Zone de contact entre la terre et la mer."
+    },
+    {
+      "terme": "Maraîchage",
+      "definition": "Culture de légumes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’alizé maritime ?",
+      "back": "Un vent frais et humide venu de l’océan, qui adoucit Dakar."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’harmattan ?",
+      "back": "Un vent chaud, sec et poussiéreux venu du désert."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où sont les Mamelles ?",
+      "back": "À Ouakam, ce sont des collines volcaniques."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont les Niayes ?",
+      "back": "Des cuvettes humides et fertiles entre des dunes, au nord de Dakar."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Combien de pluie tombe à Dakar par an ?",
+      "back": "Environ 400 à 500 mm, de juillet à octobre."
+    },
+    {
+      "tag": "Lieu",
+      "front": "De quoi le lac Rose est-il célèbre ?",
+      "back": "Pour son eau très salée et l’extraction du sel."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Dakar et le littoral central",
+  "resume_court": "Décrire le relief, les côtes, le climat adouci par l’océan et la végétation de la région de Dakar et des Niayes, expliquer le rôle de l’alizé maritime et de la nappe d’eau proche de la surface, et lire un tableau de températures.",
+  "schemas": [
+    {
+      "id": "6g-10-physique",
+      "titre": "Le milieu physique de Dakar et des Niayes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du milieu physique de Dakar : côtes rocheuses et collines volcaniques des Mamelles, plages sableuses, dunes et cuvettes des Niayes, climat adouci par l’alizé maritime, lac Rose et nappe phréatique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le milieu physique de Dakar et du littoral central</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relief et côtes</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mamelles : collines volcaniques</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">falaises du cap Manuel</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plages de sable</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dunes et cuvettes des Niayes</text><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">altitude faible, moins de 105 m</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Climat</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sahélien adouci par l’océan</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">alizé maritime : vent frais</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pluies : juillet à octobre</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 400 à 500 mm par an</text><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">saison fraîche : décembre à février</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Eau et végétation</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nappe peu profonde</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lac Rose : eau très salée</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">filaos et cocotiers</text><text x=\"593\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maraîchage dans les Niayes</text><text x=\"593\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">baobabs de Bandia au sud</text>\n  <rect x=\"20\" y=\"188\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Alizé maritime = vent venu de l’océan</text><text x=\"185\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">humide, frais, il adoucit la chaleur</text>\n  <rect x=\"370\" y=\"188\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Harmattan = vent chaud et sec du désert</text><text x=\"535\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">il souffle surtout en saison sèche</text>\n  <rect x=\"20\" y=\"266\" width=\"680\" height=\"48\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"287\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les Niayes : des cuvettes humides entre les dunes, fertiles pour les légumes</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Dakar jusqu’à Saint-Louis, le long de la Grande Côte</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un relief bas, avec les collines volcaniques des Mamelles et des côtes rocheuses ou sableuses."
+        },
+        {
+          "num": 2,
+          "label": "Un climat sahélien adouci par l’alizé maritime, avec des pluies de juillet à octobre."
+        },
+        {
+          "num": 3,
+          "label": "Les Niayes : cuvettes humides et fertiles entre les dunes, de Dakar à Saint-Louis."
+        }
+      ]
+    }
+  ]
+}

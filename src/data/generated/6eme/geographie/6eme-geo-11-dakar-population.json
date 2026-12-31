@@ -1,0 +1,458 @@
+{
+  "id": "6eme-geo-11-dakar-population",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 11,
+  "titre_chapitre": "La population",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Montrer la concentration de la population à Dakar.",
+    "Calculer et comparer des densités de population.",
+    "Citer les groupes qui composent la population dakaroise.",
+    "Expliquer les causes et les effets de la croissance urbaine."
+  ],
+  "prerequis": [
+    "Savoir calculer une densité de population.",
+    "Connaître l’exode rural."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La densité de population se calcule :",
+      "options": [
+        "habitants ÷ superficie",
+        "superficie ÷ habitants",
+        "habitants × superficie",
+        "habitants − superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’exprime en hab./km²."
+    },
+    {
+      "question": "Les premiers habitants de la presqu’île du Cap-Vert sont :",
+      "options": [
+        "les Lébous",
+        "les Bédiks",
+        "les Bassaris",
+        "les Maures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils vivent à Yoff, Ngor, Ouakam."
+    },
+    {
+      "question": "Beaucoup de Sénégalais viennent à Dakar pour :",
+      "options": [
+        "trouver du travail",
+        "cultiver l’arachide",
+        "garder les troupeaux",
+        "cueillir la gomme"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’exode rural."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La région la plus peuplée du pays",
+      "introduction": [
+        "Si l’on regarde une carte de la population du Sénégal, une tache sombre apparaît à l’extrémité ouest : la région de Dakar. Sur une toute petite surface, elle rassemble près du quart de tous les habitants du pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une concentration exceptionnelle",
+          "contenu": [
+            "La région de Dakar compte environ **4 millions d’habitants**, alors que le Sénégal en compte environ 18 millions. Elle représente donc près d’un Sénégalais sur quatre, sur à peine 0,3 % du territoire. Cette concentration est l’un des grands traits de la géographie du pays : la population se tasse sur le littoral occidental et vide une grande partie de l’intérieur, comme le Ferlo ou l’est.",
+            "Pour mesurer cette concentration, on calcule la **densité de population**. À Dakar, elle dépasse **7 000 habitants par km²** en moyenne, et elle est encore beaucoup plus forte dans certaines communes de banlieue, comme Pikine ou Guédiawaye, où plusieurs dizaines de milliers de personnes vivent sur un seul km². À titre de comparaison, la moyenne du Sénégal est d’environ 90 habitants par km²."
+          ],
+          "attention": "Méthode et pièges fréquents : une densité se calcule toujours avec la superficie en km², pas en mètres. Arrondis le résultat à l’unité et donne l’unité hab./km². N’oublie pas qu’une densité est une moyenne : à Dakar, le Plateau et la banlieue ne sont pas peuplés de la même manière.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la densité de Dakar",
+              "enonce": "La région de Dakar compte 4 000 000 habitants sur 550 km². Calcule sa densité, arrondie à l’unité.",
+              "etapes": [
+                "On écrit la formule : densité = habitants ÷ superficie.",
+                "On calcule : $4\\,000\\,000 \\div 550 \\approx 7\\,273$."
+              ],
+              "conclusion": "La densité de Dakar est d’environ 7 273 habitants par km², soit environ 80 fois la moyenne du pays."
+            }
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une population jeune et diverse",
+          "contenu": [
+            "Les premiers habitants de la presqu’île sont les **Lébous**, qui vivent dans les anciens villages de pêcheurs comme Yoff, Ngor, Ouakam ou Hann. Aujourd’hui, ils sont minoritaires dans la ville. Les **Wolofs** forment le groupe le plus nombreux, suivis des **Sérères**, des **Peuls**, des **Toucouleurs**, des **Diolas** et de personnes venues de toutes les régions du pays. À ces Sénégalais s’ajoutent des communautés étrangères : Guinéens, Maliens, Libanais, Français, Chinois et d’autres.",
+            "La population de Dakar est aussi **très jeune** : une grande partie des habitants a moins de 25 ans. Cette jeunesse est une chance, car elle apporte de l’énergie et de la créativité. Mais elle pose des défis : il faut construire des écoles, des hôpitaux et surtout créer des emplois pour tous ces jeunes."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Vivre ensemble dans une grande ville",
+          "contenu": [
+            "Cette diversité se voit dans les langues et dans les religions. Le **wolof** est la langue de la rue, du marché et des transports ; le **français** est la langue de l’administration et de l’école ; beaucoup d’habitants parlent aussi pulaar, sérère, diola ou une langue étrangère. La grande majorité des Dakarois sont musulmans, mais il existe aussi une communauté chrétienne importante, avec la cathédrale du Souvenir africain. Les familles de religions différentes sont souvent voisines et participent aux fêtes les unes des autres, comme la Korité, la Tabaski ou Noël.",
+            "Ce vivre-ensemble est l’une des fiertés de la ville : on parle de **teranga**, c’est-à-dire d’hospitalité. Mais l’agrandissement de Dakar met cet équilibre à l’épreuve, car la ville doit offrir à chacun un logement, un travail et un espace de rencontre : places publiques, terrains de sport, marchés, écoles."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-11-population"
+      ]
+    },
+    {
+      "titre": "Pourquoi Dakar grandit si vite",
+      "introduction": [
+        "Dakar comptait moins de 400 000 habitants au moment de l’indépendance, en 1960. Elle a été multipliée par dix en soixante ans. Comment l’expliquer ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les causes de la croissance",
+          "contenu": [
+            "La croissance de Dakar vient d’abord des **naissances** : les familles sont nombreuses et les progrès de la santé ont fait baisser la mortalité. Mais elle vient surtout des **migrations**. Des habitants de toutes les régions arrivent à Dakar à la recherche d’un emploi, d’une université ou de soins de santé : c’est l’**exode rural**, aggravé par les sécheresses et par l’épuisement des sols dans le Bassin arachidier. D’autres viennent des pays voisins, car Dakar est un grand pôle d’emplois de toute l’Afrique de l’Ouest.",
+            "Dakar concentre en effet les administrations, les entreprises, les banques, le port, les universités et les grands hôpitaux. Quand une famille veut scolariser ses enfants, se soigner ou trouver du travail, la capitale apparaît souvent comme la meilleure solution. Cette attraction se renforce elle-même : plus la ville grandit, plus elle attire."
+          ],
+          "tableau": {
+            "titre": "Pourquoi vient-on à Dakar ?",
+            "headers": [
+              "Motif",
+              "Exemple",
+              "Origine des migrants"
+            ],
+            "rows": [
+              [
+                "Travail",
+                "Commerce, port, construction, services",
+                "Toutes les régions du Sénégal"
+              ],
+              [
+                "Études",
+                "Universités, grandes écoles",
+                "Régions et pays voisins"
+              ],
+              [
+                "Santé",
+                "Grands hôpitaux de la capitale",
+                "Régions éloignées"
+              ],
+              [
+                "Fuite des difficultés rurales",
+                "Sécheresses, sols épuisés",
+                "Bassin arachidier, Ferlo, vallée"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les conséquences de la croissance urbaine",
+          "contenu": [
+            "La croissance rapide de Dakar a des conséquences visibles. Les quartiers s’étendent vers l’est : Pikine, Guédiawaye, Keur Massar et Rufisque se sont remplis de maisons, parfois construites sans autorisation dans des zones basses. On parle d’**étalement urbain**. Les routes sont saturées, les transports en commun insuffisants, les logements chers et les écoles surchargées. Beaucoup de jeunes travaillent dans le **secteur informel**, c’est-à-dire dans de petits commerces ou services sans contrat ni protection sociale, comme les vendeurs ambulants ou les conducteurs de moto-taxis.",
+            "Mais la ville offre aussi des chances : des marchés animés comme Sandaga, des musiques, des artistes, des universités, des entreprises. Beaucoup d’habitants envoient de l’argent à leurs familles restées dans les régions. Les autorités essaient d’organiser cette croissance en construisant de nouvelles villes comme Diamniadio, pour décongestionner le centre."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Peuples de Dakar",
+      "enonce": "Cite le peuple qui occupait la presqu’île avant la ville moderne et trois autres groupes présents à Dakar. Cite aussi un quartier où vivent les Lébous.",
+      "corrige_etapes": [
+        "Le peuple d’origine est celui des Lébous, des pêcheurs installés sur la presqu’île.",
+        "On trouve aussi des Wolofs, des Sérères, des Peuls, des Toucouleurs et des Diolas, ainsi que des communautés étrangères.",
+        "Les villages lébous comme Yoff, Ngor, Ouakam ou Hann existent encore à l’intérieur de l’agglomération."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer une densité",
+      "enonce": "Pikine compte 1 000 000 habitants sur 70 km². Calcule sa densité, arrondie à l’unité.",
+      "corrige_etapes": [
+        "On écrit la formule : densité = nombre d’habitants ÷ superficie.",
+        "On calcule : $1\\,000\\,000 \\div 70 \\approx 14\\,286$.",
+        "La densité de Pikine est d’environ 14 286 habitants par km², bien plus que la moyenne de la région de Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Causes de l’arrivée à Dakar",
+      "enonce": "Cite trois raisons qui poussent des Sénégalais des autres régions à s’installer à Dakar.",
+      "corrige_etapes": [
+        "Chercher du travail dans le commerce, le port, les services ou le bâtiment.",
+        "Faire des études dans les universités et les grandes écoles.",
+        "Se soigner dans les grands hôpitaux, ou fuir les difficultés agricoles des campagnes (sols épuisés, pluies irrégulières)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer deux régions",
+      "enonce": "La région de Dakar compte 4 000 000 habitants sur 550 km². La région de Matam compte 700 000 habitants sur 29 000 km². 1) Calcule les deux densités (arrondies à l’unité). 2) Combien de fois la première est-elle plus forte que la seconde ? 3) Propose une explication.",
+      "corrige_etapes": [
+        "1) Dakar : $4\\,000\\,000 \\div 550 \\approx 7\\,273$ hab./km². Matam : $700\\,000 \\div 29\\,000 \\approx 24$ hab./km².",
+        "2) Le rapport est d’environ $7\\,273 \\div 24 \\approx 300$ : Dakar est environ 300 fois plus dense que Matam.",
+        "3) Dakar est une capitale avec un port, des emplois et des services ; Matam est une région sèche, éloignée, faiblement équipée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une croissance rapide",
+      "enonce": "Dakar comptait environ 400 000 habitants en 1960 et environ 4 000 000 aujourd’hui. 1) Par combien la population a-t-elle été multipliée ? 2) Quelles causes expliquent cette croissance ? 3) Cite un problème qui en résulte.",
+      "corrige_etapes": [
+        "1) $4\\,000\\,000 \\div 400\\,000 = 10$ : la population a été multipliée par 10.",
+        "2) Les naissances nombreuses et surtout l’arrivée de migrants venus des régions et de l’étranger.",
+        "3) Les embouteillages, le manque de logements, le chômage des jeunes ou les inondations dans les quartiers construits en zone basse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la population de Dakar",
+      "enonce": "Sujet : a) Pourquoi dit-on que Dakar est très peuplée ? b) Cite deux peuples qui y vivent. c) Explique deux causes de la croissance de la ville. d) Donne deux conséquences de cette croissance.",
+      "corrige_etapes": [
+        "a) Elle compte environ 4 millions d’habitants sur 550 km², soit près d’un Sénégalais sur quatre, et une densité d’environ 7 300 hab./km².",
+        "b) Les Lébous, premiers habitants, et les Wolofs, ainsi que des Sérères ou des Peuls.",
+        "c) Les naissances nombreuses, et les migrations de personnes venues chercher du travail, des études ou des soins.",
+        "d) L’étalement urbain avec des quartiers construits en zone inondable, et des embouteillages ou du chômage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La région de Dakar abrite environ :",
+      "options": [
+        "un quart des Sénégalais",
+        "un centième des Sénégalais",
+        "la moitié des Sénégalais",
+        "personne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 4 millions d’habitants."
+    },
+    {
+      "question": "Les premiers habitants de la presqu’île sont :",
+      "options": [
+        "les Lébous",
+        "les Bassaris",
+        "les Maures",
+        "les Bédiks"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils pratiquent la pêche."
+    },
+    {
+      "question": "4 000 000 hab. sur 550 km² donnent environ :",
+      "options": [
+        "7 300 hab./km²",
+        "730 hab./km²",
+        "73 hab./km²",
+        "7 hab./km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4\\,000\\,000 \\div 550 \\approx 7\\,273$."
+    },
+    {
+      "question": "La population de Dakar est surtout :",
+      "options": [
+        "jeune",
+        "très âgée",
+        "nulle",
+        "nomade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup de moins de 25 ans."
+    },
+    {
+      "question": "L’exode rural est le départ :",
+      "options": [
+        "des campagnes vers les villes",
+        "des villes vers les campagnes",
+        "vers la mer",
+        "vers l’espace"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup vont à Dakar."
+    },
+    {
+      "question": "L’étalement urbain est :",
+      "options": [
+        "l’extension de la ville vers l’extérieur",
+        "la fermeture de la ville",
+        "la baisse de la population",
+        "un type de vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pikine, Guédiawaye, Keur Massar."
+    },
+    {
+      "question": "Le secteur informel regroupe :",
+      "options": [
+        "de petits métiers sans contrat",
+        "les grandes banques",
+        "les ministères",
+        "les universités"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vendeurs ambulants, moto-taxis."
+    },
+    {
+      "question": "Une nouvelle ville construite pour décongestionner Dakar est :",
+      "options": [
+        "Diamniadio",
+        "Matam",
+        "Podor",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se trouve à l’est de la région."
+    },
+    {
+      "question": "En 1960, Dakar comptait environ :",
+      "options": [
+        "400 000 habitants",
+        "4 millions d’habitants",
+        "40 habitants",
+        "40 millions d’habitants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a été multipliée par dix."
+    },
+    {
+      "question": "Les migrants envoient souvent :",
+      "options": [
+        "de l’argent à leur famille",
+        "de la neige",
+        "du pétrole",
+        "des glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cet argent aide les villages."
+    },
+    {
+      "question": "La densité moyenne du Sénégal est d’environ :",
+      "options": [
+        "90 hab./km²",
+        "7 000 hab./km²",
+        "9 hab./km²",
+        "90 000 hab./km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bien plus faible que celle de Dakar."
+    }
+  ],
+  "fiche_memo": [
+    "Dakar compte environ 4 millions d’habitants : près d’un quart des Sénégalais, sur 0,3 % du territoire.",
+    "Densité de Dakar : environ 7 300 hab./km², contre environ 90 pour tout le Sénégal.",
+    "Premiers habitants : les Lébous ; aujourd’hui, Wolofs, Sérères, Peuls, Diolas et étrangers.",
+    "La population est jeune : beaucoup de moins de 25 ans.",
+    "Causes de la croissance : naissances et migrations (travail, études, santé).",
+    "Conséquences : étalement urbain, embouteillages, logement cher, secteur informel."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre moyen d’habitants par km²."
+    },
+    {
+      "terme": "Lébous",
+      "definition": "Pêcheurs, premiers habitants de la presqu’île du Cap-Vert."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des habitants des campagnes vers les villes."
+    },
+    {
+      "terme": "Étalement urbain",
+      "definition": "Extension de la ville vers sa périphérie."
+    },
+    {
+      "terme": "Secteur informel",
+      "definition": "Petits métiers sans contrat ni protection sociale."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement de personnes d’un lieu à un autre."
+    },
+    {
+      "terme": "Croissance urbaine",
+      "definition": "Augmentation de la population et de la surface d’une ville."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle part des Sénégalais vit dans la région de Dakar ?",
+      "back": "Environ un quart, soit environ 4 millions d’habitants."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on la densité ?",
+      "back": "Habitants ÷ superficie en km²."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Qui sont les Lébous ?",
+      "back": "Les pêcheurs premiers habitants de la presqu’île du Cap-Vert."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’étalement urbain ?",
+      "back": "L’extension de la ville vers sa périphérie."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le secteur informel ?",
+      "back": "Les petits métiers sans contrat ni protection sociale."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle ville nouvelle décongestionne Dakar ?",
+      "back": "Diamniadio."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Dakar et le littoral central",
+  "resume_court": "Expliquer pourquoi la région de Dakar est la plus peuplée du Sénégal, calculer et comparer des densités, présenter la diversité des habitants et les causes de la croissance urbaine rapide.",
+  "schemas": [
+    {
+      "id": "6g-11-population",
+      "titre": "La population de la région de Dakar",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population de Dakar : un quart des Sénégalais sur moins de 0,3 % du territoire, densité d’environ 7 000 habitants par km², peuples lébous, wolofs et autres, migrations venues des régions et de l’étranger\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population de la région de Dakar</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un quart des Sénégalais</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 4 millions d’habitants</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sur environ 550 km²</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">moins de 0,3 % du territoire</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Densité très élevée</text><text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">habitants ÷ superficie</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">4 000 000 ÷ 550 ≈ 7 300 hab./km²</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">contre environ 90 hab./km² au Sénégal</text>\n  <rect x=\"20\" y=\"166\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Peuples</text><text x=\"127\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lébous : premiers habitants</text><text x=\"127\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs, Sérères, Peuls,</text><text x=\"127\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diolas, Toucouleurs…</text>\n  <rect x=\"253\" y=\"166\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">D’où viennent-ils ?</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exode rural des régions</text><text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">migrants d’Afrique de l’Ouest</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">étrangers : Europe, Asie</text>\n  <rect x=\"486\" y=\"166\" width=\"214\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une ville jeune</text><text x=\"593\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup d’enfants</text><text x=\"593\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et de jeunes adultes</text><text x=\"593\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">besoin d’écoles et d’emplois</text>\n  <rect x=\"20\" y=\"282\" width=\"680\" height=\"34\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Une croissance rapide : l’agglomération s’étend vers Pikine, Guédiawaye, Keur Massar et Rufisque</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Environ 4 millions d’habitants sur 550 km² : près d’un Sénégalais sur quatre."
+        },
+        {
+          "num": 2,
+          "label": "Une densité d’environ 7 300 habitants par km², très supérieure à la moyenne du pays."
+        },
+        {
+          "num": 3,
+          "label": "Une croissance rapide, due aux naissances et surtout aux migrations."
+        }
+      ]
+    }
+  ]
+}

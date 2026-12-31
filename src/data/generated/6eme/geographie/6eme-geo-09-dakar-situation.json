@@ -1,0 +1,458 @@
+{
+  "id": "6eme-geo-09-dakar-situation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 9,
+  "titre_chapitre": "La situation de Dakar",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Situer Dakar et la presqu’île du Cap-Vert sur une carte.",
+    "Citer les limites de la région de Dakar.",
+    "Calculer une distance à partir de l’échelle d’une carte.",
+    "Expliquer l’avantage de la position de Dakar."
+  ],
+  "prerequis": [
+    "Savoir lire les quatre éléments d’une carte.",
+    "Connaître la situation du Bassin arachidier."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La région de Dakar est située :",
+      "options": [
+        "sur une presqu’île de l’océan Atlantique",
+        "au bord du fleuve Gambie",
+        "dans la savane de l’est",
+        "dans le désert du nord"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la presqu’île du Cap-Vert."
+    },
+    {
+      "question": "L’océan borde Dakar :",
+      "options": [
+        "à l’ouest, au nord et au sud",
+        "seulement à l’est",
+        "nulle part",
+        "seulement au centre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seule la partie est touche une autre région."
+    },
+    {
+      "question": "Sur une carte à l’échelle 1 cm = 5 km, 3 cm représentent :",
+      "options": [
+        "15 km",
+        "8 km",
+        "2 km",
+        "53 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 \\times 5 = 15$ km."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Localiser Dakar",
+      "introduction": [
+        "Dakar est la capitale du Sénégal. C’est aussi la plus petite région du pays par sa superficie, mais la plus peuplée et la plus active. Pour comprendre pourquoi, il faut d’abord la situer précisément : où se trouve-t-elle, quelles sont ses limites, et comment la repérer sur une carte ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La presqu’île du Cap-Vert",
+          "contenu": [
+            "La région de Dakar occupe la **presqu’île du Cap-Vert**, une avancée de terre qui s’enfonce dans l’**océan Atlantique**, à l’extrémité ouest du Sénégal. Une presqu’île est une terre entourée d’eau de presque tous les côtés, sauf un. Ici, l’océan borde la région au nord, à l’ouest et au sud ; seule la partie est est reliée au reste du pays, du côté de la région de **Thiès**.",
+            "À l’extrémité de la presqu’île se trouve la **pointe des Almadies**, qui est le point le plus à l’ouest de toute l’Afrique continentale. Au large de Dakar, l’**île de Gorée** rappelle l’histoire de la traite des esclaves et attire de nombreux visiteurs. La région s’étend sur environ 550 km² : c’est très peu, moins de 0,3 % de la superficie du Sénégal, qui compte près de 197 000 km²."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les limites et les coordonnées",
+          "contenu": [
+            "Pour décrire la situation d’un lieu, on donne ses limites et ses coordonnées. Les limites de Dakar sont simples : l’océan Atlantique à l’ouest, au nord et au sud, et la région de Thiès à l’est. Les **coordonnées géographiques** permettent de la placer avec précision : Dakar se trouve à environ 14° 40′ de latitude nord et 17° 30′ de longitude ouest. La **latitude** mesure la distance à l’équateur, vers le nord ou vers le sud ; la **longitude** mesure la distance par rapport au méridien de Greenwich, vers l’est ou vers l’ouest.",
+            "La région compte plusieurs grandes villes qui se touchent presque : **Dakar** au centre et à la pointe, **Pikine** et **Guédiawaye** en banlieue, **Keur Massar** plus à l’est, et **Rufisque**, ville ancienne au bord de l’océan, à l’entrée de la presqu’île. On parle d’**agglomération** pour désigner cet ensemble de villes collées les unes aux autres."
+          ],
+          "attention": "Méthode et pièges fréquents : pour une distance, mesure avec la règle en centimètres, puis multiplie par la valeur d’un centimètre. N’oublie pas l’unité du résultat. Ne confonds pas latitude (nord ou sud) et longitude (est ou ouest), et ne confonds pas la presqu’île du Cap-Vert (le lieu) avec la ville de Dakar (la capitale).",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance sur une carte",
+              "enonce": "Sur une carte à l’échelle 1 cm pour 5 km, la distance entre Dakar-Plateau et Rufisque mesure 5 cm. Quelle est la distance réelle ?",
+              "etapes": [
+                "On lit l’échelle : 1 cm sur la carte représente 5 km sur le terrain.",
+                "On multiplie la mesure par l’échelle : $5 \\times 5 = 25$."
+              ],
+              "conclusion": "Dakar-Plateau est à environ 25 km de Rufisque à vol d’oiseau. Par la route, le trajet est un peu plus long."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Du village lébou à la capitale",
+          "contenu": [
+            "Avant de devenir une capitale, la presqu’île était habitée par les **Lébous**, un peuple de pêcheurs et de cultivateurs installé dans des villages comme Ouakam, Yoff, Ngor ou Hann. Ces villages existent encore, au milieu de la ville moderne. À partir du milieu du XIXe siècle, les Français ont construit un port et une ville à la pointe de la presqu’île. Dakar est devenue en 1902 la capitale de l’Afrique occidentale française, puis, en 1960, la capitale du Sénégal indépendant.",
+            "La ville a donc grandi autour de son port et de ses fonctions de commandement. Aujourd’hui encore, le mot « Dakar » désigne à la fois la ville du Plateau, la région et toute l’agglomération, ce qui oblige à bien préciser de quel espace on parle. Cette histoire explique pourquoi le centre, le **Plateau**, concentre encore les ministères, les banques et les grandes entreprises, et pourquoi la ville s’est étendue ensuite vers l’intérieur de la presqu’île, le long des routes et du chemin de fer."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-09-situation"
+      ]
+    },
+    {
+      "titre": "Une position de carrefour",
+      "introduction": [
+        "La position de Dakar sur la côte occidentale de l’Afrique n’est pas un hasard : elle explique en grande partie l’histoire et le rôle de la ville."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un site favorable : le port et la rade",
+          "contenu": [
+            "Dakar possède l’un des meilleurs ports naturels de la côte atlantique de l’Afrique, ce qui lui donne un avantage sur beaucoup de villes de la côte voisine, souvent bordées de plages ouvertes où les bateaux ne peuvent pas s’abriter. La presqu’île protège la rade des vents du large, ce qui permet aux navires de s’abriter et d’accoster. Dès le XIXe siècle, les Français ont choisi Dakar pour y construire un grand port, puis un chemin de fer vers l’intérieur, qui amenait l’arachide du Bassin arachidier jusqu’aux bateaux.",
+            "Aujourd’hui, le **port autonome de Dakar** est l’un des plus actifs d’Afrique de l’Ouest. Il sert non seulement au Sénégal, mais aussi aux pays enclavés comme le **Mali**, qui n’ont pas d’accès à la mer. Les camions et le train transportent leurs marchandises entre Dakar et Bamako."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un carrefour entre l’Afrique, l’Europe et l’Amérique",
+          "contenu": [
+            "Dakar est située sur les grandes routes maritimes et aériennes qui relient l’Afrique, l’Europe et l’Amérique. Elle est l’un des points d’Afrique les plus proches de l’Europe et du continent américain, ce qui raccourcit les trajets des navires et des avions. L’**aéroport international Blaise Diagne**, ouvert à Diass, accueille chaque année des millions de passagers.",
+            "Cette position fait de Dakar un grand carrefour de communications. Les routes nationales partent vers Saint-Louis, vers le Bassin arachidier, vers la Casamance et vers le Mali ; le **chemin de fer** et le **TER** (Train Express Régional) relient la ville aux banlieues et à Diamniadio. Les hôtels, les restaurants, les banques et les entreprises de transport profitent de ce passage continuel de voyageurs. Beaucoup d’organisations internationales y ont leur siège, et la ville accueille souvent de grandes rencontres, comme les Jeux olympiques de la jeunesse prévus en 2026."
+          ],
+          "tableau": {
+            "titre": "Les atouts de la situation de Dakar",
+            "headers": [
+              "Atout",
+              "Explication",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Presqu’île",
+                "Rade abritée des vents",
+                "Grand port naturel"
+              ],
+              [
+                "Ouest de l’Afrique",
+                "Proche de l’Europe et de l’Amérique",
+                "Routes maritimes et aériennes"
+              ],
+              [
+                "Capitale",
+                "Siège de l’État et des institutions",
+                "Concentration des emplois"
+              ],
+              [
+                "Carrefour",
+                "Routes, rail et aéroport",
+                "Échanges avec le Mali et la sous-région"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer Dakar",
+      "enonce": "Complète : Dakar est située sur la presqu’île du … , bordée à l’ouest par l’océan … , et reliée à l’est à la région de … .",
+      "corrige_etapes": [
+        "Dakar est située sur la presqu’île du Cap-Vert, à l’extrémité ouest du Sénégal.",
+        "Elle est bordée à l’ouest par l’océan Atlantique, et aussi au nord et au sud.",
+        "Elle est reliée à l’est à la région de Thiès, qui fait partie du Bassin arachidier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer une distance",
+      "enonce": "Sur une carte à l’échelle 1 cm = 5 km, la distance Dakar–Pikine mesure 3 cm. Quelle est la distance réelle ?",
+      "corrige_etapes": [
+        "On lit l’échelle : 1 cm sur la carte représente 5 km.",
+        "On calcule : $3 \\times 5 = 15$.",
+        "La distance réelle entre Dakar et Pikine est donc de 15 km à vol d’oiseau ; par la route, elle est un peu plus longue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Réponds par vrai ou faux et corrige si besoin : a) La pointe des Almadies est le point le plus à l’ouest de l’Afrique continentale. b) La région de Dakar est la plus grande du Sénégal. c) Rufisque est à l’entrée de la presqu’île.",
+      "corrige_etapes": [
+        "a) Vrai : la pointe des Almadies est l’extrémité ouest de l’Afrique continentale.",
+        "b) Faux : Dakar est la plus petite région par la superficie, environ 550 km².",
+        "c) Vrai : Rufisque est une ville ancienne située à l’est de la presqu’île."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Part de Dakar dans le Sénégal",
+      "enonce": "Le Sénégal mesure environ 197 000 km² et la région de Dakar environ 550 km². 1) Calcule le rapport 550 ÷ 197 000 en pourcentage, arrondi à 0,1 %. 2) Que remarques-tu ?",
+      "corrige_etapes": [
+        "1) $550 \\div 197\\,000 \\approx 0{,}0028$, soit environ 0,3 % du territoire.",
+        "2) Dakar est très petite par la superficie, mais elle concentre une très grande part de la population et des activités du pays.",
+        "Un petit espace peut donc avoir un très grand poids économique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un port pour le Mali",
+      "enonce": "Explique pourquoi le Mali utilise le port de Dakar et cite deux moyens de transport qui relient les deux pays.",
+      "corrige_etapes": [
+        "Le Mali est un pays enclavé : il n’a pas de côte ni de port, donc il doit passer par le port d’un pays voisin.",
+        "Dakar est le grand port le plus proche et le mieux équipé pour ses importations et ses exportations.",
+        "Les marchandises voyagent par camion sur la route Dakar–Bamako et par train sur la voie ferrée Dakar–Bamako."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : Dakar, une position de carrefour",
+      "enonce": "Sujet : a) Situe la région de Dakar (presqu’île, océan, région voisine). b) Donne sa superficie approximative. c) Cite deux avantages de la position de Dakar. d) Pourquoi Dakar est-elle un carrefour de transports ?",
+      "corrige_etapes": [
+        "a) Dakar est sur la presqu’île du Cap-Vert, bordée par l’océan Atlantique à l’ouest, au nord et au sud, et reliée à la région de Thiès à l’est.",
+        "b) Environ 550 km².",
+        "c) La rade abritée a permis de construire un grand port ; la proximité de l’Europe et de l’Amérique facilite les échanges.",
+        "d) Le port, l’aéroport, les routes nationales, le train et le TER s’y rejoignent et la relient au reste du pays et aux pays voisins."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La région de Dakar occupe :",
+      "options": [
+        "la presqu’île du Cap-Vert",
+        "la vallée du fleuve Sénégal",
+        "les collines de Kédougou",
+        "les îles du Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’extrémité ouest du pays."
+    },
+    {
+      "question": "L’océan qui borde Dakar est :",
+      "options": [
+        "l’océan Atlantique",
+        "l’océan Indien",
+        "l’océan Pacifique",
+        "l’océan Arctique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il borde toute la côte sénégalaise."
+    },
+    {
+      "question": "Le point le plus à l’ouest de l’Afrique continentale est :",
+      "options": [
+        "la pointe des Almadies",
+        "Saint-Louis",
+        "Kédougou",
+        "Tambacounda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se trouve à Dakar."
+    },
+    {
+      "question": "La région voisine de Dakar à l’est est :",
+      "options": [
+        "Thiès",
+        "Matam",
+        "Kolda",
+        "Sédhiou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle fait partie du Bassin arachidier."
+    },
+    {
+      "question": "La superficie de la région de Dakar est d’environ :",
+      "options": [
+        "550 km²",
+        "55 000 km²",
+        "5 km²",
+        "197 000 km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la plus petite région du pays."
+    },
+    {
+      "question": "Sur une carte à 1 cm = 5 km, 4 cm représentent :",
+      "options": [
+        "20 km",
+        "9 km",
+        "1 km",
+        "45 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 5 = 20$."
+    },
+    {
+      "question": "L’île de Gorée se trouve :",
+      "options": [
+        "au large de Dakar",
+        "en Casamance",
+        "au bord du fleuve Gambie",
+        "dans le Ferlo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est classée au patrimoine mondial."
+    },
+    {
+      "question": "Un pays enclavé est un pays :",
+      "options": [
+        "sans accès à la mer",
+        "entouré d’eau",
+        "très petit",
+        "sans habitants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Mali est enclavé."
+    },
+    {
+      "question": "Le TER relie Dakar à :",
+      "options": [
+        "Diamniadio",
+        "Ziguinchor",
+        "Matam",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le Train Express Régional."
+    },
+    {
+      "question": "La latitude mesure :",
+      "options": [
+        "la distance à l’équateur",
+        "la hauteur d’une montagne",
+        "la longueur d’un fleuve",
+        "l’âge d’une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle va vers le nord ou vers le sud."
+    },
+    {
+      "question": "Une agglomération est :",
+      "options": [
+        "un ensemble de villes collées les unes aux autres",
+        "un village isolé",
+        "un désert",
+        "un lac"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar, Pikine, Guédiawaye forment une agglomération."
+    }
+  ],
+  "fiche_memo": [
+    "Dakar est sur la presqu’île du Cap-Vert, bordée par l’océan Atlantique à l’ouest, au nord et au sud.",
+    "Elle est la plus petite région du Sénégal : environ 550 km².",
+    "La pointe des Almadies est le point le plus à l’ouest de l’Afrique continentale.",
+    "Distance réelle = mesure sur la carte × échelle.",
+    "Dakar possède un grand port naturel, un aéroport international, des routes, un chemin de fer et un TER.",
+    "Sa position en fait un carrefour entre l’Afrique, l’Europe et l’Amérique."
+  ],
+  "lexique": [
+    {
+      "terme": "Presqu’île",
+      "definition": "Terre entourée d’eau de presque tous les côtés."
+    },
+    {
+      "terme": "Rade",
+      "definition": "Plan d’eau abrité où les navires peuvent mouiller."
+    },
+    {
+      "terme": "Latitude",
+      "definition": "Distance à l’équateur, vers le nord ou le sud."
+    },
+    {
+      "terme": "Longitude",
+      "definition": "Distance au méridien de Greenwich, vers l’est ou l’ouest."
+    },
+    {
+      "terme": "Agglomération",
+      "definition": "Ensemble de villes qui se touchent."
+    },
+    {
+      "terme": "Pays enclavé",
+      "definition": "Pays qui n’a pas d’accès à la mer."
+    },
+    {
+      "terme": "Carrefour",
+      "definition": "Lieu où se croisent plusieurs voies de communication."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Sur quelle presqu’île se trouve Dakar ?",
+      "back": "La presqu’île du Cap-Vert."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel est le point le plus à l’ouest de l’Afrique continentale ?",
+      "back": "La pointe des Almadies."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on une distance réelle ?",
+      "back": "Mesure sur la carte × échelle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une presqu’île ?",
+      "back": "Une terre entourée d’eau de presque tous les côtés."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un pays enclavé ?",
+      "back": "Un pays sans accès à la mer, comme le Mali."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Quelle est la superficie de la région de Dakar ?",
+      "back": "Environ 550 km², la plus petite du Sénégal."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Dakar et le littoral central",
+  "resume_court": "Situer la région de Dakar sur une carte du Sénégal et de l’Afrique, décrire la presqu’île du Cap-Vert et ses limites, lire une échelle pour calculer des distances, et expliquer pourquoi la position de Dakar en fait un carrefour.",
+  "schemas": [
+    {
+      "id": "6g-09-situation",
+      "titre": "La situation de la région de Dakar",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de situation de la région de Dakar : la presqu’île du Cap-Vert entourée par l’océan Atlantique à l’ouest, au nord et au sud, avec la pointe des Almadies, Gorée, Pikine, Rufisque et la limite avec la région de Thiès à l’est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La région de Dakar : une presqu’île à l’ouest du Sénégal</text>\n  <rect x=\"20\" y=\"40\" width=\"300\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"170\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Océan Atlantique</text><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au nord, à l’ouest et au sud</text>\n  <rect x=\"60\" y=\"100\" width=\"220\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"170\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Presqu’île du Cap-Vert</text><text x=\"170\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almadies : pointe la plus à l’ouest</text><text x=\"170\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar-Plateau, Pikine, Guédiawaye</text><text x=\"170\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rufisque à l’est</text>\n  <rect x=\"340\" y=\"40\" width=\"360\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"520\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Région de Dakar</text><text x=\"520\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 550 km²</text><text x=\"520\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moins de 0,3 % du territoire</text>\n  <rect x=\"340\" y=\"130\" width=\"360\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Voisine à l’est : région de Thiès</text><text x=\"520\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bassin arachidier et Petite Côte</text><text x=\"520\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diamniadio : pôle d’urbanisation</text>\n  <rect x=\"20\" y=\"226\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Repères de la carte</text><text x=\"127\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">titre, orientation</text><text x=\"127\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">légende, échelle</text><text x=\"127\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">exemple : 1 cm = 5 km</text>\n  <rect x=\"253\" y=\"226\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Coordonnées approximatives</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 14° 40′ de latitude nord</text><text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 17° 30′ de longitude ouest</text>\n  <rect x=\"486\" y=\"226\" width=\"214\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un carrefour</text><text x=\"593\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port, aéroport, autoroute</text><text x=\"593\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar relie l’Afrique,</text><text x=\"593\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’Europe et l’Amérique</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La presqu’île du Cap-Vert est entourée par l’océan Atlantique sauf à l’est."
+        },
+        {
+          "num": 2,
+          "label": "La région de Dakar est la plus petite du Sénégal : environ 550 km²."
+        },
+        {
+          "num": 3,
+          "label": "Sa position en fait un carrefour entre l’Afrique, l’Europe et l’Amérique."
+        }
+      ]
+    }
+  ]
+}

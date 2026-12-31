@@ -164634,6 +164634,2759 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-geo-09-dakar-situation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 9,
+    "titre_chapitre": "La situation de Dakar",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Situer Dakar et la presqu’île du Cap-Vert sur une carte.",
+      "Citer les limites de la région de Dakar.",
+      "Calculer une distance à partir de l’échelle d’une carte.",
+      "Expliquer l’avantage de la position de Dakar."
+    ],
+    "prerequis": [
+      "Savoir lire les quatre éléments d’une carte.",
+      "Connaître la situation du Bassin arachidier."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La région de Dakar est située :",
+        "options": [
+          "sur une presqu’île de l’océan Atlantique",
+          "au bord du fleuve Gambie",
+          "dans la savane de l’est",
+          "dans le désert du nord"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la presqu’île du Cap-Vert."
+      },
+      {
+        "question": "L’océan borde Dakar :",
+        "options": [
+          "à l’ouest, au nord et au sud",
+          "seulement à l’est",
+          "nulle part",
+          "seulement au centre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seule la partie est touche une autre région."
+      },
+      {
+        "question": "Sur une carte à l’échelle 1 cm = 5 km, 3 cm représentent :",
+        "options": [
+          "15 km",
+          "8 km",
+          "2 km",
+          "53 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 \\times 5 = 15$ km."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Localiser Dakar",
+        "introduction": [
+          "Dakar est la capitale du Sénégal. C’est aussi la plus petite région du pays par sa superficie, mais la plus peuplée et la plus active. Pour comprendre pourquoi, il faut d’abord la situer précisément : où se trouve-t-elle, quelles sont ses limites, et comment la repérer sur une carte ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La presqu’île du Cap-Vert",
+            "contenu": [
+              "La région de Dakar occupe la **presqu’île du Cap-Vert**, une avancée de terre qui s’enfonce dans l’**océan Atlantique**, à l’extrémité ouest du Sénégal. Une presqu’île est une terre entourée d’eau de presque tous les côtés, sauf un. Ici, l’océan borde la région au nord, à l’ouest et au sud ; seule la partie est est reliée au reste du pays, du côté de la région de **Thiès**.",
+              "À l’extrémité de la presqu’île se trouve la **pointe des Almadies**, qui est le point le plus à l’ouest de toute l’Afrique continentale. Au large de Dakar, l’**île de Gorée** rappelle l’histoire de la traite des esclaves et attire de nombreux visiteurs. La région s’étend sur environ 550 km² : c’est très peu, moins de 0,3 % de la superficie du Sénégal, qui compte près de 197 000 km²."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les limites et les coordonnées",
+            "contenu": [
+              "Pour décrire la situation d’un lieu, on donne ses limites et ses coordonnées. Les limites de Dakar sont simples : l’océan Atlantique à l’ouest, au nord et au sud, et la région de Thiès à l’est. Les **coordonnées géographiques** permettent de la placer avec précision : Dakar se trouve à environ 14° 40′ de latitude nord et 17° 30′ de longitude ouest. La **latitude** mesure la distance à l’équateur, vers le nord ou vers le sud ; la **longitude** mesure la distance par rapport au méridien de Greenwich, vers l’est ou vers l’ouest.",
+              "La région compte plusieurs grandes villes qui se touchent presque : **Dakar** au centre et à la pointe, **Pikine** et **Guédiawaye** en banlieue, **Keur Massar** plus à l’est, et **Rufisque**, ville ancienne au bord de l’océan, à l’entrée de la presqu’île. On parle d’**agglomération** pour désigner cet ensemble de villes collées les unes aux autres."
+            ],
+            "attention": "Méthode et pièges fréquents : pour une distance, mesure avec la règle en centimètres, puis multiplie par la valeur d’un centimètre. N’oublie pas l’unité du résultat. Ne confonds pas latitude (nord ou sud) et longitude (est ou ouest), et ne confonds pas la presqu’île du Cap-Vert (le lieu) avec la ville de Dakar (la capitale).",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une distance sur une carte",
+                "enonce": "Sur une carte à l’échelle 1 cm pour 5 km, la distance entre Dakar-Plateau et Rufisque mesure 5 cm. Quelle est la distance réelle ?",
+                "etapes": [
+                  "On lit l’échelle : 1 cm sur la carte représente 5 km sur le terrain.",
+                  "On multiplie la mesure par l’échelle : $5 \\times 5 = 25$."
+                ],
+                "conclusion": "Dakar-Plateau est à environ 25 km de Rufisque à vol d’oiseau. Par la route, le trajet est un peu plus long."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Du village lébou à la capitale",
+            "contenu": [
+              "Avant de devenir une capitale, la presqu’île était habitée par les **Lébous**, un peuple de pêcheurs et de cultivateurs installé dans des villages comme Ouakam, Yoff, Ngor ou Hann. Ces villages existent encore, au milieu de la ville moderne. À partir du milieu du XIXe siècle, les Français ont construit un port et une ville à la pointe de la presqu’île. Dakar est devenue en 1902 la capitale de l’Afrique occidentale française, puis, en 1960, la capitale du Sénégal indépendant.",
+              "La ville a donc grandi autour de son port et de ses fonctions de commandement. Aujourd’hui encore, le mot « Dakar » désigne à la fois la ville du Plateau, la région et toute l’agglomération, ce qui oblige à bien préciser de quel espace on parle. Cette histoire explique pourquoi le centre, le **Plateau**, concentre encore les ministères, les banques et les grandes entreprises, et pourquoi la ville s’est étendue ensuite vers l’intérieur de la presqu’île, le long des routes et du chemin de fer."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-09-situation"
+        ]
+      },
+      {
+        "titre": "Une position de carrefour",
+        "introduction": [
+          "La position de Dakar sur la côte occidentale de l’Afrique n’est pas un hasard : elle explique en grande partie l’histoire et le rôle de la ville."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un site favorable : le port et la rade",
+            "contenu": [
+              "Dakar possède l’un des meilleurs ports naturels de la côte atlantique de l’Afrique, ce qui lui donne un avantage sur beaucoup de villes de la côte voisine, souvent bordées de plages ouvertes où les bateaux ne peuvent pas s’abriter. La presqu’île protège la rade des vents du large, ce qui permet aux navires de s’abriter et d’accoster. Dès le XIXe siècle, les Français ont choisi Dakar pour y construire un grand port, puis un chemin de fer vers l’intérieur, qui amenait l’arachide du Bassin arachidier jusqu’aux bateaux.",
+              "Aujourd’hui, le **port autonome de Dakar** est l’un des plus actifs d’Afrique de l’Ouest. Il sert non seulement au Sénégal, mais aussi aux pays enclavés comme le **Mali**, qui n’ont pas d’accès à la mer. Les camions et le train transportent leurs marchandises entre Dakar et Bamako."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un carrefour entre l’Afrique, l’Europe et l’Amérique",
+            "contenu": [
+              "Dakar est située sur les grandes routes maritimes et aériennes qui relient l’Afrique, l’Europe et l’Amérique. Elle est l’un des points d’Afrique les plus proches de l’Europe et du continent américain, ce qui raccourcit les trajets des navires et des avions. L’**aéroport international Blaise Diagne**, ouvert à Diass, accueille chaque année des millions de passagers.",
+              "Cette position fait de Dakar un grand carrefour de communications. Les routes nationales partent vers Saint-Louis, vers le Bassin arachidier, vers la Casamance et vers le Mali ; le **chemin de fer** et le **TER** (Train Express Régional) relient la ville aux banlieues et à Diamniadio. Les hôtels, les restaurants, les banques et les entreprises de transport profitent de ce passage continuel de voyageurs. Beaucoup d’organisations internationales y ont leur siège, et la ville accueille souvent de grandes rencontres, comme les Jeux olympiques de la jeunesse prévus en 2026."
+            ],
+            "tableau": {
+              "titre": "Les atouts de la situation de Dakar",
+              "headers": [
+                "Atout",
+                "Explication",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Presqu’île",
+                  "Rade abritée des vents",
+                  "Grand port naturel"
+                ],
+                [
+                  "Ouest de l’Afrique",
+                  "Proche de l’Europe et de l’Amérique",
+                  "Routes maritimes et aériennes"
+                ],
+                [
+                  "Capitale",
+                  "Siège de l’État et des institutions",
+                  "Concentration des emplois"
+                ],
+                [
+                  "Carrefour",
+                  "Routes, rail et aéroport",
+                  "Échanges avec le Mali et la sous-région"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer Dakar",
+        "enonce": "Complète : Dakar est située sur la presqu’île du … , bordée à l’ouest par l’océan … , et reliée à l’est à la région de … .",
+        "corrige_etapes": [
+          "Dakar est située sur la presqu’île du Cap-Vert, à l’extrémité ouest du Sénégal.",
+          "Elle est bordée à l’ouest par l’océan Atlantique, et aussi au nord et au sud.",
+          "Elle est reliée à l’est à la région de Thiès, qui fait partie du Bassin arachidier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer une distance",
+        "enonce": "Sur une carte à l’échelle 1 cm = 5 km, la distance Dakar–Pikine mesure 3 cm. Quelle est la distance réelle ?",
+        "corrige_etapes": [
+          "On lit l’échelle : 1 cm sur la carte représente 5 km.",
+          "On calcule : $3 \\times 5 = 15$.",
+          "La distance réelle entre Dakar et Pikine est donc de 15 km à vol d’oiseau ; par la route, elle est un peu plus longue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Réponds par vrai ou faux et corrige si besoin : a) La pointe des Almadies est le point le plus à l’ouest de l’Afrique continentale. b) La région de Dakar est la plus grande du Sénégal. c) Rufisque est à l’entrée de la presqu’île.",
+        "corrige_etapes": [
+          "a) Vrai : la pointe des Almadies est l’extrémité ouest de l’Afrique continentale.",
+          "b) Faux : Dakar est la plus petite région par la superficie, environ 550 km².",
+          "c) Vrai : Rufisque est une ville ancienne située à l’est de la presqu’île."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Part de Dakar dans le Sénégal",
+        "enonce": "Le Sénégal mesure environ 197 000 km² et la région de Dakar environ 550 km². 1) Calcule le rapport 550 ÷ 197 000 en pourcentage, arrondi à 0,1 %. 2) Que remarques-tu ?",
+        "corrige_etapes": [
+          "1) $550 \\div 197\\,000 \\approx 0{,}0028$, soit environ 0,3 % du territoire.",
+          "2) Dakar est très petite par la superficie, mais elle concentre une très grande part de la population et des activités du pays.",
+          "Un petit espace peut donc avoir un très grand poids économique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un port pour le Mali",
+        "enonce": "Explique pourquoi le Mali utilise le port de Dakar et cite deux moyens de transport qui relient les deux pays.",
+        "corrige_etapes": [
+          "Le Mali est un pays enclavé : il n’a pas de côte ni de port, donc il doit passer par le port d’un pays voisin.",
+          "Dakar est le grand port le plus proche et le mieux équipé pour ses importations et ses exportations.",
+          "Les marchandises voyagent par camion sur la route Dakar–Bamako et par train sur la voie ferrée Dakar–Bamako."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : Dakar, une position de carrefour",
+        "enonce": "Sujet : a) Situe la région de Dakar (presqu’île, océan, région voisine). b) Donne sa superficie approximative. c) Cite deux avantages de la position de Dakar. d) Pourquoi Dakar est-elle un carrefour de transports ?",
+        "corrige_etapes": [
+          "a) Dakar est sur la presqu’île du Cap-Vert, bordée par l’océan Atlantique à l’ouest, au nord et au sud, et reliée à la région de Thiès à l’est.",
+          "b) Environ 550 km².",
+          "c) La rade abritée a permis de construire un grand port ; la proximité de l’Europe et de l’Amérique facilite les échanges.",
+          "d) Le port, l’aéroport, les routes nationales, le train et le TER s’y rejoignent et la relient au reste du pays et aux pays voisins."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La région de Dakar occupe :",
+        "options": [
+          "la presqu’île du Cap-Vert",
+          "la vallée du fleuve Sénégal",
+          "les collines de Kédougou",
+          "les îles du Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’extrémité ouest du pays."
+      },
+      {
+        "question": "L’océan qui borde Dakar est :",
+        "options": [
+          "l’océan Atlantique",
+          "l’océan Indien",
+          "l’océan Pacifique",
+          "l’océan Arctique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il borde toute la côte sénégalaise."
+      },
+      {
+        "question": "Le point le plus à l’ouest de l’Afrique continentale est :",
+        "options": [
+          "la pointe des Almadies",
+          "Saint-Louis",
+          "Kédougou",
+          "Tambacounda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se trouve à Dakar."
+      },
+      {
+        "question": "La région voisine de Dakar à l’est est :",
+        "options": [
+          "Thiès",
+          "Matam",
+          "Kolda",
+          "Sédhiou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle fait partie du Bassin arachidier."
+      },
+      {
+        "question": "La superficie de la région de Dakar est d’environ :",
+        "options": [
+          "550 km²",
+          "55 000 km²",
+          "5 km²",
+          "197 000 km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la plus petite région du pays."
+      },
+      {
+        "question": "Sur une carte à 1 cm = 5 km, 4 cm représentent :",
+        "options": [
+          "20 km",
+          "9 km",
+          "1 km",
+          "45 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 5 = 20$."
+      },
+      {
+        "question": "L’île de Gorée se trouve :",
+        "options": [
+          "au large de Dakar",
+          "en Casamance",
+          "au bord du fleuve Gambie",
+          "dans le Ferlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est classée au patrimoine mondial."
+      },
+      {
+        "question": "Un pays enclavé est un pays :",
+        "options": [
+          "sans accès à la mer",
+          "entouré d’eau",
+          "très petit",
+          "sans habitants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Mali est enclavé."
+      },
+      {
+        "question": "Le TER relie Dakar à :",
+        "options": [
+          "Diamniadio",
+          "Ziguinchor",
+          "Matam",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le Train Express Régional."
+      },
+      {
+        "question": "La latitude mesure :",
+        "options": [
+          "la distance à l’équateur",
+          "la hauteur d’une montagne",
+          "la longueur d’un fleuve",
+          "l’âge d’une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle va vers le nord ou vers le sud."
+      },
+      {
+        "question": "Une agglomération est :",
+        "options": [
+          "un ensemble de villes collées les unes aux autres",
+          "un village isolé",
+          "un désert",
+          "un lac"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar, Pikine, Guédiawaye forment une agglomération."
+      }
+    ],
+    "fiche_memo": [
+      "Dakar est sur la presqu’île du Cap-Vert, bordée par l’océan Atlantique à l’ouest, au nord et au sud.",
+      "Elle est la plus petite région du Sénégal : environ 550 km².",
+      "La pointe des Almadies est le point le plus à l’ouest de l’Afrique continentale.",
+      "Distance réelle = mesure sur la carte × échelle.",
+      "Dakar possède un grand port naturel, un aéroport international, des routes, un chemin de fer et un TER.",
+      "Sa position en fait un carrefour entre l’Afrique, l’Europe et l’Amérique."
+    ],
+    "lexique": [
+      {
+        "terme": "Presqu’île",
+        "definition": "Terre entourée d’eau de presque tous les côtés."
+      },
+      {
+        "terme": "Rade",
+        "definition": "Plan d’eau abrité où les navires peuvent mouiller."
+      },
+      {
+        "terme": "Latitude",
+        "definition": "Distance à l’équateur, vers le nord ou le sud."
+      },
+      {
+        "terme": "Longitude",
+        "definition": "Distance au méridien de Greenwich, vers l’est ou l’ouest."
+      },
+      {
+        "terme": "Agglomération",
+        "definition": "Ensemble de villes qui se touchent."
+      },
+      {
+        "terme": "Pays enclavé",
+        "definition": "Pays qui n’a pas d’accès à la mer."
+      },
+      {
+        "terme": "Carrefour",
+        "definition": "Lieu où se croisent plusieurs voies de communication."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Sur quelle presqu’île se trouve Dakar ?",
+        "back": "La presqu’île du Cap-Vert."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel est le point le plus à l’ouest de l’Afrique continentale ?",
+        "back": "La pointe des Almadies."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on une distance réelle ?",
+        "back": "Mesure sur la carte × échelle."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une presqu’île ?",
+        "back": "Une terre entourée d’eau de presque tous les côtés."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un pays enclavé ?",
+        "back": "Un pays sans accès à la mer, comme le Mali."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Quelle est la superficie de la région de Dakar ?",
+        "back": "Environ 550 km², la plus petite du Sénégal."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Dakar et le littoral central",
+    "resume_court": "Situer la région de Dakar sur une carte du Sénégal et de l’Afrique, décrire la presqu’île du Cap-Vert et ses limites, lire une échelle pour calculer des distances, et expliquer pourquoi la position de Dakar en fait un carrefour.",
+    "schemas": [
+      {
+        "id": "6g-09-situation",
+        "titre": "La situation de la région de Dakar",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de situation de la région de Dakar : la presqu’île du Cap-Vert entourée par l’océan Atlantique à l’ouest, au nord et au sud, avec la pointe des Almadies, Gorée, Pikine, Rufisque et la limite avec la région de Thiès à l’est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La région de Dakar : une presqu’île à l’ouest du Sénégal</text>\n  <rect x=\"20\" y=\"40\" width=\"300\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"170\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Océan Atlantique</text><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au nord, à l’ouest et au sud</text>\n  <rect x=\"60\" y=\"100\" width=\"220\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"170\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Presqu’île du Cap-Vert</text><text x=\"170\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almadies : pointe la plus à l’ouest</text><text x=\"170\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar-Plateau, Pikine, Guédiawaye</text><text x=\"170\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rufisque à l’est</text>\n  <rect x=\"340\" y=\"40\" width=\"360\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"520\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Région de Dakar</text><text x=\"520\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 550 km²</text><text x=\"520\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moins de 0,3 % du territoire</text>\n  <rect x=\"340\" y=\"130\" width=\"360\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Voisine à l’est : région de Thiès</text><text x=\"520\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bassin arachidier et Petite Côte</text><text x=\"520\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diamniadio : pôle d’urbanisation</text>\n  <rect x=\"20\" y=\"226\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Repères de la carte</text><text x=\"127\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">titre, orientation</text><text x=\"127\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">légende, échelle</text><text x=\"127\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">exemple : 1 cm = 5 km</text>\n  <rect x=\"253\" y=\"226\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Coordonnées approximatives</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 14° 40′ de latitude nord</text><text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 17° 30′ de longitude ouest</text>\n  <rect x=\"486\" y=\"226\" width=\"214\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un carrefour</text><text x=\"593\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port, aéroport, autoroute</text><text x=\"593\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar relie l’Afrique,</text><text x=\"593\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’Europe et l’Amérique</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La presqu’île du Cap-Vert est entourée par l’océan Atlantique sauf à l’est."
+          },
+          {
+            "num": 2,
+            "label": "La région de Dakar est la plus petite du Sénégal : environ 550 km²."
+          },
+          {
+            "num": 3,
+            "label": "Sa position en fait un carrefour entre l’Afrique, l’Europe et l’Amérique."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-10-dakar-physique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Les conditions physiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire le relief et les côtes de la presqu’île du Cap-Vert.",
+      "Expliquer l’influence de l’océan sur le climat.",
+      "Distinguer l’alizé maritime de l’harmattan.",
+      "Présenter les Niayes et leur importance pour l’agriculture."
+    ],
+    "prerequis": [
+      "Savoir situer Dakar sur une carte.",
+      "Connaître les saisons du Sénégal."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le vent frais qui vient de l’océan s’appelle :",
+        "options": [
+          "l’alizé maritime",
+          "l’harmattan",
+          "la mousson du sud",
+          "le blizzard"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il adoucit la chaleur à Dakar."
+      },
+      {
+        "question": "Les Mamelles sont :",
+        "options": [
+          "des collines volcaniques",
+          "des îles",
+          "des villages de pêcheurs",
+          "des fleuves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles dominent Ouakam."
+      },
+      {
+        "question": "Les Niayes sont :",
+        "options": [
+          "des cuvettes humides entre des dunes",
+          "des montagnes",
+          "des villes",
+          "des ports"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y cultive des légumes."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un relief bas, des côtes variées",
+        "introduction": [
+          "Le milieu physique de Dakar est marqué par la présence permanente de l’océan Atlantique. Presque partout, la mer n’est qu’à quelques kilomètres, et elle influence le relief, le climat, la végétation et même la façon de vivre des habitants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le relief : collines et plaines basses",
+            "contenu": [
+              "La presqu’île du Cap-Vert est une région de faible altitude. Presque tout son territoire se situe à moins de 100 mètres au-dessus du niveau de la mer. Les points les plus hauts sont les **Mamelles**, deux collines d’origine volcanique situées à Ouakam, qui s’élèvent à une centaine de mètres. Elles portent un phare, d’où l’on aperçoit toute la baie. Le cap Manuel et la corniche de Dakar sont eux aussi formés de roches dures.",
+              "Le reste de la presqu’île est une plaine sableuse, parsemée de dunes anciennes et de **cuvettes**. Dans ces cuvettes, comme à Pikine ou à Guédiawaye, la nappe d’eau souterraine est proche de la surface, parfois à quelques mètres. Cette situation joue un rôle majeur dans la vie des quartiers de banlieue, comme on le verra à propos des inondations."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les côtes et les Niayes",
+            "contenu": [
+              "Les côtes de la région sont variées. Au sud et à l’ouest, le littoral est rocheux, avec des falaises basses battues par les vagues, comme à la pointe des Almadies et à la corniche. Plus au nord et à l’est s’étendent de longues **plages de sable**, comme celles de Yoff, de Ngor et de Rufisque, très fréquentées. L’**île de Gorée** et les îles de la Madeleine sont des petits morceaux de roche au large.",
+              "Vers le nord, le long de la **Grande Côte** qui mène à Saint-Louis, les dunes littorales alternent avec des dépressions humides : ce sont les **Niayes**. L’eau de la nappe y affleure presque, et la terre est noire et riche. Elles forment une zone de maraîchage importante, qui produit des oignons, des tomates, des choux et des carottes pour toute la région. Le **lac Rose**, ou lac Retba, situé près de Dakar, est célèbre pour son eau très salée, qui prend une teinte rose à certaines saisons, et pour l’extraction du sel."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire un relief, donne toujours une altitude approximative et cite des lieux précis (Mamelles, Niayes, Pikine). Ne confonds pas une presqu’île (grande avancée de terre) avec une île (terre entièrement entourée d’eau), et ne confonds pas les Niayes (cuvettes fertiles) avec les dunes (monticules de sable).",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une différence d’altitude",
+                "enonce": "Les Mamelles culminent à environ 105 mètres. Un quartier de Pikine est à 5 mètres d’altitude. Quelle est la différence d’altitude entre les deux ?",
+                "etapes": [
+                  "On soustrait la plus petite altitude à la plus grande : $105 - 5 = 100$.",
+                  "On donne l’unité : mètres."
+                ],
+                "conclusion": "La différence d’altitude est de 100 mètres : Pikine est dans une cuvette beaucoup plus basse que les collines des Mamelles."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-10-physique"
+        ]
+      },
+      {
+        "titre": "Le climat et la végétation",
+        "introduction": [
+          "Dakar se trouve à la même latitude que la savane sahélienne de l’intérieur, mais le climat y est plus doux grâce à l’océan."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un climat sahélien adouci par l’océan",
+            "contenu": [
+              "Le climat de Dakar est dit **sahélo-soudanien à influence maritime**. Comme dans le reste du pays, il y a deux saisons : la **saison sèche**, de novembre à juin, et l’**hivernage**, de juillet à octobre, où tombent la plupart des pluies. Il pleut environ 400 à 500 mm par an à Dakar, un peu plus que dans le nord du pays, mais bien moins qu’en Casamance.",
+              "Mais l’océan change tout. Un vent frais et humide venu du nord-ouest, l’**alizé maritime**, souffle presque toute l’année sur la presqu’île. Il rafraîchit l’air : à Dakar, les températures sont plus douces qu’à l’intérieur du pays, avec une moyenne d’environ 24 à 30 degrés, et l’air est plus humide. De décembre à février, la période est assez fraîche. À l’inverse, l’**harmattan**, un vent chaud, sec et poussiéreux venu du désert, souffle en saison sèche et peut apporter une brume de poussière qui réduit la visibilité."
+            ],
+            "tableau": {
+              "titre": "Alizé maritime et harmattan",
+              "headers": [
+                "Critère",
+                "Alizé maritime",
+                "Harmattan"
+              ],
+              "rows": [
+                [
+                  "Origine",
+                  "Océan Atlantique (nord-ouest)",
+                  "Désert du Sahara (nord-est)"
+                ],
+                [
+                  "Caractère",
+                  "Frais et humide",
+                  "Chaud, sec et poussiéreux"
+                ],
+                [
+                  "Saison",
+                  "Presque toute l’année",
+                  "Surtout en saison sèche"
+                ],
+                [
+                  "Effet sur Dakar",
+                  "Adoucit la température",
+                  "Brume de poussière, air sec"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "La végétation et l’eau",
+            "contenu": [
+              "La végétation naturelle de la presqu’île est une savane arbustive, mais elle a beaucoup reculé sous l’effet de l’urbanisation. Il reste des arbres le long de la corniche, des **filaos** plantés sur les dunes pour les fixer, des **cocotiers** et des **manguiers** dans les Niayes. Plus au sud, la réserve de Bandia protège des baobabs, des acacias et des animaux sauvages.",
+              "L’eau douce provient surtout de la **nappe phréatique**, une réserve d’eau souterraine proche de la surface, et de forages. Mais la nappe est menacée : elle est parfois polluée par les eaux usées, et le **sel de la mer** peut s’y infiltrer quand on la pompe trop. Dans les Niayes, les maraîchers creusent des puits peu profonds, ce qui montre le lien entre l’eau, le sol et l’agriculture."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Des risques naturels : inondations et érosion",
+            "contenu": [
+              "Le milieu physique de Dakar présente aussi des risques. Pendant l’hivernage, de fortes pluies tombent en peu de temps. Comme les cuvettes de la banlieue sont basses et que la nappe d’eau est proche de la surface, l’eau ne s’infiltre plus et monte dans les rues et dans les maisons : ce sont les **inondations**. Elles touchent chaque année des quartiers de Pikine, de Guédiawaye et de Keur Massar : des familles doivent alors quitter leur logement, et les enfants peuvent manquer l’école pendant plusieurs jours.",
+              "Sur le littoral, la mer ronge certaines plages et certaines falaises : c’est l’**érosion côtière**. Elle menace des maisons, des routes et des villages de pêcheurs, par exemple à Rufisque et à Bargny. Pour mieux se protéger, il faut tenir compte du relief et de l’eau avant de construire, éviter les zones basses, drainer les eaux de pluie et protéger les dunes et la végétation."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Relief et côtes",
+        "enonce": "Cite deux lieux de la région de Dakar au relief élevé ou rocheux et deux lieux au littoral sableux.",
+        "corrige_etapes": [
+          "Relief élevé ou rocheux : les Mamelles à Ouakam, le cap Manuel, la corniche ou la pointe des Almadies.",
+          "Littoral sableux : les plages de Yoff, de Ngor ou de Rufisque.",
+          "Le relief reste bas : presque partout, l’altitude est inférieure à 100 mètres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les vents",
+        "enonce": "Complète le tableau : alizé maritime ou harmattan ? a) vent frais venu de l’océan ; b) vent sec venu du désert ; c) vent qui adoucit les températures de Dakar ; d) vent qui apporte une brume de poussière.",
+        "corrige_etapes": [
+          "a) Alizé maritime : il est frais et humide, venu de l’océan.",
+          "b) Harmattan : il vient du désert du Sahara et il est sec.",
+          "c) Alizé maritime : il rafraîchit la presqu’île presque toute l’année. d) Harmattan : il transporte de la poussière en saison sèche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les Niayes",
+        "enonce": "Que sont les Niayes ? Cite deux légumes qu’on y cultive et explique pourquoi on peut les cultiver.",
+        "corrige_etapes": [
+          "Les Niayes sont des cuvettes humides situées entre des dunes, le long de la Grande Côte.",
+          "On y cultive des oignons, des tomates, des choux ou des carottes.",
+          "La nappe d’eau est proche de la surface et le sol est riche : le maraîchage est donc possible presque toute l’année."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Lire des températures",
+        "enonce": "À Dakar, la température moyenne est de 24 °C en janvier et de 29 °C en septembre. À Kaffrine, elle est de 27 °C en janvier et de 30 °C en septembre. 1) Calcule l’écart entre janvier et septembre à Dakar. 2) Même question à Kaffrine. 3) Que remarques-tu ?",
+        "corrige_etapes": [
+          "1) À Dakar : $29 - 24 = 5$ °C d’écart.",
+          "2) À Kaffrine : $30 - 27 = 3$ °C d’écart.",
+          "3) Dakar est plus fraîche en janvier à cause de l’alizé maritime ; les écarts sont des moyennes et ne montrent pas tous les jours chauds ou frais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le lac Rose",
+        "enonce": "Le lac Rose est un lac très salé près de Dakar. 1) Pourquoi son eau est-elle salée ? 2) Quelle activité y pratique-t-on ? 3) Pourquoi cette activité est-elle utile ?",
+        "corrige_etapes": [
+          "1) Il est proche de l’océan et l’eau qui s’y évapore laisse beaucoup de sel ; sa concentration en sel est très élevée.",
+          "2) On y récolte du sel : des ouvriers prélèvent le sel du fond du lac.",
+          "3) Le sel sert à la cuisine et à la conservation du poisson, et la récolte donne un revenu à de nombreuses familles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le milieu physique de Dakar",
+        "enonce": "Sujet : a) Décris le relief de la presqu’île du Cap-Vert. b) Pourquoi le climat de Dakar est-il plus doux que celui de l’intérieur ? c) Distingue l’alizé maritime de l’harmattan. d) Pourquoi les Niayes sont-elles utiles aux habitants de Dakar ?",
+        "corrige_etapes": [
+          "a) Le relief est bas : des collines volcaniques comme les Mamelles, des côtes rocheuses et sableuses, des dunes et des cuvettes.",
+          "b) L’océan et l’alizé maritime rafraîchissent l’air et le rendent plus humide.",
+          "c) L’alizé est frais et humide, il vient de l’océan ; l’harmattan est chaud et sec, il vient du désert.",
+          "d) Les Niayes sont fertiles et humides : on y cultive des légumes qui approvisionnent Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les Mamelles sont :",
+        "options": [
+          "des collines volcaniques",
+          "des îles",
+          "des plages",
+          "des lacs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles se trouvent à Ouakam."
+      },
+      {
+        "question": "Le relief de la presqu’île est :",
+        "options": [
+          "bas",
+          "très élevé",
+          "couvert de glaciers",
+          "montagneux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de 100 mètres presque partout."
+      },
+      {
+        "question": "L’alizé maritime est un vent :",
+        "options": [
+          "frais et humide",
+          "chaud et sec",
+          "glacial",
+          "sans effet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient de l’océan."
+      },
+      {
+        "question": "L’harmattan souffle surtout :",
+        "options": [
+          "en saison sèche",
+          "en hivernage",
+          "jamais",
+          "seulement la nuit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient du désert."
+      },
+      {
+        "question": "Les pluies à Dakar tombent surtout :",
+        "options": [
+          "de juillet à octobre",
+          "de décembre à février",
+          "en avril",
+          "toute l’année"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’hivernage."
+      },
+      {
+        "question": "La Grande Côte va de Dakar à :",
+        "options": [
+          "Saint-Louis",
+          "Ziguinchor",
+          "Tambacounda",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Niayes la longent."
+      },
+      {
+        "question": "Le lac Rose est célèbre pour :",
+        "options": [
+          "son eau très salée",
+          "ses poissons géants",
+          "sa glace",
+          "son volcan"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y récolte du sel."
+      },
+      {
+        "question": "Le filao est planté sur les dunes pour :",
+        "options": [
+          "les fixer",
+          "les agrandir",
+          "les brûler",
+          "les vendre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ses racines retiennent le sable."
+      },
+      {
+        "question": "La nappe phréatique est :",
+        "options": [
+          "une réserve d’eau souterraine",
+          "un lac de surface",
+          "un fleuve",
+          "un puits en métal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est proche de la surface à Pikine."
+      },
+      {
+        "question": "Les cuvettes de Pikine sont :",
+        "options": [
+          "basses, avec une nappe proche",
+          "très hautes",
+          "couvertes de forêt",
+          "des îles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles sont sujettes aux inondations."
+      },
+      {
+        "question": "Dakar est plus fraîche que l’intérieur grâce :",
+        "options": [
+          "à l’océan",
+          "au désert",
+          "aux montagnes",
+          "aux glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’océan adoucit les températures."
+      }
+    ],
+    "fiche_memo": [
+      "Relief bas : les Mamelles (collines volcaniques) sont le point le plus haut, environ 105 m.",
+      "Côtes rocheuses (Almadies, corniche) et plages sableuses (Yoff, Rufisque).",
+      "Les Niayes : cuvettes humides entre les dunes, maraîchage, de Dakar à Saint-Louis.",
+      "Climat sahélien adouci par l’alizé maritime : saison fraîche en décembre–février.",
+      "Hivernage de juillet à octobre : environ 400 à 500 mm de pluie.",
+      "Nappe phréatique proche de la surface dans les cuvettes de la banlieue."
+    ],
+    "lexique": [
+      {
+        "terme": "Alizé maritime",
+        "definition": "Vent frais et humide venu de l’océan."
+      },
+      {
+        "terme": "Harmattan",
+        "definition": "Vent chaud, sec et poussiéreux venu du désert."
+      },
+      {
+        "terme": "Niayes",
+        "definition": "Cuvettes humides entre des dunes du littoral nord."
+      },
+      {
+        "terme": "Nappe phréatique",
+        "definition": "Réserve d’eau souterraine proche de la surface."
+      },
+      {
+        "terme": "Dune",
+        "definition": "Colline de sable formée par le vent."
+      },
+      {
+        "terme": "Littoral",
+        "definition": "Zone de contact entre la terre et la mer."
+      },
+      {
+        "terme": "Maraîchage",
+        "definition": "Culture de légumes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’alizé maritime ?",
+        "back": "Un vent frais et humide venu de l’océan, qui adoucit Dakar."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’harmattan ?",
+        "back": "Un vent chaud, sec et poussiéreux venu du désert."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où sont les Mamelles ?",
+        "back": "À Ouakam, ce sont des collines volcaniques."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont les Niayes ?",
+        "back": "Des cuvettes humides et fertiles entre des dunes, au nord de Dakar."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Combien de pluie tombe à Dakar par an ?",
+        "back": "Environ 400 à 500 mm, de juillet à octobre."
+      },
+      {
+        "tag": "Lieu",
+        "front": "De quoi le lac Rose est-il célèbre ?",
+        "back": "Pour son eau très salée et l’extraction du sel."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Dakar et le littoral central",
+    "resume_court": "Décrire le relief, les côtes, le climat adouci par l’océan et la végétation de la région de Dakar et des Niayes, expliquer le rôle de l’alizé maritime et de la nappe d’eau proche de la surface, et lire un tableau de températures.",
+    "schemas": [
+      {
+        "id": "6g-10-physique",
+        "titre": "Le milieu physique de Dakar et des Niayes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du milieu physique de Dakar : côtes rocheuses et collines volcaniques des Mamelles, plages sableuses, dunes et cuvettes des Niayes, climat adouci par l’alizé maritime, lac Rose et nappe phréatique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le milieu physique de Dakar et du littoral central</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relief et côtes</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mamelles : collines volcaniques</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">falaises du cap Manuel</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plages de sable</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dunes et cuvettes des Niayes</text><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">altitude faible, moins de 105 m</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Climat</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sahélien adouci par l’océan</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">alizé maritime : vent frais</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pluies : juillet à octobre</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 400 à 500 mm par an</text><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">saison fraîche : décembre à février</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Eau et végétation</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nappe peu profonde</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lac Rose : eau très salée</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">filaos et cocotiers</text><text x=\"593\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maraîchage dans les Niayes</text><text x=\"593\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">baobabs de Bandia au sud</text>\n  <rect x=\"20\" y=\"188\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Alizé maritime = vent venu de l’océan</text><text x=\"185\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">humide, frais, il adoucit la chaleur</text>\n  <rect x=\"370\" y=\"188\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Harmattan = vent chaud et sec du désert</text><text x=\"535\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">il souffle surtout en saison sèche</text>\n  <rect x=\"20\" y=\"266\" width=\"680\" height=\"48\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"287\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les Niayes : des cuvettes humides entre les dunes, fertiles pour les légumes</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Dakar jusqu’à Saint-Louis, le long de la Grande Côte</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un relief bas, avec les collines volcaniques des Mamelles et des côtes rocheuses ou sableuses."
+          },
+          {
+            "num": 2,
+            "label": "Un climat sahélien adouci par l’alizé maritime, avec des pluies de juillet à octobre."
+          },
+          {
+            "num": 3,
+            "label": "Les Niayes : cuvettes humides et fertiles entre les dunes, de Dakar à Saint-Louis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-11-dakar-population",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 11,
+    "titre_chapitre": "La population",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Montrer la concentration de la population à Dakar.",
+      "Calculer et comparer des densités de population.",
+      "Citer les groupes qui composent la population dakaroise.",
+      "Expliquer les causes et les effets de la croissance urbaine."
+    ],
+    "prerequis": [
+      "Savoir calculer une densité de population.",
+      "Connaître l’exode rural."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La densité de population se calcule :",
+        "options": [
+          "habitants ÷ superficie",
+          "superficie ÷ habitants",
+          "habitants × superficie",
+          "habitants − superficie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’exprime en hab./km²."
+      },
+      {
+        "question": "Les premiers habitants de la presqu’île du Cap-Vert sont :",
+        "options": [
+          "les Lébous",
+          "les Bédiks",
+          "les Bassaris",
+          "les Maures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils vivent à Yoff, Ngor, Ouakam."
+      },
+      {
+        "question": "Beaucoup de Sénégalais viennent à Dakar pour :",
+        "options": [
+          "trouver du travail",
+          "cultiver l’arachide",
+          "garder les troupeaux",
+          "cueillir la gomme"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’exode rural."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La région la plus peuplée du pays",
+        "introduction": [
+          "Si l’on regarde une carte de la population du Sénégal, une tache sombre apparaît à l’extrémité ouest : la région de Dakar. Sur une toute petite surface, elle rassemble près du quart de tous les habitants du pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une concentration exceptionnelle",
+            "contenu": [
+              "La région de Dakar compte environ **4 millions d’habitants**, alors que le Sénégal en compte environ 18 millions. Elle représente donc près d’un Sénégalais sur quatre, sur à peine 0,3 % du territoire. Cette concentration est l’un des grands traits de la géographie du pays : la population se tasse sur le littoral occidental et vide une grande partie de l’intérieur, comme le Ferlo ou l’est.",
+              "Pour mesurer cette concentration, on calcule la **densité de population**. À Dakar, elle dépasse **7 000 habitants par km²** en moyenne, et elle est encore beaucoup plus forte dans certaines communes de banlieue, comme Pikine ou Guédiawaye, où plusieurs dizaines de milliers de personnes vivent sur un seul km². À titre de comparaison, la moyenne du Sénégal est d’environ 90 habitants par km²."
+            ],
+            "attention": "Méthode et pièges fréquents : une densité se calcule toujours avec la superficie en km², pas en mètres. Arrondis le résultat à l’unité et donne l’unité hab./km². N’oublie pas qu’une densité est une moyenne : à Dakar, le Plateau et la banlieue ne sont pas peuplés de la même manière.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la densité de Dakar",
+                "enonce": "La région de Dakar compte 4 000 000 habitants sur 550 km². Calcule sa densité, arrondie à l’unité.",
+                "etapes": [
+                  "On écrit la formule : densité = habitants ÷ superficie.",
+                  "On calcule : $4\\,000\\,000 \\div 550 \\approx 7\\,273$."
+                ],
+                "conclusion": "La densité de Dakar est d’environ 7 273 habitants par km², soit environ 80 fois la moyenne du pays."
+              }
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une population jeune et diverse",
+            "contenu": [
+              "Les premiers habitants de la presqu’île sont les **Lébous**, qui vivent dans les anciens villages de pêcheurs comme Yoff, Ngor, Ouakam ou Hann. Aujourd’hui, ils sont minoritaires dans la ville. Les **Wolofs** forment le groupe le plus nombreux, suivis des **Sérères**, des **Peuls**, des **Toucouleurs**, des **Diolas** et de personnes venues de toutes les régions du pays. À ces Sénégalais s’ajoutent des communautés étrangères : Guinéens, Maliens, Libanais, Français, Chinois et d’autres.",
+              "La population de Dakar est aussi **très jeune** : une grande partie des habitants a moins de 25 ans. Cette jeunesse est une chance, car elle apporte de l’énergie et de la créativité. Mais elle pose des défis : il faut construire des écoles, des hôpitaux et surtout créer des emplois pour tous ces jeunes."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Vivre ensemble dans une grande ville",
+            "contenu": [
+              "Cette diversité se voit dans les langues et dans les religions. Le **wolof** est la langue de la rue, du marché et des transports ; le **français** est la langue de l’administration et de l’école ; beaucoup d’habitants parlent aussi pulaar, sérère, diola ou une langue étrangère. La grande majorité des Dakarois sont musulmans, mais il existe aussi une communauté chrétienne importante, avec la cathédrale du Souvenir africain. Les familles de religions différentes sont souvent voisines et participent aux fêtes les unes des autres, comme la Korité, la Tabaski ou Noël.",
+              "Ce vivre-ensemble est l’une des fiertés de la ville : on parle de **teranga**, c’est-à-dire d’hospitalité. Mais l’agrandissement de Dakar met cet équilibre à l’épreuve, car la ville doit offrir à chacun un logement, un travail et un espace de rencontre : places publiques, terrains de sport, marchés, écoles."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-11-population"
+        ]
+      },
+      {
+        "titre": "Pourquoi Dakar grandit si vite",
+        "introduction": [
+          "Dakar comptait moins de 400 000 habitants au moment de l’indépendance, en 1960. Elle a été multipliée par dix en soixante ans. Comment l’expliquer ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les causes de la croissance",
+            "contenu": [
+              "La croissance de Dakar vient d’abord des **naissances** : les familles sont nombreuses et les progrès de la santé ont fait baisser la mortalité. Mais elle vient surtout des **migrations**. Des habitants de toutes les régions arrivent à Dakar à la recherche d’un emploi, d’une université ou de soins de santé : c’est l’**exode rural**, aggravé par les sécheresses et par l’épuisement des sols dans le Bassin arachidier. D’autres viennent des pays voisins, car Dakar est un grand pôle d’emplois de toute l’Afrique de l’Ouest.",
+              "Dakar concentre en effet les administrations, les entreprises, les banques, le port, les universités et les grands hôpitaux. Quand une famille veut scolariser ses enfants, se soigner ou trouver du travail, la capitale apparaît souvent comme la meilleure solution. Cette attraction se renforce elle-même : plus la ville grandit, plus elle attire."
+            ],
+            "tableau": {
+              "titre": "Pourquoi vient-on à Dakar ?",
+              "headers": [
+                "Motif",
+                "Exemple",
+                "Origine des migrants"
+              ],
+              "rows": [
+                [
+                  "Travail",
+                  "Commerce, port, construction, services",
+                  "Toutes les régions du Sénégal"
+                ],
+                [
+                  "Études",
+                  "Universités, grandes écoles",
+                  "Régions et pays voisins"
+                ],
+                [
+                  "Santé",
+                  "Grands hôpitaux de la capitale",
+                  "Régions éloignées"
+                ],
+                [
+                  "Fuite des difficultés rurales",
+                  "Sécheresses, sols épuisés",
+                  "Bassin arachidier, Ferlo, vallée"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les conséquences de la croissance urbaine",
+            "contenu": [
+              "La croissance rapide de Dakar a des conséquences visibles. Les quartiers s’étendent vers l’est : Pikine, Guédiawaye, Keur Massar et Rufisque se sont remplis de maisons, parfois construites sans autorisation dans des zones basses. On parle d’**étalement urbain**. Les routes sont saturées, les transports en commun insuffisants, les logements chers et les écoles surchargées. Beaucoup de jeunes travaillent dans le **secteur informel**, c’est-à-dire dans de petits commerces ou services sans contrat ni protection sociale, comme les vendeurs ambulants ou les conducteurs de moto-taxis.",
+              "Mais la ville offre aussi des chances : des marchés animés comme Sandaga, des musiques, des artistes, des universités, des entreprises. Beaucoup d’habitants envoient de l’argent à leurs familles restées dans les régions. Les autorités essaient d’organiser cette croissance en construisant de nouvelles villes comme Diamniadio, pour décongestionner le centre."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Peuples de Dakar",
+        "enonce": "Cite le peuple qui occupait la presqu’île avant la ville moderne et trois autres groupes présents à Dakar. Cite aussi un quartier où vivent les Lébous.",
+        "corrige_etapes": [
+          "Le peuple d’origine est celui des Lébous, des pêcheurs installés sur la presqu’île.",
+          "On trouve aussi des Wolofs, des Sérères, des Peuls, des Toucouleurs et des Diolas, ainsi que des communautés étrangères.",
+          "Les villages lébous comme Yoff, Ngor, Ouakam ou Hann existent encore à l’intérieur de l’agglomération."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer une densité",
+        "enonce": "Pikine compte 1 000 000 habitants sur 70 km². Calcule sa densité, arrondie à l’unité.",
+        "corrige_etapes": [
+          "On écrit la formule : densité = nombre d’habitants ÷ superficie.",
+          "On calcule : $1\\,000\\,000 \\div 70 \\approx 14\\,286$.",
+          "La densité de Pikine est d’environ 14 286 habitants par km², bien plus que la moyenne de la région de Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Causes de l’arrivée à Dakar",
+        "enonce": "Cite trois raisons qui poussent des Sénégalais des autres régions à s’installer à Dakar.",
+        "corrige_etapes": [
+          "Chercher du travail dans le commerce, le port, les services ou le bâtiment.",
+          "Faire des études dans les universités et les grandes écoles.",
+          "Se soigner dans les grands hôpitaux, ou fuir les difficultés agricoles des campagnes (sols épuisés, pluies irrégulières)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comparer deux régions",
+        "enonce": "La région de Dakar compte 4 000 000 habitants sur 550 km². La région de Matam compte 700 000 habitants sur 29 000 km². 1) Calcule les deux densités (arrondies à l’unité). 2) Combien de fois la première est-elle plus forte que la seconde ? 3) Propose une explication.",
+        "corrige_etapes": [
+          "1) Dakar : $4\\,000\\,000 \\div 550 \\approx 7\\,273$ hab./km². Matam : $700\\,000 \\div 29\\,000 \\approx 24$ hab./km².",
+          "2) Le rapport est d’environ $7\\,273 \\div 24 \\approx 300$ : Dakar est environ 300 fois plus dense que Matam.",
+          "3) Dakar est une capitale avec un port, des emplois et des services ; Matam est une région sèche, éloignée, faiblement équipée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une croissance rapide",
+        "enonce": "Dakar comptait environ 400 000 habitants en 1960 et environ 4 000 000 aujourd’hui. 1) Par combien la population a-t-elle été multipliée ? 2) Quelles causes expliquent cette croissance ? 3) Cite un problème qui en résulte.",
+        "corrige_etapes": [
+          "1) $4\\,000\\,000 \\div 400\\,000 = 10$ : la population a été multipliée par 10.",
+          "2) Les naissances nombreuses et surtout l’arrivée de migrants venus des régions et de l’étranger.",
+          "3) Les embouteillages, le manque de logements, le chômage des jeunes ou les inondations dans les quartiers construits en zone basse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la population de Dakar",
+        "enonce": "Sujet : a) Pourquoi dit-on que Dakar est très peuplée ? b) Cite deux peuples qui y vivent. c) Explique deux causes de la croissance de la ville. d) Donne deux conséquences de cette croissance.",
+        "corrige_etapes": [
+          "a) Elle compte environ 4 millions d’habitants sur 550 km², soit près d’un Sénégalais sur quatre, et une densité d’environ 7 300 hab./km².",
+          "b) Les Lébous, premiers habitants, et les Wolofs, ainsi que des Sérères ou des Peuls.",
+          "c) Les naissances nombreuses, et les migrations de personnes venues chercher du travail, des études ou des soins.",
+          "d) L’étalement urbain avec des quartiers construits en zone inondable, et des embouteillages ou du chômage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La région de Dakar abrite environ :",
+        "options": [
+          "un quart des Sénégalais",
+          "un centième des Sénégalais",
+          "la moitié des Sénégalais",
+          "personne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 4 millions d’habitants."
+      },
+      {
+        "question": "Les premiers habitants de la presqu’île sont :",
+        "options": [
+          "les Lébous",
+          "les Bassaris",
+          "les Maures",
+          "les Bédiks"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils pratiquent la pêche."
+      },
+      {
+        "question": "4 000 000 hab. sur 550 km² donnent environ :",
+        "options": [
+          "7 300 hab./km²",
+          "730 hab./km²",
+          "73 hab./km²",
+          "7 hab./km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4\\,000\\,000 \\div 550 \\approx 7\\,273$."
+      },
+      {
+        "question": "La population de Dakar est surtout :",
+        "options": [
+          "jeune",
+          "très âgée",
+          "nulle",
+          "nomade"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup de moins de 25 ans."
+      },
+      {
+        "question": "L’exode rural est le départ :",
+        "options": [
+          "des campagnes vers les villes",
+          "des villes vers les campagnes",
+          "vers la mer",
+          "vers l’espace"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup vont à Dakar."
+      },
+      {
+        "question": "L’étalement urbain est :",
+        "options": [
+          "l’extension de la ville vers l’extérieur",
+          "la fermeture de la ville",
+          "la baisse de la population",
+          "un type de vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pikine, Guédiawaye, Keur Massar."
+      },
+      {
+        "question": "Le secteur informel regroupe :",
+        "options": [
+          "de petits métiers sans contrat",
+          "les grandes banques",
+          "les ministères",
+          "les universités"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vendeurs ambulants, moto-taxis."
+      },
+      {
+        "question": "Une nouvelle ville construite pour décongestionner Dakar est :",
+        "options": [
+          "Diamniadio",
+          "Matam",
+          "Podor",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se trouve à l’est de la région."
+      },
+      {
+        "question": "En 1960, Dakar comptait environ :",
+        "options": [
+          "400 000 habitants",
+          "4 millions d’habitants",
+          "40 habitants",
+          "40 millions d’habitants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a été multipliée par dix."
+      },
+      {
+        "question": "Les migrants envoient souvent :",
+        "options": [
+          "de l’argent à leur famille",
+          "de la neige",
+          "du pétrole",
+          "des glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cet argent aide les villages."
+      },
+      {
+        "question": "La densité moyenne du Sénégal est d’environ :",
+        "options": [
+          "90 hab./km²",
+          "7 000 hab./km²",
+          "9 hab./km²",
+          "90 000 hab./km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bien plus faible que celle de Dakar."
+      }
+    ],
+    "fiche_memo": [
+      "Dakar compte environ 4 millions d’habitants : près d’un quart des Sénégalais, sur 0,3 % du territoire.",
+      "Densité de Dakar : environ 7 300 hab./km², contre environ 90 pour tout le Sénégal.",
+      "Premiers habitants : les Lébous ; aujourd’hui, Wolofs, Sérères, Peuls, Diolas et étrangers.",
+      "La population est jeune : beaucoup de moins de 25 ans.",
+      "Causes de la croissance : naissances et migrations (travail, études, santé).",
+      "Conséquences : étalement urbain, embouteillages, logement cher, secteur informel."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité",
+        "definition": "Nombre moyen d’habitants par km²."
+      },
+      {
+        "terme": "Lébous",
+        "definition": "Pêcheurs, premiers habitants de la presqu’île du Cap-Vert."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des habitants des campagnes vers les villes."
+      },
+      {
+        "terme": "Étalement urbain",
+        "definition": "Extension de la ville vers sa périphérie."
+      },
+      {
+        "terme": "Secteur informel",
+        "definition": "Petits métiers sans contrat ni protection sociale."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement de personnes d’un lieu à un autre."
+      },
+      {
+        "terme": "Croissance urbaine",
+        "definition": "Augmentation de la population et de la surface d’une ville."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle part des Sénégalais vit dans la région de Dakar ?",
+        "back": "Environ un quart, soit environ 4 millions d’habitants."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on la densité ?",
+        "back": "Habitants ÷ superficie en km²."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Qui sont les Lébous ?",
+        "back": "Les pêcheurs premiers habitants de la presqu’île du Cap-Vert."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’étalement urbain ?",
+        "back": "L’extension de la ville vers sa périphérie."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le secteur informel ?",
+        "back": "Les petits métiers sans contrat ni protection sociale."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle ville nouvelle décongestionne Dakar ?",
+        "back": "Diamniadio."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Dakar et le littoral central",
+    "resume_court": "Expliquer pourquoi la région de Dakar est la plus peuplée du Sénégal, calculer et comparer des densités, présenter la diversité des habitants et les causes de la croissance urbaine rapide.",
+    "schemas": [
+      {
+        "id": "6g-11-population",
+        "titre": "La population de la région de Dakar",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population de Dakar : un quart des Sénégalais sur moins de 0,3 % du territoire, densité d’environ 7 000 habitants par km², peuples lébous, wolofs et autres, migrations venues des régions et de l’étranger\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population de la région de Dakar</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un quart des Sénégalais</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 4 millions d’habitants</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sur environ 550 km²</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">moins de 0,3 % du territoire</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Densité très élevée</text><text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">habitants ÷ superficie</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">4 000 000 ÷ 550 ≈ 7 300 hab./km²</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">contre environ 90 hab./km² au Sénégal</text>\n  <rect x=\"20\" y=\"166\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Peuples</text><text x=\"127\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lébous : premiers habitants</text><text x=\"127\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs, Sérères, Peuls,</text><text x=\"127\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diolas, Toucouleurs…</text>\n  <rect x=\"253\" y=\"166\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">D’où viennent-ils ?</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exode rural des régions</text><text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">migrants d’Afrique de l’Ouest</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">étrangers : Europe, Asie</text>\n  <rect x=\"486\" y=\"166\" width=\"214\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une ville jeune</text><text x=\"593\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup d’enfants</text><text x=\"593\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et de jeunes adultes</text><text x=\"593\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">besoin d’écoles et d’emplois</text>\n  <rect x=\"20\" y=\"282\" width=\"680\" height=\"34\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Une croissance rapide : l’agglomération s’étend vers Pikine, Guédiawaye, Keur Massar et Rufisque</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Environ 4 millions d’habitants sur 550 km² : près d’un Sénégalais sur quatre."
+          },
+          {
+            "num": 2,
+            "label": "Une densité d’environ 7 300 habitants par km², très supérieure à la moyenne du pays."
+          },
+          {
+            "num": 3,
+            "label": "Une croissance rapide, due aux naissances et surtout aux migrations."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-12-dakar-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 12,
+    "titre_chapitre": "L’organisation de l’espace",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Distinguer les grands types de quartiers de Dakar.",
+      "Citer les villes de la banlieue et les départements de la région.",
+      "Présenter les moyens de transport de l’agglomération.",
+      "Expliquer le rôle de Diamniadio dans la décongestion de Dakar."
+    ],
+    "prerequis": [
+      "Connaître la situation de Dakar.",
+      "Savoir lire un tableau."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le centre administratif et d’affaires de Dakar s’appelle :",
+        "options": [
+          "le Plateau",
+          "Matam",
+          "les Niayes",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y trouve la présidence, les ministères et les banques."
+      },
+      {
+        "question": "Le TER est :",
+        "options": [
+          "un train express régional",
+          "un bateau",
+          "un avion",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il relie Dakar à Diamniadio."
+      },
+      {
+        "question": "Pikine est :",
+        "options": [
+          "une grande ville de banlieue",
+          "un village du Ferlo",
+          "une île",
+          "un parc naturel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est située à l’est du centre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des quartiers très différents",
+        "introduction": [
+          "Dakar n’est pas une ville uniforme. Selon que l’on se trouve au Plateau, aux Almadies ou à Pikine, les rues, les maisons, les magasins et le rythme de vie ne sont pas les mêmes. Les géographes décrivent cette organisation en **quartiers** et en **auréoles** successives, du centre vers la périphérie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le centre : Plateau et Médina",
+            "contenu": [
+              "Le **Plateau** est le centre historique, administratif et économique de Dakar. On y trouve le palais de la République, les ministères, les banques, les grandes entreprises, le port et les grands hôtels. Ses immeubles sont hauts, ses rues sont rectilignes et pleines de bureaux. Beaucoup de personnes y travaillent le jour, mais peu y habitent.",
+              "À côté s’étend la **Médina**, un quartier populaire ancien, créé au début du XXe siècle pour loger les habitants africains. Les rues y sont étroites, les maisons serrées, les commerces nombreux. Plateau et Médina forment le cœur de la ville : tout converge vers eux, chaque matin, quand des milliers de travailleurs arrivent par les routes et les transports en commun."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Quartiers résidentiels, populaires et banlieue",
+            "contenu": [
+              "Autour du centre se trouvent des quartiers très variés. Les **quartiers résidentiels**, comme les Almadies, Mermoz, Fann ou Point E, sont faits de villas avec jardin, d’ambassades, d’hôtels et de résidences. Les rues sont larges et les services nombreux, mais le terrain est cher.",
+              "Les **quartiers populaires**, comme Grand Yoff, les Parcelles Assainies ou Grand Dakar, accueillent des familles à revenus modestes. Les maisons y sont plus petites et plus proches les unes des autres ; les marchés et les ateliers y animent les rues. Plus à l’est commence la **banlieue** : Pikine, Guédiawaye, Keur Massar. C’est là que vivent la majorité des habitants de l’agglomération. Certaines zones sont construites sans plan, dans des terrains bas, et les services y sont plus rares : eau courante, assainissement, écoles."
+            ],
+            "attention": "Méthode et pièges fréquents : pour caractériser un quartier, regarde sa fonction (bureaux, logements, commerces), son habitat (immeubles, villas, maisons serrées) et sa situation (centre ou périphérie). Ne confonds pas la région de Dakar (tout l’ensemble, avec Rufisque) et la ville de Dakar (le Plateau et ses environs immédiats), ni la banlieue et les quartiers populaires du centre.",
+            "exemples_resolus": [
+              {
+                "titre": "Classer des quartiers",
+                "enonce": "Classe ces quartiers : Plateau, Almadies, Pikine, Grand Yoff. Pour chacun, indique s’il s’agit du centre, d’un quartier résidentiel, d’un quartier populaire ou de la banlieue.",
+                "etapes": [
+                  "Le Plateau est le centre administratif et d’affaires.",
+                  "Les Almadies sont un quartier résidentiel de villas et d’hôtels.",
+                  "Pikine est une ville de banlieue, à l’est ; Grand Yoff est un quartier populaire dense."
+                ],
+                "conclusion": "Chaque quartier a une fonction et un paysage différents, ce qui montre l’organisation de l’espace urbain en auréoles."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Marchés, villages lébous et espaces publics",
+            "contenu": [
+              "Dans toute l’agglomération, des lieux particuliers structurent la vie des quartiers. Les **marchés** sont les plus visibles : Sandaga, au centre, vend de tout, des tissus aux téléphones ; HLM et Colobane sont des marchés très fréquentés ; Soumbédioune, au bord de l’océan, est connu pour son artisanat et son poisson frais. Chaque quartier a aussi son marché de proximité, où les habitants font leurs courses du quotidien.",
+              "Au milieu des immeubles survivent les anciens **villages lébous**, avec leur place centrale, leur mosquée et leurs maisons basses. Les plages, la corniche, les stades et les terrains de quartier servent d’espaces publics, où l’on se retrouve pour se promener, jouer au football ou faire du sport. Ces lieux sont rares dans les quartiers très denses : leur protection est un enjeu important pour la qualité de vie des habitants."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-12-espace"
+        ]
+      },
+      {
+        "titre": "Les transports et la décongestion",
+        "introduction": [
+          "Une agglomération de plusieurs millions d’habitants a besoin de moyens de transport efficaces. À Dakar, ils sont nombreux, mais souvent saturés aux heures de pointe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les moyens de transport",
+            "contenu": [
+              "La presqu’île est reliée par plusieurs grands axes : la **route nationale 1**, qui va vers Rufisque et Thiès, la **corniche**, le long de l’océan, et l’**autoroute à péage** qui rejoint Diamniadio et l’aéroport de Diass. Sur ces routes circulent des voitures, des bus, des **cars rapides** peints de couleurs vives, des **taxis** et des mini-bus. Beaucoup d’habitants prennent aussi des **bateaux** pour aller à Gorée ou à Yoff.",
+              "Ces dernières années, de nouveaux transports collectifs ont été construits. Le **TER**, Train Express Régional, relie Dakar à Diamniadio, puis à l’aéroport, en moins d’une heure. Le **BRT**, un bus rapide qui roule sur une voie réservée, relie Guédiawaye au centre. Ces transports modernes réduisent les embouteillages, car un seul train peut transporter des milliers de personnes. Mais ils ne suffisent pas encore : beaucoup d’habitants doivent d’abord prendre un taxi ou un bus pour atteindre la gare ou la station, ce qui allonge le trajet."
+            ],
+            "tableau": {
+              "titre": "Les moyens de transport de Dakar",
+              "headers": [
+                "Moyen",
+                "Liaison principale",
+                "Avantage"
+              ],
+              "rows": [
+                [
+                  "TER",
+                  "Dakar – Diamniadio – aéroport",
+                  "Rapide, ne subit pas les embouteillages"
+                ],
+                [
+                  "BRT",
+                  "Guédiawaye – centre-ville",
+                  "Bus sur voie réservée, ponctuel"
+                ],
+                [
+                  "Autoroute à péage",
+                  "Dakar – Diamniadio – Diass",
+                  "Voie rapide payante"
+                ],
+                [
+                  "Cars rapides et taxis",
+                  "Tous les quartiers",
+                  "Très souples, mais lents et polluants"
+                ],
+                [
+                  "Bateaux",
+                  "Dakar – Gorée",
+                  "Accès aux îles"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Rufisque, Diamniadio et la décongestion",
+            "contenu": [
+              "Pour désengorger le centre, les autorités ont décidé de créer de nouveaux pôles. **Rufisque**, ville ancienne à l’est, reprend une partie des activités industrielles et commerciales. Plus loin, **Diamniadio** est une ville nouvelle, avec un centre de conférences, des ministères, une université, un stade et des zones industrielles. Le TER et l’autoroute la relient directement à Dakar.",
+              "L’idée est de rapprocher les emplois et les logements des habitants de la banlieue, afin qu’ils n’aient plus besoin de traverser toute l’agglomération chaque jour. Ce mouvement s’appelle la **décongestion**. Il demande de grands investissements : routes, transports, eau, électricité, écoles. Il est encore en cours, et il montre qu’une ville peut être organisée et pas seulement subie."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer quartier et fonction",
+        "enonce": "Associe : a) Plateau ; b) Almadies ; c) Pikine. Fonctions : 1) banlieue très peuplée ; 2) centre administratif et d’affaires ; 3) quartier résidentiel de villas et d’hôtels.",
+        "corrige_etapes": [
+          "a) Plateau : 2) centre administratif et d’affaires, avec les ministères et les banques.",
+          "b) Almadies : 3) quartier résidentiel de villas, d’ambassades et d’hôtels.",
+          "c) Pikine : 1) grande ville de banlieue très peuplée, à l’est du centre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Transports",
+        "enonce": "Cite trois moyens de transport utilisés à Dakar et indique pour chacun un avantage ou un inconvénient.",
+        "corrige_etapes": [
+          "Le TER est rapide et ne subit pas les embouteillages, mais il ne dessert pas tous les quartiers.",
+          "Le car rapide est très souple et bon marché, mais il est lent, bruyant et pollue.",
+          "Le BRT roule sur une voie réservée, il est ponctuel, mais il ne dessert qu’un seul axe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pourquoi Diamniadio ?",
+        "enonce": "Explique en deux phrases pourquoi on a construit Diamniadio.",
+        "corrige_etapes": [
+          "Dakar est saturée : les embouteillages, le manque de logements et la concentration des emplois au Plateau rendent la vie difficile.",
+          "Diamniadio, ville nouvelle reliée par le TER et l’autoroute, permet de déplacer des bureaux, des écoles et des activités loin du centre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer un gain de temps",
+        "enonce": "Un employé habite à Keur Massar et travaille au Plateau. En car rapide, le trajet dure 2 h 30 aux heures de pointe. Avec le TER et un bus, il ne met plus que 1 h 20. 1) Combien de temps gagne-t-il par trajet ? 2) Combien par jour (aller et retour) ? 3) Combien par semaine de 5 jours ?",
+        "corrige_etapes": [
+          "1) $2\\,\\text{h}\\,30 - 1\\,\\text{h}\\,20 = 1\\,\\text{h}\\,10$ gagnée par trajet.",
+          "2) Aller et retour : $2 \\times 1\\,\\text{h}\\,10 = 2\\,\\text{h}\\,20$ par jour.",
+          "3) Sur 5 jours : $5 \\times 2\\,\\text{h}\\,20 = 11\\,\\text{h}\\,40$ gagnées par semaine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un quartier de banlieue",
+        "enonce": "Décris en quelques lignes un quartier de banlieue comme Pikine : paysage, habitants, problèmes, et propose une amélioration.",
+        "corrige_etapes": [
+          "Le paysage est fait de maisons basses, serrées, de marchés animés et de rues parfois non goudronnées.",
+          "Les habitants sont nombreux, souvent à revenus modestes, et beaucoup travaillent au centre ou dans le secteur informel.",
+          "Les problèmes sont les inondations, les embouteillages et le manque d’équipements ; on peut améliorer le drainage, les routes et les transports collectifs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’organisation de l’espace de Dakar",
+        "enonce": "Sujet : a) Décris le centre de Dakar. b) Distingue un quartier résidentiel d’un quartier populaire. c) Cite deux grands projets de transport. d) Pourquoi a-t-on créé Diamniadio ?",
+        "corrige_etapes": [
+          "a) Le Plateau est le centre administratif et économique, avec la présidence, les ministères, les banques et le port.",
+          "b) Le quartier résidentiel (Almadies, Mermoz) est fait de villas, avec des rues larges et des services ; le quartier populaire (Grand Yoff, Parcelles) est dense et animé.",
+          "c) Le TER, entre Dakar et Diamniadio, et le BRT, entre Guédiawaye et le centre.",
+          "d) Diamniadio décongestionne Dakar en déplaçant des emplois, des services et des logements vers un pôle moderne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le centre administratif de Dakar est :",
+        "options": [
+          "le Plateau",
+          "Matam",
+          "Rufisque",
+          "Gorée"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y trouve les ministères et les banques."
+      },
+      {
+        "question": "La Médina est :",
+        "options": [
+          "un quartier populaire ancien",
+          "un aéroport",
+          "une île",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est née au début du XXe siècle."
+      },
+      {
+        "question": "Les Almadies sont un quartier :",
+        "options": [
+          "résidentiel",
+          "industriel",
+          "rural",
+          "minier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Villas, hôtels et ambassades."
+      },
+      {
+        "question": "Pikine et Guédiawaye sont :",
+        "options": [
+          "des villes de banlieue",
+          "des îles",
+          "des montagnes",
+          "des déserts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles sont très peuplées."
+      },
+      {
+        "question": "Le TER relie Dakar à :",
+        "options": [
+          "Diamniadio et l’aéroport",
+          "Saint-Louis",
+          "Kédougou",
+          "Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un train express régional."
+      },
+      {
+        "question": "Le BRT est :",
+        "options": [
+          "un bus rapide sur voie réservée",
+          "un bateau",
+          "un avion",
+          "un camion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il relie Guédiawaye au centre."
+      },
+      {
+        "question": "Les cars rapides sont :",
+        "options": [
+          "des mini-bus colorés",
+          "des trains",
+          "des avions",
+          "des tracteurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils circulent dans tous les quartiers."
+      },
+      {
+        "question": "Diamniadio est :",
+        "options": [
+          "une ville nouvelle",
+          "un village de pêcheurs",
+          "un fleuve",
+          "une réserve naturelle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle décongestionne Dakar."
+      },
+      {
+        "question": "Rufisque est :",
+        "options": [
+          "une ville ancienne à l’est de la région",
+          "un quartier du Plateau",
+          "une île",
+          "un lac"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est à l’entrée de la presqu’île."
+      },
+      {
+        "question": "La décongestion consiste à :",
+        "options": [
+          "réduire la concentration d’activités au centre",
+          "fermer les routes",
+          "supprimer les écoles",
+          "agrandir seulement le port"
+        ],
+        "correctIndex": 0,
+        "explanation": "On crée de nouveaux pôles."
+      },
+      {
+        "question": "Les bateaux relient Dakar à :",
+        "options": [
+          "l’île de Gorée",
+          "Matam",
+          "Kédougou",
+          "Tambacounda"
+        ],
+        "correctIndex": 0,
+        "explanation": "La traversée dure environ vingt minutes."
+      }
+    ],
+    "fiche_memo": [
+      "Le Plateau est le centre administratif et d’affaires ; la Médina est un quartier populaire ancien.",
+      "Quartiers résidentiels : Almadies, Mermoz, Fann, Point E ; populaires : Grand Yoff, Parcelles Assainies.",
+      "La banlieue : Pikine, Guédiawaye, Keur Massar, très peuplées et parfois inondables.",
+      "Transports : autoroute à péage, TER, BRT, cars rapides, taxis, bateaux.",
+      "Diamniadio, ville nouvelle, et Rufisque sont des pôles de décongestion.",
+      "L’agglomération s’organise en auréoles autour du centre."
+    ],
+    "lexique": [
+      {
+        "terme": "Plateau",
+        "definition": "Centre administratif et d’affaires de Dakar."
+      },
+      {
+        "terme": "Banlieue",
+        "definition": "Zones habitées situées autour d’une grande ville."
+      },
+      {
+        "terme": "Quartier résidentiel",
+        "definition": "Quartier de villas et de résidences, souvent aisé."
+      },
+      {
+        "terme": "TER",
+        "definition": "Train Express Régional entre Dakar, Diamniadio et l’aéroport."
+      },
+      {
+        "terme": "BRT",
+        "definition": "Bus rapide qui roule sur une voie réservée."
+      },
+      {
+        "terme": "Décongestion",
+        "definition": "Action de réduire l’encombrement d’une ville."
+      },
+      {
+        "terme": "Auréole",
+        "definition": "Zone en forme d’anneau autour du centre d’une ville."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Quel est le centre administratif de Dakar ?",
+        "back": "Le Plateau."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la banlieue ?",
+        "back": "Les zones habitées qui entourent une grande ville, comme Pikine et Guédiawaye."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le TER ?",
+        "back": "Le Train Express Régional entre Dakar, Diamniadio et l’aéroport."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le BRT ?",
+        "back": "Un bus rapide sur voie réservée entre Guédiawaye et le centre."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle ville nouvelle décongestionne Dakar ?",
+        "back": "Diamniadio."
+      },
+      {
+        "tag": "Exemple",
+        "front": "Cite un quartier résidentiel de Dakar.",
+        "back": "Les Almadies, Mermoz, Fann ou Point E."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Dakar et le littoral central",
+    "resume_court": "Décrire l’organisation de l’agglomération de Dakar en quartiers (centre, résidentiels, populaires, banlieue), citer les grands axes de transport (autoroute, TER, BRT) et expliquer la création de pôles comme Diamniadio.",
+    "schemas": [
+      {
+        "id": "6g-12-espace",
+        "titre": "L’organisation de l’espace de Dakar",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace de Dakar : centre administratif du Plateau et de la Médina, quartiers résidentiels des Almadies et de Mermoz, quartiers populaires, banlieue de Pikine et Guédiawaye, Rufisque et Diamniadio, avec le TER, le BRT et l’autoroute\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une ville organisée en auréoles</text>\n  <rect x=\"20\" y=\"40\" width=\"660\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"350\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Centre : Plateau et Médina</text><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ministères, banques, port, grands commerces</text>\n  <rect x=\"20\" y=\"106\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Quartiers résidentiels</text><text x=\"182\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almadies, Mermoz, Fann, Point E</text><text x=\"182\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villas, ambassades, hôtels</text>\n  <rect x=\"355\" y=\"106\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"517\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Quartiers populaires</text><text x=\"517\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand Yoff, Parcelles Assainies</text><text x=\"517\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">habitat dense, marchés, ateliers</text>\n  <rect x=\"20\" y=\"186\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"182\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Banlieue</text><text x=\"182\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pikine, Guédiawaye, Keur Massar</text><text x=\"182\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très peuplée, parfois inondable</text>\n  <rect x=\"355\" y=\"186\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"517\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rufisque et Diamniadio</text><text x=\"517\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ville ancienne et ville nouvelle</text><text x=\"517\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pôles de décongestion</text>\n  <rect x=\"20\" y=\"268\" width=\"660\" height=\"48\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"350\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Transports : autoroute à péage, TER, BRT, cars rapides, taxis, bateaux vers Gorée</text><text x=\"350\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ils relient les auréoles entre elles</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au centre, le Plateau et la Médina ; autour, des quartiers résidentiels et populaires."
+          },
+          {
+            "num": 2,
+            "label": "Plus loin, la banlieue de Pikine, Guédiawaye et Keur Massar, puis Rufisque et Diamniadio."
+          },
+          {
+            "num": 3,
+            "label": "L’autoroute, le TER et le BRT relient les différentes parties de l’agglomération."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-13-dakar-economie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Les activités économiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Distinguer les trois secteurs d’activité.",
+      "Présenter le rôle du port autonome de Dakar.",
+      "Citer les principales industries et services de la région.",
+      "Expliquer l’importance de la pêche et du maraîchage pour la ville."
+    ],
+    "prerequis": [
+      "Connaître la situation et la population de Dakar.",
+      "Savoir calculer un pourcentage simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La pêche appartient au secteur :",
+        "options": [
+          "primaire",
+          "secondaire",
+          "tertiaire",
+          "aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "On exploite directement une ressource naturelle."
+      },
+      {
+        "question": "Une usine qui transforme des produits appartient au secteur :",
+        "options": [
+          "secondaire",
+          "primaire",
+          "tertiaire",
+          "aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "On fabrique ou on transforme."
+      },
+      {
+        "question": "Le commerce et les banques appartiennent au secteur :",
+        "options": [
+          "tertiaire",
+          "primaire",
+          "secondaire",
+          "minier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont des services."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les trois secteurs d’activité",
+        "introduction": [
+          "Dakar est le cœur économique du Sénégal. Pour étudier ses activités, on les classe en trois **secteurs** : ceux qui prélèvent une ressource dans la nature, ceux qui la transforment, et ceux qui rendent des services. Ce classement permet de comprendre ce qui fait vivre la ville."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le secteur primaire : pêche et maraîchage",
+            "contenu": [
+              "Le **secteur primaire** regroupe les activités qui exploitent directement la nature : l’agriculture, l’élevage, la pêche. Même si Dakar est une grande ville, ce secteur y reste actif. La **pêche artisanale** occupe des milliers de pêcheurs dans les anciens villages lébous comme Soumbédioune, Yoff, Hann, Ouakam, ainsi qu’à Rufisque. Les pirogues colorées partent à l’aube et reviennent le soir, chargées de sardinelles, de thiofs, de capitaines et de dorades. Les femmes achètent le poisson sur la plage, le vendent frais ou le transforment par fumage et séchage.",
+              "Dans les **Niayes**, au nord de la région, des milliers de maraîchers cultivent des légumes qui nourrissent Dakar : oignons, tomates, choux, carottes, piments, laitues. Cette agriculture proche de la ville a un grand avantage : les produits frais arrivent rapidement sur les marchés. Mais elle est menacée par l’extension de la ville, qui prend peu à peu les terres cultivables, et par le manque d’eau douce."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le secteur secondaire : les industries",
+            "contenu": [
+              "Le **secteur secondaire** regroupe les activités qui transforment les matières premières en produits : les usines, les ateliers, le bâtiment. Dakar concentre la grande majorité des usines du Sénégal. La **zone industrielle** de Dakar, près du port, abrite des industries agroalimentaires (huile, conserves de poisson, boissons, biscuiterie), des industries chimiques, des imprimeries, des industries textiles et des ateliers de mécanique. À Mbao se trouve la **raffinerie** qui traite le pétrole importé, et à Rufisque et Bargny, des **cimenteries** produisent le ciment pour les chantiers.",
+              "Le **bâtiment et les travaux publics** emploient beaucoup d’ouvriers : maisons, immeubles, routes, ponts, TER et nouvelles villes comme Diamniadio. Ces industries créent des emplois, mais elles sont aussi sources de pollution, notamment dans la baie de Hann, où les rejets d’usines et les eaux usées abîment l’eau et les poissons."
+            ],
+            "attention": "Méthode et pièges fréquents : pour classer une activité, pose-toi trois questions : prélève-t-on une ressource dans la nature (primaire) ? la transforme-t-on (secondaire) ? rend-on un service (tertiaire) ? Un même produit passe par les trois secteurs : le poisson est pêché (primaire), mis en conserve (secondaire), puis vendu (tertiaire).",
+            "exemples_resolus": [
+              {
+                "titre": "Classer des activités par secteur",
+                "enonce": "Classe ces activités : a) un pêcheur de Yoff ; b) un ouvrier de la zone industrielle ; c) une caissière de banque ; d) un maraîcher des Niayes.",
+                "etapes": [
+                  "a) La pêche exploite une ressource naturelle : secteur primaire.",
+                  "b) L’ouvrier transforme des produits en usine : secteur secondaire.",
+                  "c) La caissière rend un service : secteur tertiaire. d) Le maraîcher cultive : secteur primaire."
+                ],
+                "conclusion": "Pêcheur et maraîcher relèvent du secteur primaire, l’ouvrier du secondaire, la caissière du tertiaire."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-13-economie"
+        ]
+      },
+      {
+        "titre": "Le secteur tertiaire et le rôle du port",
+        "introduction": [
+          "À Dakar, c’est le secteur des services qui domine. Il fait travailler la majorité des habitants qui ont un emploi."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le port, le commerce et les services",
+            "contenu": [
+              "Le **port autonome de Dakar** est la grande porte maritime du pays. Chaque année, des milliers de navires y déchargent des conteneurs, du riz, des produits pétroliers, des véhicules et des machines, et y chargent du poisson, des produits chimiques ou de l’arachide. Une grande partie des marchandises est destinée au **Mali**, qui n’a pas de port. Le port emploie des dockers, des transporteurs, des douaniers et des commerçants, et fait vivre de nombreuses entreprises.",
+              "Le **commerce** est partout : grands magasins du centre, marchés comme Sandaga ou HLM, boutiques de quartier et vendeurs ambulants. Les **banques** et les **assurances** financent les entreprises. L’**administration** emploie des milliers de fonctionnaires, car Dakar est la capitale. Les **télécommunications**, l’enseignement supérieur et la santé sont aussi très développés. Le **tourisme** profite des plages, de l’île de Gorée, du lac Rose et des festivals de musique et d’art, qui attirent des visiteurs du monde entier."
+            ],
+            "tableau": {
+              "titre": "Les trois secteurs à Dakar",
+              "headers": [
+                "Secteur",
+                "Exemples d’activités",
+                "Lieux"
+              ],
+              "rows": [
+                [
+                  "Primaire",
+                  "Pêche artisanale, maraîchage",
+                  "Soumbédioune, Yoff, Niayes"
+                ],
+                [
+                  "Secondaire",
+                  "Usines, raffinerie, ciment, bâtiment",
+                  "Zone industrielle, Mbao, Rufisque"
+                ],
+                [
+                  "Tertiaire",
+                  "Port, commerce, banques, tourisme, administration",
+                  "Plateau, Sandaga, aéroport, Gorée"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pourquoi Dakar concentre les emplois",
+            "contenu": [
+              "Dakar attire les entreprises pour de bonnes raisons : le port, l’aéroport, une main-d’œuvre nombreuse et formée, des clients en grand nombre, des banques et des administrations proches. Quand une entreprise s’installe, elle crée des emplois directs et indirects, et d’autres entreprises viennent autour d’elle. C’est ce qu’on appelle l’**effet d’entraînement**.",
+              "Mais cette concentration a un inconvénient : le reste du pays reste moins équipé, et les jeunes des régions viennent chercher du travail à Dakar. Beaucoup n’en trouvent pas dans le secteur moderne et travaillent dans le **secteur informel**, comme vendeurs, réparateurs ou conducteurs. L’un des grands objectifs du Sénégal est donc de développer d’autres pôles économiques et de créer plus d’emplois stables dans les régions."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Du poisson à l’assiette : une filière complète",
+            "contenu": [
+              "La pêche à Dakar montre bien comment les trois secteurs s’enchaînent. Le matin, les pêcheurs débarquent leur poisson sur la plage (secteur primaire). Une partie est fumée ou séchée par les femmes, une autre est mise en conserve ou congelée dans les usines du port (secteur secondaire). Le reste est vendu frais par les mareyeurs, les poissonnières et les restaurants, ou exporté vers l’Europe et vers les pays voisins (secteur tertiaire). Une seule pirogue fait donc vivre des dizaines de personnes : pêcheurs, réparateurs de filets, transporteurs, vendeuses.",
+              "Cette filière est fragile : les stocks de poisson diminuent à cause de la pêche trop intensive, et les grands bateaux étrangers concurrencent les pirogues. Pour protéger la ressource, on établit des périodes de repos biologique et des zones protégées, comme les îles de la Madeleine, où la pêche est interdite."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les activités",
+        "enonce": "Classe chaque activité dans le secteur primaire, secondaire ou tertiaire : a) vendre du poisson au marché ; b) pêcher en pirogue ; c) fabriquer des conserves ; d) enseigner dans un collège.",
+        "corrige_etapes": [
+          "a) Vendre du poisson : secteur tertiaire (commerce).",
+          "b) Pêcher en pirogue : secteur primaire.",
+          "c) Fabriquer des conserves : secteur secondaire. d) Enseigner : secteur tertiaire, c’est un service."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Le port de Dakar",
+        "enonce": "Cite deux types de marchandises qui passent par le port de Dakar et un pays voisin qui l’utilise.",
+        "corrige_etapes": [
+          "Des conteneurs, du riz, des produits pétroliers, des véhicules ou des machines arrivent par le port.",
+          "Le poisson, les produits chimiques ou l’arachide en repartent.",
+          "Le Mali, pays enclavé, utilise le port de Dakar pour ses importations et ses exportations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les Niayes",
+        "enonce": "Pourquoi le maraîchage des Niayes est-il important pour Dakar ? Cite deux légumes qu’on y cultive.",
+        "corrige_etapes": [
+          "Les Niayes fournissent des légumes frais aux marchés de Dakar, tout près de la ville.",
+          "On y cultive des oignons, des tomates, des choux ou des carottes.",
+          "L’avantage est la proximité : les produits arrivent vite et frais, et les maraîchers vendent facilement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer une part",
+        "enonce": "Dans une zone industrielle, sur 2 000 emplois, 300 sont dans le secteur primaire, 500 dans le secondaire et le reste dans le tertiaire. 1) Combien d’emplois dans le tertiaire ? 2) Quel pourcentage cela représente-t-il ? 3) Que conclus-tu ?",
+        "corrige_etapes": [
+          "1) $2\\,000 - 300 - 500 = 1\\,200$ emplois dans le tertiaire.",
+          "2) $1\\,200 \\div 2\\,000 = 0{,}6$, soit 60 % des emplois.",
+          "3) Le tertiaire domine : c’est le secteur le plus important, comme dans l’ensemble de l’économie de Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pollution et industrie",
+        "enonce": "La baie de Hann est polluée. 1) Cite deux causes de cette pollution. 2) Quelles conséquences pour les pêcheurs ? 3) Propose une solution.",
+        "corrige_etapes": [
+          "1) Les rejets d’usines de la zone industrielle et les eaux usées de la ville qui coulent dans la mer.",
+          "2) Les poissons sont moins nombreux ou impropres à la consommation : les pêcheurs gagnent moins.",
+          "3) Installer des stations d’épuration, contrôler les rejets des usines et sensibiliser les habitants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’économie de Dakar",
+        "enonce": "Sujet : a) Définis les trois secteurs d’activité. b) Cite deux activités du secteur primaire à Dakar. c) Pourquoi le port est-il si important ? d) Explique pourquoi Dakar concentre l’essentiel des emplois modernes du Sénégal.",
+        "corrige_etapes": [
+          "a) Le primaire exploite la nature, le secondaire transforme les produits, le tertiaire rend des services.",
+          "b) La pêche artisanale et le maraîchage des Niayes.",
+          "c) Il permet d’importer et d’exporter des marchandises, il fait vivre de nombreuses entreprises et il dessert le Mali.",
+          "d) Dakar possède le port, l’aéroport, les usines, les banques et l’administration, ce qui attire entreprises et travailleurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La pêche appartient au secteur :",
+        "options": [
+          "primaire",
+          "secondaire",
+          "tertiaire",
+          "minier"
+        ],
+        "correctIndex": 0,
+        "explanation": "On prélève une ressource dans la nature."
+      },
+      {
+        "question": "Une usine appartient au secteur :",
+        "options": [
+          "secondaire",
+          "primaire",
+          "tertiaire",
+          "agricole"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle transforme des produits."
+      },
+      {
+        "question": "Une banque appartient au secteur :",
+        "options": [
+          "tertiaire",
+          "primaire",
+          "secondaire",
+          "minier"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un service."
+      },
+      {
+        "question": "Les Niayes produisent surtout :",
+        "options": [
+          "des légumes",
+          "du pétrole",
+          "du coton",
+          "de l’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oignons, tomates, choux."
+      },
+      {
+        "question": "La pêche artisanale se pratique avec :",
+        "options": [
+          "des pirogues",
+          "des paquebots",
+          "des avions",
+          "des trains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les pirogues sont colorées."
+      },
+      {
+        "question": "Le port de Dakar sert aussi :",
+        "options": [
+          "au Mali",
+          "à l’Australie",
+          "au Groenland",
+          "à la Lune"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Mali est un pays enclavé."
+      },
+      {
+        "question": "La raffinerie de Mbao traite :",
+        "options": [
+          "du pétrole importé",
+          "du riz",
+          "du poisson",
+          "du coton"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle produit des carburants."
+      },
+      {
+        "question": "Le secteur le plus important à Dakar est :",
+        "options": [
+          "le tertiaire",
+          "le primaire",
+          "le minier",
+          "aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Commerce, services, administration."
+      },
+      {
+        "question": "Le secteur informel regroupe :",
+        "options": [
+          "de petits métiers sans contrat",
+          "les grandes usines",
+          "les ministères",
+          "les banques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vendeurs, réparateurs, conducteurs."
+      },
+      {
+        "question": "La baie de Hann est menacée par :",
+        "options": [
+          "la pollution",
+          "la neige",
+          "un volcan",
+          "la sécheresse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rejets d’usines et eaux usées."
+      },
+      {
+        "question": "Le tourisme à Dakar profite de :",
+        "options": [
+          "Gorée et du lac Rose",
+          "des glaciers",
+          "des volcans",
+          "des pyramides"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plages, histoire et culture."
+      }
+    ],
+    "fiche_memo": [
+      "Primaire : pêche artisanale (Soumbédioune, Yoff, Hann) et maraîchage des Niayes.",
+      "Secondaire : zone industrielle, raffinerie de Mbao, cimenteries de Rufisque, bâtiment.",
+      "Tertiaire : port, commerce, banques, administration, tourisme, télécommunications.",
+      "Le port autonome de Dakar dessert le Sénégal et le Mali.",
+      "Dakar concentre la plupart des usines et des emplois modernes du pays.",
+      "Beaucoup de jeunes travaillent dans le secteur informel."
+    ],
+    "lexique": [
+      {
+        "terme": "Secteur primaire",
+        "definition": "Activités qui exploitent la nature : agriculture, pêche, élevage."
+      },
+      {
+        "terme": "Secteur secondaire",
+        "definition": "Activités qui transforment les produits : industries, bâtiment."
+      },
+      {
+        "terme": "Secteur tertiaire",
+        "definition": "Activités de services : commerce, banques, transport, administration."
+      },
+      {
+        "terme": "Pêche artisanale",
+        "definition": "Pêche en pirogue, avec des moyens modestes."
+      },
+      {
+        "terme": "Port autonome",
+        "definition": "Port géré par une société publique indépendante."
+      },
+      {
+        "terme": "Maraîchage",
+        "definition": "Culture de légumes."
+      },
+      {
+        "terme": "Effet d’entraînement",
+        "definition": "Création d’activités nouvelles autour d’une activité principale."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le secteur primaire ?",
+        "back": "Les activités qui exploitent la nature : agriculture, pêche, élevage."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le secteur secondaire ?",
+        "back": "Les activités qui transforment les produits : industries et bâtiment."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le secteur tertiaire ?",
+        "back": "Les activités de services : commerce, banque, transport, tourisme."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où se trouve la raffinerie de pétrole ?",
+        "back": "À Mbao, dans la région de Dakar."
+      },
+      {
+        "tag": "Fonction",
+        "front": "À quoi sert le port de Dakar ?",
+        "back": "À importer et exporter des marchandises pour le Sénégal et le Mali."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel marché est célèbre au centre de Dakar ?",
+        "back": "Sandaga."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Dakar et le littoral central",
+    "resume_court": "Classer les activités de Dakar en secteurs primaire, secondaire et tertiaire, décrire le rôle du port, des industries, de la pêche et du maraîchage, et expliquer pourquoi la capitale concentre l’essentiel des emplois modernes du Sénégal.",
+    "schemas": [
+      {
+        "id": "6g-13-economie",
+        "titre": "Les trois secteurs d’activité de Dakar",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des activités économiques de Dakar : secteur primaire (pêche, maraîchage des Niayes), secteur secondaire (industries de la zone industrielle, Mbao et Rufisque), secteur tertiaire dominant (port, commerce, banques, tourisme, administration)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les activités économiques de la région de Dakar</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Secteur primaire</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nature et ressources</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêche artisanale</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soumbédioune, Yoff, Hann</text><text x=\"127\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maraîchage des Niayes</text><text x=\"127\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oignons, tomates, choux</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Secteur secondaire</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">transformation</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">zone industrielle de Dakar</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agroalimentaire, chimie</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">raffinerie de Mbao</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cimenteries, bâtiment</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Secteur tertiaire</text><text x=\"593\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">services : le plus important</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port et aéroport</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce, banques</text><text x=\"593\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">administration, tourisme</text><text x=\"593\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">télécommunications</text>\n  <rect x=\"20\" y=\"196\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Port autonome de Dakar</text><text x=\"185\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conteneurs, hydrocarbures, transit pour le Mali</text>\n  <rect x=\"370\" y=\"196\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tourisme et culture</text><text x=\"535\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gorée, lac Rose, musées, festivals</text>\n  <rect x=\"20\" y=\"268\" width=\"680\" height=\"48\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dakar concentre la plupart des usines et des emplois modernes du Sénégal</text><text x=\"360\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mais beaucoup de jeunes travaillent encore dans le secteur informel</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Secteur primaire : pêche artisanale et maraîchage des Niayes."
+          },
+          {
+            "num": 2,
+            "label": "Secteur secondaire : usines de la zone industrielle, raffinerie de Mbao, cimenteries."
+          },
+          {
+            "num": 3,
+            "label": "Secteur tertiaire : port, commerce, banques, administration, tourisme."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-14-dakar-problemes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 14,
+    "titre_chapitre": "Les problèmes et les perspectives",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les grands problèmes de la région de Dakar.",
+      "Relier chaque problème à une cause.",
+      "Présenter des solutions concrètes.",
+      "Réfléchir à la place de chacun dans la protection de la ville."
+    ],
+    "prerequis": [
+      "Connaître la population et l’organisation de Dakar.",
+      "Savoir distinguer cause et conséquence."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Une inondation en banlieue est due :",
+        "options": [
+          "à de fortes pluies et à une nappe proche de la surface",
+          "à la neige",
+          "à un volcan",
+          "à un tremblement de terre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les cuvettes se remplissent en hivernage."
+      },
+      {
+        "question": "Le recyclage permet de :",
+        "options": [
+          "réutiliser des déchets",
+          "brûler tous les déchets",
+          "créer des déchets",
+          "fermer les usines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Papier, plastique et métal peuvent être récupérés."
+      },
+      {
+        "question": "Le TER aide à :",
+        "options": [
+          "réduire les embouteillages",
+          "fermer le port",
+          "supprimer les routes",
+          "arrêter la pêche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un train transporte beaucoup de voyageurs."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes de la ville",
+        "introduction": [
+          "Dakar est une ville dynamique, mais elle grandit très vite sur une petite presqu’île. Cette croissance met à rude épreuve ses routes, ses logements, ses quartiers bas et ses côtes. Les habitants, les entreprises et les autorités sont confrontés à des défis qu’il faut comprendre pour mieux agir."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Embouteillages, logement et chômage",
+            "contenu": [
+              "Chaque jour, des centaines de milliers de personnes se rendent au Plateau pour travailler ou étudier, par une poignée de routes seulement. Les **embouteillages** sont donc quotidiens : un trajet de quelques kilomètres peut durer deux heures. Les transports en commun anciens sont insuffisants et polluent l’air. Les conséquences sont lourdes : fatigue, retards, perte d’argent et de temps.",
+              "Le **logement** est un autre problème. Comme la ville grandit plus vite que la construction, les loyers sont chers et beaucoup de familles s’entassent dans de petites maisons, ou construisent dans des zones non autorisées. Enfin, le **chômage des jeunes** est important : chaque année, des milliers de jeunes arrivent sur le marché du travail, mais les emplois stables sont moins nombreux. Beaucoup travaillent dans le secteur informel, avec des revenus irréguliers."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Inondations, pollution et érosion",
+            "contenu": [
+              "Pendant l’hivernage, de fortes pluies tombent en quelques heures sur des quartiers bâtis dans des cuvettes basses. Le sol, déjà imbibé d’eau, ne peut plus absorber l’eau supplémentaire : la nappe souterraine remonte et les rues se transforment en lacs. C’est l’**inondation**. Elle détruit des biens, interrompt l’école et favorise des maladies comme le paludisme et le choléra, car l’eau stagnante attire les moustiques et mélange les eaux usées.",
+              "La **pollution** est un autre grand défi. La décharge de **Mbeubeuss**, à l’est de Dakar, reçoit des milliers de tonnes de déchets chaque jour, et les fumées gênent les habitants proches. Dans la **baie de Hann**, les rejets d’usines et les eaux usées salissent la mer. L’air des grands axes est pollué par les gaz des véhicules. Enfin, sur la côte, la mer ronge les plages et les falaises : c’est l’**érosion côtière**, qui menace des maisons à Rufisque, à Bargny ou à Saint-Louis."
+            ],
+            "attention": "Méthode et pièges fréquents : pour chaque problème, distingue la cause (par exemple une cuvette basse et des pluies fortes), la conséquence (des maisons inondées) et la solution (un système de drainage). Dans un calcul de durée, convertis d’abord les heures et les minutes séparément. N’explique pas tous les problèmes par une seule cause : ils s’enchaînent.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée de trajet",
+                "enonce": "Un travailleur met 1 h 45 pour aller de Pikine au Plateau en car rapide, matin et soir. Combien d’heures passe-t-il dans les transports en une semaine de 5 jours ?",
+                "etapes": [
+                  "Par jour (aller et retour) : $2 \\times 1\\,\\text{h}\\,45 = 3\\,\\text{h}\\,30$.",
+                  "Par semaine : $5 \\times 3\\,\\text{h}\\,30 = 17\\,\\text{h}\\,30$."
+                ],
+                "conclusion": "Ce travailleur passe 17 h 30 par semaine dans les transports, ce qui illustre le coût des embouteillages."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Des services de base sous pression",
+            "contenu": [
+              "La croissance rapide met aussi sous pression les services dont chaque habitant a besoin. Dans certains quartiers de banlieue, l’**eau potable** arrive de façon irrégulière, et l’on doit parfois s’approvisionner à une borne-fontaine. Les coupures d’**électricité** perturbent les commerces, les ateliers et les études des élèves. Les **écoles** sont surchargées : il arrive que des classes comptent plus de soixante élèves. Les **hôpitaux** et les centres de santé reçoivent beaucoup de malades, et les familles les plus modestes doivent parfois attendre longtemps pour être soignées.",
+              "Ces difficultés ne sont pas une fatalité. Elles montrent que la planification doit suivre la croissance : avant d’ouvrir un nouveau quartier, il faut prévoir l’eau, l’électricité, les routes, les écoles et les dispensaires."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-14-problemes"
+        ]
+      },
+      {
+        "titre": "Les solutions et les perspectives",
+        "introduction": [
+          "Face à ces défis, les habitants, l’État et les associations agissent. Les solutions sont nombreuses, mais elles demandent du temps et de l’argent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Aménager la ville et décongestionner",
+            "contenu": [
+              "Pour les transports, la priorité est de développer les transports collectifs : le **TER**, le **BRT**, des bus modernes, ainsi que des voies réservées. L’autoroute à péage et de nouvelles routes aident à fluidifier la circulation. Pour le logement et l’emploi, on construit des **villes nouvelles** comme Diamniadio et des quartiers planifiés, en y installant des écoles, des administrations et des entreprises.",
+              "Pour lutter contre les inondations, on creuse des **canaux de drainage**, on installe des stations de **pompage** qui évacuent l’eau des cuvettes, et on **relogue** les familles qui vivent dans les zones les plus dangereuses, dans de nouveaux quartiers comme Jaxaay. Pour les déchets, on organise la collecte, le **tri** et le **recyclage** du plastique, du papier et du métal, et on aménage la décharge. Pour les côtes, on construit des **digues** et on protège les dunes et les arbres."
+            ],
+            "tableau": {
+              "titre": "Problèmes, causes et solutions à Dakar",
+              "headers": [
+                "Problème",
+                "Cause principale",
+                "Solution"
+              ],
+              "rows": [
+                [
+                  "Embouteillages",
+                  "Trop de véhicules et peu de routes",
+                  "TER, BRT, voies réservées"
+                ],
+                [
+                  "Manque de logements",
+                  "Croissance trop rapide",
+                  "Villes nouvelles, logements sociaux"
+                ],
+                [
+                  "Inondations",
+                  "Cuvettes basses, nappe proche",
+                  "Drainage, pompage, relogement"
+                ],
+                [
+                  "Déchets et pollution",
+                  "Production de déchets, rejets",
+                  "Collecte, tri, recyclage, épuration"
+                ],
+                [
+                  "Érosion côtière",
+                  "Vagues, construction sur le littoral",
+                  "Digues, protection des dunes"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le rôle de chacun",
+            "contenu": [
+              "L’État et les communes ne peuvent pas tout faire seuls. Chaque habitant peut agir à son niveau : jeter ses déchets dans les bacs, ne pas construire dans les zones inondables, participer aux journées de nettoyage du quartier (les **Set Setal**), préférer le transport collectif, planter des arbres. Les associations de quartier, les écoles et les groupes de jeunes jouent un rôle précieux dans la sensibilisation.",
+              "L’avenir de Dakar dépend aussi de l’équilibre avec le reste du pays : en développant des emplois, des écoles et des hôpitaux dans les régions, on réduit l’exode rural qui alimente la croissance de la capitale. Une ville bien organisée, propre et accueillante est une richesse pour tous les Sénégalais."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Cause ou conséquence",
+        "enonce": "Classe en cause ou conséquence : a) les cuvettes sont basses ; b) des maisons sont inondées ; c) la ville grandit trop vite ; d) les loyers sont chers.",
+        "corrige_etapes": [
+          "a) Cause des inondations : l’eau s’accumule dans les cuvettes basses.",
+          "b) Conséquence des inondations : des maisons sont envahies par l’eau.",
+          "c) Cause du manque de logements. d) Conséquence : les loyers augmentent, car il y a moins de logements que de familles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer problème et solution",
+        "enonce": "Associe : a) embouteillages ; b) érosion côtière ; c) déchets. Solutions : 1) construire des digues ; 2) trier et recycler ; 3) développer le TER et le BRT.",
+        "corrige_etapes": [
+          "a) Embouteillages : 3) développer le TER et le BRT, qui transportent beaucoup de voyageurs.",
+          "b) Érosion côtière : 1) construire des digues et protéger les dunes.",
+          "c) Déchets : 2) trier et recycler pour réduire les décharges."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Un geste citoyen",
+        "enonce": "Cite deux gestes que tu peux faire pour garder ton quartier propre et réduire les risques d’inondation.",
+        "corrige_etapes": [
+          "Jeter les déchets dans les bacs et ne pas boucher les canaux ni les caniveaux avec des sachets plastiques.",
+          "Participer aux journées de nettoyage du quartier (Set Setal) et ne pas construire dans les zones inondables."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le temps perdu dans les transports",
+        "enonce": "Un élève met 1 h 20 pour aller à son lycée et autant pour rentrer. 1) Combien de temps passe-t-il dans les transports chaque jour ? 2) Et sur une semaine de 5 jours ? 3) Propose une solution pour réduire ce temps.",
+        "corrige_etapes": [
+          "1) Par jour : $2 \\times 1\\,\\text{h}\\,20 = 2\\,\\text{h}\\,40$.",
+          "2) Par semaine : $5 \\times 2\\,\\text{h}\\,40 = 13\\,\\text{h}\\,20$.",
+          "3) Prendre le TER ou le BRT, quand c’est possible, ou rapprocher les lycées des quartiers d’habitation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les inondations",
+        "enonce": "Explique en quelques lignes pourquoi certains quartiers de Pikine sont inondés chaque année, et propose deux solutions.",
+        "corrige_etapes": [
+          "Ces quartiers sont dans des cuvettes basses et la nappe d’eau est proche de la surface ; en hivernage, l’eau ne s’infiltre plus et s’accumule.",
+          "Certaines maisons sont construites sans plan, dans des zones non adaptées, et les canaux sont parfois bouchés par les déchets.",
+          "Solutions : creuser et entretenir des canaux de drainage, installer des stations de pompage ou reloger les familles dans de nouveaux quartiers."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les défis de Dakar",
+        "enonce": "Sujet : a) Cite quatre problèmes de la région de Dakar. b) Explique les causes des embouteillages. c) Décris deux solutions pour les inondations. d) Pourquoi développer les régions aide-t-il Dakar ?",
+        "corrige_etapes": [
+          "a) Les embouteillages, le manque de logements, les inondations, la pollution des déchets, l’érosion côtière et le chômage des jeunes.",
+          "b) Trop de véhicules, peu de routes, transports collectifs insuffisants et concentration des emplois au Plateau.",
+          "c) Le drainage par des canaux et le pompage de l’eau, ou le relogement des familles dans de nouveaux quartiers.",
+          "d) Si les régions offrent des emplois, des écoles et des soins, moins de personnes quittent leur village pour Dakar et la capitale est moins surchargée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les embouteillages sont dus surtout à :",
+        "options": [
+          "trop de véhicules et peu de routes",
+          "trop de neige",
+          "un volcan",
+          "une sécheresse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les routes menant au Plateau sont saturées."
+      },
+      {
+        "question": "Les inondations touchent surtout :",
+        "options": [
+          "les cuvettes de la banlieue",
+          "les Mamelles",
+          "les sommets",
+          "les glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles se produisent en hivernage."
+      },
+      {
+        "question": "La décharge de Mbeubeuss reçoit :",
+        "options": [
+          "les déchets de Dakar",
+          "le sel du lac Rose",
+          "le poisson",
+          "des légumes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est située à l’est de la région."
+      },
+      {
+        "question": "L’érosion côtière est :",
+        "options": [
+          "le recul du trait de côte sous l’effet de la mer",
+          "la croissance des plages",
+          "un type de vent",
+          "une fête"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle menace Rufisque et Bargny."
+      },
+      {
+        "question": "Le tri des déchets permet de :",
+        "options": [
+          "recycler certains matériaux",
+          "brûler tout",
+          "jeter dans la mer",
+          "fermer les écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plastique, papier, métal."
+      },
+      {
+        "question": "Une ville nouvelle construite près de Dakar est :",
+        "options": [
+          "Diamniadio",
+          "Matam",
+          "Podor",
+          "Bakel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est reliée par le TER."
+      },
+      {
+        "question": "Les Set Setal sont :",
+        "options": [
+          "des journées de nettoyage des quartiers",
+          "des fêtes de la pluie",
+          "des marchés",
+          "des trains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles mobilisent les jeunes."
+      },
+      {
+        "question": "Le chômage des jeunes touche :",
+        "options": [
+          "beaucoup de jeunes à Dakar",
+          "personne",
+          "seulement les agriculteurs",
+          "seulement les marins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup travaillent dans l’informel."
+      },
+      {
+        "question": "Le drainage consiste à :",
+        "options": [
+          "évacuer l’eau",
+          "retenir l’eau",
+          "polluer l’eau",
+          "chauffer l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "On creuse des canaux."
+      },
+      {
+        "question": "Planter des arbres aide à :",
+        "options": [
+          "protéger le sol et rafraîchir la ville",
+          "agrandir le port",
+          "fermer les usines",
+          "brûler des déchets"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils réduisent l’érosion et la chaleur."
+      },
+      {
+        "question": "Pour réduire l’exode rural, il faut :",
+        "options": [
+          "développer les régions",
+          "fermer les écoles rurales",
+          "arrêter la pluie",
+          "détruire les routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Offrir emplois et services ailleurs."
+      }
+    ],
+    "fiche_memo": [
+      "Embouteillages : trop de véhicules et des routes saturées vers le Plateau.",
+      "Logement : la ville grandit plus vite que la construction ; loyers chers.",
+      "Inondations : cuvettes basses, nappe proche de la surface, pluies fortes en hivernage.",
+      "Pollution : décharge de Mbeubeuss, baie de Hann, gaz des véhicules.",
+      "Érosion côtière : la mer ronge les plages et menace des quartiers.",
+      "Solutions : TER, BRT, Diamniadio, drainage, tri et recyclage, digues, développement des régions."
+    ],
+    "lexique": [
+      {
+        "terme": "Embouteillage",
+        "definition": "Ralentissement ou arrêt de la circulation par excès de véhicules."
+      },
+      {
+        "terme": "Inondation",
+        "definition": "Envahissement d’un espace habité par l’eau."
+      },
+      {
+        "terme": "Drainage",
+        "definition": "Évacuation de l’eau en excès par des canaux ou des tuyaux."
+      },
+      {
+        "terme": "Érosion côtière",
+        "definition": "Recul du littoral sous l’action de la mer."
+      },
+      {
+        "terme": "Recyclage",
+        "definition": "Réutilisation de matériaux issus des déchets."
+      },
+      {
+        "terme": "Relogement",
+        "definition": "Installation d’une famille dans un nouveau logement."
+      },
+      {
+        "terme": "Set Setal",
+        "definition": "Journée de nettoyage collectif des quartiers, née à Dakar."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une inondation en banlieue ?",
+        "back": "L’envahissement des quartiers bas par l’eau de pluie, quand la nappe est proche de la surface."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’érosion côtière ?",
+        "back": "Le recul du littoral sous l’action de la mer."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle décharge reçoit les déchets de Dakar ?",
+        "back": "Mbeubeuss."
+      },
+      {
+        "tag": "Solution",
+        "front": "Quelle solution pour les embouteillages ?",
+        "back": "Le TER, le BRT et des transports collectifs."
+      },
+      {
+        "tag": "Solution",
+        "front": "Que peut-on faire des déchets ?",
+        "back": "Les trier et recycler le plastique, le papier et le métal."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont les Set Setal ?",
+        "back": "Des journées de nettoyage collectif des quartiers."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Dakar et le littoral central",
+    "resume_court": "Identifier les principaux défis de la région de Dakar (embouteillages, logement, inondations, pollution, érosion côtière, chômage), comprendre leurs causes et présenter les solutions envisagées : transports collectifs, villes nouvelles, drainage, gestion des déchets, protection du littoral.",
+    "schemas": [
+      {
+        "id": "6g-14-problemes",
+        "titre": "Problèmes et solutions à Dakar",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de Dakar et de leurs solutions : embouteillages et TER, logement et villes nouvelles, inondations et drainage, déchets et pollution et recyclage, érosion côtière et protection du littoral, chômage et formation\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les défis de Dakar et les réponses possibles</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : embouteillages</text>\n  <line x1=\"340\" y1=\"59\" x2=\"366\" y2=\"59\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,51 380,59 366,67\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"40\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : TER, BRT, autoroute</text>\n  <rect x=\"20\" y=\"88\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : logement cher et insuffisant</text>\n  <line x1=\"340\" y1=\"107\" x2=\"366\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,99 380,107 366,115\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"88\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : villes nouvelles, Diamniadio</text>\n  <rect x=\"20\" y=\"136\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : inondations en banlieue</text>\n  <line x1=\"340\" y1=\"155\" x2=\"366\" y2=\"155\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,147 380,155 366,163\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"136\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : drainage, pompage, relogement</text>\n  <rect x=\"20\" y=\"184\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : déchets et pollution</text>\n  <line x1=\"340\" y1=\"203\" x2=\"366\" y2=\"203\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,195 380,203 366,211\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"184\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : tri, recyclage, épuration</text>\n  <rect x=\"20\" y=\"232\" width=\"320\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : érosion de la côte</text>\n  <line x1=\"340\" y1=\"251\" x2=\"366\" y2=\"251\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,243 380,251 366,259\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"232\" width=\"318\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : digues, protection des dunes</text>\n  <rect x=\"20\" y=\"280\" width=\"680\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"303\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Chômage des jeunes → formation, emplois dans les régions, entrepreneuriat</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaque problème (embouteillages, logement, inondations, déchets, érosion) a des causes précises."
+          },
+          {
+            "num": 2,
+            "label": "Les solutions combinent transports collectifs, villes nouvelles, drainage, recyclage et digues."
+          },
+          {
+            "num": 3,
+            "label": "Les habitants jouent aussi un rôle : propreté, respect des règles de construction, plantation d’arbres."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-hist-01-intro-histoire",
     "niveau": "6eme",
     "serie": "Tronc Commun",
