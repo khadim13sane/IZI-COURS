@@ -97791,6 +97791,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Aliments riches en fer : viande, poisson, foie, niébé, feuilles vertes. Prévention : dormir sous moustiquaire imprégnée pour éviter le paludisme (qui détruit des globules rouges) et prendre les traitements recommandés au poste de santé, notamment contre les vers intestinaux."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le tube de sédimentation d'un donneur de sang à Dakar",
+        "enonce": "Dans un centre de transfusion de Dakar, on laisse reposer $20\\text{ mL}$ de sang additionné d'un anticoagulant. Après sédimentation, on mesure : plasma $= 11\\text{ mL}$, fine couche blanchâtre $= 0{,}2\\text{ mL}$, dépôt rouge $= 8{,}8\\text{ mL}$. Le tube d'un patient fatigué et très pâle, prélevé dans les mêmes conditions, donne : plasma $= 14\\text{ mL}$, couche blanchâtre $= 0{,}2\\text{ mL}$, dépôt rouge $= 5{,}8\\text{ mL}$ (valeurs choisies pour l'exercice).\n1) Nomme les trois couches du tube et dis de quelles cellules est formée la couche blanchâtre.\n2) Calcule le pourcentage de plasma et celui de dépôt rouge chez le donneur.\n3) Calcule le pourcentage de dépôt rouge chez le patient et compare-le à celui du donneur.\n4) Quelle maladie du sang peux-tu suspecter chez le patient ? Justifie, puis donne deux conseils.",
+        "corrige_etapes": [
+          "1) De haut en bas : le plasma (liquide jaune clair), la couche blanchâtre formée des leucocytes (globules blancs) et des plaquettes, et le dépôt rouge formé des hématies (globules rouges).",
+          "2) Plasma : $\\frac{11}{20} \\times 100 = 55\\%$. Dépôt rouge : $\\frac{8{,}8}{20} \\times 100 = 44\\%$. Ces valeurs correspondent à celles du cours (environ $55\\%$ de plasma et $45\\%$ d'éléments figurés, surtout des hématies).",
+          "3) Chez le patient : $\\frac{5{,}8}{20} \\times 100 = 29\\%$, soit nettement moins que les $44\\%$ du donneur : il a beaucoup moins d'hématies que la normale.",
+          "4) Une baisse du nombre d'hématies et les signes de fatigue et de pâleur évoquent une anémie. La couche blanchâtre est normale ($0{,}2\\text{ mL}$ comme chez le donneur), ce qui écarte une leucémie, où les leucocytes sont en excès. Conseils : consulter un agent de santé pour confirmer par une numération, et manger des aliments riches en fer (viande, poisson, niébé, légumes à feuilles)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -98037,6 +98050,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Débit $= 150 \\times 100 = 15\\,000\\text{ mL/min} = 15\\text{ L/min}$.",
           "3) $\\frac{15}{4{,}9} \\approx 3{,}1$ : le débit est multiplié par environ $3$.",
           "4) Les muscles qui travaillent consomment beaucoup plus de dioxygène et de glucose et produisent plus de déchets (dioxyde de carbone) : le sang doit les apporter et les évacuer plus vite. C'est pourquoi le cœur accélère, et que la respiration s'accélère aussi."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le trajet d'une goutte de sang d'un vendeur du marché Sandaga",
+        "enonce": "Ibrahima, vendeur au marché Sandaga de Dakar, court pour attraper un car. Une goutte de sang quitte son ventricule droit, va jusqu'à un muscle de son mollet, puis revient à son cœur.\n1) Décris le trajet complet de cette goutte jusqu'à son retour à l'oreillette droite, en citant les cavités du cœur et les vaisseaux traversés.\n2) Indique dans quels vaisseaux et dans quelles cavités le sang est riche en dioxygène sur ce trajet.\n3) Quels échanges ont lieu dans les poumons puis dans le muscle du mollet ?\n4) Pourquoi dit-on que la circulation est double et complète ?",
+        "corrige_etapes": [
+          "1) Ventricule droit, artère pulmonaire, capillaires des poumons, veines pulmonaires, oreillette gauche, ventricule gauche, aorte, artère du mollet, capillaires du muscle, veine, puis veine cave et enfin oreillette droite.",
+          "2) Le sang est riche en dioxygène dans les veines pulmonaires, l'oreillette gauche, le ventricule gauche, l'aorte et l'artère du mollet. Il est pauvre en dioxygène dans l'artère pulmonaire (malgré son nom d'artère), dans la veine du mollet, la veine cave et l'oreillette droite.",
+          "3) Dans les poumons, le sang se charge en dioxygène et se débarrasse du dioxyde de carbone. Dans le muscle, il cède du dioxygène et du glucose, et se charge en dioxyde de carbone ; comme le muscle travaille, ces échanges sont plus importants.",
+          "4) Elle est double parce que le sang passe deux fois par le cœur à chaque tour : une petite circulation (cœur droit, poumons, cœur gauche) et une grande circulation (cœur gauche, organes, cœur droit). Elle est complète parce que le sang oxygéné et le sang appauvri en oxygène ne se mélangent jamais, grâce à la cloison entre le cœur droit et le cœur gauche."
         ],
         "necessite_schema": false
       }
@@ -98545,6 +98571,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) La croissance est la plus rapide entre 13 et 14 ans (9 cm en un an) : c’est le pic de croissance pubertaire, puis elle ralentit.",
           "3) Apparition des poils (pubis, aisselles, visage), mue de la voix, développement des muscles, élargissement des épaules, début de la production de spermatozoïdes.",
           "4) Les testicules produisent la testostérone, hormone qui déclenche ces transformations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "La date d'ovulation d'Awa à Ziguinchor",
+        "enonce": "Awa, élève de 4ème à Ziguinchor, note que ses règles commencent le $3$ mars. Son cycle dure $26$ jours (valeurs choisies pour l'exercice).\n1) À quelle date ses prochaines règles doivent-elles commencer ?\n2) Quel jour du cycle l'ovulation a-t-elle lieu ? À quelle date du mois cela correspond-il ?\n3) Quel signe corporel peut accompagner l'ovulation ?\n4) Une amie a un cycle de $32$ jours : quel jour du cycle a lieu son ovulation ? Que se passe-t-il si l'ovule est fécondé ?",
+        "corrige_etapes": [
+          "1) Le cycle commence le premier jour des règles : les suivantes arrivent $26$ jours plus tard, soit le $3 + 26 = 29$ mars.",
+          "2) L'ovulation a lieu environ $14$ jours avant la fin du cycle, donc au $26 - 14 = 12^{\\text{e}}$ jour. Le $1^{\\text{er}}$ jour est le $3$ mars : le $12^{\\text{e}}$ jour est le $3 + 11 = 14$ mars.",
+          "3) L'ovulation peut s'accompagner d'une légère élévation de la température corporelle (environ $0{,}5$ à $1^{\\circ}\\text{C}$) et de modifications des sécrétions vaginales.",
+          "4) Pour un cycle de $32$ jours : $32 - 14 = 18$, donc l'ovulation a lieu au $18^{\\text{e}}$ jour. Si l'ovule est fécondé par un spermatozoïde, il forme une cellule-œuf qui s'implante dans la paroi de l'utérus (nidation) : c'est le début de la grossesse et les règles n'ont pas lieu."
         ],
         "necessite_schema": false,
         "description_schema": ""

@@ -131,6 +131,19 @@
         "4) Aliments riches en fer : viande, poisson, foie, niébé, feuilles vertes. Prévention : dormir sous moustiquaire imprégnée pour éviter le paludisme (qui détruit des globules rouges) et prendre les traitements recommandés au poste de santé, notamment contre les vers intestinaux."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le tube de sédimentation d'un donneur de sang à Dakar",
+      "enonce": "Dans un centre de transfusion de Dakar, on laisse reposer $20\\text{ mL}$ de sang additionné d'un anticoagulant. Après sédimentation, on mesure : plasma $= 11\\text{ mL}$, fine couche blanchâtre $= 0{,}2\\text{ mL}$, dépôt rouge $= 8{,}8\\text{ mL}$. Le tube d'un patient fatigué et très pâle, prélevé dans les mêmes conditions, donne : plasma $= 14\\text{ mL}$, couche blanchâtre $= 0{,}2\\text{ mL}$, dépôt rouge $= 5{,}8\\text{ mL}$ (valeurs choisies pour l'exercice).\n1) Nomme les trois couches du tube et dis de quelles cellules est formée la couche blanchâtre.\n2) Calcule le pourcentage de plasma et celui de dépôt rouge chez le donneur.\n3) Calcule le pourcentage de dépôt rouge chez le patient et compare-le à celui du donneur.\n4) Quelle maladie du sang peux-tu suspecter chez le patient ? Justifie, puis donne deux conseils.",
+      "corrige_etapes": [
+        "1) De haut en bas : le plasma (liquide jaune clair), la couche blanchâtre formée des leucocytes (globules blancs) et des plaquettes, et le dépôt rouge formé des hématies (globules rouges).",
+        "2) Plasma : $\\frac{11}{20} \\times 100 = 55\\%$. Dépôt rouge : $\\frac{8{,}8}{20} \\times 100 = 44\\%$. Ces valeurs correspondent à celles du cours (environ $55\\%$ de plasma et $45\\%$ d'éléments figurés, surtout des hématies).",
+        "3) Chez le patient : $\\frac{5{,}8}{20} \\times 100 = 29\\%$, soit nettement moins que les $44\\%$ du donneur : il a beaucoup moins d'hématies que la normale.",
+        "4) Une baisse du nombre d'hématies et les signes de fatigue et de pâleur évoquent une anémie. La couche blanchâtre est normale ($0{,}2\\text{ mL}$ comme chez le donneur), ce qui écarte une leucémie, où les leucocytes sont en excès. Conseils : consulter un agent de santé pour confirmer par une numération, et manger des aliments riches en fer (viande, poisson, niébé, légumes à feuilles)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -147,6 +147,19 @@
         "4) Les muscles qui travaillent consomment beaucoup plus de dioxygène et de glucose et produisent plus de déchets (dioxyde de carbone) : le sang doit les apporter et les évacuer plus vite. C'est pourquoi le cœur accélère, et que la respiration s'accélère aussi."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le trajet d'une goutte de sang d'un vendeur du marché Sandaga",
+      "enonce": "Ibrahima, vendeur au marché Sandaga de Dakar, court pour attraper un car. Une goutte de sang quitte son ventricule droit, va jusqu'à un muscle de son mollet, puis revient à son cœur.\n1) Décris le trajet complet de cette goutte jusqu'à son retour à l'oreillette droite, en citant les cavités du cœur et les vaisseaux traversés.\n2) Indique dans quels vaisseaux et dans quelles cavités le sang est riche en dioxygène sur ce trajet.\n3) Quels échanges ont lieu dans les poumons puis dans le muscle du mollet ?\n4) Pourquoi dit-on que la circulation est double et complète ?",
+      "corrige_etapes": [
+        "1) Ventricule droit, artère pulmonaire, capillaires des poumons, veines pulmonaires, oreillette gauche, ventricule gauche, aorte, artère du mollet, capillaires du muscle, veine, puis veine cave et enfin oreillette droite.",
+        "2) Le sang est riche en dioxygène dans les veines pulmonaires, l'oreillette gauche, le ventricule gauche, l'aorte et l'artère du mollet. Il est pauvre en dioxygène dans l'artère pulmonaire (malgré son nom d'artère), dans la veine du mollet, la veine cave et l'oreillette droite.",
+        "3) Dans les poumons, le sang se charge en dioxygène et se débarrasse du dioxyde de carbone. Dans le muscle, il cède du dioxygène et du glucose, et se charge en dioxyde de carbone ; comme le muscle travaille, ces échanges sont plus importants.",
+        "4) Elle est double parce que le sang passe deux fois par le cœur à chaque tour : une petite circulation (cœur droit, poumons, cœur gauche) et une grande circulation (cœur gauche, organes, cœur droit). Elle est complète parce que le sang oxygéné et le sang appauvri en oxygène ne se mélangent jamais, grâce à la cloison entre le cœur droit et le cœur gauche."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

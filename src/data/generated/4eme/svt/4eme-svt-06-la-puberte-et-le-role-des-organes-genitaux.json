@@ -137,6 +137,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "La date d'ovulation d'Awa à Ziguinchor",
+      "enonce": "Awa, élève de 4ème à Ziguinchor, note que ses règles commencent le $3$ mars. Son cycle dure $26$ jours (valeurs choisies pour l'exercice).\n1) À quelle date ses prochaines règles doivent-elles commencer ?\n2) Quel jour du cycle l'ovulation a-t-elle lieu ? À quelle date du mois cela correspond-il ?\n3) Quel signe corporel peut accompagner l'ovulation ?\n4) Une amie a un cycle de $32$ jours : quel jour du cycle a lieu son ovulation ? Que se passe-t-il si l'ovule est fécondé ?",
+      "corrige_etapes": [
+        "1) Le cycle commence le premier jour des règles : les suivantes arrivent $26$ jours plus tard, soit le $3 + 26 = 29$ mars.",
+        "2) L'ovulation a lieu environ $14$ jours avant la fin du cycle, donc au $26 - 14 = 12^{\\text{e}}$ jour. Le $1^{\\text{er}}$ jour est le $3$ mars : le $12^{\\text{e}}$ jour est le $3 + 11 = 14$ mars.",
+        "3) L'ovulation peut s'accompagner d'une légère élévation de la température corporelle (environ $0{,}5$ à $1^{\\circ}\\text{C}$) et de modifications des sécrétions vaginales.",
+        "4) Pour un cycle de $32$ jours : $32 - 14 = 18$, donc l'ovulation a lieu au $18^{\\text{e}}$ jour. Si l'ovule est fécondé par un spermatozoïde, il forme une cellule-œuf qui s'implante dans la paroi de l'utérus (nidation) : c'est le début de la grossesse et les règles n'ont pas lieu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
