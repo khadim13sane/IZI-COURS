@@ -123,6 +123,18 @@
         "Conclusion : on classe les animaux avec des critères comme le squelette, le recouvrement du corps et le mode de reproduction."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Palétuviers, baobabs et filaos : des plantes selon leur milieu",
+      "enonce": "Trois végétaux du Sénégal vivent dans des milieux très différents :\n- le palétuvier pousse dans la mangrove du Saloum et de la Casamance, dans la vase inondée d'eau salée, avec des racines en forme d'échasses ;\n- le baobab pousse dans les régions sèches, sur un sol sableux, et garde de l'eau dans son tronc épais ;\n- le filao est planté sur les dunes du littoral des Niayes, près de la mer, pour retenir le sable.\n1) Pour chaque plante, indique le milieu où elle vit.\n2) Pourquoi ne trouve-t-on pas de palétuviers dans une région sèche comme le Ferlo ? Cite le facteur du milieu qui explique cette répartition.\n3) Cite trois facteurs du milieu qui peuvent expliquer où vit un être vivant.",
+      "corrige_etapes": [
+        "1) Palétuvier : mangrove (vase inondée, eau salée, estuaires du Saloum et de la Casamance). Baobab : régions sèches sur sol sableux. Filao : dunes du littoral, près de la mer.",
+        "2) Le palétuvier a besoin d'eau en abondance et d'un sol vaseux gorgé d'eau salée, que l'on ne trouve pas dans une région sèche comme le Ferlo. Le facteur qui explique cette répartition est l'humidité (la présence d'eau), avec la nature du sol.",
+        "3) Par exemple : l'humidité, la température, la nature du sol, la salinité de l'eau, la lumière."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

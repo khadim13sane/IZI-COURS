@@ -159,6 +159,19 @@
         "Conclusion : on peut obtenir une nouvelle plante sans graine."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Pourquoi semer le mil après les premières pluies ?",
+      "enonce": "Dans le Sine, un cultivateur attend les premières pluies de l'hivernage avant de semer son mil. Awa veut vérifier pourquoi. Elle prépare trois boîtes avec $40$ graines de mil chacune, à la même température (valeurs choisies pour l'exercice) : la boîte A contient du coton sec, la boîte B du coton humide, la boîte C des graines entièrement recouvertes d'eau. Après une semaine, $0$ graine a germé dans A, $36$ dans B et $0$ dans C.\n1) Quelle hypothèse Awa teste-t-elle dans la boîte A ? Que conclut-elle ?\n2) Pourquoi les graines de la boîte C ne germent-elles pas alors qu'elles ont de l'eau ?\n3) Quelle fraction des graines de la boîte B a germé ? Donne-la en pourcentage.\n4) Pourquoi le cultivateur attend-il les premières pluies pour semer ?",
+      "corrige_etapes": [
+        "1) Elle teste l'hypothèse que l'eau est nécessaire à la germination. Aucune graine ne germe sans eau : l'eau est une condition indispensable à la germination.",
+        "2) Les graines noyées manquent d'air (de dioxygène). La germination demande de l'eau, mais aussi de l'air : trop d'eau empêche la graine de respirer.",
+        "3) $\\frac{36}{40} = \\frac{9}{10}$, soit $90\\ \\%$ des graines.",
+        "4) Après les premières pluies, le sol est humide : les graines trouvent l'eau et l'air nécessaires et la chaleur de la saison pour germer, puis la jeune plante peut se développer."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
