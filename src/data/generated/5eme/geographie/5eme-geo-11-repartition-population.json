@@ -1,0 +1,476 @@
+{
+  "id": "5eme-geo-11-repartition-population",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 11,
+  "titre_chapitre": "La répartition de la population",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Calculer une densité de population.",
+    "Localiser les régions très peuplées et les régions peu peuplées.",
+    "Expliquer les facteurs de la répartition inégale.",
+    "Présenter les problèmes liés au surpeuplement de Dakar."
+  ],
+  "prerequis": [
+    "Connaître la population et la superficie du Sénégal.",
+    "Savoir faire une division.",
+    "Situer les régions sur la carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la formule de la densité ?",
+      "options": [
+        "Population divisée par superficie",
+        "Population multipliée par superficie",
+        "Superficie divisée par population",
+        "Natalité moins mortalité"
+      ],
+      "correctIndex": 0,
+      "explanation": "La densité s’exprime en habitants par km²."
+    },
+    {
+      "question": "Quelle région est la plus densément peuplée ?",
+      "options": [
+        "Dakar",
+        "Kédougou",
+        "Matam",
+        "Tambacounda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar concentre une grande part de la population sur un territoire minuscule."
+    },
+    {
+      "question": "Où trouve-t-on les zones les moins peuplées ?",
+      "options": [
+        "Dans le Nord-Est et le Sud-Est",
+        "À Dakar",
+        "À Thiès",
+        "À Mbour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Ferlo, Matam, Tambacounda et Kédougou ont de faibles densités."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Mesurer la densité",
+      "introduction": [
+        "La population d’un pays n’est jamais répartie de façon égale : certains endroits sont très peuplés, d’autres presque vides. Pour comparer des espaces de tailles différentes, on utilise la **densité de population**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La formule de la densité",
+          "contenu": [
+            "La **densité** indique le nombre moyen d’habitants sur chaque kilomètre carré. On la calcule ainsi :",
+            "$$\\text{densité} = \\dfrac{\\text{population}}{\\text{superficie en km}^2}$$",
+            "Pour le Sénégal, qui compte environ 18 millions d’habitants sur 196 722 km², on obtient $18\\,000\\,000 \\div 196\\,722 \\approx 92$ habitants par km². Mais cette moyenne cache de très grandes différences entre les régions : elle est utile pour comparer, jamais pour dire que le pays est uniformément peuplé.",
+            "Pour bien comprendre ce chiffre, imaginez un carré de un kilomètre de côté, soit environ un quart d’heure de marche d’un côté à l’autre. Dans le Ferlo, ce carré abrite une dizaine de personnes avec leurs troupeaux ; au Plateau ou à la Médina, il en abrite des dizaines de milliers qui partagent rues, marchés et immeubles. La densité traduit donc la manière dont on vit : espace, bruit, circulation, accès à l’eau."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des contrastes spectaculaires",
+          "contenu": [
+            "La **région de Dakar** ne couvre que 547 km², soit environ 0,3 % du territoire, mais elle abrite près de 4 millions d’habitants, soit plus d’un Sénégalais sur cinq. Sa densité dépasse **7 000 habitants par km²**. À l’opposé, les régions de **Matam**, de **Tambacounda** et de **Kédougou** comptent moins de 30 habitants par km², et le Ferlo est presque vide en saison sèche.",
+            "Entre ces extrêmes, les régions de **Thiès**, de **Diourbel** (avec la ville de Touba) et de **Kaolack** ont des densités de 100 à plus de 200 habitants par km², car elles forment le cœur du Bassin arachidier et l’axe Dakar-Touba.",
+            "La ville de **Touba**, capitale du Mouridisme, est un cas particulier : en quelques décennies, elle est devenue l’une des plus grandes villes du pays, avec plusieurs centaines de milliers d’habitants, grâce à l’attraction religieuse et aux activités commerciales qui l’entourent. À l’inverse, certaines zones rurales du nord connaissent un départ continu de leurs jeunes vers les villes."
+          ],
+          "tableau": {
+            "titre": "Des densités très différentes",
+            "headers": [
+              "Espace",
+              "Densité approximative",
+              "Peuplement",
+              "Raisons principales"
+            ],
+            "rows": [
+              [
+                "Région de Dakar",
+                "Plus de 7 000 hab./km²",
+                "Très dense",
+                "Capitale, port, emplois"
+              ],
+              [
+                "Thiès, Diourbel, Kaolack",
+                "100 à plus de 200 hab./km²",
+                "Dense",
+                "Arachide, Touba, routes"
+              ],
+              [
+                "Casamance, Sud",
+                "Environ 50 à 100 hab./km²",
+                "Moyen",
+                "Pluies, riz"
+              ],
+              [
+                "Nord-Est, Sud-Est",
+                "Moins de 30 hab./km²",
+                "Faible",
+                "Sécheresse, éloignement"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-11-densites"
+      ]
+    },
+    {
+      "titre": "Expliquer la répartition",
+      "introduction": [
+        "Pourquoi les Sénégalais vivent-ils surtout à l’ouest ? Plusieurs facteurs se combinent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Facteurs naturels et historiques",
+          "contenu": [
+            "Le **climat** joue un grand rôle : l’ouest, proche de l’océan, est plus tempéré et reçoit des pluies suffisantes pour l’agriculture ; le nord-est, aride, et le sud-est, éloigné et difficile d’accès, attirent moins. La **fertilité des sols** compte aussi : les sols dior du centre-ouest conviennent à l’arachide et au mil, alors que les sols du Ferlo sont pauvres.",
+            "L’**histoire** explique le reste. Pendant la colonisation, les Français ont développé le port de Dakar, la voie ferrée Dakar-Saint-Louis et le Bassin arachidier, ce qui a attiré populations et activités à l’ouest. Les capitales coloniales (Saint-Louis, puis Dakar) y étaient installées. Les régions de l’est sont restées à l’écart des grands axes, malgré la ligne de chemin de fer Dakar-Bamako qui traverse Tambacounda et Kidira.",
+            "Enfin, l’**eau** commande l’installation des hommes : on s’installe d’abord près des fleuves, des puits, des forages et des lacs. Dans le Ferlo, les villages se regroupent autour des forages creusés par l’État, et quand un forage tombe en panne, des familles s’en vont. À l’inverse, la proximité de la nappe des Niayes et du fleuve explique l’importance du peuplement le long de la Grande Côte et de la vallée."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Facteurs économiques et urbains",
+          "contenu": [
+            "Aujourd’hui, c’est l’**économie** qui attire les habitants : Dakar concentre le port, l’aéroport, les administrations, les universités, les hôpitaux et une grande part des emplois et des industries. Les migrants des campagnes y affluent. L’axe qui relie Dakar à Thiès, Touba et Mbour forme un grand couloir de peuplement. Les villes secondaires comme Kaolack, Saint-Louis et Ziguinchor attirent à leur tour."
+          ],
+          "attention": "Méthode et pièges fréquents : la densité se calcule en divisant la population par la superficie, et non l’inverse ; l’unité est « habitants par km² ». Ne confondez pas population (un nombre d’habitants) et densité (un rapport). Attention aussi aux ordres de grandeur : la moyenne nationale (environ 92) cache des écarts énormes, de moins de 30 à plus de 7 000. Enfin, citez toujours deux facteurs pour expliquer la répartition : un facteur naturel (climat, eau, sols) et un facteur humain (histoire, économie)."
+        }
+      ]
+    },
+    {
+      "titre": "Les conséquences du déséquilibre",
+      "introduction": [
+        "Cette répartition inégale pose des problèmes à la fois dans les régions très denses et dans celles qui se vident."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Dakar saturée, l’intérieur délaissé",
+          "contenu": [
+            "À Dakar, la concentration entraîne des **embouteillages**, des quartiers inondés, des logements insuffisants, des bidonvilles et une pression forte sur l’eau, l’électricité et les écoles. Dans l’intérieur, au contraire, le manque de population rend plus difficile la création d’écoles, de routes et de centres de santé, et ces régions sont souvent plus pauvres.",
+            "Pour rééquilibrer le territoire, l’État construit de nouveaux pôles, comme la ville nouvelle de **Diamniadio**, développe des **routes**, des autoroutes et le train express régional, et soutient les villes secondaires et l’agriculture dans les régions peu peuplées.",
+            "L’exode rural continue pourtant : chaque année, des milliers de jeunes quittent leur village pour tenter leur chance à Dakar. Pour les retenir, il faut y créer des emplois, y construire des écoles et des centres de santé, et y apporter l’eau et l’électricité. Un pays équilibré est un pays où l’on peut vivre dignement aussi bien à Kédougou qu’à Dakar."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "La région de Dakar compte environ 3 900 000 habitants sur 547 km². Quelle est sa densité ?",
+              "etapes": [
+                "On divise : $3\\,900\\,000 \\div 547 \\approx 7\\,130$."
+              ],
+              "conclusion": "La densité de Dakar est d’environ 7 130 habitants par km², soit plus de 75 fois la moyenne nationale."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculer la densité du pays",
+      "enonce": "Le Sénégal compte 18 millions d’habitants sur 196 722 km². Calculez la densité moyenne.",
+      "corrige_etapes": [
+        "On applique la formule : densité = population divisée par superficie.",
+        "On calcule : $18\\,000\\,000 \\div 196\\,722 \\approx 91{,}5$.",
+        "La densité moyenne est d’environ 92 habitants par km²."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Comparer deux régions",
+      "enonce": "Une région compte 600 000 habitants sur 12 000 km² et une autre 1 000 000 d’habitants sur 4 000 km². Calculez leurs densités.",
+      "corrige_etapes": [
+        "Première région : $600\\,000 \\div 12\\,000 = 50$ habitants par km².",
+        "Seconde région : $1\\,000\\,000 \\div 4\\,000 = 250$ habitants par km².",
+        "La seconde région est cinq fois plus dense que la première."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Localiser les densités",
+      "enonce": "Citez deux régions très peuplées et deux régions peu peuplées du Sénégal.",
+      "corrige_etapes": [
+        "Très peuplées : la région de Dakar et la région de Thiès ou de Diourbel.",
+        "Peu peuplées : Matam et Kédougou, ainsi que Tambacounda et le Ferlo.",
+        "L’ouest est donc dense et l’est presque vide."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi tant de monde à Dakar ?",
+      "enonce": "Expliquez pourquoi la région de Dakar est si densément peuplée.",
+      "corrige_etapes": [
+        "Dakar est la capitale, avec les ministères, le port et l’aéroport international.",
+        "Elle concentre la majorité des emplois, des industries, des universités et des hôpitaux.",
+        "Elle attire donc les migrants des campagnes, ce qui augmente encore sa population."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les problèmes du surpeuplement",
+      "enonce": "Citez trois conséquences d’une trop forte concentration de la population à Dakar et une solution.",
+      "corrige_etapes": [
+        "Conséquences : embouteillages, inondations, logements insuffisants et pression sur l’eau et l’électricité.",
+        "Solution : développer d’autres villes, comme Diamniadio, et créer des emplois dans les régions.",
+        "On peut aussi améliorer les transports pour mieux répartir la population."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une population inégalement répartie",
+      "enonce": "Sujet : montrez que la population du Sénégal est inégalement répartie et expliquez pourquoi.",
+      "corrige_etapes": [
+        "Introduction : avec 92 habitants par km² en moyenne, le Sénégal cache de très forts contrastes.",
+        "Première partie : Dakar dépasse 7 000 habitants par km², le centre-ouest en a plus de 100, le Nord-Est et le Sud-Est moins de 30.",
+        "Deuxième partie : le climat, les sols, l’histoire coloniale et l’économie expliquent cette répartition.",
+        "Troisième partie : Dakar est saturée, tandis que l’intérieur manque de services ; Diamniadio et les routes cherchent à rééquilibrer.",
+        "Conclusion : un aménagement équilibré du territoire est un enjeu pour le développement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la densité moyenne du Sénégal ?",
+      "options": [
+        "Environ 92 hab./km²",
+        "Environ 5 hab./km²",
+        "Environ 1 000 hab./km²",
+        "Environ 7 000 hab./km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "18 millions divisés par 196 722 km²."
+    },
+    {
+      "question": "Quelle est la superficie de la région de Dakar ?",
+      "options": [
+        "547 km²",
+        "5 470 km²",
+        "54 700 km²",
+        "54 km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Très petite."
+    },
+    {
+      "question": "Quelle région dépasse 7 000 hab./km² ?",
+      "options": [
+        "Dakar",
+        "Matam",
+        "Kédougou",
+        "Tambacounda"
+      ],
+      "correctIndex": 0,
+      "explanation": "La plus dense."
+    },
+    {
+      "question": "Quelle région est peu peuplée ?",
+      "options": [
+        "Kédougou",
+        "Dakar",
+        "Thiès",
+        "Diourbel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins de 30 hab./km²."
+    },
+    {
+      "question": "Comment calcule-t-on la densité ?",
+      "options": [
+        "Population ÷ superficie",
+        "Superficie ÷ population",
+        "Population × superficie",
+        "Natalité − mortalité"
+      ],
+      "correctIndex": 0,
+      "explanation": "En hab./km²."
+    },
+    {
+      "question": "Quelle ville sainte se trouve dans la région de Diourbel ?",
+      "options": [
+        "Touba",
+        "Tivaouane",
+        "Yoff",
+        "Joal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle attire beaucoup d’habitants."
+    },
+    {
+      "question": "Quel facteur historique explique la concentration à l’ouest ?",
+      "options": [
+        "Le port et les capitales coloniales",
+        "Les volcans",
+        "La mer de sable",
+        "Le climat glacial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar et Saint-Louis."
+    },
+    {
+      "question": "Quelle ville nouvelle désengorge Dakar ?",
+      "options": [
+        "Diamniadio",
+        "Podor",
+        "Bakel",
+        "Kidira"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l’est de Dakar."
+    },
+    {
+      "question": "Quel problème pose le surpeuplement de Dakar ?",
+      "options": [
+        "Embouteillages et logements insuffisants",
+        "Manque de population",
+        "Trop d’espace",
+        "Absence de routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pression sur les services."
+    },
+    {
+      "question": "Pourquoi le Nord-Est est-il peu peuplé ?",
+      "options": [
+        "Climat sec et peu d’eau",
+        "Trop de pluie",
+        "Trop de forêts",
+        "Trop de ports"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sahel et Ferlo."
+    },
+    {
+      "question": "Quelle unité exprime la densité ?",
+      "options": [
+        "Habitants par km²",
+        "Mètres",
+        "Millimètres",
+        "Degrés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Population par unité de surface."
+    }
+  ],
+  "fiche_memo": [
+    "Densité = population ÷ superficie, en habitants par km².",
+    "Moyenne du Sénégal : environ 92 hab./km².",
+    "Dakar : 547 km², plus de 7 000 hab./km².",
+    "Centre-ouest dense (Thiès, Diourbel, Kaolack) ; Nord-Est et Sud-Est presque vides (moins de 30 hab./km²).",
+    "Facteurs : climat, sols, histoire coloniale, économie.",
+    "Rééquilibrage : Diamniadio, routes, train express, villes secondaires."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre moyen d’habitants par km²."
+    },
+    {
+      "terme": "Superficie",
+      "definition": "Surface d’un territoire."
+    },
+    {
+      "terme": "Répartition",
+      "definition": "Manière dont la population est distribuée sur un espace."
+    },
+    {
+      "terme": "Surpeuplement",
+      "definition": "Population trop nombreuse pour les ressources et services."
+    },
+    {
+      "terme": "Bidonville",
+      "definition": "Quartier précaire sans équipements."
+    },
+    {
+      "terme": "Aménagement du territoire",
+      "definition": "Organisation des équipements et activités dans l’espace."
+    },
+    {
+      "terme": "Axe de peuplement",
+      "definition": "Bande de territoire très peuplée."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on la densité ?",
+      "back": "Population divisée par superficie."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Densité moyenne du Sénégal ?",
+      "back": "Environ 92 habitants par km²."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Région la plus dense ?",
+      "back": "Dakar, plus de 7 000 hab./km²."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Régions peu peuplées ?",
+      "back": "Nord-Est et Sud-Est."
+    },
+    {
+      "tag": "Cause",
+      "front": "Citez un facteur de concentration à Dakar.",
+      "back": "Emplois, port, capitale."
+    },
+    {
+      "tag": "Solution",
+      "front": "Quelle ville nouvelle rééquilibre le territoire ?",
+      "back": "Diamniadio."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La population du Sénégal",
+  "resume_court": "Calculer et interpréter la densité de population (population divisée par superficie), localiser les régions très peuplées de l’ouest et du centre et les régions presque vides du Nord-Est et du Sud-Est, et expliquer ces contrastes par des facteurs historiques, climatiques et économiques.",
+  "schemas": [
+    {
+      "id": "5e-geo-11-densites",
+      "titre": "Schéma : densités de population au Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la répartition inégale de la population du Sénégal : très forte densité à Dakar, forte densité dans le centre-ouest, faible densité dans le Nord-Est et le Sud-Est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Densité de population : des contrastes très forts</text>\n  <rect x=\"20\" y=\"45\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Région de Dakar</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">plus de 7 000 hab./km²</text><text x=\"125\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">547 km², près de 4 millions</text>\n  <rect x=\"250\" y=\"45\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Centre-ouest</text><text x=\"355\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Thiès, Diourbel, Kaolack</text><text x=\"355\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">100 à plus de 200 hab./km²</text>\n  <rect x=\"480\" y=\"45\" width=\"220\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Casamance et Sud</text><text x=\"590\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ziguinchor, Kolda</text><text x=\"590\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">environ 50 à 100 hab./km²</text>\n  <rect x=\"20\" y=\"140\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"163\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nord-Est : Matam, Ferlo</text><text x=\"185\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">moins de 30 hab./km²</text><text x=\"185\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">climat sec, peu d’eau</text>\n  <rect x=\"370\" y=\"140\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"163\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sud-Est : Kédougou, Tambacounda</text><text x=\"535\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">moins de 30 hab./km²</text><text x=\"535\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">éloignement, peu d’équipements</text>\n  <rect x=\"20\" y=\"228\" width=\"680\" height=\"34\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Densité = population ÷ superficie ; moyenne nationale : environ 92 hab./km²</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Le Sénégal est inégalement peuplé : l’ouest est dense, l’est est presque vide</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dakar est l’espace le plus dense du pays, avec plus de 7 000 habitants par km²."
+        },
+        {
+          "num": 2,
+          "label": "Le centre-ouest (Thiès, Diourbel, Kaolack) a une densité moyenne à forte."
+        },
+        {
+          "num": 3,
+          "label": "Le Nord-Est et le Sud-Est sont très peu peuplés, avec moins de 30 habitants par km²."
+        }
+      ]
+    }
+  ]
+}

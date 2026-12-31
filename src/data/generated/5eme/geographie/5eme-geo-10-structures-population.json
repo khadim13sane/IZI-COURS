@@ -1,0 +1,468 @@
+{
+  "id": "5eme-geo-10-structures-population",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Les structures de la population",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Lire et interpréter une pyramide des âges.",
+    "Caractériser la jeunesse de la population sénégalaise.",
+    "Distinguer les trois secteurs d’activité.",
+    "Calculer un rapport de dépendance."
+  ],
+  "prerequis": [
+    "Connaître natalité, mortalité et accroissement naturel.",
+    "Savoir calculer un pourcentage.",
+    "Lire un diagramme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que montre une pyramide des âges ?",
+      "options": [
+        "La répartition par âge et par sexe",
+        "La pluie par mois",
+        "Les fleuves du pays",
+        "Les routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle classe la population par tranches d’âge, avec hommes et femmes."
+    },
+    {
+      "question": "Une base large signifie :",
+      "options": [
+        "Beaucoup de jeunes",
+        "Beaucoup de vieux",
+        "Peu de naissances",
+        "Une population qui diminue"
+      ],
+      "correctIndex": 0,
+      "explanation": "La natalité est forte."
+    },
+    {
+      "question": "Dans quel secteur travaillent les agriculteurs ?",
+      "options": [
+        "Le secteur primaire",
+        "Le secteur secondaire",
+        "Le secteur tertiaire",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’agriculture, l’élevage et la pêche forment le primaire."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une population très jeune",
+      "introduction": [
+        "La **structure** d’une population décrit sa composition : par âge, par sexe et par activité. Pour la représenter, les géographes utilisent un graphique particulier, la **pyramide des âges**, qui place les hommes à gauche, les femmes à droite et les âges du plus jeune au plus âgé de bas en haut."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Lire une pyramide des âges",
+          "contenu": [
+            "Chaque barre horizontale correspond à une tranche d’âge (0 à 4 ans, 5 à 9 ans, etc.). Plus elle est longue, plus il y a de personnes dans cette tranche. La **base** de la pyramide, qui représente les enfants, indique la natalité ; le **sommet** représente les personnes âgées et reflète l’espérance de vie. Une base large et un sommet étroit forment une vraie forme de **pyramide** : c’est le cas d’une population jeune.",
+            "Pour lire une pyramide, on procède en trois étapes : on repère la forme générale (large en bas ou non), on compare la base et le sommet, puis on cherche les différences entre les hommes et les femmes. On peut ensuite en déduire la natalité, l’espérance de vie et les besoins de la population.",
+            "Prenons un exemple : dans un village du Sine, une famille compte souvent cinq ou six enfants. Si l’on dessine la pyramide du village, la barre des 0 à 4 ans est la plus longue, et celle des plus de 60 ans la plus courte. En comparant avec la pyramide d’un pays européen, qui a une forme de toupie, on voit tout de suite la différence entre une population jeune et une population vieillissante."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le cas du Sénégal",
+          "contenu": [
+            "La pyramide du Sénégal a une **base très large** : plus de la moitié des habitants a moins de **20 ans** et environ 40 % moins de 15 ans. À l’inverse, les personnes de plus de 65 ans représentent moins de **4 %** de la population. Cette jeunesse résulte de la forte natalité et de la baisse récente de la mortalité infantile.",
+            "Les **femmes** sont un peu plus nombreuses que les hommes, mais l’écart est faible. On distingue aussi trois grandes classes d’âge : les **jeunes** (0 à 14 ans), les **adultes** (15 à 64 ans), qui forment la population en âge de travailler, et les **personnes âgées** (65 ans et plus)."
+          ],
+          "tableau": {
+            "titre": "Les classes d’âge",
+            "headers": [
+              "Classe d’âge",
+              "Âges",
+              "Part approximative",
+              "Besoins"
+            ],
+            "rows": [
+              [
+                "Jeunes",
+                "0 à 14 ans",
+                "Environ 40 %",
+                "Écoles, santé, vaccins"
+              ],
+              [
+                "Adultes",
+                "15 à 64 ans",
+                "Environ 56 %",
+                "Emploi, logement, transport"
+              ],
+              [
+                "Personnes âgées",
+                "65 ans et plus",
+                "Moins de 4 %",
+                "Retraites, soins"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-10-pyramide"
+      ]
+    },
+    {
+      "titre": "Population active et secteurs d’activité",
+      "introduction": [
+        "Quand on étudie la structure d’une population, on regarde aussi ce que font les gens : qui travaille, et dans quels domaines."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Actifs et inactifs",
+          "contenu": [
+            "La **population active** regroupe les personnes qui travaillent ou cherchent un emploi. Les **inactifs** sont les enfants, les élèves, les étudiants, les retraités et ceux qui ne travaillent pas, comme certaines mères au foyer. Comme la population est jeune, beaucoup d’inactifs sont des enfants : chaque actif doit faire vivre plusieurs personnes. On mesure cette charge avec le **rapport de dépendance** :",
+            "$$\\text{rapport de dépendance} = \\dfrac{\\text{jeunes} + \\text{personnes âgées}}{\\text{adultes}} \\times 100$$",
+            "Avec 40 % de jeunes, 4 % de personnes âgées et 56 % d’adultes, on obtient $\\dfrac{40+4}{56} \\times 100 \\approx 79$ : pour 100 adultes, il y a environ 79 personnes à charge."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les trois secteurs",
+          "contenu": [
+            "On classe les activités en trois **secteurs**. Le **secteur primaire** regroupe l’agriculture, l’élevage, la pêche et la forêt : il occupe encore une grande part des actifs, surtout dans les campagnes. Le **secteur secondaire** transforme les matières premières : industrie, mines, bâtiment, artisanat. Le **secteur tertiaire** regroupe les services : commerce, transport, administration, éducation, santé, tourisme, banques.",
+            "Au Sénégal, le tertiaire est le secteur qui produit le plus de richesses, surtout à Dakar, grâce au commerce, aux transports et aux services ; l’**informel** (petits commerces, taxis, ateliers de couture, vendeurs ambulants) y emploie énormément de monde sans contrat ni protection sociale. Beaucoup de jeunes de Dakar y trouvent leur premier travail : vendeur de crédit téléphonique, conducteur de moto-taxi, apprenti mécanicien ou couturier. Ces activités font vivre des familles entières, mais elles offrent peu de sécurité en cas de maladie ou de chômage."
+          ],
+          "attention": "Méthode et pièges fréquents : pour lire une pyramide, commencez toujours par la base (les jeunes) puis regardez le sommet. Ne confondez pas population active (qui travaille ou cherche un emploi) et population en âge de travailler (de 15 à 64 ans). Dans le rapport de dépendance, on divise les jeunes et les âgés par les adultes, pas l’inverse. Enfin, classez bien les activités : la pêche est du primaire, la fabrication de ciment du secondaire, la vente au marché du tertiaire."
+        }
+      ]
+    },
+    {
+      "titre": "Les enjeux d’une population jeune",
+      "introduction": [
+        "Avoir beaucoup de jeunes est un atout pour l’avenir, mais cela demande de gros efforts d’investissement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un atout et un défi",
+          "contenu": [
+            "Une population jeune est une **force** : elle fournit de la main-d’œuvre, de l’énergie et de l’innovation, et elle renouvelle la société. Mais elle est aussi un **défi** : il faut former tous ces jeunes, leur donner un emploi et des perspectives. Quand le travail manque, certains se tournent vers l’émigration ou vers l’économie informelle. Réussir l’emploi des jeunes est donc l’un des grands enjeux du pays.",
+            "Des solutions existent : développer l’agriculture irriguée de la vallée du fleuve, encourager les métiers du numérique, ouvrir davantage de centres de formation professionnelle et soutenir les petites entreprises. Si ces efforts réussissent, le Sénégal pourra profiter de ce que les économistes appellent le dividende démographique : beaucoup d’adultes qui travaillent et peu de personnes à charge."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un effectif par classe d’âge",
+              "enonce": "Sur 18 millions d’habitants, 40 % ont moins de 15 ans. Combien d’enfants cela représente-t-il ?",
+              "etapes": [
+                "On calcule : $18\\,000\\,000 \\times 0{,}4 = 7\\,200\\,000$."
+              ],
+              "conclusion": "Environ 7,2 millions d’enfants ont moins de 15 ans au Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Lire une pyramide",
+      "enonce": "Expliquez ce que signifient une base large et un sommet étroit sur une pyramide des âges.",
+      "corrige_etapes": [
+        "La base large indique que les enfants sont très nombreux, donc que la natalité est forte.",
+        "Le sommet étroit indique que les personnes âgées sont peu nombreuses.",
+        "La population est donc très jeune, comme celle du Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classer les activités",
+      "enonce": "Classez dans les trois secteurs : pêcheur, ouvrier d’une cimenterie, commerçante du marché Sandaga, éleveur peul.",
+      "corrige_etapes": [
+        "Le pêcheur et l’éleveur travaillent dans le secteur primaire.",
+        "L’ouvrier de la cimenterie travaille dans le secteur secondaire.",
+        "La commerçante de Sandaga travaille dans le secteur tertiaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un rapport de dépendance",
+      "enonce": "Une population compte 42 % de jeunes, 3 % de personnes âgées et 55 % d’adultes. Calculez le rapport de dépendance.",
+      "corrige_etapes": [
+        "On additionne les jeunes et les âgés : $42 + 3 = 45$.",
+        "On divise par les adultes : $45 \\div 55 \\times 100 \\approx 82$.",
+        "Il y a donc environ 82 personnes à charge pour 100 adultes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi si peu de personnes âgées ?",
+      "enonce": "Expliquez pourquoi les personnes de plus de 65 ans sont peu nombreuses au Sénégal.",
+      "corrige_etapes": [
+        "Les naissances sont très nombreuses, ce qui augmente la part des jeunes.",
+        "L’espérance de vie, bien qu’en hausse, reste modérée.",
+        "Beaucoup de personnes âgées sont nées à une époque où la population était plus petite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les besoins d’une population jeune",
+      "enonce": "Montrez que la jeunesse de la population crée des besoins importants dans trois domaines.",
+      "corrige_etapes": [
+        "Éducation : il faut construire des écoles et former des enseignants pour des millions d’enfants.",
+        "Santé : vaccins, maternités et centres de soins pour les jeunes et leurs mères.",
+        "Emploi : il faut créer des centaines de milliers d’emplois pour les jeunes qui arrivent sur le marché du travail."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Structures de la population",
+      "enonce": "Sujet : montrez que la population du Sénégal est très jeune et présentez ses conséquences économiques.",
+      "corrige_etapes": [
+        "Introduction : la pyramide des âges du Sénégal a une base très large, signe de forte natalité.",
+        "Première partie : plus de la moitié des habitants a moins de 20 ans, tandis que les plus de 65 ans sont moins de 4 %.",
+        "Deuxième partie : la population active travaille surtout dans l’agriculture, le commerce et l’informel ; le tertiaire domine la production.",
+        "Troisième partie : le rapport de dépendance est élevé et il faut créer des emplois, des écoles et des services de santé.",
+        "Conclusion : bien formée, cette jeunesse peut devenir une force, sinon elle risque de nourrir le chômage et l’émigration."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que représente la base d’une pyramide ?",
+      "options": [
+        "Les plus jeunes",
+        "Les plus âgés",
+        "Les adultes",
+        "Les étrangers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle reflète la natalité."
+    },
+    {
+      "question": "Quelle part a moins de 20 ans au Sénégal ?",
+      "options": [
+        "Plus de la moitié",
+        "Moins de 10 %",
+        "Un cinquième",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Population très jeune."
+    },
+    {
+      "question": "Quelle part a plus de 65 ans ?",
+      "options": [
+        "Moins de 4 %",
+        "Plus de 30 %",
+        "La moitié",
+        "Un quart"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peu nombreux."
+    },
+    {
+      "question": "Qui fait partie de la population active ?",
+      "options": [
+        "Ceux qui travaillent ou cherchent un emploi",
+        "Les enfants de 5 ans",
+        "Les retraités",
+        "Les bébés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle exclut les inactifs."
+    },
+    {
+      "question": "Dans quel secteur classe-t-on la pêche ?",
+      "options": [
+        "Primaire",
+        "Secondaire",
+        "Tertiaire",
+        "Quaternaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme l’agriculture."
+    },
+    {
+      "question": "Dans quel secteur classe-t-on l’industrie ?",
+      "options": [
+        "Secondaire",
+        "Primaire",
+        "Tertiaire",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transformation des matières premières."
+    },
+    {
+      "question": "Dans quel secteur classe-t-on le commerce ?",
+      "options": [
+        "Tertiaire",
+        "Primaire",
+        "Secondaire",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les services."
+    },
+    {
+      "question": "Que mesure le rapport de dépendance ?",
+      "options": [
+        "Les personnes à charge pour 100 adultes",
+        "La pluie",
+        "Le nombre de villes",
+        "Le PIB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jeunes plus âgés divisés par adultes."
+    },
+    {
+      "question": "Que désigne l’économie informelle ?",
+      "options": [
+        "Les activités sans contrat ni protection sociale",
+        "Les grandes usines",
+        "Les ministères",
+        "Les banques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Petits commerces, taxis."
+    },
+    {
+      "question": "Quelle tranche d’âge forme les adultes ?",
+      "options": [
+        "15 à 64 ans",
+        "0 à 14 ans",
+        "65 ans et plus",
+        "80 ans et plus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Population en âge de travailler."
+    },
+    {
+      "question": "Que faut-il créer pour une population jeune ?",
+      "options": [
+        "Des écoles et des emplois",
+        "Des glaciers",
+        "Des volcans",
+        "Des déserts"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le grand défi."
+    }
+  ],
+  "fiche_memo": [
+    "Pyramide à base large : natalité forte et population jeune.",
+    "Plus de la moitié des Sénégalais a moins de 20 ans ; moins de 4 % ont plus de 65 ans.",
+    "Classes d’âge : jeunes 0 à 14 ans, adultes 15 à 64 ans, personnes âgées 65 ans et plus.",
+    "Rapport de dépendance = (jeunes + âgés) ÷ adultes × 100.",
+    "Secteurs : primaire (agriculture, pêche), secondaire (industrie), tertiaire (services).",
+    "L’emploi des jeunes est le grand défi ; l’informel occupe beaucoup d’actifs."
+  ],
+  "lexique": [
+    {
+      "terme": "Structure",
+      "definition": "Composition d’une population par âge, sexe et activité."
+    },
+    {
+      "terme": "Pyramide des âges",
+      "definition": "Graphique de la population par âge et par sexe."
+    },
+    {
+      "terme": "Population active",
+      "definition": "Personnes qui travaillent ou cherchent un emploi."
+    },
+    {
+      "terme": "Secteur primaire",
+      "definition": "Agriculture, élevage, pêche, forêt."
+    },
+    {
+      "terme": "Secteur tertiaire",
+      "definition": "Services : commerce, transport, administration."
+    },
+    {
+      "terme": "Informel",
+      "definition": "Activités sans contrat ni protection sociale."
+    },
+    {
+      "terme": "Rapport de dépendance",
+      "definition": "Personnes à charge pour 100 adultes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lecture",
+      "front": "Que montre une base large ?",
+      "back": "Une natalité forte et une population jeune."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Quelle part a moins de 20 ans ?",
+      "back": "Plus de la moitié."
+    },
+    {
+      "tag": "Secteur",
+      "front": "À quel secteur appartient la pêche ?",
+      "back": "Au primaire."
+    },
+    {
+      "tag": "Secteur",
+      "front": "À quel secteur appartient le commerce ?",
+      "back": "Au tertiaire."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on le rapport de dépendance ?",
+      "back": "(Jeunes + âgés) divisés par adultes, fois 100."
+    },
+    {
+      "tag": "Défi",
+      "front": "Quel est le grand défi ?",
+      "back": "Créer des emplois pour les jeunes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La population du Sénégal",
+  "resume_court": "Lire une pyramide des âges, caractériser une population très jeune (plus de la moitié a moins de 20 ans), distinguer population active et inactive, présenter la répartition par secteurs d’activité et calculer un rapport de dépendance.",
+  "schemas": [
+    {
+      "id": "5e-geo-10-pyramide",
+      "titre": "Schéma : la pyramide des âges du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide des âges schématique du Sénégal à base très large : beaucoup de jeunes, peu de personnes âgées, avec hommes à gauche et femmes à droite\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Pyramide des âges du Sénégal (schéma)</text>\n  <line x1=\"240\" y1=\"40\" x2=\"240\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"45\" width=\"200\" height=\"32\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"45\" width=\"200\" height=\"32\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">0-14 ans</text><rect x=\"80\" y=\"85\" width=\"160\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"85\" width=\"160\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">15-29 ans</text><rect x=\"130\" y=\"125\" width=\"110\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"125\" width=\"110\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">30-44 ans</text><rect x=\"170\" y=\"165\" width=\"70\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"165\" width=\"70\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">45-59 ans</text><rect x=\"205\" y=\"205\" width=\"35\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"205\" width=\"35\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">60 et +</text>\n  <text x=\"130\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hommes</text><text x=\"350\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Femmes</text>\n  <rect x=\"480\" y=\"45\" width=\"220\" height=\"190\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"590\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Lecture</text>\n  <text x=\"590\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Base large : natalité forte</text>\n  <text x=\"590\" y=\"115\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plus de la moitié a</text>\n  <text x=\"590\" y=\"131\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de 20 ans</text>\n  <text x=\"590\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sommet étroit :</text>\n  <text x=\"590\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de 4 % ont</text>\n  <text x=\"590\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus de 65 ans</text>\n  <text x=\"590\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Population très jeune</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plus la base est large, plus la population est jeune</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La base large indique une natalité forte."
+        },
+        {
+          "num": 2,
+          "label": "Plus de la moitié des habitants a moins de 20 ans."
+        },
+        {
+          "num": 3,
+          "label": "Le sommet étroit montre que les personnes âgées sont peu nombreuses."
+        }
+      ]
+    }
+  ]
+}

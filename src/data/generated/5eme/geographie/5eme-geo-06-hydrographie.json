@@ -1,0 +1,479 @@
+{
+  "id": "5eme-geo-06-hydrographie",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "L’hydrographie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Nommer et localiser les principaux cours d’eau du Sénégal.",
+    "Expliquer le régime d’un fleuve : crue et étiage.",
+    "Citer les lacs et les nappes souterraines importants.",
+    "Présenter le rôle des barrages de Diama et de Manantali."
+  ],
+  "prerequis": [
+    "Connaître le relief du Sénégal.",
+    "Connaître le climat et l’hivernage.",
+    "Savoir lire une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus long cours d’eau du Sénégal ?",
+      "options": [
+        "Le fleuve Sénégal",
+        "La Casamance",
+        "Le Saloum",
+        "Le Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fleuve Sénégal mesure environ 1 790 km au total."
+    },
+    {
+      "question": "Quel lac alimente Dakar en eau potable ?",
+      "options": [
+        "Le lac de Guiers",
+        "Le lac Rose",
+        "Le lac Tchad",
+        "Le lac Victoria"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau du lac de Guiers est amenée à Dakar par une conduite."
+    },
+    {
+      "question": "Que mesure le débit d’un fleuve ?",
+      "options": [
+        "La quantité d’eau qui passe",
+        "La longueur du fleuve",
+        "La profondeur du lac",
+        "La vitesse du vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il s’exprime en mètres cubes par seconde."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les fleuves du Sénégal",
+      "introduction": [
+        "L’**hydrographie** est l’étude des eaux : fleuves, lacs, nappes souterraines. Le Sénégal est traversé par quatre grands cours d’eau, dont le régime dépend entièrement des pluies de l’hivernage. Savoir où ils coulent et comment ils varient est essentiel pour l’agriculture, l’eau potable et l’énergie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le fleuve Sénégal et la Gambie",
+          "contenu": [
+            "Le **fleuve Sénégal** est le plus important. Il naît en Guinée, dans le Fouta-Djalon, d’où descendent le Bafing et le Bakoye, qui se rejoignent à Bafoulabé au Mali. Long d’environ **1 790 km**, il forme la **frontière** entre le Sénégal et la Mauritanie sur plusieurs centaines de kilomètres avant de se jeter dans l’Atlantique près de Saint-Louis. Son affluent principal est la **Falémé**, qui coule à l’est du pays. Dans sa basse vallée, entre Bakel et Saint-Louis, il traverse une plaine presque plate où il décrit de larges méandres.",
+            "Le **fleuve Gambie** naît lui aussi dans le Fouta-Djalon. Il traverse l’est et le sud-est du Sénégal, où il passe par le parc du Niokolo-Koba, puis entre en Gambie, qu’il parcourt tout entière jusqu’à Banjul. Son estuaire est large et salé sur des dizaines de kilomètres."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La Casamance, le Sine et le Saloum",
+          "contenu": [
+            "La **Casamance** est un fleuve court, d’environ 300 km, qui prend sa source près de Vélingara et se jette dans l’océan à l’ouest de Ziguinchor. Son estuaire est très large et envahi par l’eau de mer, ce qui rend l’eau salée jusqu’à l’intérieur des terres. Le **Sine** et le **Saloum** sont de petits cours d’eau qui forment un vaste delta de bras de mer, de mangroves et d’îles ; l’eau y est très salée, souvent plus que l’océan, car l’évaporation est forte.",
+            "Ces cours d’eau du sud sont peu utilisables comme sources d’eau douce, mais ils sont très importants pour la pêche, la riziculture, le sel et le tourisme dans les îles du Saloum et de la Casamance."
+          ],
+          "tableau": {
+            "titre": "Les cours d’eau du Sénégal",
+            "headers": [
+              "Cours d’eau",
+              "Longueur",
+              "Situation",
+              "Intérêt"
+            ],
+            "rows": [
+              [
+                "Fleuve Sénégal",
+                "Environ 1 790 km",
+                "Nord (frontière mauritanienne)",
+                "Irrigation, riz, eau potable"
+              ],
+              [
+                "Gambie",
+                "Plus de 1 100 km",
+                "Sud-est puis Gambie",
+                "Niokolo-Koba, pêche"
+              ],
+              [
+                "Casamance",
+                "Environ 300 km",
+                "Sud",
+                "Riz, pêche, mangrove"
+              ],
+              [
+                "Sine et Saloum",
+                "Cours courts",
+                "Centre-ouest",
+                "Sel, pêche, tourisme"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-06-cours-eau"
+      ]
+    },
+    {
+      "titre": "Le régime des fleuves et les aménagements",
+      "introduction": [
+        "Un fleuve n’a pas le même volume d’eau toute l’année : on appelle **régime** la façon dont son débit varie au fil des saisons."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Crue et étiage",
+          "contenu": [
+            "Le fleuve Sénégal est un fleuve **tropical** : son régime suit les pluies. La **crue**, c’est-à-dire la montée des eaux, a lieu d’août à octobre, quand la pluie de l’hivernage arrive du Fouta-Djalon ; le fleuve déborde alors dans la vallée et recouvre les terres du waalo. L’**étiage**, c’est-à-dire le niveau le plus bas, se produit en avril et mai, avant la saison des pluies. À cette époque, l’eau de mer remontait autrefois jusqu’à plus de 200 km à l’intérieur de la vallée, ce qui salait les terres et empêchait de cultiver.",
+            "Les paysans pratiquaient donc une agriculture de **décrue** : ils semaient le sorgho ou le maïs sur les terres inondées dès que l’eau se retirait. Mais la récolte était incertaine, car tout dépendait de la hauteur de la crue."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les barrages de Diama et de Manantali",
+          "contenu": [
+            "Pour maîtriser le fleuve, les trois pays de la vallée (Mali, Mauritanie, Sénégal) ont créé l’**OMVS**, l’Organisation pour la mise en valeur du fleuve Sénégal. Elle a construit deux barrages. Le **barrage de Diama**, près de Saint-Louis, est un barrage **anti-sel** : il empêche l’eau de mer de remonter et permet de garder l’eau douce toute l’année. Le **barrage de Manantali**, au Mali, est un grand réservoir qui régularise le débit et produit de l’**électricité**.",
+            "Grâce à ces barrages, les agriculteurs peuvent pratiquer l’**irrigation** et cultiver du riz deux fois par an, notamment autour de Richard-Toll et de Podor. Mais ils ont aussi des effets négatifs : fin de certaines crues naturelles, développement de maladies liées à l’eau (bilharziose) et prolifération de plantes aquatiques envahissantes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas la crue (hautes eaux, août à octobre) et l’étiage (basses eaux, avril à juin). Retenez aussi que Diama est un barrage anti-sel proche de Saint-Louis, alors que Manantali est un barrage-réservoir qui produit de l’électricité, situé au Mali. Ne confondez pas non plus le fleuve Sénégal (qui est la frontière nord) et la Casamance (petit fleuve du sud). Pour décrire un régime, indiquez toujours les mois et la cause : les pluies d’hivernage."
+        }
+      ]
+    },
+    {
+      "titre": "Les lacs et les nappes souterraines",
+      "introduction": [
+        "À côté des fleuves, le Sénégal possède d’autres réserves d’eau, moins visibles mais très utiles : lacs et eaux souterraines."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Des lacs précieux",
+          "contenu": [
+            "Le **lac de Guiers**, au nord de Louga, est le plus grand lac d’eau douce du pays. Alimenté par le fleuve Sénégal à travers le canal de la Taouey, il fournit de l’eau potable à Dakar grâce à une conduite de plus de 200 km, et irrigue des champs de canne à sucre. Le **lac Retba**, aussi appelé **lac Rose**, est un lac très salé du Cap-Vert dont l’eau prend une couleur rosée à cause d’algues ; on y récolte du sel et il attire des touristes."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les nappes souterraines",
+          "contenu": [
+            "Sous la surface, des **nappes** d’eau se sont accumulées dans le bassin sédimentaire. La plus grande est la nappe du **Maastrichtien**, très profonde, qui alimente des forages dans le centre et le nord ; elle est cependant en partie salée. D’autres nappes, moins profondes, comme celle des sables de Thiaroye ou des Niayes, servent aux puits des villages et aux cultures maraîchères. Ces réserves se renouvellent lentement : il faut les protéger de la pollution, du sel et de la surexploitation."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée de parcours",
+              "enonce": "Un cours d’eau long de 1 790 km coule à la vitesse moyenne de 5 km/h. Combien de temps met une goutte d’eau pour le parcourir ?",
+              "etapes": [
+                "On divise : $1\\,790 \\div 5 = 358$ heures.",
+                "On convertit : $358 \\div 24 \\approx 15$ jours."
+              ],
+              "conclusion": "Une goutte d’eau mettrait environ 15 jours pour descendre le fleuve Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Nommer les cours d’eau",
+      "enonce": "Nommez les quatre grands cours d’eau du Sénégal et indiquez leur position.",
+      "corrige_etapes": [
+        "Le fleuve Sénégal coule au nord et forme la frontière avec la Mauritanie.",
+        "La Gambie traverse l’est et le sud-est avant d’entrer en Gambie.",
+        "La Casamance coule au sud ; le Sine et le Saloum forment un delta au centre-ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Crue ou étiage ?",
+      "enonce": "Indiquez si les mois suivants correspondent à la crue ou à l’étiage du fleuve Sénégal : septembre, mai, août.",
+      "corrige_etapes": [
+        "Septembre correspond à la crue : le fleuve est au plus haut après les pluies.",
+        "Mai correspond à l’étiage : c’est la période des basses eaux.",
+        "Août est le début de la crue, quand les pluies de l’hivernage arrivent du Fouta-Djalon."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Un camion-citerne transporte de l’eau du lac de Guiers à Dakar, soit 250 km, à 50 km/h. Calculez la durée du trajet.",
+      "corrige_etapes": [
+        "On utilise la formule : durée = distance divisée par vitesse.",
+        "On calcule : $250 \\div 50 = 5$ heures.",
+        "Le trajet dure donc 5 heures, sans compter les arrêts."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle du barrage de Diama",
+      "enonce": "Expliquez à quoi sert le barrage de Diama et quel est son intérêt pour l’agriculture.",
+      "corrige_etapes": [
+        "Il empêche l’eau de mer de remonter dans le fleuve en saison sèche.",
+        "L’eau reste donc douce toute l’année, ce qui permet d’irriguer les champs.",
+        "Les agriculteurs de Richard-Toll et de Podor peuvent ainsi cultiver le riz deux fois par an."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Avantages et limites des barrages",
+      "enonce": "Montrez que les aménagements du fleuve ont des avantages mais aussi des inconvénients.",
+      "corrige_etapes": [
+        "Avantages : irrigation, électricité de Manantali, eau potable, navigation possible.",
+        "Inconvénients : disparition de certaines crues naturelles, maladies liées à l’eau, plantes envahissantes.",
+        "Il faut donc gérer les barrages avec prudence, en consultant les pays riverains."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "L’eau au Sénégal",
+      "enonce": "Sujet : présentez les ressources en eau du Sénégal et montrez comment on les utilise.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal dispose d’eaux de surface, de lacs et de nappes souterraines.",
+        "Première partie : le fleuve Sénégal, la Gambie, la Casamance, le Sine et le Saloum ; le régime suit les pluies, avec crue d’août à octobre et étiage au printemps.",
+        "Deuxième partie : les barrages de Diama et de Manantali permettent l’irrigation et l’électricité.",
+        "Troisième partie : le lac de Guiers alimente Dakar ; les nappes, comme le Maastrichtien, fournissent l’eau des forages.",
+        "Conclusion : l’eau est précieuse et doit être protégée contre le sel, la pollution et le gaspillage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la longueur du fleuve Sénégal ?",
+      "options": [
+        "Environ 1 790 km",
+        "Environ 300 km",
+        "Environ 50 km",
+        "Environ 10 000 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il naît en Guinée."
+    },
+    {
+      "question": "Où se jette le fleuve Sénégal ?",
+      "options": [
+        "Près de Saint-Louis",
+        "Près de Ziguinchor",
+        "Près de Mbour",
+        "Près de Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans l’océan Atlantique."
+    },
+    {
+      "question": "Quel barrage empêche l’eau de mer de remonter ?",
+      "options": [
+        "Diama",
+        "Manantali",
+        "Sélingué",
+        "Assouan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Barrage anti-sel."
+    },
+    {
+      "question": "Où se trouve le barrage de Manantali ?",
+      "options": [
+        "Au Mali",
+        "Au Sénégal",
+        "En Guinée",
+        "En Gambie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il produit de l’électricité."
+    },
+    {
+      "question": "Quel mot désigne les hautes eaux ?",
+      "options": [
+        "La crue",
+        "L’étiage",
+        "Le tarissement",
+        "La marée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Août à octobre."
+    },
+    {
+      "question": "Quel mot désigne les basses eaux ?",
+      "options": [
+        "L’étiage",
+        "La crue",
+        "Le delta",
+        "La source"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avril à juin."
+    },
+    {
+      "question": "Quel lac fournit l’eau potable de Dakar ?",
+      "options": [
+        "Le lac de Guiers",
+        "Le lac Rose",
+        "Le lac Tchad",
+        "Le lac Volta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au nord de Louga."
+    },
+    {
+      "question": "Pourquoi le lac Retba est-il rose ?",
+      "options": [
+        "À cause d’algues dans une eau très salée",
+        "À cause du sable rose",
+        "À cause du soleil",
+        "À cause de la pollution"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y récolte du sel."
+    },
+    {
+      "question": "Quelle nappe profonde alimente des forages ?",
+      "options": [
+        "Le Maastrichtien",
+        "Le Sahel",
+        "Le Waalo",
+        "Le Gandiol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le bassin sédimentaire."
+    },
+    {
+      "question": "Quelle organisation gère le fleuve Sénégal ?",
+      "options": [
+        "L’OMVS",
+        "L’ONU",
+        "L’OMS",
+        "La CEDEAO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mali, Mauritanie, Sénégal."
+    },
+    {
+      "question": "Quel cours d’eau traverse le parc du Niokolo-Koba ?",
+      "options": [
+        "La Gambie",
+        "La Casamance",
+        "Le Saloum",
+        "Le Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au sud-est du Sénégal."
+    }
+  ],
+  "fiche_memo": [
+    "Quatre cours d’eau : fleuve Sénégal (nord), Gambie (sud-est), Casamance (sud), Sine-Saloum (centre-ouest).",
+    "Le fleuve Sénégal mesure environ 1 790 km et forme une frontière avec la Mauritanie.",
+    "Régime tropical : crue d’août à octobre, étiage en avril et mai.",
+    "Diama est un barrage anti-sel ; Manantali régularise le débit et produit de l’électricité.",
+    "Lac de Guiers : eau douce pour Dakar ; lac Retba : lac très salé et rose.",
+    "Nappe du Maastrichtien : grande réserve profonde du centre et du nord."
+  ],
+  "lexique": [
+    {
+      "terme": "Hydrographie",
+      "definition": "Étude des eaux : cours d’eau, lacs, nappes."
+    },
+    {
+      "terme": "Débit",
+      "definition": "Quantité d’eau qui passe en un point, par seconde."
+    },
+    {
+      "terme": "Crue",
+      "definition": "Montée des eaux d’un fleuve après les pluies."
+    },
+    {
+      "terme": "Étiage",
+      "definition": "Niveau le plus bas d’un fleuve."
+    },
+    {
+      "terme": "Barrage",
+      "definition": "Ouvrage qui retient l’eau d’un fleuve."
+    },
+    {
+      "terme": "Irrigation",
+      "definition": "Apport d’eau aux cultures par canaux."
+    },
+    {
+      "terme": "Nappe phréatique",
+      "definition": "Réserve d’eau souterraine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Fleuve",
+      "front": "Quel est le plus long fleuve du Sénégal ?",
+      "back": "Le fleuve Sénégal, environ 1 790 km."
+    },
+    {
+      "tag": "Régime",
+      "front": "Quand a lieu la crue ?",
+      "back": "D’août à octobre."
+    },
+    {
+      "tag": "Barrage",
+      "front": "À quoi sert Diama ?",
+      "back": "À empêcher l’eau de mer de remonter."
+    },
+    {
+      "tag": "Barrage",
+      "front": "À quoi sert Manantali ?",
+      "back": "À régulariser le débit et produire de l’électricité."
+    },
+    {
+      "tag": "Lac",
+      "front": "Quel lac fournit Dakar en eau ?",
+      "back": "Le lac de Guiers."
+    },
+    {
+      "tag": "Nappe",
+      "front": "Citez une grande nappe souterraine.",
+      "back": "Le Maastrichtien."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Présenter les cours d’eau du Sénégal (fleuve Sénégal, Gambie, Casamance, Sine et Saloum), les lacs et les nappes souterraines, expliquer le régime des fleuves (crue et étiage) et les aménagements comme les barrages de Diama et de Manantali.",
+  "schemas": [
+    {
+      "id": "5e-geo-06-cours-eau",
+      "titre": "Schéma : les cours d’eau du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des quatre grands cours d’eau du Sénégal : fleuve Sénégal au nord, Sine-Saloum au centre-ouest, Gambie au centre, Casamance au sud\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands cours d’eau du Sénégal (du nord au sud)</text>\n  <rect x=\"20\" y=\"45\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Sénégal</text><text x=\"100\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 1 790 km</text><text x=\"100\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">né en Guinée</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">frontière avec</text><text x=\"100\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">la Mauritanie</text><text x=\"100\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Barrages : Diama,</text><text x=\"100\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Manantali</text>\n  <rect x=\"195\" y=\"45\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"275\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sine et Saloum</text><text x=\"275\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bras de mer</text><text x=\"275\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">très salés</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">delta, mangrove</text><text x=\"275\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parc du Delta</text><text x=\"275\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du Saloum</text>\n  <rect x=\"370\" y=\"45\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"450\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Gambie</text><text x=\"450\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">né au Fouta-Djalon</text><text x=\"450\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">traverse la Gambie</text><text x=\"450\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et le Sénégal</text><text x=\"450\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parc du Niokolo-</text><text x=\"450\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Koba</text>\n  <rect x=\"545\" y=\"45\" width=\"155\" height=\"160\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Casamance</text><text x=\"622\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 300 km</text><text x=\"622\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuve court</text><text x=\"622\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">embouchure large</text><text x=\"622\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz, mangrove</text><text x=\"622\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ziguinchor</text>\n  <rect x=\"20\" y=\"225\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Crue d’août à octobre, étiage d’avril à juin : les débits varient beaucoup</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Eau de surface, nappes souterraines et lacs : trois réserves à protéger</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au nord, le fleuve Sénégal forme la frontière avec la Mauritanie."
+        },
+        {
+          "num": 2,
+          "label": "Au centre, le Saloum et la Gambie traversent des zones salées et le parc du Niokolo-Koba."
+        },
+        {
+          "num": 3,
+          "label": "Au sud, la Casamance est un petit fleuve à large estuaire."
+        }
+      ]
+    }
+  ]
+}

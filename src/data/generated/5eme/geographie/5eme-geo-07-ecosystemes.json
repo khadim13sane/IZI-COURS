@@ -1,0 +1,463 @@
+{
+  "id": "5eme-geo-07-ecosystemes",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Les écosystèmes",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir les mots écosystème et biodiversité.",
+    "Localiser les principaux écosystèmes du Sénégal.",
+    "Décrire un écosystème : milieu, plantes, animaux.",
+    "Citer les menaces et les mesures de protection."
+  ],
+  "prerequis": [
+    "Connaître le climat et la végétation du Sénégal.",
+    "Connaître les principaux cours d’eau.",
+    "Savoir lire une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel parc voit-on pélicans et flamants roses ?",
+      "options": [
+        "Le Djoudj",
+        "Le Niokolo-Koba",
+        "Le Ferlo",
+        "Les Niayes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Djoudj est un grand sanctuaire d’oiseaux migrateurs."
+    },
+    {
+      "question": "Où trouve-t-on des éléphants et des lions ?",
+      "options": [
+        "Au Niokolo-Koba",
+        "Au Djoudj",
+        "À Gorée",
+        "Aux Niayes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Niokolo-Koba est le plus grand parc national du pays."
+    },
+    {
+      "question": "Quel mot désigne la variété des êtres vivants ?",
+      "options": [
+        "La biodiversité",
+        "Le climat",
+        "Le relief",
+        "Le débit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle comprend les espèces animales et végétales."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce qu’un écosystème ?",
+      "introduction": [
+        "Un **écosystème** est un ensemble formé par un milieu physique (sol, eau, climat) et par tous les êtres vivants qui y habitent et dépendent les uns des autres. La **biodiversité** est la variété de ces êtres vivants : plantes, animaux, insectes, champignons. Le Sénégal, qui réunit désert, savane, fleuve, forêt et océan, possède des écosystèmes très variés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les écosystèmes du nord et du centre",
+          "contenu": [
+            "Dans le nord, le **delta du fleuve Sénégal** est une zone humide faite de marigots, de roseaux et de lacs. Le **parc national des oiseaux du Djoudj**, inscrit au patrimoine mondial de l’Unesco, accueille chaque hiver des centaines de milliers d’oiseaux venus d’Europe : pélicans blancs, flamants roses, spatules, canards. Ces oiseaux migrateurs fuient le froid et trouvent ici de l’eau et du poisson. Protégé depuis les années 1970, le parc couvre une zone humide protégée de plusieurs milliers d’hectares, avec des îlots où les pélicans nichent en grandes colonies. Les visiteurs le découvrent en pirogue à partir de Saint-Louis.",
+            "Plus au sud, le **Ferlo** est un vaste espace de steppe et de savane arbustive où vivent les éleveurs peuls avec leurs troupeaux. On y trouve des gazelles, des phacochères, des outardes et des hyènes ; la réserve de Gueumbeul et la réserve sylvo-pastorale de Doli protègent une partie de cette faune. Les **Niayes**, entre Dakar et Saint-Louis, sont des cuvettes humides entre les dunes : l’eau de la nappe permet les cultures de légumes (oignons, tomates, choux) qui nourrissent les marchés de Dakar.",
+            "Pour un habitant de Dakar, ces écosystèmes sont plus proches qu’on ne le croit : les oignons et les tomates vendus au marché Sandaga ou à Thiaroye viennent souvent des Niayes, et le poisson des repas de famille est péché dans les eaux du delta ou de la côte. Chaque écosystème nourrit donc des milliers de personnes bien au-delà de sa région."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les écosystèmes du littoral et du sud",
+          "contenu": [
+            "La **mangrove** du **delta du Saloum**, inscrit au patrimoine mondial de l’Unesco, est un labyrinthe de bras de mer, d’îles et de forêts de palétuviers. On y trouve des huîtres, des crevettes, des poissons, des dauphins et de nombreux oiseaux. En Casamance, la mangrove côtoie des rizières, des forêts claires et des forêts-galeries où vivent des singes et des perroquets.",
+            "Au sud-est, le **parc national du Niokolo-Koba**, créé en 1954 et inscrit au patrimoine mondial, est le plus grand parc du pays, avec environ 913 000 hectares. Il abrite lions, panthères, hippopotames, buffles, chimpanzés et des éléphants rares ; le fleuve Gambie le traverse. Les eaux côtières du Cap-Vert et de la Petite Côte hébergent aussi des tortues marines et des dauphins.",
+            "À Joal-Fadiouth, les îles construites sur des amas de coquillages de plusieurs siècles sont reliées à la terre par un pont de bois ; les femmes y récoltent des huîtres et des arches qu’elles font sécher. Ce savoir-faire montre comment les habitants vivent depuis longtemps en équilibre avec leur écosystème."
+          ],
+          "tableau": {
+            "titre": "Les écosystèmes du Sénégal",
+            "headers": [
+              "Écosystème",
+              "Localisation",
+              "Faune et flore",
+              "Intérêt"
+            ],
+            "rows": [
+              [
+                "Delta et Djoudj",
+                "Nord, près de Saint-Louis",
+                "Pélicans, flamants, roseaux",
+                "Oiseaux migrateurs"
+              ],
+              [
+                "Niayes",
+                "Grande Côte",
+                "Palmiers à huile, légumes",
+                "Maraîchage pour Dakar"
+              ],
+              [
+                "Ferlo",
+                "Nord et centre",
+                "Gazelles, acacias, bétail",
+                "Élevage"
+              ],
+              [
+                "Mangrove",
+                "Saloum, Casamance",
+                "Palétuviers, huîtres, dauphins",
+                "Pêche, tourisme"
+              ],
+              [
+                "Niokolo-Koba",
+                "Sud-Est",
+                "Lions, éléphants, hippopotames",
+                "Parc national"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-07-ecosystemes"
+      ]
+    },
+    {
+      "titre": "Des richesses menacées",
+      "introduction": [
+        "Ces écosystèmes sont fragiles : ils rendent de nombreux services aux hommes, mais la pression humaine les met en danger."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les services rendus et les menaces",
+          "contenu": [
+            "Les écosystèmes fournissent de la **nourriture** (poisson, huîtres, légumes), du **bois**, des **plantes médicinales**, de l’**eau** et de l’**ombre**. Ils protègent aussi les côtes contre l’érosion et attirent des touristes, ce qui crée des emplois pour les guides, piroguiers et artisans.",
+            "Plusieurs menaces pèsent sur eux : le **braconnage** (chasse illégale des animaux, notamment au Niokolo-Koba), la **surpêche**, les **feux de brousse**, la coupe du bois, la **pollution** par les déchets et les engrais, l’**avancée du sel** et le **changement climatique**. La pression démographique est aussi un facteur : quand la population augmente, il faut plus de bois, plus de poisson et plus de terres cultivables, et la nature recule. L’invasion de plantes aquatiques comme la salade d’eau (Salvinia) étouffe le delta du fleuve Sénégal. Dans plusieurs zones, des espèces sont devenues rares : la population d’éléphants du Niokolo-Koba, par exemple, ne compte plus que quelques individus."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas écosystème (milieu et êtres vivants qui y vivent ensemble) et simple paysage. Retenez aussi que le Djoudj abrite surtout des oiseaux et se trouve dans le delta du fleuve, alors que le Niokolo-Koba abrite de grands mammifères et se situe au Sud-Est. Ne placez pas la mangrove au nord : elle pousse dans les estuaires du Saloum et de la Casamance. Pour décrire un écosystème, indiquez toujours son milieu, sa faune, sa flore et son intérêt."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Protéger la biodiversité",
+          "contenu": [
+            "Le Sénégal a créé des **aires protégées** : parcs nationaux (Djoudj, Niokolo-Koba, Delta du Saloum, Langue de Barbarie, îles de la Madeleine), réserves naturelles et aires marines protégées comme celles de Bamboung et de Joal-Fadiouth. Des gardes surveillent les parcs, et les villageois participent à la gestion. Les touristes qui visitent les parcs financent leur entretien. Un repos biologique est une période pendant laquelle la pêche est interdite pour laisser les poissons se reproduire. Chaque citoyen peut aussi protéger la nature en évitant de jeter des déchets dans les marigots et en respectant les périodes de repos biologique pour la pêche."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une superficie",
+              "enonce": "Le Niokolo-Koba couvre environ 913 000 hectares. Un hectare vaut 0,01 km². Quelle est sa superficie en km² ?",
+              "etapes": [
+                "On calcule : $913\\,000 \\times 0{,}01 = 9\\,130$ km²."
+              ],
+              "conclusion": "Le parc couvre environ 9 130 km², soit près de 5 % du territoire du Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir un écosystème",
+      "enonce": "Définissez le mot écosystème et donnez un exemple sénégalais.",
+      "corrige_etapes": [
+        "Un écosystème est un ensemble formé par un milieu physique et par les êtres vivants qui y vivent ensemble.",
+        "Exemple : la mangrove du Saloum, où se mêlent eau salée, palétuviers, huîtres, poissons et oiseaux.",
+        "On parle de biodiversité pour désigner la variété de toutes ces espèces."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer parc et animaux",
+      "enonce": "Associez chaque parc à ses animaux : Djoudj, Niokolo-Koba, Ferlo.",
+      "corrige_etapes": [
+        "Le Djoudj abrite surtout des oiseaux migrateurs, comme les pélicans et les flamants roses.",
+        "Le Niokolo-Koba abrite lions, hippopotames, buffles, chimpanzés et éléphants.",
+        "Le Ferlo abrite des gazelles, des phacochères et des troupeaux d’élevage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une proportion",
+      "enonce": "Le Niokolo-Koba couvre 9 130 km² et le Sénégal 196 722 km². Quelle part du territoire le parc représente-t-il ?",
+      "corrige_etapes": [
+        "On divise : $9\\,130 \\div 196\\,722 \\approx 0{,}046$.",
+        "Soit environ 4,6 %.",
+        "Le parc occupe donc près de 5 % du pays, ce qui est important pour la protection de la faune."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les menaces sur la mangrove",
+      "enonce": "Expliquez pourquoi la mangrove du Saloum est menacée.",
+      "corrige_etapes": [
+        "La coupe de palétuviers pour le bois et la cuisson du poisson fumé détruit les forêts.",
+        "La remontée du sel, liée à la sécheresse et à la hausse du niveau de la mer, tue certains arbres.",
+        "La pollution et la surpêche réduisent les populations de poissons et d’huîtres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pourquoi protéger le Djoudj ?",
+      "enonce": "Montrez l’importance du parc du Djoudj pour les oiseaux et pour le Sénégal.",
+      "corrige_etapes": [
+        "Chaque hiver, des centaines de milliers d’oiseaux migrateurs d’Europe y trouvent eau et nourriture.",
+        "Le parc est inscrit au patrimoine mondial de l’Unesco, ce qui attire des touristes et des chercheurs.",
+        "Il crée des emplois locaux pour les guides, les piroguiers et les gardes, et protège la zone humide."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les écosystèmes du Sénégal",
+      "enonce": "Sujet : présentez trois écosystèmes du Sénégal et montrez la nécessité de les protéger.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal possède une grande diversité d’écosystèmes grâce à ses climats et à ses milieux.",
+        "Première partie : le delta et le Djoudj au nord, avec des oiseaux migrateurs ; le Ferlo au centre pour l’élevage.",
+        "Deuxième partie : la mangrove du Saloum et de la Casamance sur le littoral, et le Niokolo-Koba au Sud-Est.",
+        "Troisième partie : braconnage, feux, surpêche, pollution et changement climatique menacent ces milieux ; parcs et réserves les protègent.",
+        "Conclusion : la biodiversité est une richesse pour l’alimentation, le tourisme et l’avenir des Sénégalais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu’est-ce qu’un écosystème ?",
+      "options": [
+        "Un milieu et ses êtres vivants",
+        "Une ville",
+        "Un fleuve seulement",
+        "Un type de roche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les deux sont liés."
+    },
+    {
+      "question": "Où se trouve le parc du Djoudj ?",
+      "options": [
+        "Près de Saint-Louis",
+        "Près de Kédougou",
+        "Près de Mbour",
+        "Près de Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le delta du fleuve Sénégal."
+    },
+    {
+      "question": "Quels oiseaux voit-on au Djoudj ?",
+      "options": [
+        "Pélicans et flamants roses",
+        "Autruches",
+        "Pingouins",
+        "Aigles des neiges"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oiseaux migrateurs."
+    },
+    {
+      "question": "Quel est le plus grand parc du Sénégal ?",
+      "options": [
+        "Le Niokolo-Koba",
+        "Le Djoudj",
+        "La Langue de Barbarie",
+        "Le Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 913 000 hectares."
+    },
+    {
+      "question": "Que cultive-t-on dans les Niayes ?",
+      "options": [
+        "Des légumes",
+        "Du café",
+        "Du cacao",
+        "Du coton uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour approvisionner Dakar."
+    },
+    {
+      "question": "Où pousse la mangrove ?",
+      "options": [
+        "Dans les estuaires du Saloum et de la Casamance",
+        "Au désert",
+        "Au sommet des collines",
+        "À Dakar-Plateau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle supporte l’eau salée."
+    },
+    {
+      "question": "Qu’est-ce que le braconnage ?",
+      "options": [
+        "La chasse illégale",
+        "La pêche autorisée",
+        "La plantation d’arbres",
+        "L’élevage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il menace les grands animaux."
+    },
+    {
+      "question": "Que désigne la biodiversité ?",
+      "options": [
+        "La variété des êtres vivants",
+        "Le climat",
+        "La pluie",
+        "Le relief"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plantes, animaux, etc."
+    },
+    {
+      "question": "Quelle plante invasive étouffe le delta du fleuve ?",
+      "options": [
+        "La salade d’eau",
+        "Le riz",
+        "Le baobab",
+        "Le mil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle couvre l’eau."
+    },
+    {
+      "question": "Quelle organisation classe certains sites au patrimoine mondial ?",
+      "options": [
+        "L’Unesco",
+        "L’OMS",
+        "L’OMVS",
+        "La FIFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "Djoudj, Niokolo-Koba, Saloum."
+    },
+    {
+      "question": "Quel peuple élève des troupeaux dans le Ferlo ?",
+      "options": [
+        "Les Peuls",
+        "Les Diolas",
+        "Les Bassari",
+        "Les Lébous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éleveurs traditionnels."
+    }
+  ],
+  "fiche_memo": [
+    "Écosystème : un milieu et les êtres vivants qui y vivent ensemble ; biodiversité : variété des espèces.",
+    "Djoudj : oiseaux migrateurs dans le delta du fleuve Sénégal.",
+    "Niokolo-Koba : grand parc du Sud-Est avec lions, éléphants et hippopotames.",
+    "Niayes : cuvettes de la Grande Côte pour le maraîchage.",
+    "Mangrove du Saloum et de la Casamance : huîtres, poissons, oiseaux.",
+    "Menaces : braconnage, feux, surpêche, pollution, salinisation ; réponse : aires protégées."
+  ],
+  "lexique": [
+    {
+      "terme": "Écosystème",
+      "definition": "Milieu et êtres vivants qui y vivent ensemble."
+    },
+    {
+      "terme": "Biodiversité",
+      "definition": "Variété des espèces vivantes d’un milieu."
+    },
+    {
+      "terme": "Parc national",
+      "definition": "Espace protégé où l’on surveille la faune et la flore."
+    },
+    {
+      "terme": "Braconnage",
+      "definition": "Chasse illégale d’animaux."
+    },
+    {
+      "terme": "Migrateur",
+      "definition": "Oiseau qui voyage entre deux régions selon les saisons."
+    },
+    {
+      "terme": "Zone humide",
+      "definition": "Terrain couvert d’eau une partie de l’année."
+    },
+    {
+      "terme": "Mangrove",
+      "definition": "Forêt de palétuviers de l’eau salée."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un écosystème ?",
+      "back": "Un milieu et les êtres vivants qui y vivent ensemble."
+    },
+    {
+      "tag": "Parc",
+      "front": "Quel parc protège les oiseaux migrateurs ?",
+      "back": "Le Djoudj."
+    },
+    {
+      "tag": "Parc",
+      "front": "Quel est le plus grand parc national ?",
+      "back": "Le Niokolo-Koba."
+    },
+    {
+      "tag": "Milieu",
+      "front": "Où trouve-t-on la mangrove ?",
+      "back": "Dans les estuaires du Saloum et de la Casamance."
+    },
+    {
+      "tag": "Zone",
+      "front": "Quelle zone fournit des légumes à Dakar ?",
+      "back": "Les Niayes."
+    },
+    {
+      "tag": "Menace",
+      "front": "Citez deux menaces pour la faune.",
+      "back": "Le braconnage et la surpêche."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Définir un écosystème et présenter les grands écosystèmes du Sénégal (Niayes, delta du fleuve et parc du Djoudj, Ferlo, mangrove du Saloum et de la Casamance, parc du Niokolo-Koba), leur biodiversité, les menaces et les aires protégées.",
+  "schemas": [
+    {
+      "id": "5e-geo-07-ecosystemes",
+      "titre": "Schéma : les grands écosystèmes du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique des grands écosystèmes du Sénégal : delta du fleuve et Djoudj au nord, Niayes sur la côte, Ferlo, Sine-Saloum, Niokolo-Koba au sud-est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands écosystèmes du Sénégal</text>\n  <rect x=\"20\" y=\"45\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"120\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Delta du fleuve Sénégal</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Parc du Djoudj : oiseaux</text><text x=\"120\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">migrateurs, pélicans</text>\n  <rect x=\"240\" y=\"45\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"340\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ferlo (steppe)</text><text x=\"340\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Élevage peul, antilopes,</text><text x=\"340\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">réserve de Gueumbeul</text>\n  <rect x=\"460\" y=\"45\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"580\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Parc du Niokolo-Koba</text><text x=\"580\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Éléphants, hippopotames, antilopes,</text><text x=\"580\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chimpanzés ; site du patrimoine mondial</text>\n  <rect x=\"20\" y=\"130\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"120\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Niayes</text><text x=\"120\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maraîchage sur la côte</text><text x=\"120\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entre Dakar et Saint-Louis</text>\n  <rect x=\"240\" y=\"130\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Delta du Saloum</text><text x=\"340\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mangrove, îles, huîtres</text><text x=\"340\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">site du patrimoine mondial</text>\n  <rect x=\"460\" y=\"130\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"580\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Casamance</text><text x=\"580\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mangrove, riz, forêts claires,</text><text x=\"580\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">oiseaux et singes</text>\n  <rect x=\"20\" y=\"220\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Un écosystème : un milieu physique et les êtres vivants qui y vivent ensemble</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Biodiversité à protéger : parcs nationaux, réserves, aires marines</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au nord, le delta du fleuve Sénégal et le Djoudj abritent des oiseaux migrateurs."
+        },
+        {
+          "num": 2,
+          "label": "Sur la côte, les Niayes et la mangrove du Saloum offrent des ressources de pêche et de maraîchage."
+        },
+        {
+          "num": 3,
+          "label": "Au Sud-Est, le Niokolo-Koba protège les grands mammifères."
+        }
+      ]
+    }
+  ]
+}

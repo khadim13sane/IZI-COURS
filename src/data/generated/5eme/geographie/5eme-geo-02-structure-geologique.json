@@ -1,0 +1,475 @@
+{
+  "id": "5eme-geo-02-structure-geologique",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "La structure géologique",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer le bassin sédimentaire et le socle ancien du Sénégal.",
+    "Localiser les formations volcaniques de la presqu’île du Cap-Vert (Mamelles, Gorée).",
+    "Relier la structure géologique aux ressources minières : phosphates, calcaire, or, fer.",
+    "Lire une coupe géologique simple."
+  ],
+  "prerequis": [
+    "Localiser le Sénégal et ses régions.",
+    "Connaître les mots roche, sable et argile.",
+    "Lire un schéma."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quelle région du Sénégal trouve-t-on de l’or ?",
+      "options": [
+        "Kédougou",
+        "Saint-Louis",
+        "Louga",
+        "Fatick"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’or se trouve dans le Sud-Est, à Sabodala près de Kédougou."
+    },
+    {
+      "question": "Quelle roche noire forme les Mamelles ?",
+      "options": [
+        "Le basalte",
+        "Le sable",
+        "La craie",
+        "Le sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le basalte est une roche volcanique."
+    },
+    {
+      "question": "Quel minerai est extrait à Taïba ?",
+      "options": [
+        "Le phosphate",
+        "Le diamant",
+        "Le charbon",
+        "L’étain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les phosphates de Taïba servent à fabriquer des engrais."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le bassin sédimentaire : plus de 80 % du territoire",
+      "introduction": [
+        "Sous nos pieds, le sol est formé de roches qui se sont constituées très lentement, sur des centaines de millions d’années. La **géologie** étudie ces roches. Au Sénégal, trois grands ensembles s’opposent : un vaste bassin sédimentaire, un socle ancien et quelques volcans."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Comment se forme un bassin sédimentaire",
+          "contenu": [
+            "Un **bassin sédimentaire** est une vaste cuvette où s’accumulent, couche après couche, des **sédiments** : sables, argiles, débris de coquillages et d’animaux marins. Avec le temps, la pression transforme ces dépôts en roches : grès, argiles compactes, calcaires, phosphates. Au Sénégal, ces dépôts datent des ères **secondaire** et **tertiaire**, quand la mer recouvrait une grande partie du territoire.",
+            "La plus grande partie du pays, soit plus de **80 %** du territoire, appartient au **bassin sénégalo-mauritanien**. Il couvre l’ouest, le nord et le centre : Saint-Louis, Louga, Thiès, Diourbel, Kaolack, Fatick et la Casamance en font partie. Comme ces roches sont tendres, le relief y est plat.",
+            "Pour s’en rendre compte, il suffit de voyager en car de Dakar à Kaolack ou à Louga : pendant des heures, la route traverse une plaine sans la moindre colline. Les couches de sable et d’argile sont restées presque horizontales, et l’eau de pluie comme le vent n’y trouvent aucun obstacle. C’est aussi ce qui explique que les sols du centre soient souvent sableux et faciles à labourer, mais pauvres en éléments nutritifs."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les ressources du bassin",
+          "contenu": [
+            "Le bassin sédimentaire renferme des ressources importantes. Les **phosphates** de Taïba, de Lam-Lam et de Matam servent à fabriquer des engrais pour l’agriculture ; ils sont exportés par le port de Dakar. Le **calcaire** de Bargny et de Rufisque est transformé en **ciment** dans les cimenteries proches de Dakar. On y trouve aussi des argiles, des sables et du **sel marin**, notamment autour du lac Retba et du Saloum.",
+            "Le bassin contient aussi de grandes **nappes d’eau souterraines**, comme la nappe du Maastrichtien, qui alimente de nombreux forages dans le centre du pays. Enfin, au large de Dakar, on a découvert du **pétrole** et du **gaz** dans les couches sédimentaires de l’océan : le champ de Sangomar produit du pétrole depuis 2024."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas roche sédimentaire et roche volcanique. Une roche sédimentaire se forme par accumulation de dépôts (sable, argile, calcaire) ; une roche volcanique naît du refroidissement du magma (basalte). Retenez aussi que les phosphates et le calcaire se trouvent dans le bassin sédimentaire de l’ouest, alors que l’or et le fer sont dans le socle du Sud-Est. Un schéma de coupe se lit toujours de l’ouest vers l’est."
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-02-ensembles"
+      ]
+    },
+    {
+      "titre": "Le socle ancien du Sud-Est",
+      "introduction": [
+        "À l’autre bout du pays, la structure change complètement : on quitte le bassin sédimentaire pour entrer dans un vieux massif de roches dures."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un très vieux socle",
+          "contenu": [
+            "Au sud-est, dans la région de **Kédougou** et dans une partie de **Tambacounda**, affleure le **socle précambrien**, l’une des plus anciennes formations de la Terre, vieille de plus de 500 millions d’années. Il est formé de roches **dures** et cristallines : granites, schistes, quartzites et marbres. Ces roches résistent à l’érosion mieux que les sables du bassin, ce qui explique que les seules collines du pays se trouvent dans cette région.",
+            "Ce socle appartient à un grand ensemble ouest-africain qui s’étend en Guinée et au Mali, d’où viennent aussi le fleuve Sénégal et le fleuve Gambie. Il prolonge les montagnes du Fouta-Djalon.",
+            "Pour un élève de Dakar, le contraste est frappant : à Kédougou, la route monte et descend entre des collines couvertes de savane, et les cours d’eau coulent dans des vallées encaissées, alors que dans le reste du pays les fleuves s’étalent lentement dans une plaine. Cette différence tient uniquement à la nature de la roche qui se trouve sous la végétation."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des minerais précieux",
+          "contenu": [
+            "Les roches anciennes contiennent des **minerais métalliques**. On y exploite l’**or** à **Sabodala** et à Mako, près de Kédougou, et on y a découvert d’importants gisements de **fer** dans la vallée de la **Falémé**, à l’est. Le **marbre** de la région sert aussi dans la construction. Ces ressources font du Sud-Est une région d’avenir pour l’économie sénégalaise, même si elle reste encore éloignée des grands centres.",
+            "L’exploitation de l’or crée des emplois pour les jeunes de Kédougou et rapporte des recettes à l’État, mais elle pose aussi des problèmes : pollution des cours d’eau par les produits utilisés pour séparer le métal, orpaillage non contrôlé dans les villages, et risque de voir disparaître des terres cultivables. Le minerai de fer de la Falémé, lui, doit encore être transporté sur de longues distances jusqu’à la côte, ce qui suppose de construire une voie ferrée ou une route adaptée."
+          ],
+          "tableau": {
+            "titre": "Géologie et ressources",
+            "headers": [
+              "Ensemble",
+              "Roches",
+              "Localisation",
+              "Ressources"
+            ],
+            "rows": [
+              [
+                "Bassin sédimentaire",
+                "Sables, grès, argiles, calcaires",
+                "Ouest, nord et centre",
+                "Phosphates, calcaire, eau, pétrole et gaz"
+              ],
+              [
+                "Socle ancien",
+                "Granites, schistes, marbres",
+                "Kédougou, Tambacounda",
+                "Or, fer, marbre"
+              ],
+              [
+                "Formations volcaniques",
+                "Basalte",
+                "Cap-Vert, Gorée",
+                "Pierres de construction, sites touristiques"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le volcanisme du Cap-Vert",
+      "introduction": [
+        "À l’extrême ouest, un troisième ensemble, plus petit mais très visible, rompt avec la platitude du bassin sédimentaire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Des volcans éteints sur la côte",
+          "contenu": [
+            "À l’époque tertiaire et au début du quaternaire, des **éruptions volcaniques** ont fait remonter du magma à la surface de la presqu’île du Cap-Vert. En refroidissant, il a formé une roche noire, le **basalte**. On le voit aux **Mamelles**, deux collines de Dakar qui culminent à environ 105 mètres, au **cap Manuel**, à l’**île de Gorée** et aux **îles de la Madeleine**.",
+            "Ces volcans sont aujourd’hui **éteints** : il n’y a aucun risque d’éruption. Le basalte noir donne aux falaises de Gorée et de la corniche ouest leur aspect sombre, que l’on remarque surtout en bord de mer."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un patrimoine à protéger",
+          "contenu": [
+            "Les sites volcaniques sont des lieux touristiques et de loisirs : le phare des Mamelles, la plage de Ngor, la corniche de Dakar. Ils sont aussi menacés par l’urbanisation rapide qui grignote les collines et le littoral. La protection de ces espaces et de leurs paysages est un enjeu pour la ville de Dakar."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une proportion",
+              "enonce": "Le bassin sédimentaire occupe 80 % d’un territoire de 196 722 km². Quelle superficie couvre-t-il environ ?",
+              "etapes": [
+                "On calcule : $196\\,722 \\times 0{,}8 \\approx 157\\,378$ km²."
+              ],
+              "conclusion": "Le bassin sédimentaire couvre environ 157 000 km², soit plus des trois quarts du pays."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer roche et ensemble",
+      "enonce": "Associez chaque roche à l’ensemble géologique où on la trouve : basalte, phosphate, granite.",
+      "corrige_etapes": [
+        "Le basalte se trouve dans les formations volcaniques du Cap-Vert, aux Mamelles et à Gorée.",
+        "Le phosphate appartient au bassin sédimentaire, par exemple à Taïba.",
+        "Le granite appartient au socle ancien du Sud-Est, vers Kédougou."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Localiser des ressources",
+      "enonce": "Où trouve-t-on au Sénégal l’or, le calcaire et le fer ?",
+      "corrige_etapes": [
+        "L’or se trouve à Sabodala, près de Kédougou, dans le socle ancien du Sud-Est.",
+        "Le calcaire se trouve dans le bassin sédimentaire, à Bargny et à Rufisque, près de Dakar.",
+        "Le fer se trouve dans la vallée de la Falémé, à l’est du pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une superficie",
+      "enonce": "Le socle ancien couvre environ 10 % du Sénégal. Calculez sa superficie sachant que le pays couvre 196 722 km².",
+      "corrige_etapes": [
+        "On calcule 10 % de 196 722 : $196\\,722 \\times 0{,}1 \\approx 19\\,672$ km².",
+        "Le socle ancien occupe donc environ 19 700 km².",
+        "C’est une petite partie du territoire, mais elle est riche en minerais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi des collines au Sud-Est ?",
+      "enonce": "Expliquez pourquoi les seules collines du Sénégal se trouvent dans le Sud-Est.",
+      "corrige_etapes": [
+        "Le Sud-Est repose sur un socle ancien de roches dures (granites, schistes, quartzites).",
+        "Ces roches résistent mieux à l’érosion que les sables et les argiles du bassin sédimentaire.",
+        "Elles forment donc des reliefs, alors que le reste du pays est plat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les atouts du bassin sédimentaire",
+      "enonce": "Montrez que le bassin sédimentaire est important pour l’économie sénégalaise.",
+      "corrige_etapes": [
+        "Il contient des phosphates, utilisés pour les engrais, et du calcaire, utilisé pour le ciment.",
+        "Il renferme des nappes d’eau souterraines qui alimentent les villages et les villes.",
+        "Il abrite aussi du pétrole et du gaz au large, comme à Sangomar, ce qui ouvre de nouvelles perspectives économiques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La géologie du Sénégal",
+      "enonce": "Sujet : présentez la structure géologique du Sénégal et montrez comment elle explique la répartition des ressources minières.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal comprend trois ensembles géologiques : un bassin sédimentaire, un socle ancien et des formations volcaniques.",
+        "Première partie : le bassin sédimentaire couvre plus de 80 % du territoire ; il contient des phosphates, du calcaire, de l’eau souterraine, du pétrole et du gaz.",
+        "Deuxième partie : le socle ancien du Sud-Est, vers Kédougou, est composé de roches dures et contient de l’or, du fer et du marbre.",
+        "Troisième partie : à l’ouest, les volcans éteints du Cap-Vert (Mamelles, Gorée) forment des collines de basalte.",
+        "Conclusion : la géologie explique le relief et la répartition des ressources, avec des minerais métalliques dans l’est et des matériaux de construction dans l’ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel ensemble géologique couvre plus de 80 % du Sénégal ?",
+      "options": [
+        "Le bassin sédimentaire",
+        "Le socle ancien",
+        "Les volcans",
+        "Les glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le bassin sénégalo-mauritanien."
+    },
+    {
+      "question": "Où se trouve le socle ancien ?",
+      "options": [
+        "Dans le Sud-Est",
+        "À Saint-Louis",
+        "À Dakar",
+        "Dans le Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Kédougou et de Tambacounda."
+    },
+    {
+      "question": "Quelle roche forme les Mamelles ?",
+      "options": [
+        "Le basalte",
+        "Le calcaire",
+        "Le sable",
+        "L’argile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Roche volcanique noire."
+    },
+    {
+      "question": "Où est exploité l’or au Sénégal ?",
+      "options": [
+        "À Sabodala",
+        "À Taïba",
+        "À Bargny",
+        "À Richard-Toll"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Kédougou."
+    },
+    {
+      "question": "À quoi servent les phosphates ?",
+      "options": [
+        "À fabriquer des engrais",
+        "À fabriquer du verre",
+        "À produire de l’électricité",
+        "À construire des bateaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils enrichissent les sols."
+    },
+    {
+      "question": "Quelle ressource est extraite à Bargny ?",
+      "options": [
+        "Le calcaire",
+        "L’or",
+        "Le fer",
+        "Le charbon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Utilisé pour le ciment."
+    },
+    {
+      "question": "Quel fleuve est lié aux gisements de fer ?",
+      "options": [
+        "La Falémé",
+        "La Casamance",
+        "Le Saloum",
+        "Le Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Affluent du fleuve Sénégal."
+    },
+    {
+      "question": "Que signifie « précambrien » ?",
+      "options": [
+        "Très ancien",
+        "Très récent",
+        "Très humide",
+        "Très salé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de 500 millions d’années."
+    },
+    {
+      "question": "Les volcans du Cap-Vert sont-ils actifs ?",
+      "options": [
+        "Non, ils sont éteints",
+        "Oui, ils sont actifs",
+        "Oui, chaque année",
+        "On ne sait pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aucune éruption n’est à craindre."
+    },
+    {
+      "question": "Que contient la nappe du Maastrichtien ?",
+      "options": [
+        "De l’eau souterraine",
+        "Du pétrole",
+        "De l’or",
+        "Du sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle alimente de nombreux forages."
+    },
+    {
+      "question": "Quel champ pétrolier est situé au large de Dakar ?",
+      "options": [
+        "Sangomar",
+        "Taïba",
+        "Sabodala",
+        "Diama"
+      ],
+      "correctIndex": 0,
+      "explanation": "Production commencée en 2024."
+    }
+  ],
+  "fiche_memo": [
+    "Trois ensembles : bassin sédimentaire (plus de 80 %), socle ancien du Sud-Est, formations volcaniques du Cap-Vert.",
+    "Le bassin contient phosphates, calcaire, eau souterraine, pétrole et gaz.",
+    "Le socle de Kédougou contient de l’or (Sabodala), du fer (Falémé) et du marbre.",
+    "Les Mamelles, Gorée et le cap Manuel sont en basalte volcanique.",
+    "Les roches dures du socle forment les rares collines du pays.",
+    "Ressources de l’ouest : matériaux de construction ; ressources de l’est : métaux."
+  ],
+  "lexique": [
+    {
+      "terme": "Bassin sédimentaire",
+      "definition": "Grande cuvette remplie de dépôts devenus des roches."
+    },
+    {
+      "terme": "Socle",
+      "definition": "Ensemble très ancien de roches dures et cristallines."
+    },
+    {
+      "terme": "Basalte",
+      "definition": "Roche volcanique noire."
+    },
+    {
+      "terme": "Phosphate",
+      "definition": "Roche qui sert à fabriquer des engrais."
+    },
+    {
+      "terme": "Sédiment",
+      "definition": "Dépôt de sable, d’argile ou de débris qui forme les roches."
+    },
+    {
+      "terme": "Nappe phréatique",
+      "definition": "Réserve d’eau souterraine."
+    },
+    {
+      "terme": "Minerai",
+      "definition": "Roche contenant un métal exploitable."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle part du Sénégal appartient au bassin sédimentaire ?",
+      "back": "Plus de 80 %."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où trouve-t-on le socle ancien ?",
+      "back": "Dans le Sud-Est, vers Kédougou."
+    },
+    {
+      "tag": "Roche",
+      "front": "Quelle roche volcanique forme les Mamelles ?",
+      "back": "Le basalte."
+    },
+    {
+      "tag": "Ressource",
+      "front": "Citez deux ressources du bassin.",
+      "back": "Phosphates et calcaire."
+    },
+    {
+      "tag": "Ressource",
+      "front": "Citez deux ressources du socle.",
+      "back": "L’or et le fer."
+    },
+    {
+      "tag": "Site",
+      "front": "Où se trouve l’or de Sabodala ?",
+      "back": "Près de Kédougou."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Distinguer les trois ensembles géologiques du Sénégal (bassin sédimentaire, socle ancien du Sud-Est, formations volcaniques du Cap-Vert) et relier chacun d’eux aux ressources du sous-sol : phosphates, calcaire, or, fer et hydrocarbures.",
+  "schemas": [
+    {
+      "id": "5e-geo-02-ensembles",
+      "titre": "Schéma : les trois ensembles géologiques",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique de la structure géologique du Sénégal de l’ouest vers l’est : volcans du Cap-Vert, grand bassin sédimentaire, socle ancien du Sud-Est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les trois ensembles géologiques du Sénégal</text>\n  <rect x=\"15\" y=\"45\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">OUEST</text><text x=\"75\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cap-Vert</text><text x=\"75\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">roches</text><text x=\"75\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">volcaniques</text><text x=\"75\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">basalte noir</text><text x=\"75\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mamelles, Gorée</text>\n  <rect x=\"155\" y=\"45\" width=\"400\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CENTRE ET NORD</text><text x=\"355\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bassin sédimentaire</text><text x=\"355\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sables, grès, argiles, calcaires, phosphates</text><text x=\"355\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus de 80 % du territoire</text><text x=\"355\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ressources : phosphates, calcaire, eau souterraine</text><text x=\"355\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pétrole et gaz au large (Sangomar)</text>\n  <rect x=\"575\" y=\"45\" width=\"130\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"640\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SUD-EST</text><text x=\"640\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Socle ancien</text><text x=\"640\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">roches dures</text><text x=\"640\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">granites, schistes,</text><text x=\"640\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">marbre</text><text x=\"640\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Or, fer</text>\n  <rect x=\"15\" y=\"215\" width=\"690\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ère primaire (socle) → ère secondaire et tertiaire (bassin) → ère quaternaire (volcans)</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plus la roche est ancienne et dure, plus elle contient de minerais métalliques</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À l’ouest, des formations volcaniques en basalte (Mamelles, Gorée)."
+        },
+        {
+          "num": 2,
+          "label": "Au centre et au nord, le bassin sédimentaire, qui occupe plus de 80 % du pays."
+        },
+        {
+          "num": 3,
+          "label": "Au sud-est, le socle ancien riche en or et en fer."
+        }
+      ]
+    }
+  ]
+}

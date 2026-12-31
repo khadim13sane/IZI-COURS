@@ -1,0 +1,481 @@
+{
+  "id": "5eme-geo-01-localisation-carte-senegal",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Localisation et carte du Sénégal",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer le Sénégal en Afrique de l’Ouest et sur le globe à l’aide de coordonnées géographiques.",
+    "Citer les cinq pays frontaliers, dont la Gambie, enclavée dans le territoire sénégalais.",
+    "Expliquer les avantages et les contraintes de sa position de finistère ouest-africain.",
+    "Lire une carte : titre, légende, échelle et orientation."
+  ],
+  "prerequis": [
+    "Connaître les points cardinaux.",
+    "Savoir ce que sont une latitude et une longitude.",
+    "Lire une échelle simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel océan borde le Sénégal à l’ouest ?",
+      "options": [
+        "L’océan Atlantique",
+        "L’océan Indien",
+        "L’océan Pacifique",
+        "L’océan Arctique"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Atlantique borde toute la côte sénégalaise."
+    },
+    {
+      "question": "Quelle est la capitale du Sénégal ?",
+      "options": [
+        "Dakar",
+        "Saint-Louis",
+        "Thiès",
+        "Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar, sur la presqu’île du Cap-Vert."
+    },
+    {
+      "question": "Quel pays est enclavé dans le territoire sénégalais ?",
+      "options": [
+        "La Gambie",
+        "Le Mali",
+        "La Guinée",
+        "La Mauritanie"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Gambie suit le fleuve du même nom."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Situation géographique et dimensions",
+      "introduction": [
+        "Pour décrire un pays, on commence par répondre à deux questions : **où se trouve-t-il** et **quelle est sa taille** ? Le Sénégal occupe l’extrême ouest du continent africain, au bord de l’océan Atlantique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Se repérer avec les coordonnées géographiques",
+          "contenu": [
+            "Pour situer précisément un lieu sur le globe, on utilise deux repères. La **latitude** mesure la distance à l’équateur, en degrés, vers le nord ou vers le sud. La **longitude** mesure la distance au méridien de Greenwich, en degrés, vers l’est ou vers l’ouest. L’ensemble forme les **coordonnées géographiques**.",
+            "Le Sénégal est compris entre **12°18′ et 16°41′ de latitude Nord** et entre **11°21′ et 17°32′ de longitude Ouest**. Il se trouve donc dans l’hémisphère Nord et à l’ouest du méridien de Greenwich. Sur une carte, on le trouve donc en haut à gauche de l’Afrique, au bord de l’océan, ce qui aide à le repérer rapidement. Comme il est situé au sud du tropique du Cancer (23°27′ N) et au nord de l’équateur, il appartient à la zone **intertropicale**, chaude toute l’année."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La taille du pays et la presqu’île du Cap-Vert",
+          "contenu": [
+            "Le Sénégal couvre une superficie de **196 722 km²**, soit environ le tiers de la superficie de la France métropolitaine. Il est donc un pays de taille moyenne à l’échelle de l’Afrique, qui compte plus de trente millions de km².",
+            "À l’ouest, la **presqu’île du Cap-Vert** s’avance dans l’océan. Sa pointe, les **Almadies**, à Dakar, est le point le plus occidental de l’Afrique continentale. C’est pourquoi on dit du Sénégal qu’il est un **finistère**, c’est-à-dire un « bout de terre » tourné vers l’océan. Depuis la corniche de Dakar, ou depuis la plage de Ngor, on voit l’horizon marin à perte de vue : c’est bien là que s’arrête le continent africain."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas latitude et longitude. La latitude se compte à partir de l’équateur (nord ou sud) ; la longitude se compte à partir de Greenwich (est ou ouest). Pour le Sénégal, on écrit toujours « Nord » pour la latitude et « Ouest » pour la longitude. Retenez aussi que le Cap-Vert dont il est question ici est une presqu’île sénégalaise, à ne pas confondre avec l’archipel indépendant du Cabo Verde, situé en mer."
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-01-voisins"
+      ]
+    },
+    {
+      "titre": "Les frontières et le littoral",
+      "introduction": [
+        "Le Sénégal est ouvert sur l’océan à l’ouest et partage ses frontières terrestres avec plusieurs pays voisins. Ces limites sont tantôt naturelles, comme les fleuves, tantôt tracées de façon plus artificielle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un littoral de 700 km",
+          "contenu": [
+            "Le Sénégal s’ouvre à l’ouest sur l’**océan Atlantique** par un littoral d’environ **700 km**. Ce littoral est très varié : on y trouve les longues plages de la Grande Côte, la côte rocheuse de la presqu’île du Cap-Vert, la Petite Côte, puis les estuaires et les mangroves du Sine-Saloum et de la Casamance.",
+            "Cette façade maritime a permis très tôt le développement de ports, comme **Saint-Louis**, **Gorée**, **Dakar** et **Ziguinchor**, et d’une activité de pêche importante pour la population. Chaque matin, les pirogues de Soumbédioune, de Mbour ou de Joal reviennent chargées de poisson, qui nourrit des millions de Sénégalais."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Cinq pays voisins",
+          "contenu": [
+            "Le Sénégal partage ses frontières terrestres avec **cinq pays** : la **Mauritanie** au nord, le **Mali** à l’est, la **Guinée** (Conakry) et la **Guinée-Bissau** au sud, et la **Gambie** au sud, enclavée dans le territoire sénégalais.",
+            "Au nord, la frontière avec la Mauritanie suit en grande partie le **fleuve Sénégal**. La **Gambie** est un pays étroit qui s’étend sur les deux rives du fleuve Gambie, sur plus de 300 km à l’intérieur des terres : elle sépare presque complètement la région de Casamance du reste du Sénégal."
+          ],
+          "tableau": {
+            "titre": "Les voisins du Sénégal",
+            "headers": [
+              "Pays",
+              "Position par rapport au Sénégal",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "Mauritanie",
+                "Nord",
+                "Frontière formée par le fleuve Sénégal"
+              ],
+              [
+                "Mali",
+                "Est",
+                "Pays enclavé, qui utilise le port de Dakar"
+              ],
+              [
+                "Guinée",
+                "Sud-Est",
+                "Les fleuves Sénégal et Gambie y prennent leur source"
+              ],
+              [
+                "Guinée-Bissau",
+                "Sud-Ouest",
+                "Voisine de la Casamance"
+              ],
+              [
+                "Gambie",
+                "Enclavée au sud",
+                "Pays étroit le long du fleuve Gambie"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Atouts et contraintes de cette situation",
+      "introduction": [
+        "Cette position à l’extrême ouest de l’Afrique offre au Sénégal des avantages importants, mais elle entraîne aussi quelques difficultés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les atouts d’un carrefour",
+          "contenu": [
+            "Le Sénégal est proche de l’**Europe** et de l’**Amérique** : Dakar est à environ 4 200 km de Paris et à environ 3 000 km de Natal, au Brésil. La presqu’île du Cap-Vert constitue donc un **carrefour maritime et aérien** entre l’Afrique, l’Europe et les Amériques. Le port autonome de Dakar et l’aéroport international Blaise Diagne, à Diass, en sont les illustrations.",
+            "Le pays est aussi le **débouché naturel** de pays voisins privés d’accès à la mer, comme le **Mali**. Les marchandises maliennes passent par le port de Dakar et par le corridor ferroviaire et routier Dakar–Bamako, ce qui procure des revenus au Sénégal. Le port de Dakar est ainsi le plus grand port du pays et l’un des principaux de l’Afrique de l’Ouest."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les contraintes",
+          "contenu": [
+            "L’**enclave gambienne** complique les liaisons routières entre le nord du pays et la Casamance. Les voyageurs doivent traverser la Gambie, passer la frontière, puis le fleuve, ce qui rallonge les trajets et les coûts. Le **pont Sénégambie**, à Farafenni, ouvert à la circulation en 2019, a facilité ces échanges en supprimant le passage par bac.",
+            "Le Sénégal est aussi éloigné du centre de l’Afrique et des grands marchés asiatiques, et il partage avec ses voisins des frontières souvent longues et difficiles à surveiller. Il doit donc coopérer avec eux dans le cadre de la **CEDEAO**, qui facilite la circulation des personnes et des biens, et de l’**OMVS**, qui gère le fleuve Sénégal avec le Mali, la Mauritanie et la Guinée."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance sur une carte",
+              "enonce": "Sur une carte à l’échelle 1/5 000 000, deux villes sont distantes de 6 cm. Quelle est la distance réelle ?",
+              "etapes": [
+                "On multiplie la distance mesurée par le dénominateur de l’échelle : $6 \\times 5\\,000\\,000 = 30\\,000\\,000$ cm.",
+                "On convertit : $30\\,000\\,000 \\text{ cm} = 300 \\text{ km}$."
+              ],
+              "conclusion": "Les deux villes sont distantes de 300 km environ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Lire des coordonnées",
+      "enonce": "Le Sénégal est situé entre 12°18′ et 16°41′ de latitude Nord et entre 11°21′ et 17°32′ de longitude Ouest. Dans quel hémisphère se trouve-t-il et pourquoi dit-on qu’il est intertropical ?",
+      "corrige_etapes": [
+        "La latitude est Nord : le Sénégal est dans l’hémisphère Nord.",
+        "La longitude est Ouest : il est à l’ouest du méridien de Greenwich.",
+        "Il est situé entre l’équateur et le tropique du Cancer, donc dans la zone intertropicale, chaude toute l’année."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer les voisins",
+      "enonce": "Citez les cinq pays qui ont une frontière terrestre avec le Sénégal en indiquant leur position.",
+      "corrige_etapes": [
+        "La Mauritanie est au nord et le Mali à l’est.",
+        "La Guinée (Conakry) et la Guinée-Bissau sont au sud.",
+        "La Gambie, enclavée, forme une bande étroite le long du fleuve Gambie, au sud du pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer avec l’échelle",
+      "enonce": "Sur une carte à l’échelle 1/2 000 000, Dakar et Thiès sont distantes de 3,5 cm. Quelle est la distance réelle en kilomètres ?",
+      "corrige_etapes": [
+        "On multiplie : $3{,}5 \\times 2\\,000\\,000 = 7\\,000\\,000$ cm.",
+        "On convertit : $7\\,000\\,000 \\text{ cm} = 70$ km.",
+        "La distance réelle entre Dakar et Thiès est donc d’environ 70 km."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Qu’est-ce qu’un finistère ?",
+      "enonce": "Expliquez pourquoi le Sénégal est qualifié de finistère ouest-africain et quel avantage cela procure.",
+      "corrige_etapes": [
+        "Un finistère est un territoire situé à l’extrémité d’un continent et tourné vers la mer ; la pointe des Almadies est le point le plus occidental de l’Afrique.",
+        "Cette position rapproche le Sénégal de l’Europe et de l’Amérique.",
+        "Elle fait de Dakar un carrefour maritime et aérien, utile au commerce du pays et de ses voisins enclavés comme le Mali."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les effets de l’enclave gambienne",
+      "enonce": "Expliquez les difficultés que pose la Gambie pour aller de Dakar à Ziguinchor, puis une solution.",
+      "corrige_etapes": [
+        "La Gambie sépare presque entièrement la Casamance du reste du Sénégal ; il faut traverser une frontière et le fleuve Gambie.",
+        "Les trajets sont plus longs et plus coûteux, surtout à cause des attentes et du passage par bac.",
+        "Le pont Sénégambie à Farafenni, ainsi que la voie maritime Dakar–Ziguinchor, réduisent ces contraintes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter la situation du Sénégal",
+      "enonce": "Sujet : présentez la situation géographique du Sénégal puis montrez les atouts et les contraintes de cette position.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal est situé à l’extrême ouest de l’Afrique, entre 12°18′ et 16°41′ de latitude Nord et entre 11°21′ et 17°32′ de longitude Ouest.",
+        "Première partie : il couvre 196 722 km², ouvre sur l’océan Atlantique par 700 km de côtes et partage ses frontières avec la Mauritanie, le Mali, la Guinée, la Guinée-Bissau et la Gambie.",
+        "Deuxième partie : les atouts sont la proximité de l’Europe et de l’Amérique, le rôle de carrefour de Dakar et le débouché offert au Mali.",
+        "Troisième partie : les contraintes sont l’enclave gambienne, qui complique les liaisons avec la Casamance, et l’éloignement de certains marchés.",
+        "Conclusion : cette position fait du Sénégal une porte de l’Afrique de l’Ouest, qui doit coopérer avec ses voisins."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la superficie du Sénégal ?",
+      "options": [
+        "196 722 km²",
+        "1 967 km²",
+        "19 672 km²",
+        "2 000 000 km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 197 000 km²."
+    },
+    {
+      "question": "Quel est le point le plus occidental de l’Afrique continentale ?",
+      "options": [
+        "La pointe des Almadies",
+        "Le Lac Rose",
+        "La Casamance",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Dakar, sur la presqu’île du Cap-Vert."
+    },
+    {
+      "question": "Combien de pays ont une frontière terrestre avec le Sénégal ?",
+      "options": [
+        "Cinq",
+        "Deux",
+        "Sept",
+        "Trois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mauritanie, Mali, Guinée, Guinée-Bissau et Gambie."
+    },
+    {
+      "question": "Quelle est la longueur approximative du littoral sénégalais ?",
+      "options": [
+        "700 km",
+        "70 km",
+        "7 000 km",
+        "250 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 700 km sur l’Atlantique."
+    },
+    {
+      "question": "Quel pays est enclavé dans le Sénégal ?",
+      "options": [
+        "La Gambie",
+        "Le Mali",
+        "La Guinée",
+        "La Mauritanie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle suit le fleuve Gambie."
+    },
+    {
+      "question": "Quelle frontière est formée par le fleuve Sénégal ?",
+      "options": [
+        "Celle avec la Mauritanie",
+        "Celle avec la Guinée",
+        "Celle avec la Gambie",
+        "Celle avec le Mali seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fleuve sépare le nord du Sénégal de la Mauritanie."
+    },
+    {
+      "question": "Que mesure la latitude ?",
+      "options": [
+        "La distance à l’équateur",
+        "La distance à Greenwich",
+        "L’altitude",
+        "La température"
+      ],
+      "correctIndex": 0,
+      "explanation": "En degrés, vers le nord ou le sud."
+    },
+    {
+      "question": "Dans quelle zone se trouve le Sénégal ?",
+      "options": [
+        "La zone intertropicale",
+        "La zone polaire",
+        "La zone tempérée",
+        "La zone australe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre l’équateur et le tropique du Cancer."
+    },
+    {
+      "question": "Que signifie « finistère » ?",
+      "options": [
+        "Extrémité de terre tournée vers la mer",
+        "Montagne élevée",
+        "Désert très sec",
+        "Grande forêt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Sénégal est le finistère de l’Afrique."
+    },
+    {
+      "question": "Quel pays utilise le port de Dakar comme débouché ?",
+      "options": [
+        "Le Mali",
+        "Le Maroc",
+        "L’Égypte",
+        "L’Algérie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Mali n’a pas d’accès à la mer."
+    },
+    {
+      "question": "Quelle difficulté crée l’enclave gambienne ?",
+      "options": [
+        "Elle complique les liaisons avec la Casamance",
+        "Elle supprime la côte",
+        "Elle crée un désert",
+        "Elle réduit la pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle sépare presque la Casamance du reste du pays."
+    }
+  ],
+  "fiche_memo": [
+    "Le Sénégal est à l’extrême ouest de l’Afrique, entre 12°18′ et 16°41′ de latitude Nord et entre 11°21′ et 17°32′ de longitude Ouest.",
+    "Superficie : 196 722 km² ; littoral atlantique : environ 700 km.",
+    "Cinq voisins : Mauritanie, Mali, Guinée, Guinée-Bissau et Gambie (enclave).",
+    "La pointe des Almadies, à Dakar, est le point le plus occidental du continent.",
+    "Atouts : carrefour maritime et aérien, débouché du Mali.",
+    "Contrainte : l’enclave gambienne gêne les liaisons avec la Casamance."
+  ],
+  "lexique": [
+    {
+      "terme": "Latitude",
+      "definition": "Distance à l’équateur mesurée en degrés."
+    },
+    {
+      "terme": "Longitude",
+      "definition": "Distance au méridien de Greenwich mesurée en degrés."
+    },
+    {
+      "terme": "Finistère",
+      "definition": "Extrémité d’un continent avancée dans la mer."
+    },
+    {
+      "terme": "Enclave",
+      "definition": "Territoire entouré par un autre pays."
+    },
+    {
+      "terme": "Intertropical",
+      "definition": "Situé entre les deux tropiques."
+    },
+    {
+      "terme": "Littoral",
+      "definition": "Zone de contact entre la terre et la mer."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une distance sur la carte et la distance réelle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle est la superficie du Sénégal ?",
+      "back": "196 722 km²."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel est le point le plus occidental de l’Afrique ?",
+      "back": "La pointe des Almadies."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la latitude ?",
+      "back": "La distance à l’équateur, en degrés."
+    },
+    {
+      "tag": "Voisins",
+      "front": "Combien de pays voisins le Sénégal a-t-il ?",
+      "back": "Cinq, dont la Gambie enclavée."
+    },
+    {
+      "tag": "Atout",
+      "front": "Citez un atout de la position du Sénégal.",
+      "back": "Carrefour entre l’Afrique, l’Europe et l’Amérique."
+    },
+    {
+      "tag": "Contrainte",
+      "front": "Quelle est la gêne causée par la Gambie ?",
+      "back": "Elle complique les liaisons avec la Casamance."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Situer le Sénégal en Afrique de l’Ouest et sur le globe grâce aux coordonnées géographiques, citer ses voisins et l’enclave gambienne, puis expliquer les atouts et les contraintes de sa position de finistère.",
+  "schemas": [
+    {
+      "id": "5e-geo-01-voisins",
+      "titre": "Schéma : le Sénégal et ses voisins",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de position du Sénégal : océan Atlantique à l’ouest, Mauritanie au nord, Mali à l’est, Guinée et Guinée-Bissau au sud, Gambie enclavée dans le sud du pays\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sénégal et ses voisins</text>\n  <rect x=\"20\" y=\"40\" width=\"130\" height=\"250\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"85\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Océan</text><text x=\"85\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Atlantique</text><text x=\"85\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">700 km de côtes</text>\n  <rect x=\"170\" y=\"40\" width=\"380\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">MAURITANIE</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">frontière : fleuve Sénégal</text>\n  <rect x=\"170\" y=\"105\" width=\"280\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"310\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">SÉNÉGAL</text><text x=\"310\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">196 722 km²</text><text x=\"310\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Capitale : Dakar</text><text x=\"310\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entre 12°18′ et 16°41′ de latitude Nord</text>\n  <rect x=\"460\" y=\"105\" width=\"90\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"505\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">MALI</text><text x=\"505\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à l’est</text>\n  <rect x=\"215\" y=\"184\" width=\"190\" height=\"24\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"310\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">GAMBIE (enclave)</text>\n  <rect x=\"170\" y=\"235\" width=\"140\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">GUINÉE-BISSAU</text><text x=\"240\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au sud-ouest</text>\n  <rect x=\"320\" y=\"235\" width=\"230\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"435\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">GUINÉE (Conakry)</text><text x=\"435\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au sud-est</text>\n  <rect x=\"570\" y=\"40\" width=\"130\" height=\"250\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"635\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Reste de</text><text x=\"635\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">l’Afrique</text><text x=\"635\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahel et golfe</text><text x=\"635\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Guinée</text>\n  <text x=\"360\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Finistère de l’Afrique : la pointe des Almadies est le point le plus à l’ouest du continent</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À l’ouest, l’océan Atlantique et 700 km de côtes."
+        },
+        {
+          "num": 2,
+          "label": "Au nord la Mauritanie, à l’est le Mali, au sud la Guinée et la Guinée-Bissau."
+        },
+        {
+          "num": 3,
+          "label": "La Gambie est enclavée dans le territoire sénégalais."
+        }
+      ]
+    }
+  ]
+}

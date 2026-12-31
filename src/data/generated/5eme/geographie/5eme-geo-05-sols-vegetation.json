@@ -1,0 +1,478 @@
+{
+  "id": "5eme-geo-05-sols-vegetation",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Les sols et la végétation",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer les principaux types de sols et leurs usages.",
+    "Décrire les formations végétales du nord au sud.",
+    "Relier la végétation au climat et aux sols.",
+    "Citer les menaces sur la végétation : feux, surpâturage, charbon de bois."
+  ],
+  "prerequis": [
+    "Connaître les domaines climatiques du Sénégal.",
+    "Savoir situer le Ferlo, le Bassin arachidier et la Casamance.",
+    "Lire un schéma simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel arbre symbolise la savane sénégalaise ?",
+      "options": [
+        "Le baobab",
+        "Le sapin",
+        "Le chêne",
+        "Le bouleau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le baobab est très répandu dans la savane."
+    },
+    {
+      "question": "Quel est le sol sableux de l’arachide ?",
+      "options": [
+        "Le dior",
+        "Le tanne",
+        "Le waalo",
+        "La latérite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dior est perméable et bien adapté à l’arachide et au mil."
+    },
+    {
+      "question": "Où trouve-t-on la mangrove ?",
+      "options": [
+        "Sur le littoral du Sud",
+        "Dans le Ferlo",
+        "À Kédougou",
+        "À Touba"
+      ],
+      "correctIndex": 0,
+      "explanation": "La mangrove pousse dans l’eau salée du Saloum et de la Casamance."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les sols du Sénégal",
+      "introduction": [
+        "Le **sol** est la couche superficielle de la terre, formée de roche transformée et de matière organique, où poussent les plantes. Sa nature dépend de la roche, du climat et de l’eau. Au Sénégal, on distingue quatre grands types de sols, qui conditionnent les cultures et l’élevage."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dior, waalo et sols ferrallitiques",
+          "contenu": [
+            "Le **dior** est un sol **sableux**, clair et perméable, très répandu dans le centre et le nord-ouest du pays. Il retient mal l’eau et les éléments nutritifs, mais il est facile à travailler : on y cultive l’arachide, le mil et le niébé. Le **deck** est plus argileux et garde mieux l’humidité ; il est souvent mélangé au dior.",
+            "Le **waalo** désigne les sols **hydromorphes**, argileux et gorgés d’eau, qui bordent le fleuve Sénégal et se couvrent d’eau pendant la crue. Très fertiles, ils permettent la riziculture, le maraîchage et la culture du sorgho de décrue. Au sud, en Casamance et à Kédougou, dominent les sols **ferrallitiques**, rouges à cause du fer, formés sous une forte pluie : ils sont acides et fragiles, mais conviennent aux arbres fruitiers et au riz de plateau."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les tannes et la dégradation des sols",
+          "contenu": [
+            "Les **tannes** sont des terres **salées** et nues, souvent blanchâtres, qui bordent les estuaires du Saloum et de la Casamance. Quand l’eau de mer remonte dans les terres ou que l’eau s’évapore, le sel reste en surface et empêche toute culture. Les tannes progressent depuis la sécheresse des années 1970, ce qui fait perdre aux paysans de précieuses rizières.",
+            "Les sols du pays sont aussi menacés par l’**érosion** (le vent et la pluie emportent la terre), par la **surexploitation** (arachide sans repos du sol) et par la **latérisation**, qui forme une croûte dure et stérile. L’Agence de la Grande Muraille Verte et plusieurs programmes tentent de restaurer les sols en plantant des arbres et en protégeant les terres cultivables."
+          ],
+          "tableau": {
+            "titre": "Les principaux sols du Sénégal",
+            "headers": [
+              "Sol",
+              "Caractère",
+              "Localisation",
+              "Usage"
+            ],
+            "rows": [
+              [
+                "Dior",
+                "Sableux, perméable",
+                "Centre et nord-ouest",
+                "Arachide, mil"
+              ],
+              [
+                "Waalo",
+                "Argileux, humide, fertile",
+                "Vallée du fleuve Sénégal",
+                "Riz, maraîchage"
+              ],
+              [
+                "Ferrallitique",
+                "Rouge, acide",
+                "Casamance, Kédougou",
+                "Arbres fruitiers, riz"
+              ],
+              [
+                "Tanne",
+                "Salé, nu",
+                "Saloum, Casamance",
+                "Aucun, sauf sel"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-05-vegetation"
+      ]
+    },
+    {
+      "titre": "Les formations végétales",
+      "introduction": [
+        "La végétation dépend surtout de la quantité de pluie : plus on descend vers le sud, plus elle est haute et dense. On l’observe en voyageant de Saint-Louis à Ziguinchor."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Steppe, savane et forêt",
+          "contenu": [
+            "Au nord, dans le Ferlo, la **steppe sahélienne** est une végétation clairsemée de petites herbes qui verdissent en hivernage et de buissons épineux, surtout des acacias, comme le **gommier**. Elle sert surtout de pâturage aux troupeaux de bovins, moutons et chèvres des éleveurs peuls. Pendant l’hivernage, les éleveurs restent près des mares du Ferlo ; en saison sèche, ils partent avec leurs bêtes vers les forages ou vers le sud à la recherche d’herbe et d’eau.",
+            "Au centre, la **savane** est une prairie d’herbes hautes parsemée d’arbres : le **baobab**, le **kad** (acacia albida), le **karité** et le **néré**. Le kad est un arbre précieux car il perd ses feuilles en hivernage et les garde en saison sèche, ce qui donne de l’ombre et de l’engrais aux champs. Au sud, la **forêt claire** et la forêt-galerie, le long des fleuves, abritent de grands arbres, des rôniers, des palmiers à huile et des bambous."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La mangrove et les Niayes",
+          "contenu": [
+            "La **mangrove** est une forêt de **palétuviers** qui pousse dans l’eau salée des estuaires du Saloum et de la Casamance. Ses racines en échasses protègent les berges de l’érosion et abritent poissons, crevettes et huîtres : les femmes de Joal-Fadiouth et du Saloum y récoltent des huîtres. Les **Niayes** sont de petites dépressions humides entre les dunes de la Grande Côte, où poussent des palmiers à huile et des cultures maraîchères destinées à Dakar."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas la steppe (herbes courtes et buissons épineux, moins de 400 mm) et la savane (herbes hautes et grands arbres, 400 à 900 mm). Retenez aussi que le dior est un sol sableux, alors que le waalo est argileux et humide, et que la mangrove pousse dans l’eau salée et non dans l’eau douce. Pour décrire une végétation, indiquez toujours le climat et la quantité de pluie qui lui correspondent."
+        }
+      ]
+    },
+    {
+      "titre": "Les menaces sur la végétation",
+      "introduction": [
+        "La végétation du Sénégal recule. Chaque année, des milliers d’hectares de forêt disparaissent, avec des conséquences graves pour les sols, le climat et les populations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Feux, coupe et surpâturage",
+          "contenu": [
+            "Les **feux de brousse**, allumés pour chasser, nettoyer les champs ou renouveler les pâturages, détruisent des forêts entières, surtout en saison sèche. Le **charbon de bois**, utilisé par la majorité des ménages pour cuisiner, vient en grande partie des forêts de Tambacounda et de Kolda, où des bûcherons coupent les arbres en grand nombre. Le **surpâturage** dans le Ferlo empêche l’herbe de repousser.",
+            "Quand la végétation disparaît, le sol nu est emporté par le vent et la pluie, le désert avance : c’est la **désertification**. Pour lutter, le Sénégal a lancé la **Grande Muraille Verte**, une bande d’arbres plantée de l’ouest à l’est du Sahel, et encourage le reboisement et l’utilisation du gaz butane."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une perte de forêt",
+              "enonce": "Une forêt de 12 000 hectares perd 3 % de sa surface chaque année à cause des feux et de la coupe. Quelle surface disparaît en un an ?",
+              "etapes": [
+                "On calcule : $12\\,000 \\times 0{,}03 = 360$ hectares."
+              ],
+              "conclusion": "La forêt perd environ 360 hectares par an, soit près de 500 terrains de football."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Protéger la nature",
+          "contenu": [
+            "Pour préserver ce patrimoine, l’État a créé des **forêts classées** et des **parcs nationaux**, et il sensibilise les villageois à la gestion des ressources. À Joal et dans le Saloum, des associations replantent la mangrove avec l’aide des femmes et des jeunes. Reboiser, utiliser des foyers améliorés et protéger les arbres comme le kad sont des gestes simples qui comptent. Chaque élève peut y contribuer : planter un arbre à l’école, éviter de jeter des braises en brousse et expliquer à sa famille pourquoi il ne faut pas couper les jeunes arbres."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer sol et usage",
+      "enonce": "Associez chaque sol à son usage : dior, waalo, tanne.",
+      "corrige_etapes": [
+        "Le dior, sol sableux, convient à l’arachide et au mil.",
+        "Le waalo, sol argileux et humide du fleuve, convient au riz et au maraîchage.",
+        "Le tanne, sol salé, ne permet aucune culture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Décrire une formation",
+      "enonce": "Décrivez la savane : végétation, climat et arbres caractéristiques.",
+      "corrige_etapes": [
+        "La savane est une prairie d’herbes hautes avec quelques arbres.",
+        "Elle correspond à un climat soudanien, avec 400 à 900 mm de pluie par an.",
+        "On y trouve des baobabs, des kad, des karités et des nérés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une proportion",
+      "enonce": "Sur 20 000 hectares de forêt, 5 % sont détruits par les feux de brousse. Calculez la surface détruite.",
+      "corrige_etapes": [
+        "On calcule 5 % de 20 000 : $20\\,000 \\times 0{,}05 = 1\\,000$ hectares.",
+        "Les feux détruisent donc 1 000 hectares de forêt.",
+        "Il en reste 19 000 hectares, qu’il faut protéger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi la mangrove est-elle utile ?",
+      "enonce": "Montrez l’intérêt de la mangrove pour les populations de la Casamance et du Saloum.",
+      "corrige_etapes": [
+        "Ses racines protègent les berges contre l’érosion et la montée de la mer.",
+        "Elle abrite les poissons, les huîtres et les crevettes que pêchent les habitants.",
+        "Elle fournit du bois et du miel, et attire des touristes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les causes de la dégradation",
+      "enonce": "Expliquez comment les activités humaines dégradent la végétation et les sols.",
+      "corrige_etapes": [
+        "Les feux de brousse détruisent les forêts et appauvrissent le sol.",
+        "La coupe de bois pour le charbon fait reculer les arbres autour des villes.",
+        "Le surpâturage et la culture sans repos du sol rendent la terre stérile et favorisent l’érosion."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sols et végétation",
+      "enonce": "Sujet : montrez que la végétation du Sénégal dépend du climat et présentez les menaces qui pèsent sur elle.",
+      "corrige_etapes": [
+        "Introduction : la végétation change du nord au sud en fonction des pluies.",
+        "Première partie : steppe au nord (moins de 400 mm), savane au centre (400 à 900 mm), forêt claire au sud (plus de 1 000 mm), mangrove sur le littoral.",
+        "Deuxième partie : les sols suivent le même découpage : dior sableux, waalo fertile, sols ferrallitiques rouges, tannes salés.",
+        "Troisième partie : feux de brousse, charbon de bois, surpâturage et désertification menacent le couvert végétal.",
+        "Conclusion : reboiser, créer des parcs nationaux et lancer la Grande Muraille Verte permettent de protéger le milieu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel sol est sableux et perméable ?",
+      "options": [
+        "Le dior",
+        "Le waalo",
+        "Le tanne",
+        "La latérite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adapté à l’arachide et au mil."
+    },
+    {
+      "question": "Quel sol borde le fleuve Sénégal ?",
+      "options": [
+        "Le waalo",
+        "Le dior",
+        "Le tanne",
+        "Le sable dunaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Argileux, humide et fertile."
+    },
+    {
+      "question": "Que sont les tannes ?",
+      "options": [
+        "Des terres salées",
+        "Des forêts",
+        "Des fleuves",
+        "Des collines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles empêchent les cultures."
+    },
+    {
+      "question": "Quelle végétation domine dans le Ferlo ?",
+      "options": [
+        "La steppe",
+        "La mangrove",
+        "La forêt dense",
+        "La toundra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Herbes courtes et épineux."
+    },
+    {
+      "question": "Quel arbre est précieux car il garde ses feuilles en saison sèche ?",
+      "options": [
+        "Le kad",
+        "Le baobab",
+        "Le rônier",
+        "Le palétuvier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il donne de l’ombre et de l’engrais."
+    },
+    {
+      "question": "Où pousse la mangrove ?",
+      "options": [
+        "Dans l’eau salée des estuaires",
+        "Au désert",
+        "Au sommet des collines",
+        "À Touba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saloum et Casamance."
+    },
+    {
+      "question": "Quelle est la principale source d’énergie qui cause la déforestation ?",
+      "options": [
+        "Le charbon de bois",
+        "Le pétrole",
+        "Le soleil",
+        "Le vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup de familles cuisinent avec lui."
+    },
+    {
+      "question": "Qu’est-ce que la Grande Muraille Verte ?",
+      "options": [
+        "Une bande d’arbres contre la désertification",
+        "Un mur de pierre",
+        "Un barrage",
+        "Un parc zoologique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plantée dans le Sahel."
+    },
+    {
+      "question": "Quelle couleur ont les sols ferrallitiques ?",
+      "options": [
+        "Rouge",
+        "Blanc",
+        "Noir",
+        "Bleu"
+      ],
+      "correctIndex": 0,
+      "explanation": "À cause du fer."
+    },
+    {
+      "question": "Quelles régions abritent des forêts claires ?",
+      "options": [
+        "Le sud du pays",
+        "Le nord-est",
+        "Dakar",
+        "La Langue de Barbarie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de 1 000 mm de pluie."
+    },
+    {
+      "question": "Que provoque la disparition de la végétation ?",
+      "options": [
+        "L’érosion et la désertification",
+        "Plus de pluie",
+        "Plus de forêts",
+        "Moins de vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sol nu est emporté."
+    }
+  ],
+  "fiche_memo": [
+    "Quatre grands sols : dior sableux, waalo argileux, ferrallitiques rouges, tannes salés.",
+    "Végétation : steppe au nord, savane au centre, forêt claire au sud, mangrove sur la côte.",
+    "La végétation dépend de la pluie : plus il pleut, plus elle est haute.",
+    "Arbres typiques : acacia, baobab, kad, rônier, palétuvier.",
+    "Menaces : feux de brousse, charbon de bois, surpâturage, désertification.",
+    "Remèdes : reboisement, parcs nationaux, Grande Muraille Verte."
+  ],
+  "lexique": [
+    {
+      "terme": "Dior",
+      "definition": "Sol sableux perméable du centre du pays."
+    },
+    {
+      "terme": "Waalo",
+      "definition": "Sol argileux et humide de la vallée du fleuve."
+    },
+    {
+      "terme": "Tanne",
+      "definition": "Terre salée où rien ne pousse."
+    },
+    {
+      "terme": "Steppe",
+      "definition": "Végétation d’herbes courtes et d’épineux."
+    },
+    {
+      "terme": "Savane",
+      "definition": "Prairie d’herbes hautes avec des arbres."
+    },
+    {
+      "terme": "Mangrove",
+      "definition": "Forêt de palétuviers dans l’eau salée."
+    },
+    {
+      "terme": "Désertification",
+      "definition": "Avancée du désert par disparition de la végétation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Sol",
+      "front": "Quel sol convient à l’arachide ?",
+      "back": "Le dior."
+    },
+    {
+      "tag": "Sol",
+      "front": "Quel sol est fertile près du fleuve ?",
+      "back": "Le waalo."
+    },
+    {
+      "tag": "Végétation",
+      "front": "Que trouve-t-on au centre ?",
+      "back": "La savane avec baobabs et kad."
+    },
+    {
+      "tag": "Végétation",
+      "front": "Où pousse la mangrove ?",
+      "back": "Sur le littoral du Saloum et de la Casamance."
+    },
+    {
+      "tag": "Menace",
+      "front": "Citez deux causes de dégradation.",
+      "back": "Feux de brousse et charbon de bois."
+    },
+    {
+      "tag": "Solution",
+      "front": "Quel projet lutte contre la désertification ?",
+      "back": "La Grande Muraille Verte."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Décrire les grands types de sols du Sénégal (dior, sols hydromorphes, sols ferrallitiques, tannes), les formations végétales (steppe, savane, forêt claire, mangrove) et les menaces qui pèsent sur elles.",
+  "schemas": [
+    {
+      "id": "5e-geo-05-vegetation",
+      "titre": "Schéma : la végétation du Sénégal du nord au sud",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des grands domaines de végétation du Sénégal du nord au sud : steppe sahélienne, savane, forêt claire, mangrove sur la côte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La végétation change du nord au sud avec la pluie</text>\n  <rect x=\"20\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">NORD</text><text x=\"100\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Steppe</text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">herbes courtes,</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">épineux (acacias)</text><text x=\"100\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">moins de 400 mm</text>\n  <rect x=\"195\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CENTRE</text><text x=\"275\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Savane</text><text x=\"275\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">herbes hautes,</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">baobabs, kad</text><text x=\"275\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">400 à 900 mm</text>\n  <rect x=\"370\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"450\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SUD</text><text x=\"450\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Forêt claire</text><text x=\"450\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grands arbres,</text><text x=\"450\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rôniers, palmiers</text><text x=\"450\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">plus de 1 000 mm</text>\n  <rect x=\"545\" y=\"45\" width=\"155\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">LITTORAL</text><text x=\"622\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mangrove</text><text x=\"622\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">palétuviers dans</text><text x=\"622\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’eau salée</text><text x=\"622\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Saloum, Casamance</text>\n  <rect x=\"20\" y=\"215\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Plus il pleut, plus la végétation est haute et dense</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Sols : dior (sableux), deck (argileux), ferrallitiques (rouges), tannes (salés)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au nord, la steppe sahélienne reçoit moins de 400 mm de pluie."
+        },
+        {
+          "num": 2,
+          "label": "Au centre, la savane reçoit de 400 à 900 mm, avec baobabs et kad."
+        },
+        {
+          "num": 3,
+          "label": "Au sud, la forêt claire reçoit plus de 1 000 mm ; la mangrove borde le littoral."
+        }
+      ]
+    }
+  ]
+}

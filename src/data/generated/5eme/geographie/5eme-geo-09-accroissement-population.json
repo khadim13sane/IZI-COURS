@@ -1,0 +1,475 @@
+{
+  "id": "5eme-geo-09-accroissement-population",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 9,
+  "titre_chapitre": "L’accroissement de la population",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Lire l’évolution de la population du Sénégal depuis 1960.",
+    "Définir natalité, mortalité et taux d’accroissement naturel.",
+    "Calculer un taux d’accroissement naturel.",
+    "Expliquer les causes et les défis de la croissance démographique."
+  ],
+  "prerequis": [
+    "Savoir calculer un pourcentage.",
+    "Connaître le mot recensement.",
+    "Lire un diagramme en barres."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien d’habitants le Sénégal compte-t-il environ en 2023 ?",
+      "options": [
+        "Environ 18 millions",
+        "Environ 3 millions",
+        "Environ 100 millions",
+        "Environ 1 million"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le recensement de 2023 donne environ 18 millions d’habitants."
+    },
+    {
+      "question": "Comment calcule-t-on le taux d’accroissement naturel ?",
+      "options": [
+        "Natalité moins mortalité",
+        "Natalité plus mortalité",
+        "Natalité fois mortalité",
+        "Population divisée par superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait le taux de mortalité au taux de natalité."
+    },
+    {
+      "question": "Que mesure la natalité ?",
+      "options": [
+        "Les naissances",
+        "Les décès",
+        "Les mariages",
+        "Les départs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le nombre de naissances pour 1 000 habitants en un an."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une population en forte croissance",
+      "introduction": [
+        "La **démographie** est l’étude des populations : leur nombre, leur âge, leurs naissances et leurs décès. Un **recensement** compte tous les habitants d’un pays. Au Sénégal, les recensements montrent une croissance très rapide depuis l’indépendance, en 1960."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "De 3 à 18 millions d’habitants",
+          "contenu": [
+            "En 1960, le Sénégal comptait environ **3 millions** d’habitants. Au recensement de 2013, il en avait **13,5 millions**, et le recensement de 2023 en dénombre environ **18 millions**. En soixante ans, la population a donc été multipliée par six. Dakar, qui avait quelques centaines de milliers d’habitants à l’indépendance, dépasse aujourd’hui les trois millions pour sa région.",
+            "Pour comprendre cette évolution, on distingue deux mouvements : le **mouvement naturel**, c’est-à-dire les naissances et les décès, et le **mouvement migratoire**, c’est-à-dire les arrivées et les départs. Au Sénégal, c’est surtout le mouvement naturel qui explique la croissance.",
+            "Cette croissance se voit dans la vie quotidienne : les cars rapides de Dakar sont pleins, les classes comptent parfois plus de soixante élèves, et de nouveaux quartiers sortent de terre à Diamniadio, à Keur Massar ou autour de Touba. Chaque recensement permet à l’État de mesurer ces changements et de prévoir les besoins de demain."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Natalité, mortalité et accroissement naturel",
+          "contenu": [
+            "Le **taux de natalité** est le nombre de naissances pour 1 000 habitants en un an : il est d’environ **32 ‰** au Sénégal. Le **taux de mortalité** est le nombre de décès pour 1 000 habitants : il est d’environ **6 ‰**. La différence donne le **taux d’accroissement naturel** :",
+            "$$\\text{taux d'accroissement naturel} = \\text{natalité} - \\text{mortalité}$$",
+            "Avec ces chiffres, on obtient $32 - 6 = 26$ pour 1 000, soit **2,6 % par an**. Cette formule est la plus importante de la leçon : pour la retenir, pensez que la natalité ajoute des habitants et que la mortalité en retire. Cela signifie que, chaque année, la population augmente de 26 personnes pour 1 000 habitants. À ce rythme, elle double en moins de trente ans. Ces chiffres sont des ordres de grandeur : ils varient selon les années et les sources."
+          ],
+          "tableau": {
+            "titre": "Les indicateurs démographiques",
+            "headers": [
+              "Indicateur",
+              "Définition",
+              "Ordre de grandeur"
+            ],
+            "rows": [
+              [
+                "Natalité",
+                "Naissances pour 1 000 habitants par an",
+                "Environ 32 ‰"
+              ],
+              [
+                "Mortalité",
+                "Décès pour 1 000 habitants par an",
+                "Environ 6 ‰"
+              ],
+              [
+                "Accroissement naturel",
+                "Natalité moins mortalité",
+                "Environ 26 ‰, soit 2,6 %"
+              ],
+              [
+                "Fécondité",
+                "Nombre moyen d’enfants par femme",
+                "Plus de 4 enfants"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-09-evolution"
+      ]
+    },
+    {
+      "titre": "Les causes de la croissance",
+      "introduction": [
+        "Pourquoi la population augmente-t-elle si vite ? Il faut regarder à la fois ce qui fait naître beaucoup d’enfants et ce qui fait baisser la mortalité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une natalité qui reste élevée",
+          "contenu": [
+            "Les familles sénégalaises ont souvent de nombreux enfants, pour plusieurs raisons. Dans les campagnes, les enfants aident aux travaux des champs et s’occuperont des parents âgés. Les mariages sont précoces dans certaines régions, et la polygamie, autorisée par la loi, est pratiquée par une partie de la population. Enfin, la **planification familiale** (espacement des naissances, contraception) est encore peu utilisée dans les zones rurales, même si elle progresse dans les villes."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une mortalité qui baisse",
+          "contenu": [
+            "Depuis l’indépendance, la mortalité a nettement diminué grâce aux progrès de la **médecine** : vaccination des enfants, lutte contre le paludisme, construction de postes de santé et de maternités, meilleure hygiène et accès à l’eau potable. La **mortalité infantile**, qui touche les enfants de moins d’un an, a beaucoup reculé, même si elle reste élevée dans les régions éloignées. L’**espérance de vie**, qui était de moins de 40 ans en 1960, dépasse aujourd’hui 67 ans."
+          ],
+          "attention": "Méthode et pièges fréquents : le taux d’accroissement naturel se calcule en soustrayant (natalité moins mortalité), jamais en additionnant. Pensez à convertir : 26 pour 1 000 égale 2,6 %, car on divise par 10. Ne confondez pas accroissement naturel (naissances moins décès) et accroissement total, qui compte aussi les migrations. Et n’écrivez pas qu’une forte natalité est « mauvaise » en soi : elle devient un défi si l’économie ne crée pas assez d’écoles, d’emplois et de logements."
+        }
+      ]
+    },
+    {
+      "titre": "Les défis de la croissance",
+      "introduction": [
+        "Une population jeune et nombreuse est une chance, mais elle suppose de répondre à de nombreux besoins."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Des besoins immenses",
+          "contenu": [
+            "Chaque année, des centaines de milliers d’enfants doivent être scolarisés, ce qui demande des classes, des enseignants et des manuels. Les besoins de **santé** augmentent aussi : il faut plus de médecins, de maternités et de vaccins. Les jeunes qui arrivent sur le marché du travail cherchent un **emploi** : l’économie doit en créer des centaines de milliers. Il faut enfin des **logements**, de l’eau, de l’électricité et des transports, surtout dans les villes qui grandissent vite.",
+            "Quand ces besoins ne sont pas satisfaits, on observe des classes surchargées, du chômage et de la migration. Mais une jeunesse bien formée peut aussi devenir une force pour l’agriculture, le numérique et l’industrie : c’est ce qu’on appelle le **dividende démographique**."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une croissance",
+              "enonce": "Une ville de 800 000 habitants a une natalité de 30 ‰ et une mortalité de 6 ‰. Combien d’habitants en plus en un an, sans migration ?",
+              "etapes": [
+                "Taux d’accroissement : $30 - 6 = 24$ pour 1 000, soit $0{,}024$.",
+                "Gain : $800\\,000 \\times 0{,}024 = 19\\,200$."
+              ],
+              "conclusion": "La ville gagne environ 19 200 habitants par an."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les réponses des pouvoirs publics",
+          "contenu": [
+            "L’État et ses partenaires construisent des écoles et des centres de santé, développent la formation professionnelle, encouragent la planification familiale et soutiennent l’emploi des jeunes (agriculture moderne, numérique, artisanat). Les familles, les associations et les communautés de quartier participent aussi à ces efforts. L’éducation des filles joue un rôle clé : plus elles restent longtemps à l’école, plus elles se marient tard et plus elles choisissent le nombre de leurs enfants."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculer le taux",
+      "enonce": "Un pays a une natalité de 35 ‰ et une mortalité de 9 ‰. Calculez son taux d’accroissement naturel en ‰ puis en %.",
+      "corrige_etapes": [
+        "On soustrait : $35 - 9 = 26$ ‰.",
+        "On convertit : 26 pour 1 000 égale $26 \\div 10 = 2{,}6$ %.",
+        "Le taux d’accroissement naturel est donc de 2,6 % par an."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Lire l’évolution",
+      "enonce": "La population du Sénégal passe de 3 millions en 1960 à 18 millions en 2023. Par combien a-t-elle été multipliée ?",
+      "corrige_etapes": [
+        "On divise : $18 \\div 3 = 6$.",
+        "La population a été multipliée par 6 en 63 ans.",
+        "Cette croissance rapide s’explique par une natalité élevée et une mortalité en baisse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez natalité, mortalité et espérance de vie.",
+      "corrige_etapes": [
+        "La natalité est le nombre de naissances pour 1 000 habitants en un an.",
+        "La mortalité est le nombre de décès pour 1 000 habitants en un an.",
+        "L’espérance de vie est l’âge moyen auquel on peut espérer vivre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la baisse de mortalité",
+      "enonce": "Expliquez pourquoi la mortalité a baissé au Sénégal depuis 1960.",
+      "corrige_etapes": [
+        "Les vaccinations et les soins ont protégé les enfants contre de nombreuses maladies.",
+        "Les maternités et postes de santé ont réduit les décès à la naissance.",
+        "L’hygiène et l’accès à l’eau potable ont limité les maladies comme le choléra."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les défis de la croissance",
+      "enonce": "Citez quatre besoins que crée une forte croissance démographique et proposez une solution pour deux d’entre eux.",
+      "corrige_etapes": [
+        "Besoins : écoles, santé, emplois, logements, eau et transports.",
+        "Pour l’éducation, on peut construire des classes et former davantage d’enseignants.",
+        "Pour l’emploi, on peut développer la formation professionnelle et soutenir l’agriculture et le numérique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La croissance démographique",
+      "enonce": "Sujet : montrez que la population du Sénégal croît très vite et présentez les défis que cela pose.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal est passé de 3 millions d’habitants en 1960 à environ 18 millions en 2023.",
+        "Première partie : la natalité est d’environ 32 ‰ et la mortalité d’environ 6 ‰ ; le taux d’accroissement naturel est de 2,6 % par an.",
+        "Deuxième partie : la natalité reste élevée, tandis que la mortalité baisse grâce aux progrès de la santé.",
+        "Troisième partie : la croissance impose de créer des écoles, des emplois, des logements et des services de santé.",
+        "Conclusion : bien formée, cette jeunesse nombreuse peut devenir une force pour le développement du pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle était la population en 1960 ?",
+      "options": [
+        "Environ 3 millions",
+        "Environ 13 millions",
+        "Environ 18 millions",
+        "Environ 100 000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avant l’indépendance."
+    },
+    {
+      "question": "Quelle est la population en 2023 ?",
+      "options": [
+        "Environ 18 millions",
+        "Environ 5 millions",
+        "Environ 50 millions",
+        "Environ 1 million"
+      ],
+      "correctIndex": 0,
+      "explanation": "Recensement de 2023."
+    },
+    {
+      "question": "Comment calcule-t-on l’accroissement naturel ?",
+      "options": [
+        "Natalité moins mortalité",
+        "Natalité plus mortalité",
+        "Mortalité moins natalité",
+        "Natalité divisée par mortalité"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait."
+    },
+    {
+      "question": "26 pour 1 000 correspond à :",
+      "options": [
+        "2,6 %",
+        "26 %",
+        "0,26 %",
+        "260 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise par 10."
+    },
+    {
+      "question": "Que mesure la mortalité infantile ?",
+      "options": [
+        "Les décès avant un an",
+        "Les décès de vieillards",
+        "Les naissances",
+        "Les mariages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a baissé."
+    },
+    {
+      "question": "Qu’est-ce qu’un recensement ?",
+      "options": [
+        "Le comptage des habitants",
+        "Une élection",
+        "Un impôt",
+        "Une fête"
+      ],
+      "correctIndex": 0,
+      "explanation": "Celui de 2023 est le plus récent."
+    },
+    {
+      "question": "Quelle cause explique la baisse de la mortalité ?",
+      "options": [
+        "Les progrès de la médecine",
+        "Le manque de soins",
+        "La sécheresse",
+        "La guerre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vaccins, maternités, hygiène."
+    },
+    {
+      "question": "Que mesure l’espérance de vie ?",
+      "options": [
+        "L’âge moyen que l’on peut espérer atteindre",
+        "Le nombre d’enfants",
+        "La taille d’une famille",
+        "Le niveau de vie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle dépasse 67 ans."
+    },
+    {
+      "question": "Quel défi pose une population jeune et nombreuse ?",
+      "options": [
+        "Créer des écoles et des emplois",
+        "Fermer les écoles",
+        "Réduire les routes",
+        "Supprimer les hôpitaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les besoins augmentent."
+    },
+    {
+      "question": "Que désigne le mouvement migratoire ?",
+      "options": [
+        "Les arrivées et départs",
+        "Les naissances",
+        "Les décès",
+        "Les mariages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distinct du mouvement naturel."
+    },
+    {
+      "question": "Qu’est-ce que la planification familiale ?",
+      "options": [
+        "L’espacement des naissances",
+        "Un plan de ville",
+        "Un budget scolaire",
+        "Un recensement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle utilise la contraception."
+    }
+  ],
+  "fiche_memo": [
+    "Population : environ 3 millions en 1960, 13,5 millions en 2013, environ 18 millions en 2023.",
+    "Natalité environ 32 ‰ ; mortalité environ 6 ‰.",
+    "Taux d’accroissement naturel = natalité − mortalité, soit environ 2,6 % par an.",
+    "La mortalité baisse grâce aux vaccins, aux maternités et à l’hygiène.",
+    "La natalité reste élevée : famille nombreuse, mariages précoces, peu de contraception.",
+    "Défis : écoles, santé, emploi, logement ; chance : dividende démographique."
+  ],
+  "lexique": [
+    {
+      "terme": "Démographie",
+      "definition": "Étude des populations humaines."
+    },
+    {
+      "terme": "Recensement",
+      "definition": "Comptage général de la population."
+    },
+    {
+      "terme": "Natalité",
+      "definition": "Naissances pour 1 000 habitants par an."
+    },
+    {
+      "terme": "Mortalité",
+      "definition": "Décès pour 1 000 habitants par an."
+    },
+    {
+      "terme": "Accroissement naturel",
+      "definition": "Différence entre natalité et mortalité."
+    },
+    {
+      "terme": "Espérance de vie",
+      "definition": "Âge moyen auquel on peut espérer vivre."
+    },
+    {
+      "terme": "Planification familiale",
+      "definition": "Espacement des naissances choisi par les couples."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Population du Sénégal en 2023 ?",
+      "back": "Environ 18 millions."
+    },
+    {
+      "tag": "Formule",
+      "front": "Taux d’accroissement naturel ?",
+      "back": "Natalité moins mortalité."
+    },
+    {
+      "tag": "Calcul",
+      "front": "32 ‰ − 6 ‰ = ?",
+      "back": "26 ‰, soit 2,6 % par an."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi la mortalité baisse-t-elle ?",
+      "back": "Progrès de la médecine et de l’hygiène."
+    },
+    {
+      "tag": "Défi",
+      "front": "Citez deux défis de la croissance.",
+      "back": "Écoles et emplois."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie recensement ?",
+      "back": "Comptage des habitants."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La population du Sénégal",
+  "resume_court": "Comprendre pourquoi la population du Sénégal augmente très vite : natalité forte, mortalité en baisse, calcul du taux d’accroissement naturel (natalité moins mortalité) et défis posés par cette croissance (école, santé, emploi, logement).",
+  "schemas": [
+    {
+      "id": "5e-geo-09-evolution",
+      "titre": "Schéma : évolution de la population du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’accroissement de la population du Sénégal : environ 3 millions en 1960, 13,5 millions en 2013, environ 18 millions en 2023, avec natalité, mortalité et taux d’accroissement naturel\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une population qui a été multipliée par six en 60 ans</text>\n  <rect x=\"60\" y=\"205\" width=\"70\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1960</text><text x=\"95\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3 M</text>\n  <rect x=\"190\" y=\"110\" width=\"70\" height=\"125\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"225\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2013</text><text x=\"225\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">13,5 M</text>\n  <rect x=\"320\" y=\"65\" width=\"70\" height=\"170\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"355\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2023</text><text x=\"355\" y=\"57\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">environ 18 M</text>\n  <rect x=\"440\" y=\"50\" width=\"260\" height=\"185\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"570\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Accroissement naturel</text>\n  <text x=\"570\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Natalité : environ 32 pour 1 000</text>\n  <text x=\"570\" y=\"125\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mortalité : environ 6 pour 1 000</text>\n  <text x=\"570\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Taux d’accroissement naturel</text>\n  <text x=\"570\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">= natalité − mortalité</text>\n  <text x=\"570\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">32 − 6 = 26 pour 1 000</text>\n  <text x=\"570\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">soit environ 2,6 % par an</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Natalité forte et mortalité en baisse : la population augmente vite</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La population passe d’environ 3 millions en 1960 à 13,5 millions en 2013, puis environ 18 millions en 2023."
+        },
+        {
+          "num": 2,
+          "label": "Le taux d’accroissement naturel se calcule en soustrayant la mortalité de la natalité."
+        },
+        {
+          "num": 3,
+          "label": "Avec 32 ‰ et 6 ‰, on obtient environ 2,6 % par an."
+        }
+      ]
+    }
+  ]
+}

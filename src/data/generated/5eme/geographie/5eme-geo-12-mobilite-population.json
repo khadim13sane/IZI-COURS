@@ -1,0 +1,473 @@
+{
+  "id": "5eme-geo-12-mobilite-population",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "La mobilité de la population",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir migration, exode rural, transhumance et diaspora.",
+    "Expliquer les causes des départs.",
+    "Présenter les conséquences pour les régions de départ et d’arrivée.",
+    "Comprendre les enjeux des transferts d’argent et de la migration irrégulière."
+  ],
+  "prerequis": [
+    "Connaître la répartition de la population.",
+    "Connaître la structure par âge.",
+    "Savoir calculer un pourcentage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne l’exode rural ?",
+      "options": [
+        "Le départ des campagnes vers les villes",
+        "Le départ vers l’étranger",
+        "Le retour au village",
+        "Un voyage touristique"
+      ],
+      "correctIndex": 0,
+      "explanation": "On quitte le village pour la ville."
+    },
+    {
+      "question": "Que sont les navétanes ?",
+      "options": [
+        "Des travailleurs saisonniers de l’arachide",
+        "Des pêcheurs",
+        "Des policiers",
+        "Des commerçants de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils viennent travailler dans les champs pendant l’hivernage."
+    },
+    {
+      "question": "Que désigne la diaspora ?",
+      "options": [
+        "Les Sénégalais vivant à l’étranger",
+        "Les habitants de Dakar",
+        "Les habitants du Ferlo",
+        "Les touristes"
+      ],
+      "correctIndex": 0,
+      "explanation": "On compte des centaines de milliers de Sénégalais à l’étranger."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Se déplacer à l’intérieur du pays",
+      "introduction": [
+        "Une **migration** est un déplacement de personnes qui quittent leur lieu de vie pour s’installer ailleurs, pour une durée plus ou moins longue. Les Sénégalais ont toujours beaucoup bougé : pour cultiver, commercer, étudier ou travailler. On distingue les mouvements **internes**, à l’intérieur du pays, et les mouvements **externes**, vers l’étranger."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’exode rural",
+          "contenu": [
+            "L’**exode rural** est le départ des habitants des campagnes vers les villes. Chaque année, des milliers de jeunes quittent les villages du Ferlo, du fleuve, du Bassin arachidier ou de la Casamance pour Dakar, Thiès, Touba ou Saint-Louis. Leurs raisons sont nombreuses : les récoltes sont incertaines à cause de la sécheresse, les terres s’épuisent, les revenus agricoles sont faibles, et les écoles, les hôpitaux et les emplois sont plus rares au village. La ville attire par ses salaires, ses services et ses distractions.",
+            "Une fois arrivés, ces jeunes trouvent souvent un travail dans le commerce, le bâtiment ou les transports, parfois dans l’économie informelle. Les villes grandissent vite, mais elles manquent de logements, d’eau, d’écoles et d’emplois pour tous : on voit apparaître des quartiers précaires à la périphérie de Dakar, comme à Pikine ou à Keur Massar.",
+            "Le départ d’un jeune a aussi des effets sur le village : les bras manquent pour les travaux des champs, les familles restantes vieillissent, mais l’argent envoyé depuis la ville aide parfois à payer la nourriture, les médicaments ou la scolarité des plus jeunes. L’exode rural a donc des avantages et des coûts, que l’on doit toujours présenter ensemble."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Migrations saisonnières et transhumance",
+          "contenu": [
+            "Certaines migrations sont **temporaires**. Les **navétanes** sont des jeunes venus du Mali, de la Guinée ou des régions du nord qui viennent travailler dans les champs d’arachide du Bassin arachidier pendant l’hivernage, puis rentrent chez eux après la récolte. Dans le sens inverse, en saison sèche, des paysans du centre partent chercher du travail en ville.",
+            "La **transhumance** est le déplacement saisonnier des troupeaux et de leurs éleveurs, surtout peuls. En saison des pluies, ils restent dans le Ferlo où l’herbe pousse et où des mares se forment ; en saison sèche, ils descendent vers le sud ou vers le fleuve pour chercher de l’eau et du fourrage. Ce mouvement est vital pour l’élevage mais il peut provoquer des conflits avec les agriculteurs quand les troupeaux piétinent les champs."
+          ],
+          "tableau": {
+            "titre": "Les formes de mobilité",
+            "headers": [
+              "Forme",
+              "Définition",
+              "Durée",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Exode rural",
+                "Départ du village vers la ville",
+                "Longue ou définitive",
+                "Du Ferlo vers Dakar"
+              ],
+              [
+                "Migration saisonnière",
+                "Travail pendant une saison",
+                "Quelques mois",
+                "Navétanes de l’arachide"
+              ],
+              [
+                "Transhumance",
+                "Déplacement des troupeaux",
+                "Saisonnière",
+                "Du Ferlo vers le fleuve"
+              ],
+              [
+                "Émigration",
+                "Départ à l’étranger",
+                "Longue",
+                "Vers la France ou la Côte d’Ivoire"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-12-migrations"
+      ]
+    },
+    {
+      "titre": "Partir à l’étranger : l’émigration",
+      "introduction": [
+        "Beaucoup de Sénégalais vont aussi vivre hors du pays. L’ensemble de ces expatriés forme la **diaspora** sénégalaise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Où vont les émigrés ?",
+          "contenu": [
+            "Une grande partie des émigrés reste en **Afrique** : en Côte d’Ivoire, au Gabon, en Mauritanie, en Gambie, au Mali et au Maroc. Les autres vont en **Europe** (France, Italie, Espagne) et en **Amérique du Nord** (États-Unis, Canada). Les Soninkés de la vallée du fleuve, les Wolofs du Baol et les Peuls sont parmi les groupes les plus mobiles. Les raisons sont l’emploi, les études, le regroupement familial et parfois l’aventure.",
+            "Les Sénégalais de l’étranger envoient de l’argent à leurs familles : ce sont les **transferts d’argent**. Ils représentent plusieurs centaines de milliards de francs CFA par an, souvent plus que l’aide publique au développement. Cet argent sert à nourrir la famille, à payer les frais de scolarité, à construire des maisons et parfois à créer de petites entreprises, grâce à des services comme Wave ou Orange Money."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Bilan et risques",
+          "contenu": [
+            "L’émigration a des **avantages** : transferts d’argent, savoir-faire rapportés, réseaux à l’étranger et allègement du chômage. Mais elle a aussi des **inconvénients** : perte de **bras valides** dans les campagnes, fuite de personnes qualifiées (médecins, ingénieurs), séparation des familles et vieillissement de certains villages.",
+            "La **migration irrégulière** est la plus dangereuse. Des jeunes embarquent en pirogue vers les îles Canaries, au prix de longues traversées, de sommes très élevées payées aux passeurs et d’un risque de naufrage. Pour la freiner, l’État et ses partenaires créent des emplois pour les jeunes, développent la formation et informent sur les dangers du voyage."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas migration interne (à l’intérieur du Sénégal, comme l’exode rural) et émigration (départ vers un autre pays). Ne confondez pas non plus migration définitive et migration saisonnière : les navétanes et la transhumance reviennent à leur point de départ. Pour décrire un mouvement, indiquez toujours le lieu de départ, le lieu d’arrivée, la durée et la cause. Enfin, présentez toujours à la fois les avantages et les inconvénients de la migration."
+        }
+      ]
+    },
+    {
+      "titre": "Conséquences et enjeux",
+      "introduction": [
+        "Les migrations transforment à la fois les régions de départ et celles d’arrivée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Régions de départ et régions d’arrivée",
+          "contenu": [
+            "Dans les régions de **départ**, le départ des jeunes prive les villages de main-d’œuvre : des champs sont abandonnés et des familles dépendent de l’argent envoyé. Dans les régions d’**arrivée**, les villes grandissent trop vite : il faut construire des logements, des écoles, des routes et des réseaux d’eau, et la pression sur l’emploi augmente. Les migrations contribuent aussi au brassage culturel : on retrouve à Dakar toutes les langues et toutes les cuisines du pays.",
+            "Pour que la mobilité soit un atout, il faut offrir aux jeunes des perspectives dans leur région : irrigation, formation professionnelle, petites industries de transformation et services de base."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un transfert d’argent",
+              "enonce": "Un émigré envoie 50 000 FCFA par mois à sa famille à Louga. Combien envoie-t-il en une année ?",
+              "etapes": [
+                "On multiplie : $50\\,000 \\times 12 = 600\\,000$ FCFA."
+              ],
+              "conclusion": "Il envoie 600 000 FCFA par an, ce qui représente une aide importante pour sa famille."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez exode rural, transhumance et diaspora.",
+      "corrige_etapes": [
+        "L’exode rural est le départ des habitants des campagnes vers les villes.",
+        "La transhumance est le déplacement saisonnier des troupeaux à la recherche d’eau et d’herbe.",
+        "La diaspora est l’ensemble des Sénégalais qui vivent à l’étranger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classer les mouvements",
+      "enonce": "Classez : un éleveur peul qui descend vers le fleuve en saison sèche, un jeune de Matam qui s’installe à Pikine, un Sénégalais qui part travailler en Italie.",
+      "corrige_etapes": [
+        "L’éleveur pratique la transhumance : un déplacement saisonnier avec retour.",
+        "Le jeune de Matam participe à l’exode rural, une migration interne durable.",
+        "Le Sénégalais qui part en Italie fait partie de l’émigration, un départ à l’étranger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer des transferts",
+      "enonce": "Une famille reçoit 75 000 FCFA par mois de son fils émigré. Calculez la somme reçue en un an.",
+      "corrige_etapes": [
+        "On multiplie par 12 mois : $75\\,000 \\times 12 = 900\\,000$ FCFA.",
+        "La famille reçoit donc 900 000 FCFA par an.",
+        "Cet argent sert à nourrir la famille, payer l’école et parfois construire une maison."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de l’exode rural",
+      "enonce": "Expliquez pourquoi tant de jeunes quittent les campagnes pour les villes.",
+      "corrige_etapes": [
+        "Les revenus agricoles sont faibles et dépendent d’une pluie irrégulière.",
+        "Les services de base (école, santé, électricité) sont plus rares au village.",
+        "La ville offre des emplois, même informels, et un espoir de réussite sociale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Avantages et inconvénients de l’émigration",
+      "enonce": "Montrez que l’émigration a des effets positifs et négatifs pour le Sénégal.",
+      "corrige_etapes": [
+        "Positifs : transferts d’argent, réseaux à l’étranger, baisse de la pression sur l’emploi.",
+        "Négatifs : perte de bras valides et de personnes qualifiées, familles séparées.",
+        "La migration irrégulière est dangereuse : il faut offrir des emplois et informer les jeunes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les migrations au Sénégal",
+      "enonce": "Sujet : présentez les différentes formes de mobilité de la population sénégalaise et leurs conséquences.",
+      "corrige_etapes": [
+        "Introduction : les Sénégalais se déplacent beaucoup, à l’intérieur et à l’extérieur du pays.",
+        "Première partie : exode rural vers Dakar, migrations saisonnières des navétanes et transhumance des éleveurs peuls.",
+        "Deuxième partie : l’émigration vers l’Afrique, l’Europe et l’Amérique crée la diaspora et des transferts d’argent importants.",
+        "Troisième partie : les conséquences sont la saturation des villes, la perte de bras valides et les risques de la migration irrégulière.",
+        "Conclusion : créer des emplois dans les régions de départ permettra de faire de la mobilité un choix et non une nécessité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu’est-ce que l’exode rural ?",
+      "options": [
+        "Le départ des campagnes vers les villes",
+        "Le retour au village",
+        "Un voyage touristique",
+        "Un déplacement de troupeaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Migration interne."
+    },
+    {
+      "question": "Que sont les navétanes ?",
+      "options": [
+        "Des travailleurs saisonniers",
+        "Des pêcheurs de Joal",
+        "Des policiers",
+        "Des griots"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils travaillent pendant l’hivernage."
+    },
+    {
+      "question": "Qu’est-ce que la transhumance ?",
+      "options": [
+        "Le déplacement saisonnier des troupeaux",
+        "Un voyage en avion",
+        "Un exode définitif",
+        "Un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout dans le Ferlo."
+    },
+    {
+      "question": "Que désigne la diaspora ?",
+      "options": [
+        "Les Sénégalais à l’étranger",
+        "Les habitants de Dakar",
+        "Les touristes",
+        "Les réfugiés étrangers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Envoient de l’argent."
+    },
+    {
+      "question": "Vers quelle ville vont le plus les migrants internes ?",
+      "options": [
+        "Dakar",
+        "Podor",
+        "Bakel",
+        "Kidira"
+      ],
+      "correctIndex": 0,
+      "explanation": "La capitale attire."
+    },
+    {
+      "question": "Que sont les transferts d’argent ?",
+      "options": [
+        "L’argent envoyé aux familles",
+        "Des impôts",
+        "Des prêts bancaires",
+        "Des salaires de ministres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souvent plus que l’aide publique."
+    },
+    {
+      "question": "Quel est un danger de la migration irrégulière ?",
+      "options": [
+        "Les naufrages en pirogue",
+        "Un excès de loisirs",
+        "La neige",
+        "La trop grande pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Traversées vers les Canaries."
+    },
+    {
+      "question": "Où vont beaucoup d’émigrés sénégalais en Afrique ?",
+      "options": [
+        "En Côte d’Ivoire et au Gabon",
+        "Au Groenland",
+        "En Chine",
+        "Au Chili"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aussi en Mauritanie et au Maroc."
+    },
+    {
+      "question": "Quel groupe est réputé très mobile dans la vallée du fleuve ?",
+      "options": [
+        "Les Soninkés",
+        "Les Bassari",
+        "Les Bédik",
+        "Les Manjaques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Commerçants et migrants."
+    },
+    {
+      "question": "Que perd un village quand ses jeunes partent ?",
+      "options": [
+        "Ses bras valides",
+        "Ses fleuves",
+        "Son climat",
+        "Son relief"
+      ],
+      "correctIndex": 0,
+      "explanation": "Champs abandonnés."
+    },
+    {
+      "question": "Quelle solution freine l’exode rural ?",
+      "options": [
+        "Créer des emplois et des services au village",
+        "Fermer les écoles",
+        "Détruire les routes",
+        "Interdire de voyager"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rendre le village attractif."
+    }
+  ],
+  "fiche_memo": [
+    "Migration : déplacement d’un lieu de vie vers un autre ; interne ou externe.",
+    "Exode rural : départ des campagnes vers les villes, surtout Dakar.",
+    "Navétanes et transhumance : migrations saisonnières avec retour.",
+    "Émigration : vers la Côte d’Ivoire, le Gabon, la France, l’Italie, l’Espagne, les États-Unis.",
+    "Transferts d’argent de la diaspora : ressource importante pour les familles.",
+    "Risques : perte de bras valides, villes saturées, migration irrégulière en pirogue."
+  ],
+  "lexique": [
+    {
+      "terme": "Migration",
+      "definition": "Déplacement de personnes d’un lieu de vie à un autre."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des campagnes vers les villes."
+    },
+    {
+      "terme": "Émigration",
+      "definition": "Départ vers un autre pays."
+    },
+    {
+      "terme": "Diaspora",
+      "definition": "Ensemble des ressortissants d’un pays vivant à l’étranger."
+    },
+    {
+      "terme": "Transhumance",
+      "definition": "Déplacement saisonnier des troupeaux."
+    },
+    {
+      "terme": "Navétane",
+      "definition": "Travailleur saisonnier de l’arachide."
+    },
+    {
+      "terme": "Transfert d’argent",
+      "definition": "Somme envoyée par un migrant à sa famille."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’exode rural ?",
+      "back": "Le départ des campagnes vers les villes."
+    },
+    {
+      "tag": "Mot",
+      "front": "Qui sont les navétanes ?",
+      "back": "Des travailleurs saisonniers de l’arachide."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que désigne la transhumance ?",
+      "back": "Le déplacement saisonnier des troupeaux."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que désigne la diaspora ?",
+      "back": "Les Sénégalais vivant à l’étranger."
+    },
+    {
+      "tag": "Atout",
+      "front": "Citez un avantage de l’émigration.",
+      "back": "Les transferts d’argent."
+    },
+    {
+      "tag": "Risque",
+      "front": "Citez un risque.",
+      "back": "La migration irrégulière en pirogue."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La population du Sénégal",
+  "resume_court": "Distinguer les formes de mobilité de la population sénégalaise (exode rural, migrations saisonnières, transhumance, émigration et diaspora), en expliquer les causes, mesurer les conséquences pour les villes, les villages et l’économie, et présenter les risques de la migration irrégulière.",
+  "schemas": [
+    {
+      "id": "5e-geo-12-migrations",
+      "titre": "Schéma : les mobilités de la population",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des migrations des Sénégalais : exode rural des campagnes vers Dakar, migrations saisonnières, transhumance dans le Ferlo, émigration vers l’Afrique et l’Europe\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands mouvements de population</text>\n  <rect x=\"20\" y=\"45\" width=\"210\" height=\"95\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exode rural</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">campagnes → villes</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vers Dakar surtout</text><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">définitif ou long</text>\n  <rect x=\"250\" y=\"45\" width=\"210\" height=\"95\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Migrations saisonnières</text><text x=\"355\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">navétanes : saison des</text><text x=\"355\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pluies, retour ensuite</text><text x=\"355\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transhumance des éleveurs</text>\n  <rect x=\"480\" y=\"45\" width=\"220\" height=\"95\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Émigration</text><text x=\"590\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vers l’Afrique : Côte d’Ivoire,</text><text x=\"590\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gabon, Mauritanie</text><text x=\"590\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vers l’Europe et l’Amérique</text>\n  <rect x=\"20\" y=\"155\" width=\"330\" height=\"65\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Atouts : transferts d’argent,</text><text x=\"185\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">diaspora, ouverture au monde</text>\n  <rect x=\"370\" y=\"155\" width=\"330\" height=\"65\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Risques : départ des jeunes,</text><text x=\"535\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">migration irrégulière, villes saturées</text>\n  <rect x=\"20\" y=\"238\" width=\"680\" height=\"34\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Migrer, c’est quitter son lieu de vie pour un autre, pour une durée variable</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Les migrations ont des causes, des formes et des conséquences</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’exode rural conduit les jeunes des campagnes vers Dakar et les grandes villes."
+        },
+        {
+          "num": 2,
+          "label": "Les navétanes et la transhumance sont des migrations saisonnières avec retour."
+        },
+        {
+          "num": 3,
+          "label": "L’émigration vers l’étranger crée la diaspora, qui envoie des transferts d’argent."
+        }
+      ]
+    }
+  ]
+}

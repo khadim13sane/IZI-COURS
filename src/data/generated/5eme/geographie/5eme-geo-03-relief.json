@@ -1,0 +1,478 @@
+{
+  "id": "5eme-geo-03-relief",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Le relief",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi le relief du Sénégal est surtout plat.",
+    "Localiser les principales hauteurs : falaise de Thiès, Mamelles, collines du Sud-Est.",
+    "Distinguer les côtes sableuses, rocheuses et à rias.",
+    "Lire un profil de relief."
+  ],
+  "prerequis": [
+    "Connaître la structure géologique du Sénégal.",
+    "Savoir lire une altitude en mètres.",
+    "Localiser Dakar, Thiès et Kédougou."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l’altitude de la majeure partie du Sénégal ?",
+      "options": [
+        "Moins de 50 mètres",
+        "Plus de 500 mètres",
+        "Plus de 1 000 mètres",
+        "Plus de 2 000 mètres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 75 % du pays est situé sous 50 mètres."
+    },
+    {
+      "question": "Où se trouvent les plus hautes collines du pays ?",
+      "options": [
+        "Dans le Sud-Est",
+        "Au nord",
+        "À Dakar",
+        "À Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Kédougou, au contact du Fouta-Djalon."
+    },
+    {
+      "question": "Quelle est la roche des Mamelles ?",
+      "options": [
+        "Le basalte",
+        "Le sable",
+        "Le granite",
+        "Le sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Mamelles sont d’origine volcanique."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un pays de plaines",
+      "introduction": [
+        "Le **relief** désigne l’ensemble des formes de la surface terrestre : plaines, plateaux, collines, montagnes. Quand on voyage au Sénégal, on est frappé par la platitude du paysage : l’horizon est large et dégagé presque partout. Pour comprendre pourquoi, il faut se souvenir de la structure géologique étudiée au chapitre précédent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une grande plaine sédimentaire",
+          "contenu": [
+            "Environ **75 %** du territoire se trouve à moins de **50 mètres** d’altitude. Cette grande **plaine** correspond au bassin sédimentaire : les couches de sables et d’argiles, très tendres, ont été nivelées par l’érosion pendant des millions d’années. De Saint-Louis à Kaolack, de Louga à Fatick, aucune montagne ne vient rompre la monotonie du paysage.",
+            "Cette platitude a des conséquences très concrètes. Les eaux de pluie s’écoulent lentement et stagnent facilement : c’est pourquoi de nombreux quartiers de Dakar, de Pikine ou de Guédiawaye sont inondés pendant l’hivernage. Les fleuves ont un cours paresseux et dessinent de grands méandres, comme le fleuve Sénégal dans sa basse vallée. Enfin, la plaine facilite les routes et les cultures, car les terrains sont faciles à aménager."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les rares hauteurs de l’ouest",
+          "contenu": [
+            "Quelques reliefs seulement rompent cette platitude à l’ouest. La **falaise de Thiès** est un rebord de plateau qui domine la plaine d’une centaine de mètres, vers 105 mètres d’altitude ; elle s’étire sur plusieurs dizaines de kilomètres et sépare le plateau de Thiès de la plaine qui descend vers la côte. Les **Mamelles**, près de Dakar, sont deux collines volcaniques d’environ 105 mètres, couronnées par un phare et un monument célèbre : le monument de la Renaissance africaine.",
+            "À l’ouest toujours, la presqu’île du Cap-Vert possède aussi quelques buttes basaltiques, comme celles de Ouakam ou de Gorée, mais elles restent modestes. Les **dunes** de la Grande Côte atteignent parfois plusieurs dizaines de mètres et sont mobiles : le vent les déplace et peut menacer les cultures de la zone des Niayes."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-03-profil"
+      ]
+    },
+    {
+      "titre": "Les hauteurs du Sud-Est",
+      "introduction": [
+        "Si l’on veut voir des collines, il faut aller à l’autre bout du pays : c’est là que le relief s’élève réellement, grâce à la présence du vieux socle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les contreforts du Fouta-Djalon",
+          "contenu": [
+            "Dans la région de **Kédougou**, le relief devient accidenté. Ce sont les derniers **contreforts du Fouta-Djalon**, un grand massif de Guinée où naissent plusieurs fleuves de l’Afrique de l’Ouest, dont le Sénégal et la Gambie. On y rencontre des collines, des plateaux gréseux et des vallées profondes, avec des altitudes qui dépassent 300 mètres dans de nombreux endroits.",
+            "Les **collines Bassari**, autour de Salémata et de Kédougou, sont habitées par les peuples Bassari, Bédik et Peul, qui ont su adapter leur habitat et leurs cultures à ce relief de pentes. Le **point culminant** du Sénégal, d’environ **581 mètres**, se situe près du village de Nepen Diakha, dans cette région. Cela reste modeste comparé au mont Nimba ou aux montagnes de Guinée, mais c’est tout de même cinq fois plus haut que la falaise de Thiès."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pourquoi un relief si inégal ?",
+          "contenu": [
+            "La différence entre l’ouest plat et le sud-est accidenté vient de la roche. Le **socle ancien** du Sud-Est, formé de roches dures, résiste à l’érosion et subsiste sous forme de collines. Le **bassin sédimentaire**, fait de roches tendres, a été aplani. Le relief est donc un reflet direct de la géologie."
+          ],
+          "tableau": {
+            "titre": "Les grands ensembles de relief",
+            "headers": [
+              "Ensemble",
+              "Localisation",
+              "Altitude",
+              "Caractère"
+            ],
+            "rows": [
+              [
+                "Grande plaine",
+                "Ouest, nord et centre",
+                "Moins de 50 m (75 % du pays)",
+                "Plate, inondable, cultivée"
+              ],
+              [
+                "Falaise de Thiès",
+                "Thiès",
+                "Environ 105 m",
+                "Rebord de plateau"
+              ],
+              [
+                "Mamelles",
+                "Dakar",
+                "Environ 105 m",
+                "Collines volcaniques"
+              ],
+              [
+                "Collines du Sud-Est",
+                "Kédougou, Salémata",
+                "300 à 581 m",
+                "Contreforts du Fouta-Djalon"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les côtes",
+      "introduction": [
+        "Le Sénégal possède plus de 700 kilomètres de côtes. Elles ne se ressemblent pas du nord au sud : on distingue plusieurs grands types."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les côtes sableuses, rocheuses et à rias",
+          "contenu": [
+            "Au nord, la **Grande Côte**, de Saint-Louis à Dakar, est une côte **basse et sableuse**, bordée de dunes et battue par de forts rouleaux ; la Langue de Barbarie, longue bande de sable qui sépare le fleuve de l’océan, en fait partie. Autour de Dakar, la presqu’île du Cap-Vert offre une côte **rocheuse**, faite de falaises de basalte et de petites baies comme Ngor ou Hann.",
+            "Au sud de Dakar, la **Petite Côte**, de Rufisque à Joal, est plus régulière, avec de longues plages de sable ; Mbour et Saly s’y sont développées grâce au tourisme. Plus au sud encore, dans le Sine-Saloum et en Casamance, la côte est découpée par des **rias** : ce sont d’anciennes vallées envahies par la mer, où l’eau de l’océan remonte loin dans les terres et où se développe la **mangrove**."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que le Sénégal est « montagneux » parce qu’il possède des collines. Retenez le chiffre clé : 75 % du pays est sous 50 mètres, et le point culminant ne dépasse pas 581 mètres. Ne confondez pas non plus les Mamelles (collines volcaniques près de Dakar) et la falaise de Thiès (rebord de plateau sédimentaire), qui ont à peu près la même hauteur mais pas la même origine. Pour décrire un relief, donnez toujours une altitude et une localisation."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un littoral précieux mais fragile",
+          "contenu": [
+            "Le littoral concentre la majorité des villes, des ports et des activités de pêche et de tourisme. Il est aussi menacé par l’**érosion côtière** : à Saint-Louis, Rufisque ou Saly, la mer avance et détruit des maisons, des routes et des plages. Les rias de la Casamance et du Saloum, elles, subissent la salinisation des terres : l’eau salée gagne les rizières. La protection du littoral est un enjeu majeur pour l’aménagement du pays."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Lire une altitude",
+              "enonce": "Les collines Bassari atteignent 581 mètres et la falaise de Thiès 105 mètres. Quelle est la différence d’altitude ?",
+              "etapes": [
+                "On calcule : $581 - 105 = 476$ mètres."
+              ],
+              "conclusion": "Le point culminant est environ 476 mètres plus haut que la falaise de Thiès."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compléter un profil",
+      "enonce": "Citez trois reliefs du Sénégal, avec leur localisation et leur altitude approximative.",
+      "corrige_etapes": [
+        "La falaise de Thiès, à Thiès, domine la plaine vers 105 mètres d’altitude.",
+        "Les Mamelles, à Dakar, sont deux collines volcaniques d’environ 105 mètres.",
+        "Les collines du Sud-Est, près de Kédougou, atteignent 581 mètres au point culminant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Distinguer les côtes",
+      "enonce": "Associez chaque côte à son type : Grande Côte, côte du Cap-Vert, Casamance.",
+      "corrige_etapes": [
+        "La Grande Côte, de Saint-Louis à Dakar, est une côte basse et sableuse bordée de dunes.",
+        "La côte du Cap-Vert, autour de Dakar, est une côte rocheuse avec des falaises de basalte.",
+        "La Casamance présente une côte à rias, avec de la mangrove et de nombreux bras de mer."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une proportion",
+      "enonce": "Environ 75 % du Sénégal est situé sous 50 mètres d’altitude. Calculez cette superficie sachant que le pays couvre 196 722 km².",
+      "corrige_etapes": [
+        "On calcule 75 % de 196 722 : $196\\,722 \\times 0{,}75 \\approx 147\\,542$ km².",
+        "Environ 147 500 km² du pays se trouvent donc sous 50 mètres.",
+        "C’est l’immense majorité du territoire : le Sénégal est avant tout un pays de plaines."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Plaine et inondations",
+      "enonce": "Expliquez pourquoi les inondations sont fréquentes pendant l’hivernage dans les banlieues de Dakar.",
+      "corrige_etapes": [
+        "Le relief est très plat : l’eau de pluie s’écoule mal vers l’océan et stagne dans les cuvettes.",
+        "Les sols sableux se saturent, et la nappe d’eau souterraine remonte à la surface.",
+        "L’urbanisation rapide, avec des constructions dans des zones basses, aggrave la situation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un Sud-Est plus élevé",
+      "enonce": "Expliquez pourquoi les collines du Sénégal se trouvent au Sud-Est et non à l’ouest.",
+      "corrige_etapes": [
+        "Le Sud-Est repose sur un socle ancien de roches dures, qui résiste à l’érosion.",
+        "Il se situe au contact du massif du Fouta-Djalon, en Guinée, dont il constitue les contreforts.",
+        "L’ouest, lui, est fait de roches sédimentaires tendres, qui ont été nivelées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le relief du Sénégal",
+      "enonce": "Sujet : décrivez le relief du Sénégal et montrez que les côtes sont très variées.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal est un pays de plaines, avec quelques hauteurs et plus de 700 km de côtes.",
+        "Première partie : 75 % du pays est sous 50 mètres ; la falaise de Thiès et les Mamelles culminent vers 105 mètres.",
+        "Deuxième partie : au Sud-Est, les contreforts du Fouta-Djalon atteignent 581 mètres près de Nepen Diakha.",
+        "Troisième partie : les côtes sont sableuses (Grande Côte), rocheuses (Cap-Vert) ou à rias (Sine-Saloum, Casamance).",
+        "Conclusion : le relief influence l’eau, les cultures, l’habitat et les risques d’inondation et d’érosion."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel pourcentage du Sénégal est sous 50 mètres ?",
+      "options": [
+        "Environ 75 %",
+        "Environ 10 %",
+        "Environ 30 %",
+        "Environ 50 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la grande plaine."
+    },
+    {
+      "question": "Quel est le point culminant du Sénégal ?",
+      "options": [
+        "Environ 581 m",
+        "Environ 105 m",
+        "Environ 1 500 m",
+        "Environ 3 000 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Nepen Diakha."
+    },
+    {
+      "question": "Où se trouvent les collines Bassari ?",
+      "options": [
+        "Près de Kédougou",
+        "Près de Saint-Louis",
+        "Près de Ziguinchor",
+        "Près de Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Sud-Est."
+    },
+    {
+      "question": "Quelle falaise domine la plaine à Thiès ?",
+      "options": [
+        "La falaise de Thiès",
+        "La falaise de Bandiagara",
+        "La falaise du Cap Manuel",
+        "La falaise de Hann"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 105 mètres."
+    },
+    {
+      "question": "Comment s’appelle la côte de Saint-Louis à Dakar ?",
+      "options": [
+        "La Grande Côte",
+        "La Petite Côte",
+        "La côte à rias",
+        "La côte rocheuse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est basse et sableuse."
+    },
+    {
+      "question": "Quelle côte est découpée par des rias ?",
+      "options": [
+        "La Casamance",
+        "La Grande Côte",
+        "La corniche de Dakar",
+        "La Langue de Barbarie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec de la mangrove."
+    },
+    {
+      "question": "Que sont les Mamelles ?",
+      "options": [
+        "Deux collines volcaniques",
+        "Deux îles",
+        "Deux fleuves",
+        "Deux villes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Dakar."
+    },
+    {
+      "question": "Pourquoi les inondations sont-elles fréquentes à Dakar ?",
+      "options": [
+        "Le relief est plat",
+        "Le relief est très élevé",
+        "Il n’y a pas de pluie",
+        "Il n’y a pas de nappe"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau s’écoule mal."
+    },
+    {
+      "question": "De quel massif les collines du Sud-Est sont-elles les contreforts ?",
+      "options": [
+        "Du Fouta-Djalon",
+        "De l’Atlas",
+        "De l’Aïr",
+        "Du Kilimandjaro"
+      ],
+      "correctIndex": 0,
+      "explanation": "Massif de Guinée."
+    },
+    {
+      "question": "Quelle bande de sable sépare le fleuve de l’océan à Saint-Louis ?",
+      "options": [
+        "La Langue de Barbarie",
+        "La Petite Côte",
+        "Le cap Manuel",
+        "La Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur la Grande Côte."
+    },
+    {
+      "question": "Quel risque menace le littoral ?",
+      "options": [
+        "L’érosion côtière",
+        "Les glaciers",
+        "Les volcans actifs",
+        "Les avalanches"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Saint-Louis, Rufisque, Saly."
+    }
+  ],
+  "fiche_memo": [
+    "75 % du Sénégal est sous 50 mètres d’altitude : c’est un pays de plaines.",
+    "Hauteurs de l’ouest : falaise de Thiès et Mamelles, vers 105 mètres.",
+    "Hauteurs du Sud-Est : contreforts du Fouta-Djalon, point culminant vers 581 mètres.",
+    "Le relief reflète la géologie : roches tendres à l’ouest, roches dures au Sud-Est.",
+    "Côtes : sableuse (Grande Côte), rocheuse (Cap-Vert), régulière (Petite Côte), à rias (Sine-Saloum, Casamance).",
+    "Menaces : inondations dans la plaine, érosion côtière sur le littoral."
+  ],
+  "lexique": [
+    {
+      "terme": "Relief",
+      "definition": "Ensemble des formes de la surface de la Terre."
+    },
+    {
+      "terme": "Plaine",
+      "definition": "Étendue plate de basse altitude."
+    },
+    {
+      "terme": "Altitude",
+      "definition": "Hauteur d’un lieu au-dessus du niveau de la mer."
+    },
+    {
+      "terme": "Falaise",
+      "definition": "Rebord abrupt d’un plateau."
+    },
+    {
+      "terme": "Ria",
+      "definition": "Ancienne vallée envahie par la mer."
+    },
+    {
+      "terme": "Érosion",
+      "definition": "Usure des roches par l’eau, le vent ou la mer."
+    },
+    {
+      "terme": "Contrefort",
+      "definition": "Relief qui prolonge le pied d’un massif."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle part du Sénégal est sous 50 m ?",
+      "back": "Environ 75 %."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où est le point culminant ?",
+      "back": "Près de Nepen Diakha, vers 581 m."
+    },
+    {
+      "tag": "Colline",
+      "front": "Que sont les Mamelles ?",
+      "back": "Deux collines volcaniques près de Dakar."
+    },
+    {
+      "tag": "Côte",
+      "front": "Quelle côte relie Saint-Louis à Dakar ?",
+      "back": "La Grande Côte, basse et sableuse."
+    },
+    {
+      "tag": "Côte",
+      "front": "Quelle côte a des rias ?",
+      "back": "La Casamance et le Sine-Saloum."
+    },
+    {
+      "tag": "Risque",
+      "front": "Citez deux risques liés au relief et au littoral.",
+      "back": "Inondations et érosion côtière."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Décrire le relief du Sénégal, qui est un pays de plaines basses (75 % du territoire sous 50 mètres), repérer les rares hauteurs (falaise de Thiès, Mamelles, collines du Sud-Est) et distinguer les grands types de côtes.",
+  "schemas": [
+    {
+      "id": "5e-geo-03-profil",
+      "titre": "Schéma : profil du relief du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profil schématique du relief du Sénégal de l’ouest vers l’est : côte, plaine basse, falaise de Thiès, grande plaine, collines du Sud-Est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Profil du relief de l’ouest vers l’est (schéma, hauteurs non à l’échelle)</text>\n  <polyline points=\"30,200 120,198 180,190 215,150 250,185 420,188 560,186 620,150 660,100 700,125\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"30\" y1=\"205\" x2=\"700\" y2=\"205\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"75\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\">Océan</text>\n  <text x=\"75\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\">Atlantique</text>\n  <text x=\"215\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Falaise de</text>\n  <text x=\"215\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Thiès (105 m)</text>\n  <text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grande plaine</text>\n  <text x=\"400\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">moins de 50 m : 75 % du pays</text>\n  <text x=\"640\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Collines du Sud-Est</text>\n  <text x=\"640\" y=\"67\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">581 m au maximum</text>\n  <text x=\"130\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dakar</text>\n  <rect x=\"30\" y=\"255\" width=\"670\" height=\"30\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"365\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le relief monte de l’ouest vers l’est : la côte est basse, les hauteurs sont à l’extrême Sud-Est</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À l’ouest, la côte est basse ; Dakar est à quelques mètres d’altitude."
+        },
+        {
+          "num": 2,
+          "label": "Au centre, la falaise de Thiès domine la plaine d’environ 105 mètres."
+        },
+        {
+          "num": 3,
+          "label": "Au Sud-Est, les collines du Fouta-Djalon atteignent 581 mètres."
+        }
+      ]
+    }
+  ]
+}

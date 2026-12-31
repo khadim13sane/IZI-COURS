@@ -1,0 +1,478 @@
+{
+  "id": "5eme-geo-08-peuplement-langues-religions",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Le peuplement, les langues et les religions",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer les principaux groupes ethniques et leur localisation.",
+    "Distinguer langue officielle, langues nationales et langue véhiculaire.",
+    "Présenter les religions et les confréries musulmanes.",
+    "Expliquer le rôle de la laïcité et des alliances à plaisanterie."
+  ],
+  "prerequis": [
+    "Localiser les régions du Sénégal.",
+    "Savoir lire un pourcentage.",
+    "Connaître le mot laïcité."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le groupe ethnique le plus nombreux ?",
+      "options": [
+        "Les Wolofs",
+        "Les Diolas",
+        "Les Bassari",
+        "Les Mandingues"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Wolofs représentent environ 40 % de la population."
+    },
+    {
+      "question": "Quelle est la langue officielle du Sénégal ?",
+      "options": [
+        "Le français",
+        "Le wolof",
+        "L’anglais",
+        "L’arabe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le français est la langue officielle."
+    },
+    {
+      "question": "Quelle religion est la plus répandue ?",
+      "options": [
+        "L’islam",
+        "Le christianisme",
+        "Le bouddhisme",
+        "L’hindouisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 95 % des Sénégalais sont musulmans."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les groupes ethniques du Sénégal",
+      "introduction": [
+        "Le **peuplement** est la façon dont les groupes humains se sont installés sur un territoire. Une **ethnie** est un groupe de personnes qui partagent une langue, une histoire, des traditions et des coutumes. Le Sénégal compte une vingtaine de groupes ethniques, répartis dans toutes les régions. Cette diversité est une richesse que l’on célèbre à Dakar comme dans les villages."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Wolofs, Peuls et Sérères",
+          "contenu": [
+            "Les **Wolofs**, environ 40 % de la population, vivent surtout dans le centre-ouest : Louga, Diourbel, Thiès, Kaolack et Dakar. Leur langue s’est répandue dans tout le pays. Ils sont surtout agriculteurs et commerçants. Les **Peuls** et les **Toucouleurs**, environ un quart des habitants, habitent le nord (vallée du fleuve, Ferlo) et le sud-est ; les Peuls sont éleveurs de bovins, les Toucouleurs plutôt cultivateurs et pêcheurs de la vallée du fleuve.",
+            "Les **Sérères**, environ 15 %, vivent dans le Sine-Saloum, autour de Fatick, de Joal et de Mbour, ainsi que sur la Petite Côte. Ils pratiquent l’agriculture et la pêche, et conservent de fortes traditions, comme la lutte et les cérémonies du Kooki. Les **Diolas** (environ 5 %) habitent la Casamance : ils sont riziculteurs, avec une organisation sociale très communautaire."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Mandingues, Soninkés et minorités",
+          "contenu": [
+            "Les **Mandingues** (environ 4 %) se trouvent surtout dans le sud-est et en Casamance, vers Kolda et Tambacounda ; leur culture a hérité de l’empire du Mali et du griot, gardien de la mémoire. Les **Soninkés** vivent dans la vallée du fleuve, vers Bakel ; ce sont de grands commerçants et migrants. Plusieurs petites minorités, comme les **Bassari**, les **Bédik** et les **Manjaques**, vivent dans le Sud-Est ou en Casamance et gardent des traditions originales.",
+            "Dakar est une ville de **brassage** : on y rencontre des personnes de tous les groupes, mais aussi des Libano-Syriens, des Français, des Maliens, des Guinéens et des Mauritaniens. Cette mixité nourrit la musique, la cuisine et les langues de la capitale."
+          ],
+          "tableau": {
+            "titre": "Les principaux groupes ethniques",
+            "headers": [
+              "Groupe",
+              "Part approximative",
+              "Régions",
+              "Activités"
+            ],
+            "rows": [
+              [
+                "Wolofs",
+                "Environ 40 %",
+                "Centre-ouest, Dakar",
+                "Agriculture, commerce"
+              ],
+              [
+                "Peuls et Toucouleurs",
+                "Environ 24 %",
+                "Nord, vallée, Sud-Est",
+                "Élevage, pêche, agriculture"
+              ],
+              [
+                "Sérères",
+                "Environ 15 %",
+                "Sine-Saloum, Petite Côte",
+                "Agriculture, pêche"
+              ],
+              [
+                "Diolas",
+                "Environ 5 %",
+                "Casamance",
+                "Riziculture"
+              ],
+              [
+                "Mandingues et Soninkés",
+                "Environ 5 %",
+                "Sud-Est, vallée",
+                "Commerce, agriculture"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-08-ethnies"
+      ]
+    },
+    {
+      "titre": "Les langues et les religions",
+      "introduction": [
+        "Malgré cette diversité, les Sénégalais se comprennent et vivent ensemble. Deux éléments y contribuent : des langues communes et une grande tolérance religieuse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Langue officielle, langues nationales et wolof",
+          "contenu": [
+            "Le **français** est la langue **officielle** : on l’utilise à l’école, dans l’administration, la justice et les journaux. Elle a été héritée de la colonisation. Les **langues nationales**, reconnues par la Constitution, sont le wolof, le pulaar, le sérère, le diola, le mandingue et le soninké, entre autres. On les écrit aujourd’hui avec l’alphabet latin.",
+            "Le **wolof** est une langue **véhiculaire** : même ceux qui ne sont pas Wolofs le parlent pour communiquer au marché, dans la rue ou dans les transports. On estime qu’environ 80 % des Sénégalais le comprennent. Cette langue commune renforce l’unité nationale, mais elle inquiète parfois ceux qui voient leurs langues maternelles reculer."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un pays majoritairement musulman et laïc",
+          "contenu": [
+            "Environ **95 %** des Sénégalais sont **musulmans**. L’islam est organisé autour de grandes **confréries** : la **Tidjaniyya**, très présente à Tivaouane et Kaolack, le **Mouridisme**, fondé par Cheikh Ahmadou Bamba, dont la ville sainte est Touba, la **Qadiriyya** et les **Layènes** de Yoff. Chaque année, le Grand Magal de Touba et le Gamou de Tivaouane réunissent des millions de fidèles. Les **chrétiens**, environ 4 à 5 %, sont surtout catholiques ; ils vivent en Casamance, à Dakar, à Joal-Fadiouth et dans le Sine. Une petite part de la population garde des religions traditionnelles.",
+            "Le Sénégal est un État **laïc** : la Constitution garantit la liberté de croyance et sépare l’État des religions. Les différentes communautés partagent leurs fêtes : des chrétiens et des musulmans se rendent visite à Noël, à la Tabaski ou à la Korité. Les **alliances à plaisanterie**, ou cousinage à plaisanterie, entre ethnies, comme Sérères et Peuls, permettent de se moquer gentiment les uns des autres et de désamorcer les conflits."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas langue officielle (le français), langue véhiculaire (le wolof, parlé par la majorité) et langues nationales (les langues des différentes ethnies reconnues par la Constitution). Ne dites pas non plus que tous les Wolofs sont musulmans ou que toutes les ethnies vivent chacune dans une seule région : les populations sont mélangées, surtout dans les villes. Pour donner un pourcentage, écrivez « environ » : ces chiffres sont des ordres de grandeur."
+        }
+      ]
+    },
+    {
+      "titre": "Vivre ensemble",
+      "introduction": [
+        "Les rapports entre les groupes ne sont pas toujours simples, mais le Sénégal est connu pour sa stabilité et pour sa teranga, l’hospitalité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La teranga et l’unité nationale",
+          "contenu": [
+            "La **teranga** désigne l’accueil généreux que l’on réserve à l’invité. Elle est vécue dans toutes les familles, quelle que soit leur ethnie. Les mariages entre groupes sont fréquents, et beaucoup de familles comptent à la fois des musulmans et des chrétiens. Les écoles, l’armée, le football et la musique rassemblent aussi les jeunes de toutes origines.",
+            "L’unité n’est pourtant jamais acquise : le conflit de Casamance, qui oppose depuis 1982 l’État à une partie de la population du Sud, rappelle qu’il faut écouter chaque région et lutter contre les inégalités."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un effectif",
+              "enonce": "Sur 18 millions d’habitants, 40 % sont Wolofs. Combien de personnes cela représente-t-il ?",
+              "etapes": [
+                "On calcule : $18\\,000\\,000 \\times 0{,}4 = 7\\,200\\,000$."
+              ],
+              "conclusion": "Il y a environ 7,2 millions de Wolofs, soit plus de sept millions de personnes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Localiser les ethnies",
+      "enonce": "Associez chaque ethnie à sa région : Diolas, Sérères, Peuls.",
+      "corrige_etapes": [
+        "Les Diolas vivent surtout en Casamance et pratiquent la riziculture.",
+        "Les Sérères vivent dans le Sine-Saloum et sur la Petite Côte.",
+        "Les Peuls vivent au nord (Ferlo, vallée du fleuve) et au sud-est, où ils élèvent des bovins."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Distinguer les langues",
+      "enonce": "Expliquez la différence entre langue officielle, langue nationale et langue véhiculaire. Donnez un exemple pour chacune.",
+      "corrige_etapes": [
+        "La langue officielle est celle de l’État et de l’école : au Sénégal, c’est le français.",
+        "Les langues nationales sont reconnues par la Constitution : wolof, pulaar, sérère, diola, mandingue, soninké.",
+        "La langue véhiculaire sert à communiquer entre groupes : le wolof est compris par la majorité des habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un effectif",
+      "enonce": "Sur une population de 18 millions, 15 % sont Sérères. Calculez leur nombre.",
+      "corrige_etapes": [
+        "On calcule 15 % de 18 000 000 : $18\\,000\\,000 \\times 0{,}15 = 2\\,700\\,000$.",
+        "Il y a donc environ 2,7 millions de Sérères.",
+        "Ce chiffre est un ordre de grandeur, car les statistiques par ethnie varient selon les sources."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle de la laïcité",
+      "enonce": "Expliquez pourquoi la laïcité est importante dans un pays où coexistent plusieurs religions.",
+      "corrige_etapes": [
+        "La laïcité sépare l’État et les religions : personne n’est obligé de suivre une religion officielle.",
+        "Elle garantit la liberté de croyance aux musulmans, aux chrétiens et aux autres.",
+        "Elle évite que les différences religieuses ne deviennent des sources de conflit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les alliances à plaisanterie",
+      "enonce": "Expliquez en quoi le cousinage à plaisanterie aide le vivre-ensemble.",
+      "corrige_etapes": [
+        "Il lie deux ethnies ou familles qui se moquent amicalement l’une de l’autre.",
+        "Ces plaisanteries désamorcent les tensions et empêchent les disputes de s’envenimer.",
+        "Il renforce la cohésion nationale en reliant des groupes qui vivent dans des régions différentes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un peuple, plusieurs cultures",
+      "enonce": "Sujet : montrez que la population du Sénégal est diverse mais unie.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal compte une vingtaine de groupes ethniques et plusieurs religions.",
+        "Première partie : Wolofs (environ 40 %), Peuls, Sérères, Diolas, Mandingues, Soninkés ; chacun a sa région et ses activités.",
+        "Deuxième partie : le français est langue officielle, le wolof langue véhiculaire ; l’islam est majoritaire, avec des confréries, et le christianisme minoritaire.",
+        "Troisième partie : la laïcité, la teranga, les alliances à plaisanterie et les mariages mixtes favorisent l’unité.",
+        "Conclusion : la diversité est une richesse, mais il faut aussi lutter contre les inégalités entre régions."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel groupe ethnique est le plus nombreux ?",
+      "options": [
+        "Les Wolofs",
+        "Les Diolas",
+        "Les Bassari",
+        "Les Manjaques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 40 %."
+    },
+    {
+      "question": "Quelle ethnie vit surtout en Casamance et cultive le riz ?",
+      "options": [
+        "Les Diolas",
+        "Les Soninkés",
+        "Les Toucouleurs",
+        "Les Lébous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Société très communautaire."
+    },
+    {
+      "question": "Quelle langue est véhiculaire au Sénégal ?",
+      "options": [
+        "Le wolof",
+        "Le diola",
+        "Le soninké",
+        "Le latin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comprise par la majorité."
+    },
+    {
+      "question": "Quelle est la langue officielle ?",
+      "options": [
+        "Le français",
+        "Le wolof",
+        "L’arabe",
+        "Le portugais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Utilisée à l’école."
+    },
+    {
+      "question": "Quelle ville est la capitale du Mouridisme ?",
+      "options": [
+        "Touba",
+        "Tivaouane",
+        "Yoff",
+        "Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fondée par Cheikh Ahmadou Bamba."
+    },
+    {
+      "question": "Quelle confrérie est surtout liée à Tivaouane ?",
+      "options": [
+        "La Tidjaniyya",
+        "Le Mouridisme",
+        "Les Layènes",
+        "Le catholicisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Gamou y est célébré."
+    },
+    {
+      "question": "Quelle part des Sénégalais est musulmane ?",
+      "options": [
+        "Environ 95 %",
+        "Environ 20 %",
+        "Environ 50 %",
+        "Environ 5 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ordre de grandeur."
+    },
+    {
+      "question": "Que veut dire laïcité ?",
+      "options": [
+        "Séparation de l’État et des religions",
+        "Obligation de prier",
+        "Interdiction de toute religion",
+        "Religion d’État"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liberté de croyance."
+    },
+    {
+      "question": "Que désigne la teranga ?",
+      "options": [
+        "L’hospitalité",
+        "Un plat",
+        "Un fleuve",
+        "Une danse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Valeur sénégalaise."
+    },
+    {
+      "question": "Où vivent surtout les Sérères ?",
+      "options": [
+        "Dans le Sine-Saloum",
+        "En Casamance",
+        "À Matam",
+        "À Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aussi sur la Petite Côte."
+    },
+    {
+      "question": "Quel est le rôle du griot mandingue ?",
+      "options": [
+        "Garder la mémoire de la communauté",
+        "Pêcher",
+        "Cultiver le riz",
+        "Construire des maisons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il transmet l’histoire."
+    }
+  ],
+  "fiche_memo": [
+    "Une vingtaine d’ethnies : Wolofs (environ 40 %), Peuls et Toucouleurs (environ 24 %), Sérères (environ 15 %), Diolas, Mandingues, Soninkés.",
+    "Français : langue officielle ; wolof : langue véhiculaire ; langues nationales reconnues par la Constitution.",
+    "Islam : environ 95 % ; christianisme : environ 4 à 5 %.",
+    "Confréries : Tidjaniyya (Tivaouane), Mouridisme (Touba), Qadiriyya, Layènes (Yoff).",
+    "L’État est laïc : liberté de croyance pour tous.",
+    "Teranga et cousinage à plaisanterie favorisent le vivre-ensemble."
+  ],
+  "lexique": [
+    {
+      "terme": "Ethnie",
+      "definition": "Groupe humain qui partage langue, histoire et traditions."
+    },
+    {
+      "terme": "Peuplement",
+      "definition": "Manière dont un territoire a été occupé par les hommes."
+    },
+    {
+      "terme": "Langue véhiculaire",
+      "definition": "Langue commune utilisée entre locuteurs de langues différentes."
+    },
+    {
+      "terme": "Confrérie",
+      "definition": "Communauté religieuse musulmane dirigée par un guide."
+    },
+    {
+      "terme": "Laïcité",
+      "definition": "Séparation de l’État et des religions."
+    },
+    {
+      "terme": "Teranga",
+      "definition": "Hospitalité sénégalaise."
+    },
+    {
+      "terme": "Brassage",
+      "definition": "Mélange de populations d’origines différentes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle est la part des Wolofs ?",
+      "back": "Environ 40 %."
+    },
+    {
+      "tag": "Langue",
+      "front": "Quelle est la langue officielle ?",
+      "back": "Le français."
+    },
+    {
+      "tag": "Langue",
+      "front": "Quelle langue est véhiculaire ?",
+      "back": "Le wolof."
+    },
+    {
+      "tag": "Religion",
+      "front": "Quelle est la ville sainte du Mouridisme ?",
+      "back": "Touba."
+    },
+    {
+      "tag": "Valeur",
+      "front": "Que signifie teranga ?",
+      "back": "L’hospitalité."
+    },
+    {
+      "tag": "État",
+      "front": "Que signifie laïc ?",
+      "back": "L’État est séparé des religions."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La population du Sénégal",
+  "resume_court": "Présenter la diversité des groupes ethniques du Sénégal (Wolofs, Peuls, Sérères, Diolas, Mandingues, Soninkés), le rôle du français et du wolof, les confréries religieuses et la laïcité qui permet à chacun de vivre en paix.",
+  "schemas": [
+    {
+      "id": "5e-geo-08-ethnies",
+      "titre": "Schéma : ethnies, langues et religions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la composition des groupes ethniques du Sénégal : Wolofs environ 40 %, Peuls environ 24 %, Sérères environ 15 %, Diolas, Mandingues, Soninkés et autres\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les principaux groupes ethniques du Sénégal (ordres de grandeur)</text>\n  <rect x=\"40\" y=\"50\" width=\"400\" height=\"26\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">Wolofs : environ 40 %</text>\n  <rect x=\"40\" y=\"86\" width=\"240\" height=\"26\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"160\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">Peuls et Toucouleurs : environ 24 %</text>\n  <rect x=\"40\" y=\"122\" width=\"150\" height=\"26\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"115\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">Sérères : environ 15 %</text>\n  <rect x=\"40\" y=\"158\" width=\"50\" height=\"26\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diolas : environ 5 %</text>\n  <rect x=\"40\" y=\"194\" width=\"40\" height=\"26\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mandingues : environ 4 %</text>\n  <rect x=\"40\" y=\"230\" width=\"20\" height=\"26\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Soninkés, Bassari, autres : le reste</text>\n  <rect x=\"470\" y=\"50\" width=\"230\" height=\"206\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"585\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Langues</text>\n  <text x=\"585\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Français : langue officielle</text>\n  <text x=\"585\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Wolof : langue véhiculaire</text>\n  <text x=\"585\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langues nationales : pulaar,</text>\n  <text x=\"585\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sérère, diola, mandingue...</text>\n  <text x=\"585\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Religions</text>\n  <text x=\"585\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Islam : environ 95 %</text>\n  <text x=\"585\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Christianisme : environ 4 %</text>\n  <text x=\"585\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Religions traditionnelles</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Une nation, plusieurs langues et traditions, un pays laïc</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les Wolofs sont le premier groupe ethnique, suivis des Peuls et des Sérères."
+        },
+        {
+          "num": 2,
+          "label": "Le français est langue officielle, le wolof langue véhiculaire."
+        },
+        {
+          "num": 3,
+          "label": "L’islam est majoritaire, le christianisme minoritaire, dans un État laïc."
+        }
+      ]
+    }
+  ]
+}

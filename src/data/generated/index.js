@@ -102977,6 +102977,5702 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "5eme-geo-01-localisation-carte-senegal",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Localisation et carte du Sénégal",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer le Sénégal en Afrique de l’Ouest et sur le globe à l’aide de coordonnées géographiques.",
+      "Citer les cinq pays frontaliers, dont la Gambie, enclavée dans le territoire sénégalais.",
+      "Expliquer les avantages et les contraintes de sa position de finistère ouest-africain.",
+      "Lire une carte : titre, légende, échelle et orientation."
+    ],
+    "prerequis": [
+      "Connaître les points cardinaux.",
+      "Savoir ce que sont une latitude et une longitude.",
+      "Lire une échelle simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel océan borde le Sénégal à l’ouest ?",
+        "options": [
+          "L’océan Atlantique",
+          "L’océan Indien",
+          "L’océan Pacifique",
+          "L’océan Arctique"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Atlantique borde toute la côte sénégalaise."
+      },
+      {
+        "question": "Quelle est la capitale du Sénégal ?",
+        "options": [
+          "Dakar",
+          "Saint-Louis",
+          "Thiès",
+          "Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar, sur la presqu’île du Cap-Vert."
+      },
+      {
+        "question": "Quel pays est enclavé dans le territoire sénégalais ?",
+        "options": [
+          "La Gambie",
+          "Le Mali",
+          "La Guinée",
+          "La Mauritanie"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Gambie suit le fleuve du même nom."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Situation géographique et dimensions",
+        "introduction": [
+          "Pour décrire un pays, on commence par répondre à deux questions : **où se trouve-t-il** et **quelle est sa taille** ? Le Sénégal occupe l’extrême ouest du continent africain, au bord de l’océan Atlantique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Se repérer avec les coordonnées géographiques",
+            "contenu": [
+              "Pour situer précisément un lieu sur le globe, on utilise deux repères. La **latitude** mesure la distance à l’équateur, en degrés, vers le nord ou vers le sud. La **longitude** mesure la distance au méridien de Greenwich, en degrés, vers l’est ou vers l’ouest. L’ensemble forme les **coordonnées géographiques**.",
+              "Le Sénégal est compris entre **12°18′ et 16°41′ de latitude Nord** et entre **11°21′ et 17°32′ de longitude Ouest**. Il se trouve donc dans l’hémisphère Nord et à l’ouest du méridien de Greenwich. Sur une carte, on le trouve donc en haut à gauche de l’Afrique, au bord de l’océan, ce qui aide à le repérer rapidement. Comme il est situé au sud du tropique du Cancer (23°27′ N) et au nord de l’équateur, il appartient à la zone **intertropicale**, chaude toute l’année."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La taille du pays et la presqu’île du Cap-Vert",
+            "contenu": [
+              "Le Sénégal couvre une superficie de **196 722 km²**, soit environ le tiers de la superficie de la France métropolitaine. Il est donc un pays de taille moyenne à l’échelle de l’Afrique, qui compte plus de trente millions de km².",
+              "À l’ouest, la **presqu’île du Cap-Vert** s’avance dans l’océan. Sa pointe, les **Almadies**, à Dakar, est le point le plus occidental de l’Afrique continentale. C’est pourquoi on dit du Sénégal qu’il est un **finistère**, c’est-à-dire un « bout de terre » tourné vers l’océan. Depuis la corniche de Dakar, ou depuis la plage de Ngor, on voit l’horizon marin à perte de vue : c’est bien là que s’arrête le continent africain."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas latitude et longitude. La latitude se compte à partir de l’équateur (nord ou sud) ; la longitude se compte à partir de Greenwich (est ou ouest). Pour le Sénégal, on écrit toujours « Nord » pour la latitude et « Ouest » pour la longitude. Retenez aussi que le Cap-Vert dont il est question ici est une presqu’île sénégalaise, à ne pas confondre avec l’archipel indépendant du Cabo Verde, situé en mer."
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-01-voisins"
+        ]
+      },
+      {
+        "titre": "Les frontières et le littoral",
+        "introduction": [
+          "Le Sénégal est ouvert sur l’océan à l’ouest et partage ses frontières terrestres avec plusieurs pays voisins. Ces limites sont tantôt naturelles, comme les fleuves, tantôt tracées de façon plus artificielle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un littoral de 700 km",
+            "contenu": [
+              "Le Sénégal s’ouvre à l’ouest sur l’**océan Atlantique** par un littoral d’environ **700 km**. Ce littoral est très varié : on y trouve les longues plages de la Grande Côte, la côte rocheuse de la presqu’île du Cap-Vert, la Petite Côte, puis les estuaires et les mangroves du Sine-Saloum et de la Casamance.",
+              "Cette façade maritime a permis très tôt le développement de ports, comme **Saint-Louis**, **Gorée**, **Dakar** et **Ziguinchor**, et d’une activité de pêche importante pour la population. Chaque matin, les pirogues de Soumbédioune, de Mbour ou de Joal reviennent chargées de poisson, qui nourrit des millions de Sénégalais."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Cinq pays voisins",
+            "contenu": [
+              "Le Sénégal partage ses frontières terrestres avec **cinq pays** : la **Mauritanie** au nord, le **Mali** à l’est, la **Guinée** (Conakry) et la **Guinée-Bissau** au sud, et la **Gambie** au sud, enclavée dans le territoire sénégalais.",
+              "Au nord, la frontière avec la Mauritanie suit en grande partie le **fleuve Sénégal**. La **Gambie** est un pays étroit qui s’étend sur les deux rives du fleuve Gambie, sur plus de 300 km à l’intérieur des terres : elle sépare presque complètement la région de Casamance du reste du Sénégal."
+            ],
+            "tableau": {
+              "titre": "Les voisins du Sénégal",
+              "headers": [
+                "Pays",
+                "Position par rapport au Sénégal",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "Mauritanie",
+                  "Nord",
+                  "Frontière formée par le fleuve Sénégal"
+                ],
+                [
+                  "Mali",
+                  "Est",
+                  "Pays enclavé, qui utilise le port de Dakar"
+                ],
+                [
+                  "Guinée",
+                  "Sud-Est",
+                  "Les fleuves Sénégal et Gambie y prennent leur source"
+                ],
+                [
+                  "Guinée-Bissau",
+                  "Sud-Ouest",
+                  "Voisine de la Casamance"
+                ],
+                [
+                  "Gambie",
+                  "Enclavée au sud",
+                  "Pays étroit le long du fleuve Gambie"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Atouts et contraintes de cette situation",
+        "introduction": [
+          "Cette position à l’extrême ouest de l’Afrique offre au Sénégal des avantages importants, mais elle entraîne aussi quelques difficultés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les atouts d’un carrefour",
+            "contenu": [
+              "Le Sénégal est proche de l’**Europe** et de l’**Amérique** : Dakar est à environ 4 200 km de Paris et à environ 3 000 km de Natal, au Brésil. La presqu’île du Cap-Vert constitue donc un **carrefour maritime et aérien** entre l’Afrique, l’Europe et les Amériques. Le port autonome de Dakar et l’aéroport international Blaise Diagne, à Diass, en sont les illustrations.",
+              "Le pays est aussi le **débouché naturel** de pays voisins privés d’accès à la mer, comme le **Mali**. Les marchandises maliennes passent par le port de Dakar et par le corridor ferroviaire et routier Dakar–Bamako, ce qui procure des revenus au Sénégal. Le port de Dakar est ainsi le plus grand port du pays et l’un des principaux de l’Afrique de l’Ouest."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les contraintes",
+            "contenu": [
+              "L’**enclave gambienne** complique les liaisons routières entre le nord du pays et la Casamance. Les voyageurs doivent traverser la Gambie, passer la frontière, puis le fleuve, ce qui rallonge les trajets et les coûts. Le **pont Sénégambie**, à Farafenni, ouvert à la circulation en 2019, a facilité ces échanges en supprimant le passage par bac.",
+              "Le Sénégal est aussi éloigné du centre de l’Afrique et des grands marchés asiatiques, et il partage avec ses voisins des frontières souvent longues et difficiles à surveiller. Il doit donc coopérer avec eux dans le cadre de la **CEDEAO**, qui facilite la circulation des personnes et des biens, et de l’**OMVS**, qui gère le fleuve Sénégal avec le Mali, la Mauritanie et la Guinée."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une distance sur une carte",
+                "enonce": "Sur une carte à l’échelle 1/5 000 000, deux villes sont distantes de 6 cm. Quelle est la distance réelle ?",
+                "etapes": [
+                  "On multiplie la distance mesurée par le dénominateur de l’échelle : $6 \\times 5\\,000\\,000 = 30\\,000\\,000$ cm.",
+                  "On convertit : $30\\,000\\,000 \\text{ cm} = 300 \\text{ km}$."
+                ],
+                "conclusion": "Les deux villes sont distantes de 300 km environ."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Lire des coordonnées",
+        "enonce": "Le Sénégal est situé entre 12°18′ et 16°41′ de latitude Nord et entre 11°21′ et 17°32′ de longitude Ouest. Dans quel hémisphère se trouve-t-il et pourquoi dit-on qu’il est intertropical ?",
+        "corrige_etapes": [
+          "La latitude est Nord : le Sénégal est dans l’hémisphère Nord.",
+          "La longitude est Ouest : il est à l’ouest du méridien de Greenwich.",
+          "Il est situé entre l’équateur et le tropique du Cancer, donc dans la zone intertropicale, chaude toute l’année."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer les voisins",
+        "enonce": "Citez les cinq pays qui ont une frontière terrestre avec le Sénégal en indiquant leur position.",
+        "corrige_etapes": [
+          "La Mauritanie est au nord et le Mali à l’est.",
+          "La Guinée (Conakry) et la Guinée-Bissau sont au sud.",
+          "La Gambie, enclavée, forme une bande étroite le long du fleuve Gambie, au sud du pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer avec l’échelle",
+        "enonce": "Sur une carte à l’échelle 1/2 000 000, Dakar et Thiès sont distantes de 3,5 cm. Quelle est la distance réelle en kilomètres ?",
+        "corrige_etapes": [
+          "On multiplie : $3{,}5 \\times 2\\,000\\,000 = 7\\,000\\,000$ cm.",
+          "On convertit : $7\\,000\\,000 \\text{ cm} = 70$ km.",
+          "La distance réelle entre Dakar et Thiès est donc d’environ 70 km."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Qu’est-ce qu’un finistère ?",
+        "enonce": "Expliquez pourquoi le Sénégal est qualifié de finistère ouest-africain et quel avantage cela procure.",
+        "corrige_etapes": [
+          "Un finistère est un territoire situé à l’extrémité d’un continent et tourné vers la mer ; la pointe des Almadies est le point le plus occidental de l’Afrique.",
+          "Cette position rapproche le Sénégal de l’Europe et de l’Amérique.",
+          "Elle fait de Dakar un carrefour maritime et aérien, utile au commerce du pays et de ses voisins enclavés comme le Mali."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les effets de l’enclave gambienne",
+        "enonce": "Expliquez les difficultés que pose la Gambie pour aller de Dakar à Ziguinchor, puis une solution.",
+        "corrige_etapes": [
+          "La Gambie sépare presque entièrement la Casamance du reste du Sénégal ; il faut traverser une frontière et le fleuve Gambie.",
+          "Les trajets sont plus longs et plus coûteux, surtout à cause des attentes et du passage par bac.",
+          "Le pont Sénégambie à Farafenni, ainsi que la voie maritime Dakar–Ziguinchor, réduisent ces contraintes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter la situation du Sénégal",
+        "enonce": "Sujet : présentez la situation géographique du Sénégal puis montrez les atouts et les contraintes de cette position.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal est situé à l’extrême ouest de l’Afrique, entre 12°18′ et 16°41′ de latitude Nord et entre 11°21′ et 17°32′ de longitude Ouest.",
+          "Première partie : il couvre 196 722 km², ouvre sur l’océan Atlantique par 700 km de côtes et partage ses frontières avec la Mauritanie, le Mali, la Guinée, la Guinée-Bissau et la Gambie.",
+          "Deuxième partie : les atouts sont la proximité de l’Europe et de l’Amérique, le rôle de carrefour de Dakar et le débouché offert au Mali.",
+          "Troisième partie : les contraintes sont l’enclave gambienne, qui complique les liaisons avec la Casamance, et l’éloignement de certains marchés.",
+          "Conclusion : cette position fait du Sénégal une porte de l’Afrique de l’Ouest, qui doit coopérer avec ses voisins."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la superficie du Sénégal ?",
+        "options": [
+          "196 722 km²",
+          "1 967 km²",
+          "19 672 km²",
+          "2 000 000 km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 197 000 km²."
+      },
+      {
+        "question": "Quel est le point le plus occidental de l’Afrique continentale ?",
+        "options": [
+          "La pointe des Almadies",
+          "Le Lac Rose",
+          "La Casamance",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Dakar, sur la presqu’île du Cap-Vert."
+      },
+      {
+        "question": "Combien de pays ont une frontière terrestre avec le Sénégal ?",
+        "options": [
+          "Cinq",
+          "Deux",
+          "Sept",
+          "Trois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mauritanie, Mali, Guinée, Guinée-Bissau et Gambie."
+      },
+      {
+        "question": "Quelle est la longueur approximative du littoral sénégalais ?",
+        "options": [
+          "700 km",
+          "70 km",
+          "7 000 km",
+          "250 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 700 km sur l’Atlantique."
+      },
+      {
+        "question": "Quel pays est enclavé dans le Sénégal ?",
+        "options": [
+          "La Gambie",
+          "Le Mali",
+          "La Guinée",
+          "La Mauritanie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle suit le fleuve Gambie."
+      },
+      {
+        "question": "Quelle frontière est formée par le fleuve Sénégal ?",
+        "options": [
+          "Celle avec la Mauritanie",
+          "Celle avec la Guinée",
+          "Celle avec la Gambie",
+          "Celle avec le Mali seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fleuve sépare le nord du Sénégal de la Mauritanie."
+      },
+      {
+        "question": "Que mesure la latitude ?",
+        "options": [
+          "La distance à l’équateur",
+          "La distance à Greenwich",
+          "L’altitude",
+          "La température"
+        ],
+        "correctIndex": 0,
+        "explanation": "En degrés, vers le nord ou le sud."
+      },
+      {
+        "question": "Dans quelle zone se trouve le Sénégal ?",
+        "options": [
+          "La zone intertropicale",
+          "La zone polaire",
+          "La zone tempérée",
+          "La zone australe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre l’équateur et le tropique du Cancer."
+      },
+      {
+        "question": "Que signifie « finistère » ?",
+        "options": [
+          "Extrémité de terre tournée vers la mer",
+          "Montagne élevée",
+          "Désert très sec",
+          "Grande forêt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Sénégal est le finistère de l’Afrique."
+      },
+      {
+        "question": "Quel pays utilise le port de Dakar comme débouché ?",
+        "options": [
+          "Le Mali",
+          "Le Maroc",
+          "L’Égypte",
+          "L’Algérie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Mali n’a pas d’accès à la mer."
+      },
+      {
+        "question": "Quelle difficulté crée l’enclave gambienne ?",
+        "options": [
+          "Elle complique les liaisons avec la Casamance",
+          "Elle supprime la côte",
+          "Elle crée un désert",
+          "Elle réduit la pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle sépare presque la Casamance du reste du pays."
+      }
+    ],
+    "fiche_memo": [
+      "Le Sénégal est à l’extrême ouest de l’Afrique, entre 12°18′ et 16°41′ de latitude Nord et entre 11°21′ et 17°32′ de longitude Ouest.",
+      "Superficie : 196 722 km² ; littoral atlantique : environ 700 km.",
+      "Cinq voisins : Mauritanie, Mali, Guinée, Guinée-Bissau et Gambie (enclave).",
+      "La pointe des Almadies, à Dakar, est le point le plus occidental du continent.",
+      "Atouts : carrefour maritime et aérien, débouché du Mali.",
+      "Contrainte : l’enclave gambienne gêne les liaisons avec la Casamance."
+    ],
+    "lexique": [
+      {
+        "terme": "Latitude",
+        "definition": "Distance à l’équateur mesurée en degrés."
+      },
+      {
+        "terme": "Longitude",
+        "definition": "Distance au méridien de Greenwich mesurée en degrés."
+      },
+      {
+        "terme": "Finistère",
+        "definition": "Extrémité d’un continent avancée dans la mer."
+      },
+      {
+        "terme": "Enclave",
+        "definition": "Territoire entouré par un autre pays."
+      },
+      {
+        "terme": "Intertropical",
+        "definition": "Situé entre les deux tropiques."
+      },
+      {
+        "terme": "Littoral",
+        "definition": "Zone de contact entre la terre et la mer."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une distance sur la carte et la distance réelle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle est la superficie du Sénégal ?",
+        "back": "196 722 km²."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel est le point le plus occidental de l’Afrique ?",
+        "back": "La pointe des Almadies."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la latitude ?",
+        "back": "La distance à l’équateur, en degrés."
+      },
+      {
+        "tag": "Voisins",
+        "front": "Combien de pays voisins le Sénégal a-t-il ?",
+        "back": "Cinq, dont la Gambie enclavée."
+      },
+      {
+        "tag": "Atout",
+        "front": "Citez un atout de la position du Sénégal.",
+        "back": "Carrefour entre l’Afrique, l’Europe et l’Amérique."
+      },
+      {
+        "tag": "Contrainte",
+        "front": "Quelle est la gêne causée par la Gambie ?",
+        "back": "Elle complique les liaisons avec la Casamance."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Situer le Sénégal en Afrique de l’Ouest et sur le globe grâce aux coordonnées géographiques, citer ses voisins et l’enclave gambienne, puis expliquer les atouts et les contraintes de sa position de finistère.",
+    "schemas": [
+      {
+        "id": "5e-geo-01-voisins",
+        "titre": "Schéma : le Sénégal et ses voisins",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de position du Sénégal : océan Atlantique à l’ouest, Mauritanie au nord, Mali à l’est, Guinée et Guinée-Bissau au sud, Gambie enclavée dans le sud du pays\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sénégal et ses voisins</text>\n  <rect x=\"20\" y=\"40\" width=\"130\" height=\"250\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"85\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Océan</text><text x=\"85\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Atlantique</text><text x=\"85\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">700 km de côtes</text>\n  <rect x=\"170\" y=\"40\" width=\"380\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">MAURITANIE</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">frontière : fleuve Sénégal</text>\n  <rect x=\"170\" y=\"105\" width=\"280\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"310\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">SÉNÉGAL</text><text x=\"310\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">196 722 km²</text><text x=\"310\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Capitale : Dakar</text><text x=\"310\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entre 12°18′ et 16°41′ de latitude Nord</text>\n  <rect x=\"460\" y=\"105\" width=\"90\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"505\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">MALI</text><text x=\"505\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à l’est</text>\n  <rect x=\"215\" y=\"184\" width=\"190\" height=\"24\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"310\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">GAMBIE (enclave)</text>\n  <rect x=\"170\" y=\"235\" width=\"140\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">GUINÉE-BISSAU</text><text x=\"240\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au sud-ouest</text>\n  <rect x=\"320\" y=\"235\" width=\"230\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"435\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">GUINÉE (Conakry)</text><text x=\"435\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au sud-est</text>\n  <rect x=\"570\" y=\"40\" width=\"130\" height=\"250\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"635\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Reste de</text><text x=\"635\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">l’Afrique</text><text x=\"635\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahel et golfe</text><text x=\"635\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Guinée</text>\n  <text x=\"360\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Finistère de l’Afrique : la pointe des Almadies est le point le plus à l’ouest du continent</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À l’ouest, l’océan Atlantique et 700 km de côtes."
+          },
+          {
+            "num": 2,
+            "label": "Au nord la Mauritanie, à l’est le Mali, au sud la Guinée et la Guinée-Bissau."
+          },
+          {
+            "num": 3,
+            "label": "La Gambie est enclavée dans le territoire sénégalais."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-02-structure-geologique",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 2,
+    "titre_chapitre": "La structure géologique",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer le bassin sédimentaire et le socle ancien du Sénégal.",
+      "Localiser les formations volcaniques de la presqu’île du Cap-Vert (Mamelles, Gorée).",
+      "Relier la structure géologique aux ressources minières : phosphates, calcaire, or, fer.",
+      "Lire une coupe géologique simple."
+    ],
+    "prerequis": [
+      "Localiser le Sénégal et ses régions.",
+      "Connaître les mots roche, sable et argile.",
+      "Lire un schéma."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quelle région du Sénégal trouve-t-on de l’or ?",
+        "options": [
+          "Kédougou",
+          "Saint-Louis",
+          "Louga",
+          "Fatick"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’or se trouve dans le Sud-Est, à Sabodala près de Kédougou."
+      },
+      {
+        "question": "Quelle roche noire forme les Mamelles ?",
+        "options": [
+          "Le basalte",
+          "Le sable",
+          "La craie",
+          "Le sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le basalte est une roche volcanique."
+      },
+      {
+        "question": "Quel minerai est extrait à Taïba ?",
+        "options": [
+          "Le phosphate",
+          "Le diamant",
+          "Le charbon",
+          "L’étain"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les phosphates de Taïba servent à fabriquer des engrais."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le bassin sédimentaire : plus de 80 % du territoire",
+        "introduction": [
+          "Sous nos pieds, le sol est formé de roches qui se sont constituées très lentement, sur des centaines de millions d’années. La **géologie** étudie ces roches. Au Sénégal, trois grands ensembles s’opposent : un vaste bassin sédimentaire, un socle ancien et quelques volcans."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Comment se forme un bassin sédimentaire",
+            "contenu": [
+              "Un **bassin sédimentaire** est une vaste cuvette où s’accumulent, couche après couche, des **sédiments** : sables, argiles, débris de coquillages et d’animaux marins. Avec le temps, la pression transforme ces dépôts en roches : grès, argiles compactes, calcaires, phosphates. Au Sénégal, ces dépôts datent des ères **secondaire** et **tertiaire**, quand la mer recouvrait une grande partie du territoire.",
+              "La plus grande partie du pays, soit plus de **80 %** du territoire, appartient au **bassin sénégalo-mauritanien**. Il couvre l’ouest, le nord et le centre : Saint-Louis, Louga, Thiès, Diourbel, Kaolack, Fatick et la Casamance en font partie. Comme ces roches sont tendres, le relief y est plat.",
+              "Pour s’en rendre compte, il suffit de voyager en car de Dakar à Kaolack ou à Louga : pendant des heures, la route traverse une plaine sans la moindre colline. Les couches de sable et d’argile sont restées presque horizontales, et l’eau de pluie comme le vent n’y trouvent aucun obstacle. C’est aussi ce qui explique que les sols du centre soient souvent sableux et faciles à labourer, mais pauvres en éléments nutritifs."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les ressources du bassin",
+            "contenu": [
+              "Le bassin sédimentaire renferme des ressources importantes. Les **phosphates** de Taïba, de Lam-Lam et de Matam servent à fabriquer des engrais pour l’agriculture ; ils sont exportés par le port de Dakar. Le **calcaire** de Bargny et de Rufisque est transformé en **ciment** dans les cimenteries proches de Dakar. On y trouve aussi des argiles, des sables et du **sel marin**, notamment autour du lac Retba et du Saloum.",
+              "Le bassin contient aussi de grandes **nappes d’eau souterraines**, comme la nappe du Maastrichtien, qui alimente de nombreux forages dans le centre du pays. Enfin, au large de Dakar, on a découvert du **pétrole** et du **gaz** dans les couches sédimentaires de l’océan : le champ de Sangomar produit du pétrole depuis 2024."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas roche sédimentaire et roche volcanique. Une roche sédimentaire se forme par accumulation de dépôts (sable, argile, calcaire) ; une roche volcanique naît du refroidissement du magma (basalte). Retenez aussi que les phosphates et le calcaire se trouvent dans le bassin sédimentaire de l’ouest, alors que l’or et le fer sont dans le socle du Sud-Est. Un schéma de coupe se lit toujours de l’ouest vers l’est."
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-02-ensembles"
+        ]
+      },
+      {
+        "titre": "Le socle ancien du Sud-Est",
+        "introduction": [
+          "À l’autre bout du pays, la structure change complètement : on quitte le bassin sédimentaire pour entrer dans un vieux massif de roches dures."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un très vieux socle",
+            "contenu": [
+              "Au sud-est, dans la région de **Kédougou** et dans une partie de **Tambacounda**, affleure le **socle précambrien**, l’une des plus anciennes formations de la Terre, vieille de plus de 500 millions d’années. Il est formé de roches **dures** et cristallines : granites, schistes, quartzites et marbres. Ces roches résistent à l’érosion mieux que les sables du bassin, ce qui explique que les seules collines du pays se trouvent dans cette région.",
+              "Ce socle appartient à un grand ensemble ouest-africain qui s’étend en Guinée et au Mali, d’où viennent aussi le fleuve Sénégal et le fleuve Gambie. Il prolonge les montagnes du Fouta-Djalon.",
+              "Pour un élève de Dakar, le contraste est frappant : à Kédougou, la route monte et descend entre des collines couvertes de savane, et les cours d’eau coulent dans des vallées encaissées, alors que dans le reste du pays les fleuves s’étalent lentement dans une plaine. Cette différence tient uniquement à la nature de la roche qui se trouve sous la végétation."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des minerais précieux",
+            "contenu": [
+              "Les roches anciennes contiennent des **minerais métalliques**. On y exploite l’**or** à **Sabodala** et à Mako, près de Kédougou, et on y a découvert d’importants gisements de **fer** dans la vallée de la **Falémé**, à l’est. Le **marbre** de la région sert aussi dans la construction. Ces ressources font du Sud-Est une région d’avenir pour l’économie sénégalaise, même si elle reste encore éloignée des grands centres.",
+              "L’exploitation de l’or crée des emplois pour les jeunes de Kédougou et rapporte des recettes à l’État, mais elle pose aussi des problèmes : pollution des cours d’eau par les produits utilisés pour séparer le métal, orpaillage non contrôlé dans les villages, et risque de voir disparaître des terres cultivables. Le minerai de fer de la Falémé, lui, doit encore être transporté sur de longues distances jusqu’à la côte, ce qui suppose de construire une voie ferrée ou une route adaptée."
+            ],
+            "tableau": {
+              "titre": "Géologie et ressources",
+              "headers": [
+                "Ensemble",
+                "Roches",
+                "Localisation",
+                "Ressources"
+              ],
+              "rows": [
+                [
+                  "Bassin sédimentaire",
+                  "Sables, grès, argiles, calcaires",
+                  "Ouest, nord et centre",
+                  "Phosphates, calcaire, eau, pétrole et gaz"
+                ],
+                [
+                  "Socle ancien",
+                  "Granites, schistes, marbres",
+                  "Kédougou, Tambacounda",
+                  "Or, fer, marbre"
+                ],
+                [
+                  "Formations volcaniques",
+                  "Basalte",
+                  "Cap-Vert, Gorée",
+                  "Pierres de construction, sites touristiques"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Le volcanisme du Cap-Vert",
+        "introduction": [
+          "À l’extrême ouest, un troisième ensemble, plus petit mais très visible, rompt avec la platitude du bassin sédimentaire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Des volcans éteints sur la côte",
+            "contenu": [
+              "À l’époque tertiaire et au début du quaternaire, des **éruptions volcaniques** ont fait remonter du magma à la surface de la presqu’île du Cap-Vert. En refroidissant, il a formé une roche noire, le **basalte**. On le voit aux **Mamelles**, deux collines de Dakar qui culminent à environ 105 mètres, au **cap Manuel**, à l’**île de Gorée** et aux **îles de la Madeleine**.",
+              "Ces volcans sont aujourd’hui **éteints** : il n’y a aucun risque d’éruption. Le basalte noir donne aux falaises de Gorée et de la corniche ouest leur aspect sombre, que l’on remarque surtout en bord de mer."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un patrimoine à protéger",
+            "contenu": [
+              "Les sites volcaniques sont des lieux touristiques et de loisirs : le phare des Mamelles, la plage de Ngor, la corniche de Dakar. Ils sont aussi menacés par l’urbanisation rapide qui grignote les collines et le littoral. La protection de ces espaces et de leurs paysages est un enjeu pour la ville de Dakar."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une proportion",
+                "enonce": "Le bassin sédimentaire occupe 80 % d’un territoire de 196 722 km². Quelle superficie couvre-t-il environ ?",
+                "etapes": [
+                  "On calcule : $196\\,722 \\times 0{,}8 \\approx 157\\,378$ km²."
+                ],
+                "conclusion": "Le bassin sédimentaire couvre environ 157 000 km², soit plus des trois quarts du pays."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer roche et ensemble",
+        "enonce": "Associez chaque roche à l’ensemble géologique où on la trouve : basalte, phosphate, granite.",
+        "corrige_etapes": [
+          "Le basalte se trouve dans les formations volcaniques du Cap-Vert, aux Mamelles et à Gorée.",
+          "Le phosphate appartient au bassin sédimentaire, par exemple à Taïba.",
+          "Le granite appartient au socle ancien du Sud-Est, vers Kédougou."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Localiser des ressources",
+        "enonce": "Où trouve-t-on au Sénégal l’or, le calcaire et le fer ?",
+        "corrige_etapes": [
+          "L’or se trouve à Sabodala, près de Kédougou, dans le socle ancien du Sud-Est.",
+          "Le calcaire se trouve dans le bassin sédimentaire, à Bargny et à Rufisque, près de Dakar.",
+          "Le fer se trouve dans la vallée de la Falémé, à l’est du pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une superficie",
+        "enonce": "Le socle ancien couvre environ 10 % du Sénégal. Calculez sa superficie sachant que le pays couvre 196 722 km².",
+        "corrige_etapes": [
+          "On calcule 10 % de 196 722 : $196\\,722 \\times 0{,}1 \\approx 19\\,672$ km².",
+          "Le socle ancien occupe donc environ 19 700 km².",
+          "C’est une petite partie du territoire, mais elle est riche en minerais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi des collines au Sud-Est ?",
+        "enonce": "Expliquez pourquoi les seules collines du Sénégal se trouvent dans le Sud-Est.",
+        "corrige_etapes": [
+          "Le Sud-Est repose sur un socle ancien de roches dures (granites, schistes, quartzites).",
+          "Ces roches résistent mieux à l’érosion que les sables et les argiles du bassin sédimentaire.",
+          "Elles forment donc des reliefs, alors que le reste du pays est plat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les atouts du bassin sédimentaire",
+        "enonce": "Montrez que le bassin sédimentaire est important pour l’économie sénégalaise.",
+        "corrige_etapes": [
+          "Il contient des phosphates, utilisés pour les engrais, et du calcaire, utilisé pour le ciment.",
+          "Il renferme des nappes d’eau souterraines qui alimentent les villages et les villes.",
+          "Il abrite aussi du pétrole et du gaz au large, comme à Sangomar, ce qui ouvre de nouvelles perspectives économiques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La géologie du Sénégal",
+        "enonce": "Sujet : présentez la structure géologique du Sénégal et montrez comment elle explique la répartition des ressources minières.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal comprend trois ensembles géologiques : un bassin sédimentaire, un socle ancien et des formations volcaniques.",
+          "Première partie : le bassin sédimentaire couvre plus de 80 % du territoire ; il contient des phosphates, du calcaire, de l’eau souterraine, du pétrole et du gaz.",
+          "Deuxième partie : le socle ancien du Sud-Est, vers Kédougou, est composé de roches dures et contient de l’or, du fer et du marbre.",
+          "Troisième partie : à l’ouest, les volcans éteints du Cap-Vert (Mamelles, Gorée) forment des collines de basalte.",
+          "Conclusion : la géologie explique le relief et la répartition des ressources, avec des minerais métalliques dans l’est et des matériaux de construction dans l’ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel ensemble géologique couvre plus de 80 % du Sénégal ?",
+        "options": [
+          "Le bassin sédimentaire",
+          "Le socle ancien",
+          "Les volcans",
+          "Les glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le bassin sénégalo-mauritanien."
+      },
+      {
+        "question": "Où se trouve le socle ancien ?",
+        "options": [
+          "Dans le Sud-Est",
+          "À Saint-Louis",
+          "À Dakar",
+          "Dans le Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Kédougou et de Tambacounda."
+      },
+      {
+        "question": "Quelle roche forme les Mamelles ?",
+        "options": [
+          "Le basalte",
+          "Le calcaire",
+          "Le sable",
+          "L’argile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Roche volcanique noire."
+      },
+      {
+        "question": "Où est exploité l’or au Sénégal ?",
+        "options": [
+          "À Sabodala",
+          "À Taïba",
+          "À Bargny",
+          "À Richard-Toll"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Kédougou."
+      },
+      {
+        "question": "À quoi servent les phosphates ?",
+        "options": [
+          "À fabriquer des engrais",
+          "À fabriquer du verre",
+          "À produire de l’électricité",
+          "À construire des bateaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils enrichissent les sols."
+      },
+      {
+        "question": "Quelle ressource est extraite à Bargny ?",
+        "options": [
+          "Le calcaire",
+          "L’or",
+          "Le fer",
+          "Le charbon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Utilisé pour le ciment."
+      },
+      {
+        "question": "Quel fleuve est lié aux gisements de fer ?",
+        "options": [
+          "La Falémé",
+          "La Casamance",
+          "Le Saloum",
+          "Le Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Affluent du fleuve Sénégal."
+      },
+      {
+        "question": "Que signifie « précambrien » ?",
+        "options": [
+          "Très ancien",
+          "Très récent",
+          "Très humide",
+          "Très salé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de 500 millions d’années."
+      },
+      {
+        "question": "Les volcans du Cap-Vert sont-ils actifs ?",
+        "options": [
+          "Non, ils sont éteints",
+          "Oui, ils sont actifs",
+          "Oui, chaque année",
+          "On ne sait pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aucune éruption n’est à craindre."
+      },
+      {
+        "question": "Que contient la nappe du Maastrichtien ?",
+        "options": [
+          "De l’eau souterraine",
+          "Du pétrole",
+          "De l’or",
+          "Du sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle alimente de nombreux forages."
+      },
+      {
+        "question": "Quel champ pétrolier est situé au large de Dakar ?",
+        "options": [
+          "Sangomar",
+          "Taïba",
+          "Sabodala",
+          "Diama"
+        ],
+        "correctIndex": 0,
+        "explanation": "Production commencée en 2024."
+      }
+    ],
+    "fiche_memo": [
+      "Trois ensembles : bassin sédimentaire (plus de 80 %), socle ancien du Sud-Est, formations volcaniques du Cap-Vert.",
+      "Le bassin contient phosphates, calcaire, eau souterraine, pétrole et gaz.",
+      "Le socle de Kédougou contient de l’or (Sabodala), du fer (Falémé) et du marbre.",
+      "Les Mamelles, Gorée et le cap Manuel sont en basalte volcanique.",
+      "Les roches dures du socle forment les rares collines du pays.",
+      "Ressources de l’ouest : matériaux de construction ; ressources de l’est : métaux."
+    ],
+    "lexique": [
+      {
+        "terme": "Bassin sédimentaire",
+        "definition": "Grande cuvette remplie de dépôts devenus des roches."
+      },
+      {
+        "terme": "Socle",
+        "definition": "Ensemble très ancien de roches dures et cristallines."
+      },
+      {
+        "terme": "Basalte",
+        "definition": "Roche volcanique noire."
+      },
+      {
+        "terme": "Phosphate",
+        "definition": "Roche qui sert à fabriquer des engrais."
+      },
+      {
+        "terme": "Sédiment",
+        "definition": "Dépôt de sable, d’argile ou de débris qui forme les roches."
+      },
+      {
+        "terme": "Nappe phréatique",
+        "definition": "Réserve d’eau souterraine."
+      },
+      {
+        "terme": "Minerai",
+        "definition": "Roche contenant un métal exploitable."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle part du Sénégal appartient au bassin sédimentaire ?",
+        "back": "Plus de 80 %."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où trouve-t-on le socle ancien ?",
+        "back": "Dans le Sud-Est, vers Kédougou."
+      },
+      {
+        "tag": "Roche",
+        "front": "Quelle roche volcanique forme les Mamelles ?",
+        "back": "Le basalte."
+      },
+      {
+        "tag": "Ressource",
+        "front": "Citez deux ressources du bassin.",
+        "back": "Phosphates et calcaire."
+      },
+      {
+        "tag": "Ressource",
+        "front": "Citez deux ressources du socle.",
+        "back": "L’or et le fer."
+      },
+      {
+        "tag": "Site",
+        "front": "Où se trouve l’or de Sabodala ?",
+        "back": "Près de Kédougou."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Distinguer les trois ensembles géologiques du Sénégal (bassin sédimentaire, socle ancien du Sud-Est, formations volcaniques du Cap-Vert) et relier chacun d’eux aux ressources du sous-sol : phosphates, calcaire, or, fer et hydrocarbures.",
+    "schemas": [
+      {
+        "id": "5e-geo-02-ensembles",
+        "titre": "Schéma : les trois ensembles géologiques",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique de la structure géologique du Sénégal de l’ouest vers l’est : volcans du Cap-Vert, grand bassin sédimentaire, socle ancien du Sud-Est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les trois ensembles géologiques du Sénégal</text>\n  <rect x=\"15\" y=\"45\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">OUEST</text><text x=\"75\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cap-Vert</text><text x=\"75\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">roches</text><text x=\"75\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">volcaniques</text><text x=\"75\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">basalte noir</text><text x=\"75\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mamelles, Gorée</text>\n  <rect x=\"155\" y=\"45\" width=\"400\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CENTRE ET NORD</text><text x=\"355\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bassin sédimentaire</text><text x=\"355\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sables, grès, argiles, calcaires, phosphates</text><text x=\"355\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus de 80 % du territoire</text><text x=\"355\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ressources : phosphates, calcaire, eau souterraine</text><text x=\"355\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pétrole et gaz au large (Sangomar)</text>\n  <rect x=\"575\" y=\"45\" width=\"130\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"640\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SUD-EST</text><text x=\"640\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Socle ancien</text><text x=\"640\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">roches dures</text><text x=\"640\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">granites, schistes,</text><text x=\"640\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">marbre</text><text x=\"640\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Or, fer</text>\n  <rect x=\"15\" y=\"215\" width=\"690\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ère primaire (socle) → ère secondaire et tertiaire (bassin) → ère quaternaire (volcans)</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plus la roche est ancienne et dure, plus elle contient de minerais métalliques</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À l’ouest, des formations volcaniques en basalte (Mamelles, Gorée)."
+          },
+          {
+            "num": 2,
+            "label": "Au centre et au nord, le bassin sédimentaire, qui occupe plus de 80 % du pays."
+          },
+          {
+            "num": 3,
+            "label": "Au sud-est, le socle ancien riche en or et en fer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-03-relief",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Le relief",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi le relief du Sénégal est surtout plat.",
+      "Localiser les principales hauteurs : falaise de Thiès, Mamelles, collines du Sud-Est.",
+      "Distinguer les côtes sableuses, rocheuses et à rias.",
+      "Lire un profil de relief."
+    ],
+    "prerequis": [
+      "Connaître la structure géologique du Sénégal.",
+      "Savoir lire une altitude en mètres.",
+      "Localiser Dakar, Thiès et Kédougou."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est l’altitude de la majeure partie du Sénégal ?",
+        "options": [
+          "Moins de 50 mètres",
+          "Plus de 500 mètres",
+          "Plus de 1 000 mètres",
+          "Plus de 2 000 mètres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 75 % du pays est situé sous 50 mètres."
+      },
+      {
+        "question": "Où se trouvent les plus hautes collines du pays ?",
+        "options": [
+          "Dans le Sud-Est",
+          "Au nord",
+          "À Dakar",
+          "À Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Kédougou, au contact du Fouta-Djalon."
+      },
+      {
+        "question": "Quelle est la roche des Mamelles ?",
+        "options": [
+          "Le basalte",
+          "Le sable",
+          "Le granite",
+          "Le sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Mamelles sont d’origine volcanique."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un pays de plaines",
+        "introduction": [
+          "Le **relief** désigne l’ensemble des formes de la surface terrestre : plaines, plateaux, collines, montagnes. Quand on voyage au Sénégal, on est frappé par la platitude du paysage : l’horizon est large et dégagé presque partout. Pour comprendre pourquoi, il faut se souvenir de la structure géologique étudiée au chapitre précédent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une grande plaine sédimentaire",
+            "contenu": [
+              "Environ **75 %** du territoire se trouve à moins de **50 mètres** d’altitude. Cette grande **plaine** correspond au bassin sédimentaire : les couches de sables et d’argiles, très tendres, ont été nivelées par l’érosion pendant des millions d’années. De Saint-Louis à Kaolack, de Louga à Fatick, aucune montagne ne vient rompre la monotonie du paysage.",
+              "Cette platitude a des conséquences très concrètes. Les eaux de pluie s’écoulent lentement et stagnent facilement : c’est pourquoi de nombreux quartiers de Dakar, de Pikine ou de Guédiawaye sont inondés pendant l’hivernage. Les fleuves ont un cours paresseux et dessinent de grands méandres, comme le fleuve Sénégal dans sa basse vallée. Enfin, la plaine facilite les routes et les cultures, car les terrains sont faciles à aménager."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les rares hauteurs de l’ouest",
+            "contenu": [
+              "Quelques reliefs seulement rompent cette platitude à l’ouest. La **falaise de Thiès** est un rebord de plateau qui domine la plaine d’une centaine de mètres, vers 105 mètres d’altitude ; elle s’étire sur plusieurs dizaines de kilomètres et sépare le plateau de Thiès de la plaine qui descend vers la côte. Les **Mamelles**, près de Dakar, sont deux collines volcaniques d’environ 105 mètres, couronnées par un phare et un monument célèbre : le monument de la Renaissance africaine.",
+              "À l’ouest toujours, la presqu’île du Cap-Vert possède aussi quelques buttes basaltiques, comme celles de Ouakam ou de Gorée, mais elles restent modestes. Les **dunes** de la Grande Côte atteignent parfois plusieurs dizaines de mètres et sont mobiles : le vent les déplace et peut menacer les cultures de la zone des Niayes."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-03-profil"
+        ]
+      },
+      {
+        "titre": "Les hauteurs du Sud-Est",
+        "introduction": [
+          "Si l’on veut voir des collines, il faut aller à l’autre bout du pays : c’est là que le relief s’élève réellement, grâce à la présence du vieux socle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les contreforts du Fouta-Djalon",
+            "contenu": [
+              "Dans la région de **Kédougou**, le relief devient accidenté. Ce sont les derniers **contreforts du Fouta-Djalon**, un grand massif de Guinée où naissent plusieurs fleuves de l’Afrique de l’Ouest, dont le Sénégal et la Gambie. On y rencontre des collines, des plateaux gréseux et des vallées profondes, avec des altitudes qui dépassent 300 mètres dans de nombreux endroits.",
+              "Les **collines Bassari**, autour de Salémata et de Kédougou, sont habitées par les peuples Bassari, Bédik et Peul, qui ont su adapter leur habitat et leurs cultures à ce relief de pentes. Le **point culminant** du Sénégal, d’environ **581 mètres**, se situe près du village de Nepen Diakha, dans cette région. Cela reste modeste comparé au mont Nimba ou aux montagnes de Guinée, mais c’est tout de même cinq fois plus haut que la falaise de Thiès."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pourquoi un relief si inégal ?",
+            "contenu": [
+              "La différence entre l’ouest plat et le sud-est accidenté vient de la roche. Le **socle ancien** du Sud-Est, formé de roches dures, résiste à l’érosion et subsiste sous forme de collines. Le **bassin sédimentaire**, fait de roches tendres, a été aplani. Le relief est donc un reflet direct de la géologie."
+            ],
+            "tableau": {
+              "titre": "Les grands ensembles de relief",
+              "headers": [
+                "Ensemble",
+                "Localisation",
+                "Altitude",
+                "Caractère"
+              ],
+              "rows": [
+                [
+                  "Grande plaine",
+                  "Ouest, nord et centre",
+                  "Moins de 50 m (75 % du pays)",
+                  "Plate, inondable, cultivée"
+                ],
+                [
+                  "Falaise de Thiès",
+                  "Thiès",
+                  "Environ 105 m",
+                  "Rebord de plateau"
+                ],
+                [
+                  "Mamelles",
+                  "Dakar",
+                  "Environ 105 m",
+                  "Collines volcaniques"
+                ],
+                [
+                  "Collines du Sud-Est",
+                  "Kédougou, Salémata",
+                  "300 à 581 m",
+                  "Contreforts du Fouta-Djalon"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les côtes",
+        "introduction": [
+          "Le Sénégal possède plus de 700 kilomètres de côtes. Elles ne se ressemblent pas du nord au sud : on distingue plusieurs grands types."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les côtes sableuses, rocheuses et à rias",
+            "contenu": [
+              "Au nord, la **Grande Côte**, de Saint-Louis à Dakar, est une côte **basse et sableuse**, bordée de dunes et battue par de forts rouleaux ; la Langue de Barbarie, longue bande de sable qui sépare le fleuve de l’océan, en fait partie. Autour de Dakar, la presqu’île du Cap-Vert offre une côte **rocheuse**, faite de falaises de basalte et de petites baies comme Ngor ou Hann.",
+              "Au sud de Dakar, la **Petite Côte**, de Rufisque à Joal, est plus régulière, avec de longues plages de sable ; Mbour et Saly s’y sont développées grâce au tourisme. Plus au sud encore, dans le Sine-Saloum et en Casamance, la côte est découpée par des **rias** : ce sont d’anciennes vallées envahies par la mer, où l’eau de l’océan remonte loin dans les terres et où se développe la **mangrove**."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que le Sénégal est « montagneux » parce qu’il possède des collines. Retenez le chiffre clé : 75 % du pays est sous 50 mètres, et le point culminant ne dépasse pas 581 mètres. Ne confondez pas non plus les Mamelles (collines volcaniques près de Dakar) et la falaise de Thiès (rebord de plateau sédimentaire), qui ont à peu près la même hauteur mais pas la même origine. Pour décrire un relief, donnez toujours une altitude et une localisation."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un littoral précieux mais fragile",
+            "contenu": [
+              "Le littoral concentre la majorité des villes, des ports et des activités de pêche et de tourisme. Il est aussi menacé par l’**érosion côtière** : à Saint-Louis, Rufisque ou Saly, la mer avance et détruit des maisons, des routes et des plages. Les rias de la Casamance et du Saloum, elles, subissent la salinisation des terres : l’eau salée gagne les rizières. La protection du littoral est un enjeu majeur pour l’aménagement du pays."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Lire une altitude",
+                "enonce": "Les collines Bassari atteignent 581 mètres et la falaise de Thiès 105 mètres. Quelle est la différence d’altitude ?",
+                "etapes": [
+                  "On calcule : $581 - 105 = 476$ mètres."
+                ],
+                "conclusion": "Le point culminant est environ 476 mètres plus haut que la falaise de Thiès."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compléter un profil",
+        "enonce": "Citez trois reliefs du Sénégal, avec leur localisation et leur altitude approximative.",
+        "corrige_etapes": [
+          "La falaise de Thiès, à Thiès, domine la plaine vers 105 mètres d’altitude.",
+          "Les Mamelles, à Dakar, sont deux collines volcaniques d’environ 105 mètres.",
+          "Les collines du Sud-Est, près de Kédougou, atteignent 581 mètres au point culminant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Distinguer les côtes",
+        "enonce": "Associez chaque côte à son type : Grande Côte, côte du Cap-Vert, Casamance.",
+        "corrige_etapes": [
+          "La Grande Côte, de Saint-Louis à Dakar, est une côte basse et sableuse bordée de dunes.",
+          "La côte du Cap-Vert, autour de Dakar, est une côte rocheuse avec des falaises de basalte.",
+          "La Casamance présente une côte à rias, avec de la mangrove et de nombreux bras de mer."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une proportion",
+        "enonce": "Environ 75 % du Sénégal est situé sous 50 mètres d’altitude. Calculez cette superficie sachant que le pays couvre 196 722 km².",
+        "corrige_etapes": [
+          "On calcule 75 % de 196 722 : $196\\,722 \\times 0{,}75 \\approx 147\\,542$ km².",
+          "Environ 147 500 km² du pays se trouvent donc sous 50 mètres.",
+          "C’est l’immense majorité du territoire : le Sénégal est avant tout un pays de plaines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Plaine et inondations",
+        "enonce": "Expliquez pourquoi les inondations sont fréquentes pendant l’hivernage dans les banlieues de Dakar.",
+        "corrige_etapes": [
+          "Le relief est très plat : l’eau de pluie s’écoule mal vers l’océan et stagne dans les cuvettes.",
+          "Les sols sableux se saturent, et la nappe d’eau souterraine remonte à la surface.",
+          "L’urbanisation rapide, avec des constructions dans des zones basses, aggrave la situation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un Sud-Est plus élevé",
+        "enonce": "Expliquez pourquoi les collines du Sénégal se trouvent au Sud-Est et non à l’ouest.",
+        "corrige_etapes": [
+          "Le Sud-Est repose sur un socle ancien de roches dures, qui résiste à l’érosion.",
+          "Il se situe au contact du massif du Fouta-Djalon, en Guinée, dont il constitue les contreforts.",
+          "L’ouest, lui, est fait de roches sédimentaires tendres, qui ont été nivelées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le relief du Sénégal",
+        "enonce": "Sujet : décrivez le relief du Sénégal et montrez que les côtes sont très variées.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal est un pays de plaines, avec quelques hauteurs et plus de 700 km de côtes.",
+          "Première partie : 75 % du pays est sous 50 mètres ; la falaise de Thiès et les Mamelles culminent vers 105 mètres.",
+          "Deuxième partie : au Sud-Est, les contreforts du Fouta-Djalon atteignent 581 mètres près de Nepen Diakha.",
+          "Troisième partie : les côtes sont sableuses (Grande Côte), rocheuses (Cap-Vert) ou à rias (Sine-Saloum, Casamance).",
+          "Conclusion : le relief influence l’eau, les cultures, l’habitat et les risques d’inondation et d’érosion."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel pourcentage du Sénégal est sous 50 mètres ?",
+        "options": [
+          "Environ 75 %",
+          "Environ 10 %",
+          "Environ 30 %",
+          "Environ 50 %"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la grande plaine."
+      },
+      {
+        "question": "Quel est le point culminant du Sénégal ?",
+        "options": [
+          "Environ 581 m",
+          "Environ 105 m",
+          "Environ 1 500 m",
+          "Environ 3 000 m"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Nepen Diakha."
+      },
+      {
+        "question": "Où se trouvent les collines Bassari ?",
+        "options": [
+          "Près de Kédougou",
+          "Près de Saint-Louis",
+          "Près de Ziguinchor",
+          "Près de Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Sud-Est."
+      },
+      {
+        "question": "Quelle falaise domine la plaine à Thiès ?",
+        "options": [
+          "La falaise de Thiès",
+          "La falaise de Bandiagara",
+          "La falaise du Cap Manuel",
+          "La falaise de Hann"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 105 mètres."
+      },
+      {
+        "question": "Comment s’appelle la côte de Saint-Louis à Dakar ?",
+        "options": [
+          "La Grande Côte",
+          "La Petite Côte",
+          "La côte à rias",
+          "La côte rocheuse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est basse et sableuse."
+      },
+      {
+        "question": "Quelle côte est découpée par des rias ?",
+        "options": [
+          "La Casamance",
+          "La Grande Côte",
+          "La corniche de Dakar",
+          "La Langue de Barbarie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec de la mangrove."
+      },
+      {
+        "question": "Que sont les Mamelles ?",
+        "options": [
+          "Deux collines volcaniques",
+          "Deux îles",
+          "Deux fleuves",
+          "Deux villes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Dakar."
+      },
+      {
+        "question": "Pourquoi les inondations sont-elles fréquentes à Dakar ?",
+        "options": [
+          "Le relief est plat",
+          "Le relief est très élevé",
+          "Il n’y a pas de pluie",
+          "Il n’y a pas de nappe"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau s’écoule mal."
+      },
+      {
+        "question": "De quel massif les collines du Sud-Est sont-elles les contreforts ?",
+        "options": [
+          "Du Fouta-Djalon",
+          "De l’Atlas",
+          "De l’Aïr",
+          "Du Kilimandjaro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Massif de Guinée."
+      },
+      {
+        "question": "Quelle bande de sable sépare le fleuve de l’océan à Saint-Louis ?",
+        "options": [
+          "La Langue de Barbarie",
+          "La Petite Côte",
+          "Le cap Manuel",
+          "La Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur la Grande Côte."
+      },
+      {
+        "question": "Quel risque menace le littoral ?",
+        "options": [
+          "L’érosion côtière",
+          "Les glaciers",
+          "Les volcans actifs",
+          "Les avalanches"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Saint-Louis, Rufisque, Saly."
+      }
+    ],
+    "fiche_memo": [
+      "75 % du Sénégal est sous 50 mètres d’altitude : c’est un pays de plaines.",
+      "Hauteurs de l’ouest : falaise de Thiès et Mamelles, vers 105 mètres.",
+      "Hauteurs du Sud-Est : contreforts du Fouta-Djalon, point culminant vers 581 mètres.",
+      "Le relief reflète la géologie : roches tendres à l’ouest, roches dures au Sud-Est.",
+      "Côtes : sableuse (Grande Côte), rocheuse (Cap-Vert), régulière (Petite Côte), à rias (Sine-Saloum, Casamance).",
+      "Menaces : inondations dans la plaine, érosion côtière sur le littoral."
+    ],
+    "lexique": [
+      {
+        "terme": "Relief",
+        "definition": "Ensemble des formes de la surface de la Terre."
+      },
+      {
+        "terme": "Plaine",
+        "definition": "Étendue plate de basse altitude."
+      },
+      {
+        "terme": "Altitude",
+        "definition": "Hauteur d’un lieu au-dessus du niveau de la mer."
+      },
+      {
+        "terme": "Falaise",
+        "definition": "Rebord abrupt d’un plateau."
+      },
+      {
+        "terme": "Ria",
+        "definition": "Ancienne vallée envahie par la mer."
+      },
+      {
+        "terme": "Érosion",
+        "definition": "Usure des roches par l’eau, le vent ou la mer."
+      },
+      {
+        "terme": "Contrefort",
+        "definition": "Relief qui prolonge le pied d’un massif."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle part du Sénégal est sous 50 m ?",
+        "back": "Environ 75 %."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où est le point culminant ?",
+        "back": "Près de Nepen Diakha, vers 581 m."
+      },
+      {
+        "tag": "Colline",
+        "front": "Que sont les Mamelles ?",
+        "back": "Deux collines volcaniques près de Dakar."
+      },
+      {
+        "tag": "Côte",
+        "front": "Quelle côte relie Saint-Louis à Dakar ?",
+        "back": "La Grande Côte, basse et sableuse."
+      },
+      {
+        "tag": "Côte",
+        "front": "Quelle côte a des rias ?",
+        "back": "La Casamance et le Sine-Saloum."
+      },
+      {
+        "tag": "Risque",
+        "front": "Citez deux risques liés au relief et au littoral.",
+        "back": "Inondations et érosion côtière."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Décrire le relief du Sénégal, qui est un pays de plaines basses (75 % du territoire sous 50 mètres), repérer les rares hauteurs (falaise de Thiès, Mamelles, collines du Sud-Est) et distinguer les grands types de côtes.",
+    "schemas": [
+      {
+        "id": "5e-geo-03-profil",
+        "titre": "Schéma : profil du relief du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profil schématique du relief du Sénégal de l’ouest vers l’est : côte, plaine basse, falaise de Thiès, grande plaine, collines du Sud-Est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Profil du relief de l’ouest vers l’est (schéma, hauteurs non à l’échelle)</text>\n  <polyline points=\"30,200 120,198 180,190 215,150 250,185 420,188 560,186 620,150 660,100 700,125\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"30\" y1=\"205\" x2=\"700\" y2=\"205\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"75\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\">Océan</text>\n  <text x=\"75\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\">Atlantique</text>\n  <text x=\"215\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Falaise de</text>\n  <text x=\"215\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Thiès (105 m)</text>\n  <text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grande plaine</text>\n  <text x=\"400\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">moins de 50 m : 75 % du pays</text>\n  <text x=\"640\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Collines du Sud-Est</text>\n  <text x=\"640\" y=\"67\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">581 m au maximum</text>\n  <text x=\"130\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dakar</text>\n  <rect x=\"30\" y=\"255\" width=\"670\" height=\"30\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"365\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le relief monte de l’ouest vers l’est : la côte est basse, les hauteurs sont à l’extrême Sud-Est</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À l’ouest, la côte est basse ; Dakar est à quelques mètres d’altitude."
+          },
+          {
+            "num": 2,
+            "label": "Au centre, la falaise de Thiès domine la plaine d’environ 105 mètres."
+          },
+          {
+            "num": 3,
+            "label": "Au Sud-Est, les collines du Fouta-Djalon atteignent 581 mètres."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-04-climat",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Le climat",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer la saison sèche et l’hivernage.",
+      "Nommer les vents : alizé maritime, harmattan et mousson.",
+      "Expliquer la répartition des pluies du nord au sud.",
+      "Citer les risques climatiques : sécheresse et inondations."
+    ],
+    "prerequis": [
+      "Connaître la différence entre temps et climat.",
+      "Situer le Sénégal dans la zone tropicale.",
+      "Savoir lire un tableau de chiffres."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien de saisons le Sénégal a-t-il ?",
+        "options": [
+          "Deux",
+          "Quatre",
+          "Une",
+          "Six"
+        ],
+        "correctIndex": 0,
+        "explanation": "La saison sèche et la saison des pluies, appelée hivernage."
+      },
+      {
+        "question": "Quel vent chaud et sec vient du Sahara ?",
+        "options": [
+          "L’harmattan",
+          "La mousson",
+          "L’alizé maritime",
+          "Le mistral"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’harmattan souffle en saison sèche."
+      },
+      {
+        "question": "Où pleut-il le plus au Sénégal ?",
+        "options": [
+          "Au sud",
+          "Au nord",
+          "Au centre-nord",
+          "Au Sahara"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Casamance, les pluies dépassent 1 000 mm par an."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un climat tropical à deux saisons",
+        "introduction": [
+          "Le **climat** est l’ensemble des conditions de température, de pluie et de vent qu’on observe dans un lieu pendant de nombreuses années. Le **temps** désigne ce qu’il fait aujourd’hui. Le Sénégal est situé entre l’équateur et le tropique du Cancer : son climat est donc **tropical**, chaud toute l’année, avec une alternance très nette entre une saison sèche et une saison des pluies."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La saison sèche et l’hivernage",
+            "contenu": [
+              "La **saison sèche** dure environ de novembre à mai, soit sept mois : il ne pleut presque pas, le ciel est dégagé, la végétation se dessèche et les mares disparaissent. Les mois de décembre et janvier sont les plus frais, surtout sur la côte et la nuit, tandis que mars à mai sont très chauds dans l’intérieur du pays, où les températures dépassent souvent 40 °C à Matam ou à Tambacounda.",
+              "L’**hivernage** correspond à la saison des pluies : il dure de juin à octobre, avec un maximum en août et septembre. Les pluies tombent surtout sous forme d’**orages** violents, parfois en quelques heures. Le mot « hivernage » surprend : il n’a rien à voir avec l’hiver froid d’Europe. Au Sénégal, c’est la saison la plus chaude et humide, celle des semis de mil, d’arachide et de riz, et celle où les paysans travaillent leurs champs."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les trois vents du Sénégal",
+            "contenu": [
+              "Trois vents commandent le climat. L’**alizé maritime** est un vent frais et humide qui souffle de l’océan vers la côte, du nord-ouest vers le sud-est ; il adoucit les températures de Dakar, de Saint-Louis et de la Grande Côte, où l’on ne dépasse que rarement 30 °C. L’**harmattan** est un vent chaud, très sec et chargé de poussière qui vient du Sahara ; il souffle de novembre à mai, dessèche la peau et les sols, et donne un ciel voilé de brume.",
+              "La **mousson** est un vent humide qui vient de l’océan Atlantique, du sud-ouest vers l’intérieur, entre juin et octobre. Elle apporte l’humidité nécessaire aux nuages et aux orages. Quand la mousson est forte et arrive tôt, la saison des pluies est bonne ; quand elle est faible ou tardive, les récoltes sont menacées."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-04-saisons"
+        ]
+      },
+      {
+        "titre": "Des pluies qui augmentent du nord au sud",
+        "introduction": [
+          "Si les deux saisons sont les mêmes sur tout le territoire, la **quantité de pluie** varie beaucoup selon l’endroit où l’on se trouve : c’est elle qui décide de la végétation et des cultures possibles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Trois domaines climatiques",
+            "contenu": [
+              "Au nord, dans la vallée du fleuve et le Ferlo, le climat est **sahélien** : il tombe moins de 400 mm de pluie par an, répartis sur deux ou trois mois seulement. Au centre, dans le Bassin arachidier, le climat est **soudanien** : on reçoit entre 400 et 900 mm. Au sud, en Casamance et à Kédougou, le climat est **subguinéen** : les pluies dépassent 1 000 mm, parfois 1 500 mm, et la saison humide dure plus de cinq mois.",
+              "Sur la côte, entre Dakar et Saint-Louis, un climat **subcanarien** est influencé par l’alizé maritime : les températures sont plus douces et l’humidité de l’air plus grande, même si les pluies restent faibles."
+            ],
+            "tableau": {
+              "titre": "Les domaines climatiques du Sénégal",
+              "headers": [
+                "Domaine",
+                "Localisation",
+                "Pluie par an",
+                "Saison des pluies"
+              ],
+              "rows": [
+                [
+                  "Sahélien",
+                  "Nord : Podor, Matam, Ferlo",
+                  "Moins de 400 mm",
+                  "2 à 3 mois"
+                ],
+                [
+                  "Soudanien",
+                  "Centre : Kaolack, Tambacounda",
+                  "400 à 900 mm",
+                  "4 mois"
+                ],
+                [
+                  "Subguinéen",
+                  "Sud : Ziguinchor, Kédougou",
+                  "Plus de 1 000 mm",
+                  "Plus de 5 mois"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pourquoi le sud est plus arrosé ?",
+            "contenu": [
+              "La mousson arrive du sud-ouest : elle touche d’abord la Casamance, où elle reste le plus longtemps, puis monte vers le nord en perdant de son humidité. Plus on s’éloigne de l’équateur et de l’océan, plus la saison des pluies est courte. C’est la raison pour laquelle on cultive du riz et des arbres fruitiers au sud, du mil et de l’arachide au centre, et on pratique surtout l’élevage au nord.",
+              "Cette différence se voit dans le paysage : en voyageant de Saint-Louis à Ziguinchor, on passe d’une steppe d’arbustes épineux à une savane arborée, puis à de grands arbres et à des rizières. À Dakar, la pluie annuelle tourne autour de 400 mm, ce qui place la capitale dans un climat de transition entre le nord sec et le sud humide."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les aléas climatiques",
+        "introduction": [
+          "Le climat du Sénégal est irrégulier : d’une année à l’autre, la quantité de pluie peut varier considérablement, ce qui expose le pays à des risques."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Sécheresse et variabilité",
+            "contenu": [
+              "Dans les années 1970 et 1980, le Sahel a connu de graves **sécheresses** : les pluies ont fortement diminué, les récoltes ont échoué, le bétail est mort et beaucoup de familles ont quitté les villages pour Dakar. Aujourd’hui encore, une saison des pluies trop courte ou mal répartie peut ruiner une récolte. Les agriculteurs observent le ciel, attendent la première grosse pluie pour semer, et un retard de deux semaines peut suffire à compromettre la récolte de mil ou d’arachide. On parle de **variabilité** du climat : deux années successives peuvent être très différentes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas climat et temps. Le temps change d’un jour à l’autre ; le climat décrit une moyenne sur des décennies. Ne confondez pas non plus l’hivernage sénégalais (saison chaude et pluvieuse) avec l’hiver européen (saison froide). Pour décrire un climat, indiquez toujours les saisons, les températures, les pluies en millimètres et les vents. Enfin, retenez que les pluies augmentent du nord vers le sud, et non l’inverse."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Inondations et changement climatique",
+            "contenu": [
+              "Le contraire de la sécheresse existe aussi : lors de pluies exceptionnelles, comme en 2009 ou en 2022, des quartiers de Dakar, de Pikine ou de Touba ont été inondés. Le **changement climatique** accentue ces extrêmes : épisodes de chaleur plus fréquents, pluies plus violentes et élévation du niveau de la mer qui menace le littoral. Pour s’adapter, le pays construit des bassins de rétention, plante des arbres et diffuse des semences résistantes à la sécheresse."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux pluviométries",
+                "enonce": "Ziguinchor reçoit environ 1 400 mm de pluie par an et Podor environ 250 mm. Combien de fois la première ville est-elle plus arrosée ?",
+                "etapes": [
+                  "On calcule : $1\\,400 \\div 250 = 5{,}6$."
+                ],
+                "conclusion": "Ziguinchor reçoit environ 5,6 fois plus de pluie que Podor."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les deux saisons",
+        "enonce": "Nommez les deux saisons du Sénégal et indiquez leur durée approximative.",
+        "corrige_etapes": [
+          "La saison sèche dure environ de novembre à mai, soit sept mois, sans pluie notable.",
+          "L’hivernage ou saison des pluies dure environ de juin à octobre, soit cinq mois.",
+          "Le pays n’a donc que deux saisons, contrairement aux régions tempérées qui en ont quatre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer un vent",
+        "enonce": "Associez chaque vent à sa description : alizé maritime, harmattan, mousson.",
+        "corrige_etapes": [
+          "L’alizé maritime est un vent frais et humide venu de l’océan qui adoucit la côte.",
+          "L’harmattan est un vent chaud, sec et poussiéreux venu du Sahara, en saison sèche.",
+          "La mousson est un vent humide du sud-ouest qui apporte les pluies en hivernage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un écart de pluie",
+        "enonce": "Kédougou reçoit environ 1 200 mm de pluie par an et Matam environ 300 mm. Calculez l’écart.",
+        "corrige_etapes": [
+          "On soustrait : $1\\,200 - 300 = 900$ mm.",
+          "Kédougou reçoit donc 900 mm de plus que Matam chaque année.",
+          "Cela montre que les pluies augmentent nettement du nord vers le sud."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi le sud est-il plus arrosé ?",
+        "enonce": "Expliquez pourquoi la Casamance reçoit plus de pluie que le Ferlo.",
+        "corrige_etapes": [
+          "La Casamance est proche de l’océan et de l’équateur : la mousson y arrive la première et y reste longtemps.",
+          "Le Ferlo, au nord, est plus éloigné ; la mousson arrive affaiblie et la saison des pluies est courte.",
+          "L’harmattan, vent sec, y souffle plus longtemps, ce qui accentue l’aridité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les effets de la sécheresse",
+        "enonce": "Montrez les conséquences d’une saison des pluies trop courte sur les paysans du Bassin arachidier.",
+        "corrige_etapes": [
+          "Les semis d’arachide et de mil lèvent mal et les rendements baissent.",
+          "Les revenus des familles diminuent et certains jeunes partent vers les villes.",
+          "Le pays doit importer plus de céréales, ce qui augmente le prix de la nourriture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le climat du Sénégal",
+        "enonce": "Sujet : présentez le climat du Sénégal et expliquez les différences de pluie du nord au sud.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal a un climat tropical chaud avec deux saisons nettement séparées.",
+          "Première partie : saison sèche de novembre à mai (harmattan, alizé) et hivernage de juin à octobre (mousson, orages).",
+          "Deuxième partie : les pluies passent de moins de 400 mm au nord à plus de 1 000 mm au sud ; trois domaines : sahélien, soudanien et subguinéen.",
+          "Troisième partie : les risques sont la sécheresse, les inondations et le changement climatique.",
+          "Conclusion : le climat décide des paysages, des cultures et de l’avenir de l’agriculture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la durée approximative de l’hivernage ?",
+        "options": [
+          "Cinq mois",
+          "Un mois",
+          "Dix mois",
+          "Deux semaines"
+        ],
+        "correctIndex": 0,
+        "explanation": "De juin à octobre."
+      },
+      {
+        "question": "Quel vent est chaud et sec ?",
+        "options": [
+          "L’harmattan",
+          "La mousson",
+          "L’alizé maritime",
+          "Le sirocco"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient du Sahara."
+      },
+      {
+        "question": "Quel vent apporte la pluie ?",
+        "options": [
+          "La mousson",
+          "L’harmattan",
+          "Le simoun",
+          "Le blizzard"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle vient de l’océan."
+      },
+      {
+        "question": "Quel domaine climatique reçoit moins de 400 mm ?",
+        "options": [
+          "Sahélien",
+          "Soudanien",
+          "Subguinéen",
+          "Équatorial"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le nord du pays."
+      },
+      {
+        "question": "Quel domaine est le plus arrosé ?",
+        "options": [
+          "Subguinéen",
+          "Sahélien",
+          "Subcanarien",
+          "Désertique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de 1 000 mm en Casamance."
+      },
+      {
+        "question": "Que signifie « hivernage » au Sénégal ?",
+        "options": [
+          "Saison des pluies",
+          "Saison froide",
+          "Saison des récoltes",
+          "Saison du sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la saison chaude et humide."
+      },
+      {
+        "question": "Quel vent adoucit la côte de Dakar ?",
+        "options": [
+          "L’alizé maritime",
+          "L’harmattan",
+          "Le chergui",
+          "Le foehn"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est frais et humide."
+      },
+      {
+        "question": "Quand ont eu lieu les grandes sécheresses du Sahel ?",
+        "options": [
+          "Années 1970 et 1980",
+          "Années 1920",
+          "Années 2020",
+          "Années 1800"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont poussé beaucoup de ruraux vers les villes."
+      },
+      {
+        "question": "Dans quelle zone le climat est-il soudanien ?",
+        "options": [
+          "Le centre",
+          "Le désert",
+          "Le delta",
+          "La côte du Cap-Vert"
+        ],
+        "correctIndex": 0,
+        "explanation": "De 400 à 900 mm de pluie."
+      },
+      {
+        "question": "Quelles cultures dominent au centre ?",
+        "options": [
+          "Mil et arachide",
+          "Cacao et café",
+          "Blé et orge",
+          "Betterave"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Bassin arachidier."
+      },
+      {
+        "question": "Que provoque le changement climatique ?",
+        "options": [
+          "Plus d’extrêmes",
+          "Moins de chaleur",
+          "Plus de neige",
+          "Plus de glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaleur, pluies violentes, hausse du niveau de la mer."
+      }
+    ],
+    "fiche_memo": [
+      "Climat tropical : chaud toute l’année, deux saisons.",
+      "Saison sèche : novembre à mai ; hivernage : juin à octobre.",
+      "Trois vents : alizé maritime (frais), harmattan (chaud et sec), mousson (humide).",
+      "Pluies : moins de 400 mm au nord, 400 à 900 mm au centre, plus de 1 000 mm au sud.",
+      "Trois domaines : sahélien, soudanien, subguinéen ; côte subcanarienne.",
+      "Risques : sécheresse, inondations, hausse du niveau de la mer."
+    ],
+    "lexique": [
+      {
+        "terme": "Climat",
+        "definition": "Conditions moyennes de température et de pluie sur de longues années."
+      },
+      {
+        "terme": "Hivernage",
+        "definition": "Saison des pluies, de juin à octobre."
+      },
+      {
+        "terme": "Harmattan",
+        "definition": "Vent chaud, sec et poussiéreux venu du Sahara."
+      },
+      {
+        "terme": "Mousson",
+        "definition": "Vent humide venu de l’océan qui apporte la pluie."
+      },
+      {
+        "terme": "Alizé",
+        "definition": "Vent régulier, frais et humide venu de l’océan."
+      },
+      {
+        "terme": "Sahélien",
+        "definition": "Climat sec de la bordure sud du Sahara."
+      },
+      {
+        "terme": "Pluviométrie",
+        "definition": "Quantité de pluie tombée, en millimètres."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Saisons",
+        "front": "Combien de saisons au Sénégal ?",
+        "back": "Deux : saison sèche et hivernage."
+      },
+      {
+        "tag": "Vent",
+        "front": "Quel vent vient du Sahara ?",
+        "back": "L’harmattan."
+      },
+      {
+        "tag": "Vent",
+        "front": "Quel vent apporte la pluie ?",
+        "back": "La mousson."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Combien de pluie au sud ?",
+        "back": "Plus de 1 000 mm par an."
+      },
+      {
+        "tag": "Zone",
+        "front": "Quel climat au nord ?",
+        "back": "Sahélien, moins de 400 mm."
+      },
+      {
+        "tag": "Risque",
+        "front": "Citez deux risques climatiques.",
+        "back": "Sécheresse et inondations."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Décrire le climat tropical du Sénégal : deux saisons (saison sèche et hivernage), trois grands vents (alizé, harmattan, mousson), des pluies qui augmentent du nord vers le sud et des risques de sécheresse et d’inondation.",
+    "schemas": [
+      {
+        "id": "5e-geo-04-saisons",
+        "titre": "Schéma : saisons et vents du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des vents et des saisons au Sénégal : harmattan sec en saison sèche, mousson humide en hivernage, alizé maritime sur la côte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les vents et les deux saisons du Sénégal</text>\n  <rect x=\"20\" y=\"45\" width=\"325\" height=\"190\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"182\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SAISON SÈCHE (novembre à mai)</text>\n  <text x=\"182\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Harmattan : vent chaud, sec,</text>\n  <text x=\"182\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">venu du Sahara (nord-est)</text>\n  <text x=\"182\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Alizé maritime : frais et humide</text>\n  <text x=\"182\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sur la côte (Dakar, Saint-Louis)</text>\n  <text x=\"182\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ciel dégagé, pas de pluie,</text>\n  <text x=\"182\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poussière et brume sèche</text>\n  <rect x=\"375\" y=\"45\" width=\"325\" height=\"190\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"537\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">HIVERNAGE (juin à octobre)</text>\n  <text x=\"537\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mousson : vent humide</text>\n  <text x=\"537\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">venu de l’océan (sud-ouest)</text>\n  <text x=\"537\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Orages, pluies abondantes</text>\n  <text x=\"537\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">surtout en août et septembre</text>\n  <text x=\"537\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plus de pluie au sud</text>\n  <text x=\"537\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qu’au nord du pays</text>\n  <rect x=\"20\" y=\"255\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Deux saisons seulement : la saison sèche et la saison des pluies</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La saison sèche dure de novembre à mai, avec l’harmattan et l’alizé maritime."
+          },
+          {
+            "num": 2,
+            "label": "L’hivernage dure de juin à octobre, avec la mousson et les orages."
+          },
+          {
+            "num": 3,
+            "label": "Le climat reste chaud toute l’année ; seule la pluie change."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-05-sols-vegetation",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Les sols et la végétation",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer les principaux types de sols et leurs usages.",
+      "Décrire les formations végétales du nord au sud.",
+      "Relier la végétation au climat et aux sols.",
+      "Citer les menaces sur la végétation : feux, surpâturage, charbon de bois."
+    ],
+    "prerequis": [
+      "Connaître les domaines climatiques du Sénégal.",
+      "Savoir situer le Ferlo, le Bassin arachidier et la Casamance.",
+      "Lire un schéma simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel arbre symbolise la savane sénégalaise ?",
+        "options": [
+          "Le baobab",
+          "Le sapin",
+          "Le chêne",
+          "Le bouleau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le baobab est très répandu dans la savane."
+      },
+      {
+        "question": "Quel est le sol sableux de l’arachide ?",
+        "options": [
+          "Le dior",
+          "Le tanne",
+          "Le waalo",
+          "La latérite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dior est perméable et bien adapté à l’arachide et au mil."
+      },
+      {
+        "question": "Où trouve-t-on la mangrove ?",
+        "options": [
+          "Sur le littoral du Sud",
+          "Dans le Ferlo",
+          "À Kédougou",
+          "À Touba"
+        ],
+        "correctIndex": 0,
+        "explanation": "La mangrove pousse dans l’eau salée du Saloum et de la Casamance."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les sols du Sénégal",
+        "introduction": [
+          "Le **sol** est la couche superficielle de la terre, formée de roche transformée et de matière organique, où poussent les plantes. Sa nature dépend de la roche, du climat et de l’eau. Au Sénégal, on distingue quatre grands types de sols, qui conditionnent les cultures et l’élevage."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Dior, waalo et sols ferrallitiques",
+            "contenu": [
+              "Le **dior** est un sol **sableux**, clair et perméable, très répandu dans le centre et le nord-ouest du pays. Il retient mal l’eau et les éléments nutritifs, mais il est facile à travailler : on y cultive l’arachide, le mil et le niébé. Le **deck** est plus argileux et garde mieux l’humidité ; il est souvent mélangé au dior.",
+              "Le **waalo** désigne les sols **hydromorphes**, argileux et gorgés d’eau, qui bordent le fleuve Sénégal et se couvrent d’eau pendant la crue. Très fertiles, ils permettent la riziculture, le maraîchage et la culture du sorgho de décrue. Au sud, en Casamance et à Kédougou, dominent les sols **ferrallitiques**, rouges à cause du fer, formés sous une forte pluie : ils sont acides et fragiles, mais conviennent aux arbres fruitiers et au riz de plateau."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les tannes et la dégradation des sols",
+            "contenu": [
+              "Les **tannes** sont des terres **salées** et nues, souvent blanchâtres, qui bordent les estuaires du Saloum et de la Casamance. Quand l’eau de mer remonte dans les terres ou que l’eau s’évapore, le sel reste en surface et empêche toute culture. Les tannes progressent depuis la sécheresse des années 1970, ce qui fait perdre aux paysans de précieuses rizières.",
+              "Les sols du pays sont aussi menacés par l’**érosion** (le vent et la pluie emportent la terre), par la **surexploitation** (arachide sans repos du sol) et par la **latérisation**, qui forme une croûte dure et stérile. L’Agence de la Grande Muraille Verte et plusieurs programmes tentent de restaurer les sols en plantant des arbres et en protégeant les terres cultivables."
+            ],
+            "tableau": {
+              "titre": "Les principaux sols du Sénégal",
+              "headers": [
+                "Sol",
+                "Caractère",
+                "Localisation",
+                "Usage"
+              ],
+              "rows": [
+                [
+                  "Dior",
+                  "Sableux, perméable",
+                  "Centre et nord-ouest",
+                  "Arachide, mil"
+                ],
+                [
+                  "Waalo",
+                  "Argileux, humide, fertile",
+                  "Vallée du fleuve Sénégal",
+                  "Riz, maraîchage"
+                ],
+                [
+                  "Ferrallitique",
+                  "Rouge, acide",
+                  "Casamance, Kédougou",
+                  "Arbres fruitiers, riz"
+                ],
+                [
+                  "Tanne",
+                  "Salé, nu",
+                  "Saloum, Casamance",
+                  "Aucun, sauf sel"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-05-vegetation"
+        ]
+      },
+      {
+        "titre": "Les formations végétales",
+        "introduction": [
+          "La végétation dépend surtout de la quantité de pluie : plus on descend vers le sud, plus elle est haute et dense. On l’observe en voyageant de Saint-Louis à Ziguinchor."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Steppe, savane et forêt",
+            "contenu": [
+              "Au nord, dans le Ferlo, la **steppe sahélienne** est une végétation clairsemée de petites herbes qui verdissent en hivernage et de buissons épineux, surtout des acacias, comme le **gommier**. Elle sert surtout de pâturage aux troupeaux de bovins, moutons et chèvres des éleveurs peuls. Pendant l’hivernage, les éleveurs restent près des mares du Ferlo ; en saison sèche, ils partent avec leurs bêtes vers les forages ou vers le sud à la recherche d’herbe et d’eau.",
+              "Au centre, la **savane** est une prairie d’herbes hautes parsemée d’arbres : le **baobab**, le **kad** (acacia albida), le **karité** et le **néré**. Le kad est un arbre précieux car il perd ses feuilles en hivernage et les garde en saison sèche, ce qui donne de l’ombre et de l’engrais aux champs. Au sud, la **forêt claire** et la forêt-galerie, le long des fleuves, abritent de grands arbres, des rôniers, des palmiers à huile et des bambous."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La mangrove et les Niayes",
+            "contenu": [
+              "La **mangrove** est une forêt de **palétuviers** qui pousse dans l’eau salée des estuaires du Saloum et de la Casamance. Ses racines en échasses protègent les berges de l’érosion et abritent poissons, crevettes et huîtres : les femmes de Joal-Fadiouth et du Saloum y récoltent des huîtres. Les **Niayes** sont de petites dépressions humides entre les dunes de la Grande Côte, où poussent des palmiers à huile et des cultures maraîchères destinées à Dakar."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas la steppe (herbes courtes et buissons épineux, moins de 400 mm) et la savane (herbes hautes et grands arbres, 400 à 900 mm). Retenez aussi que le dior est un sol sableux, alors que le waalo est argileux et humide, et que la mangrove pousse dans l’eau salée et non dans l’eau douce. Pour décrire une végétation, indiquez toujours le climat et la quantité de pluie qui lui correspondent."
+          }
+        ]
+      },
+      {
+        "titre": "Les menaces sur la végétation",
+        "introduction": [
+          "La végétation du Sénégal recule. Chaque année, des milliers d’hectares de forêt disparaissent, avec des conséquences graves pour les sols, le climat et les populations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Feux, coupe et surpâturage",
+            "contenu": [
+              "Les **feux de brousse**, allumés pour chasser, nettoyer les champs ou renouveler les pâturages, détruisent des forêts entières, surtout en saison sèche. Le **charbon de bois**, utilisé par la majorité des ménages pour cuisiner, vient en grande partie des forêts de Tambacounda et de Kolda, où des bûcherons coupent les arbres en grand nombre. Le **surpâturage** dans le Ferlo empêche l’herbe de repousser.",
+              "Quand la végétation disparaît, le sol nu est emporté par le vent et la pluie, le désert avance : c’est la **désertification**. Pour lutter, le Sénégal a lancé la **Grande Muraille Verte**, une bande d’arbres plantée de l’ouest à l’est du Sahel, et encourage le reboisement et l’utilisation du gaz butane."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une perte de forêt",
+                "enonce": "Une forêt de 12 000 hectares perd 3 % de sa surface chaque année à cause des feux et de la coupe. Quelle surface disparaît en un an ?",
+                "etapes": [
+                  "On calcule : $12\\,000 \\times 0{,}03 = 360$ hectares."
+                ],
+                "conclusion": "La forêt perd environ 360 hectares par an, soit près de 500 terrains de football."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Protéger la nature",
+            "contenu": [
+              "Pour préserver ce patrimoine, l’État a créé des **forêts classées** et des **parcs nationaux**, et il sensibilise les villageois à la gestion des ressources. À Joal et dans le Saloum, des associations replantent la mangrove avec l’aide des femmes et des jeunes. Reboiser, utiliser des foyers améliorés et protéger les arbres comme le kad sont des gestes simples qui comptent. Chaque élève peut y contribuer : planter un arbre à l’école, éviter de jeter des braises en brousse et expliquer à sa famille pourquoi il ne faut pas couper les jeunes arbres."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer sol et usage",
+        "enonce": "Associez chaque sol à son usage : dior, waalo, tanne.",
+        "corrige_etapes": [
+          "Le dior, sol sableux, convient à l’arachide et au mil.",
+          "Le waalo, sol argileux et humide du fleuve, convient au riz et au maraîchage.",
+          "Le tanne, sol salé, ne permet aucune culture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Décrire une formation",
+        "enonce": "Décrivez la savane : végétation, climat et arbres caractéristiques.",
+        "corrige_etapes": [
+          "La savane est une prairie d’herbes hautes avec quelques arbres.",
+          "Elle correspond à un climat soudanien, avec 400 à 900 mm de pluie par an.",
+          "On y trouve des baobabs, des kad, des karités et des nérés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une proportion",
+        "enonce": "Sur 20 000 hectares de forêt, 5 % sont détruits par les feux de brousse. Calculez la surface détruite.",
+        "corrige_etapes": [
+          "On calcule 5 % de 20 000 : $20\\,000 \\times 0{,}05 = 1\\,000$ hectares.",
+          "Les feux détruisent donc 1 000 hectares de forêt.",
+          "Il en reste 19 000 hectares, qu’il faut protéger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi la mangrove est-elle utile ?",
+        "enonce": "Montrez l’intérêt de la mangrove pour les populations de la Casamance et du Saloum.",
+        "corrige_etapes": [
+          "Ses racines protègent les berges contre l’érosion et la montée de la mer.",
+          "Elle abrite les poissons, les huîtres et les crevettes que pêchent les habitants.",
+          "Elle fournit du bois et du miel, et attire des touristes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les causes de la dégradation",
+        "enonce": "Expliquez comment les activités humaines dégradent la végétation et les sols.",
+        "corrige_etapes": [
+          "Les feux de brousse détruisent les forêts et appauvrissent le sol.",
+          "La coupe de bois pour le charbon fait reculer les arbres autour des villes.",
+          "Le surpâturage et la culture sans repos du sol rendent la terre stérile et favorisent l’érosion."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sols et végétation",
+        "enonce": "Sujet : montrez que la végétation du Sénégal dépend du climat et présentez les menaces qui pèsent sur elle.",
+        "corrige_etapes": [
+          "Introduction : la végétation change du nord au sud en fonction des pluies.",
+          "Première partie : steppe au nord (moins de 400 mm), savane au centre (400 à 900 mm), forêt claire au sud (plus de 1 000 mm), mangrove sur le littoral.",
+          "Deuxième partie : les sols suivent le même découpage : dior sableux, waalo fertile, sols ferrallitiques rouges, tannes salés.",
+          "Troisième partie : feux de brousse, charbon de bois, surpâturage et désertification menacent le couvert végétal.",
+          "Conclusion : reboiser, créer des parcs nationaux et lancer la Grande Muraille Verte permettent de protéger le milieu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel sol est sableux et perméable ?",
+        "options": [
+          "Le dior",
+          "Le waalo",
+          "Le tanne",
+          "La latérite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adapté à l’arachide et au mil."
+      },
+      {
+        "question": "Quel sol borde le fleuve Sénégal ?",
+        "options": [
+          "Le waalo",
+          "Le dior",
+          "Le tanne",
+          "Le sable dunaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Argileux, humide et fertile."
+      },
+      {
+        "question": "Que sont les tannes ?",
+        "options": [
+          "Des terres salées",
+          "Des forêts",
+          "Des fleuves",
+          "Des collines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles empêchent les cultures."
+      },
+      {
+        "question": "Quelle végétation domine dans le Ferlo ?",
+        "options": [
+          "La steppe",
+          "La mangrove",
+          "La forêt dense",
+          "La toundra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Herbes courtes et épineux."
+      },
+      {
+        "question": "Quel arbre est précieux car il garde ses feuilles en saison sèche ?",
+        "options": [
+          "Le kad",
+          "Le baobab",
+          "Le rônier",
+          "Le palétuvier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il donne de l’ombre et de l’engrais."
+      },
+      {
+        "question": "Où pousse la mangrove ?",
+        "options": [
+          "Dans l’eau salée des estuaires",
+          "Au désert",
+          "Au sommet des collines",
+          "À Touba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saloum et Casamance."
+      },
+      {
+        "question": "Quelle est la principale source d’énergie qui cause la déforestation ?",
+        "options": [
+          "Le charbon de bois",
+          "Le pétrole",
+          "Le soleil",
+          "Le vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup de familles cuisinent avec lui."
+      },
+      {
+        "question": "Qu’est-ce que la Grande Muraille Verte ?",
+        "options": [
+          "Une bande d’arbres contre la désertification",
+          "Un mur de pierre",
+          "Un barrage",
+          "Un parc zoologique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plantée dans le Sahel."
+      },
+      {
+        "question": "Quelle couleur ont les sols ferrallitiques ?",
+        "options": [
+          "Rouge",
+          "Blanc",
+          "Noir",
+          "Bleu"
+        ],
+        "correctIndex": 0,
+        "explanation": "À cause du fer."
+      },
+      {
+        "question": "Quelles régions abritent des forêts claires ?",
+        "options": [
+          "Le sud du pays",
+          "Le nord-est",
+          "Dakar",
+          "La Langue de Barbarie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de 1 000 mm de pluie."
+      },
+      {
+        "question": "Que provoque la disparition de la végétation ?",
+        "options": [
+          "L’érosion et la désertification",
+          "Plus de pluie",
+          "Plus de forêts",
+          "Moins de vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sol nu est emporté."
+      }
+    ],
+    "fiche_memo": [
+      "Quatre grands sols : dior sableux, waalo argileux, ferrallitiques rouges, tannes salés.",
+      "Végétation : steppe au nord, savane au centre, forêt claire au sud, mangrove sur la côte.",
+      "La végétation dépend de la pluie : plus il pleut, plus elle est haute.",
+      "Arbres typiques : acacia, baobab, kad, rônier, palétuvier.",
+      "Menaces : feux de brousse, charbon de bois, surpâturage, désertification.",
+      "Remèdes : reboisement, parcs nationaux, Grande Muraille Verte."
+    ],
+    "lexique": [
+      {
+        "terme": "Dior",
+        "definition": "Sol sableux perméable du centre du pays."
+      },
+      {
+        "terme": "Waalo",
+        "definition": "Sol argileux et humide de la vallée du fleuve."
+      },
+      {
+        "terme": "Tanne",
+        "definition": "Terre salée où rien ne pousse."
+      },
+      {
+        "terme": "Steppe",
+        "definition": "Végétation d’herbes courtes et d’épineux."
+      },
+      {
+        "terme": "Savane",
+        "definition": "Prairie d’herbes hautes avec des arbres."
+      },
+      {
+        "terme": "Mangrove",
+        "definition": "Forêt de palétuviers dans l’eau salée."
+      },
+      {
+        "terme": "Désertification",
+        "definition": "Avancée du désert par disparition de la végétation."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Sol",
+        "front": "Quel sol convient à l’arachide ?",
+        "back": "Le dior."
+      },
+      {
+        "tag": "Sol",
+        "front": "Quel sol est fertile près du fleuve ?",
+        "back": "Le waalo."
+      },
+      {
+        "tag": "Végétation",
+        "front": "Que trouve-t-on au centre ?",
+        "back": "La savane avec baobabs et kad."
+      },
+      {
+        "tag": "Végétation",
+        "front": "Où pousse la mangrove ?",
+        "back": "Sur le littoral du Saloum et de la Casamance."
+      },
+      {
+        "tag": "Menace",
+        "front": "Citez deux causes de dégradation.",
+        "back": "Feux de brousse et charbon de bois."
+      },
+      {
+        "tag": "Solution",
+        "front": "Quel projet lutte contre la désertification ?",
+        "back": "La Grande Muraille Verte."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Décrire les grands types de sols du Sénégal (dior, sols hydromorphes, sols ferrallitiques, tannes), les formations végétales (steppe, savane, forêt claire, mangrove) et les menaces qui pèsent sur elles.",
+    "schemas": [
+      {
+        "id": "5e-geo-05-vegetation",
+        "titre": "Schéma : la végétation du Sénégal du nord au sud",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des grands domaines de végétation du Sénégal du nord au sud : steppe sahélienne, savane, forêt claire, mangrove sur la côte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La végétation change du nord au sud avec la pluie</text>\n  <rect x=\"20\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">NORD</text><text x=\"100\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Steppe</text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">herbes courtes,</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">épineux (acacias)</text><text x=\"100\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">moins de 400 mm</text>\n  <rect x=\"195\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CENTRE</text><text x=\"275\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Savane</text><text x=\"275\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">herbes hautes,</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">baobabs, kad</text><text x=\"275\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">400 à 900 mm</text>\n  <rect x=\"370\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"450\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SUD</text><text x=\"450\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Forêt claire</text><text x=\"450\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grands arbres,</text><text x=\"450\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rôniers, palmiers</text><text x=\"450\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">plus de 1 000 mm</text>\n  <rect x=\"545\" y=\"45\" width=\"155\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">LITTORAL</text><text x=\"622\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mangrove</text><text x=\"622\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">palétuviers dans</text><text x=\"622\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’eau salée</text><text x=\"622\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Saloum, Casamance</text>\n  <rect x=\"20\" y=\"215\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Plus il pleut, plus la végétation est haute et dense</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Sols : dior (sableux), deck (argileux), ferrallitiques (rouges), tannes (salés)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au nord, la steppe sahélienne reçoit moins de 400 mm de pluie."
+          },
+          {
+            "num": 2,
+            "label": "Au centre, la savane reçoit de 400 à 900 mm, avec baobabs et kad."
+          },
+          {
+            "num": 3,
+            "label": "Au sud, la forêt claire reçoit plus de 1 000 mm ; la mangrove borde le littoral."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-06-hydrographie",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 6,
+    "titre_chapitre": "L’hydrographie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Nommer et localiser les principaux cours d’eau du Sénégal.",
+      "Expliquer le régime d’un fleuve : crue et étiage.",
+      "Citer les lacs et les nappes souterraines importants.",
+      "Présenter le rôle des barrages de Diama et de Manantali."
+    ],
+    "prerequis": [
+      "Connaître le relief du Sénégal.",
+      "Connaître le climat et l’hivernage.",
+      "Savoir lire une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le plus long cours d’eau du Sénégal ?",
+        "options": [
+          "Le fleuve Sénégal",
+          "La Casamance",
+          "Le Saloum",
+          "Le Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fleuve Sénégal mesure environ 1 790 km au total."
+      },
+      {
+        "question": "Quel lac alimente Dakar en eau potable ?",
+        "options": [
+          "Le lac de Guiers",
+          "Le lac Rose",
+          "Le lac Tchad",
+          "Le lac Victoria"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau du lac de Guiers est amenée à Dakar par une conduite."
+      },
+      {
+        "question": "Que mesure le débit d’un fleuve ?",
+        "options": [
+          "La quantité d’eau qui passe",
+          "La longueur du fleuve",
+          "La profondeur du lac",
+          "La vitesse du vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il s’exprime en mètres cubes par seconde."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les fleuves du Sénégal",
+        "introduction": [
+          "L’**hydrographie** est l’étude des eaux : fleuves, lacs, nappes souterraines. Le Sénégal est traversé par quatre grands cours d’eau, dont le régime dépend entièrement des pluies de l’hivernage. Savoir où ils coulent et comment ils varient est essentiel pour l’agriculture, l’eau potable et l’énergie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le fleuve Sénégal et la Gambie",
+            "contenu": [
+              "Le **fleuve Sénégal** est le plus important. Il naît en Guinée, dans le Fouta-Djalon, d’où descendent le Bafing et le Bakoye, qui se rejoignent à Bafoulabé au Mali. Long d’environ **1 790 km**, il forme la **frontière** entre le Sénégal et la Mauritanie sur plusieurs centaines de kilomètres avant de se jeter dans l’Atlantique près de Saint-Louis. Son affluent principal est la **Falémé**, qui coule à l’est du pays. Dans sa basse vallée, entre Bakel et Saint-Louis, il traverse une plaine presque plate où il décrit de larges méandres.",
+              "Le **fleuve Gambie** naît lui aussi dans le Fouta-Djalon. Il traverse l’est et le sud-est du Sénégal, où il passe par le parc du Niokolo-Koba, puis entre en Gambie, qu’il parcourt tout entière jusqu’à Banjul. Son estuaire est large et salé sur des dizaines de kilomètres."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La Casamance, le Sine et le Saloum",
+            "contenu": [
+              "La **Casamance** est un fleuve court, d’environ 300 km, qui prend sa source près de Vélingara et se jette dans l’océan à l’ouest de Ziguinchor. Son estuaire est très large et envahi par l’eau de mer, ce qui rend l’eau salée jusqu’à l’intérieur des terres. Le **Sine** et le **Saloum** sont de petits cours d’eau qui forment un vaste delta de bras de mer, de mangroves et d’îles ; l’eau y est très salée, souvent plus que l’océan, car l’évaporation est forte.",
+              "Ces cours d’eau du sud sont peu utilisables comme sources d’eau douce, mais ils sont très importants pour la pêche, la riziculture, le sel et le tourisme dans les îles du Saloum et de la Casamance."
+            ],
+            "tableau": {
+              "titre": "Les cours d’eau du Sénégal",
+              "headers": [
+                "Cours d’eau",
+                "Longueur",
+                "Situation",
+                "Intérêt"
+              ],
+              "rows": [
+                [
+                  "Fleuve Sénégal",
+                  "Environ 1 790 km",
+                  "Nord (frontière mauritanienne)",
+                  "Irrigation, riz, eau potable"
+                ],
+                [
+                  "Gambie",
+                  "Plus de 1 100 km",
+                  "Sud-est puis Gambie",
+                  "Niokolo-Koba, pêche"
+                ],
+                [
+                  "Casamance",
+                  "Environ 300 km",
+                  "Sud",
+                  "Riz, pêche, mangrove"
+                ],
+                [
+                  "Sine et Saloum",
+                  "Cours courts",
+                  "Centre-ouest",
+                  "Sel, pêche, tourisme"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-06-cours-eau"
+        ]
+      },
+      {
+        "titre": "Le régime des fleuves et les aménagements",
+        "introduction": [
+          "Un fleuve n’a pas le même volume d’eau toute l’année : on appelle **régime** la façon dont son débit varie au fil des saisons."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Crue et étiage",
+            "contenu": [
+              "Le fleuve Sénégal est un fleuve **tropical** : son régime suit les pluies. La **crue**, c’est-à-dire la montée des eaux, a lieu d’août à octobre, quand la pluie de l’hivernage arrive du Fouta-Djalon ; le fleuve déborde alors dans la vallée et recouvre les terres du waalo. L’**étiage**, c’est-à-dire le niveau le plus bas, se produit en avril et mai, avant la saison des pluies. À cette époque, l’eau de mer remontait autrefois jusqu’à plus de 200 km à l’intérieur de la vallée, ce qui salait les terres et empêchait de cultiver.",
+              "Les paysans pratiquaient donc une agriculture de **décrue** : ils semaient le sorgho ou le maïs sur les terres inondées dès que l’eau se retirait. Mais la récolte était incertaine, car tout dépendait de la hauteur de la crue."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les barrages de Diama et de Manantali",
+            "contenu": [
+              "Pour maîtriser le fleuve, les trois pays de la vallée (Mali, Mauritanie, Sénégal) ont créé l’**OMVS**, l’Organisation pour la mise en valeur du fleuve Sénégal. Elle a construit deux barrages. Le **barrage de Diama**, près de Saint-Louis, est un barrage **anti-sel** : il empêche l’eau de mer de remonter et permet de garder l’eau douce toute l’année. Le **barrage de Manantali**, au Mali, est un grand réservoir qui régularise le débit et produit de l’**électricité**.",
+              "Grâce à ces barrages, les agriculteurs peuvent pratiquer l’**irrigation** et cultiver du riz deux fois par an, notamment autour de Richard-Toll et de Podor. Mais ils ont aussi des effets négatifs : fin de certaines crues naturelles, développement de maladies liées à l’eau (bilharziose) et prolifération de plantes aquatiques envahissantes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas la crue (hautes eaux, août à octobre) et l’étiage (basses eaux, avril à juin). Retenez aussi que Diama est un barrage anti-sel proche de Saint-Louis, alors que Manantali est un barrage-réservoir qui produit de l’électricité, situé au Mali. Ne confondez pas non plus le fleuve Sénégal (qui est la frontière nord) et la Casamance (petit fleuve du sud). Pour décrire un régime, indiquez toujours les mois et la cause : les pluies d’hivernage."
+          }
+        ]
+      },
+      {
+        "titre": "Les lacs et les nappes souterraines",
+        "introduction": [
+          "À côté des fleuves, le Sénégal possède d’autres réserves d’eau, moins visibles mais très utiles : lacs et eaux souterraines."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Des lacs précieux",
+            "contenu": [
+              "Le **lac de Guiers**, au nord de Louga, est le plus grand lac d’eau douce du pays. Alimenté par le fleuve Sénégal à travers le canal de la Taouey, il fournit de l’eau potable à Dakar grâce à une conduite de plus de 200 km, et irrigue des champs de canne à sucre. Le **lac Retba**, aussi appelé **lac Rose**, est un lac très salé du Cap-Vert dont l’eau prend une couleur rosée à cause d’algues ; on y récolte du sel et il attire des touristes."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les nappes souterraines",
+            "contenu": [
+              "Sous la surface, des **nappes** d’eau se sont accumulées dans le bassin sédimentaire. La plus grande est la nappe du **Maastrichtien**, très profonde, qui alimente des forages dans le centre et le nord ; elle est cependant en partie salée. D’autres nappes, moins profondes, comme celle des sables de Thiaroye ou des Niayes, servent aux puits des villages et aux cultures maraîchères. Ces réserves se renouvellent lentement : il faut les protéger de la pollution, du sel et de la surexploitation."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée de parcours",
+                "enonce": "Un cours d’eau long de 1 790 km coule à la vitesse moyenne de 5 km/h. Combien de temps met une goutte d’eau pour le parcourir ?",
+                "etapes": [
+                  "On divise : $1\\,790 \\div 5 = 358$ heures.",
+                  "On convertit : $358 \\div 24 \\approx 15$ jours."
+                ],
+                "conclusion": "Une goutte d’eau mettrait environ 15 jours pour descendre le fleuve Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Nommer les cours d’eau",
+        "enonce": "Nommez les quatre grands cours d’eau du Sénégal et indiquez leur position.",
+        "corrige_etapes": [
+          "Le fleuve Sénégal coule au nord et forme la frontière avec la Mauritanie.",
+          "La Gambie traverse l’est et le sud-est avant d’entrer en Gambie.",
+          "La Casamance coule au sud ; le Sine et le Saloum forment un delta au centre-ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Crue ou étiage ?",
+        "enonce": "Indiquez si les mois suivants correspondent à la crue ou à l’étiage du fleuve Sénégal : septembre, mai, août.",
+        "corrige_etapes": [
+          "Septembre correspond à la crue : le fleuve est au plus haut après les pluies.",
+          "Mai correspond à l’étiage : c’est la période des basses eaux.",
+          "Août est le début de la crue, quand les pluies de l’hivernage arrivent du Fouta-Djalon."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Un camion-citerne transporte de l’eau du lac de Guiers à Dakar, soit 250 km, à 50 km/h. Calculez la durée du trajet.",
+        "corrige_etapes": [
+          "On utilise la formule : durée = distance divisée par vitesse.",
+          "On calcule : $250 \\div 50 = 5$ heures.",
+          "Le trajet dure donc 5 heures, sans compter les arrêts."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle du barrage de Diama",
+        "enonce": "Expliquez à quoi sert le barrage de Diama et quel est son intérêt pour l’agriculture.",
+        "corrige_etapes": [
+          "Il empêche l’eau de mer de remonter dans le fleuve en saison sèche.",
+          "L’eau reste donc douce toute l’année, ce qui permet d’irriguer les champs.",
+          "Les agriculteurs de Richard-Toll et de Podor peuvent ainsi cultiver le riz deux fois par an."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Avantages et limites des barrages",
+        "enonce": "Montrez que les aménagements du fleuve ont des avantages mais aussi des inconvénients.",
+        "corrige_etapes": [
+          "Avantages : irrigation, électricité de Manantali, eau potable, navigation possible.",
+          "Inconvénients : disparition de certaines crues naturelles, maladies liées à l’eau, plantes envahissantes.",
+          "Il faut donc gérer les barrages avec prudence, en consultant les pays riverains."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "L’eau au Sénégal",
+        "enonce": "Sujet : présentez les ressources en eau du Sénégal et montrez comment on les utilise.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal dispose d’eaux de surface, de lacs et de nappes souterraines.",
+          "Première partie : le fleuve Sénégal, la Gambie, la Casamance, le Sine et le Saloum ; le régime suit les pluies, avec crue d’août à octobre et étiage au printemps.",
+          "Deuxième partie : les barrages de Diama et de Manantali permettent l’irrigation et l’électricité.",
+          "Troisième partie : le lac de Guiers alimente Dakar ; les nappes, comme le Maastrichtien, fournissent l’eau des forages.",
+          "Conclusion : l’eau est précieuse et doit être protégée contre le sel, la pollution et le gaspillage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la longueur du fleuve Sénégal ?",
+        "options": [
+          "Environ 1 790 km",
+          "Environ 300 km",
+          "Environ 50 km",
+          "Environ 10 000 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il naît en Guinée."
+      },
+      {
+        "question": "Où se jette le fleuve Sénégal ?",
+        "options": [
+          "Près de Saint-Louis",
+          "Près de Ziguinchor",
+          "Près de Mbour",
+          "Près de Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans l’océan Atlantique."
+      },
+      {
+        "question": "Quel barrage empêche l’eau de mer de remonter ?",
+        "options": [
+          "Diama",
+          "Manantali",
+          "Sélingué",
+          "Assouan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Barrage anti-sel."
+      },
+      {
+        "question": "Où se trouve le barrage de Manantali ?",
+        "options": [
+          "Au Mali",
+          "Au Sénégal",
+          "En Guinée",
+          "En Gambie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il produit de l’électricité."
+      },
+      {
+        "question": "Quel mot désigne les hautes eaux ?",
+        "options": [
+          "La crue",
+          "L’étiage",
+          "Le tarissement",
+          "La marée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Août à octobre."
+      },
+      {
+        "question": "Quel mot désigne les basses eaux ?",
+        "options": [
+          "L’étiage",
+          "La crue",
+          "Le delta",
+          "La source"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avril à juin."
+      },
+      {
+        "question": "Quel lac fournit l’eau potable de Dakar ?",
+        "options": [
+          "Le lac de Guiers",
+          "Le lac Rose",
+          "Le lac Tchad",
+          "Le lac Volta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au nord de Louga."
+      },
+      {
+        "question": "Pourquoi le lac Retba est-il rose ?",
+        "options": [
+          "À cause d’algues dans une eau très salée",
+          "À cause du sable rose",
+          "À cause du soleil",
+          "À cause de la pollution"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y récolte du sel."
+      },
+      {
+        "question": "Quelle nappe profonde alimente des forages ?",
+        "options": [
+          "Le Maastrichtien",
+          "Le Sahel",
+          "Le Waalo",
+          "Le Gandiol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le bassin sédimentaire."
+      },
+      {
+        "question": "Quelle organisation gère le fleuve Sénégal ?",
+        "options": [
+          "L’OMVS",
+          "L’ONU",
+          "L’OMS",
+          "La CEDEAO"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mali, Mauritanie, Sénégal."
+      },
+      {
+        "question": "Quel cours d’eau traverse le parc du Niokolo-Koba ?",
+        "options": [
+          "La Gambie",
+          "La Casamance",
+          "Le Saloum",
+          "Le Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au sud-est du Sénégal."
+      }
+    ],
+    "fiche_memo": [
+      "Quatre cours d’eau : fleuve Sénégal (nord), Gambie (sud-est), Casamance (sud), Sine-Saloum (centre-ouest).",
+      "Le fleuve Sénégal mesure environ 1 790 km et forme une frontière avec la Mauritanie.",
+      "Régime tropical : crue d’août à octobre, étiage en avril et mai.",
+      "Diama est un barrage anti-sel ; Manantali régularise le débit et produit de l’électricité.",
+      "Lac de Guiers : eau douce pour Dakar ; lac Retba : lac très salé et rose.",
+      "Nappe du Maastrichtien : grande réserve profonde du centre et du nord."
+    ],
+    "lexique": [
+      {
+        "terme": "Hydrographie",
+        "definition": "Étude des eaux : cours d’eau, lacs, nappes."
+      },
+      {
+        "terme": "Débit",
+        "definition": "Quantité d’eau qui passe en un point, par seconde."
+      },
+      {
+        "terme": "Crue",
+        "definition": "Montée des eaux d’un fleuve après les pluies."
+      },
+      {
+        "terme": "Étiage",
+        "definition": "Niveau le plus bas d’un fleuve."
+      },
+      {
+        "terme": "Barrage",
+        "definition": "Ouvrage qui retient l’eau d’un fleuve."
+      },
+      {
+        "terme": "Irrigation",
+        "definition": "Apport d’eau aux cultures par canaux."
+      },
+      {
+        "terme": "Nappe phréatique",
+        "definition": "Réserve d’eau souterraine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Fleuve",
+        "front": "Quel est le plus long fleuve du Sénégal ?",
+        "back": "Le fleuve Sénégal, environ 1 790 km."
+      },
+      {
+        "tag": "Régime",
+        "front": "Quand a lieu la crue ?",
+        "back": "D’août à octobre."
+      },
+      {
+        "tag": "Barrage",
+        "front": "À quoi sert Diama ?",
+        "back": "À empêcher l’eau de mer de remonter."
+      },
+      {
+        "tag": "Barrage",
+        "front": "À quoi sert Manantali ?",
+        "back": "À régulariser le débit et produire de l’électricité."
+      },
+      {
+        "tag": "Lac",
+        "front": "Quel lac fournit Dakar en eau ?",
+        "back": "Le lac de Guiers."
+      },
+      {
+        "tag": "Nappe",
+        "front": "Citez une grande nappe souterraine.",
+        "back": "Le Maastrichtien."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Présenter les cours d’eau du Sénégal (fleuve Sénégal, Gambie, Casamance, Sine et Saloum), les lacs et les nappes souterraines, expliquer le régime des fleuves (crue et étiage) et les aménagements comme les barrages de Diama et de Manantali.",
+    "schemas": [
+      {
+        "id": "5e-geo-06-cours-eau",
+        "titre": "Schéma : les cours d’eau du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des quatre grands cours d’eau du Sénégal : fleuve Sénégal au nord, Sine-Saloum au centre-ouest, Gambie au centre, Casamance au sud\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands cours d’eau du Sénégal (du nord au sud)</text>\n  <rect x=\"20\" y=\"45\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Sénégal</text><text x=\"100\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 1 790 km</text><text x=\"100\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">né en Guinée</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">frontière avec</text><text x=\"100\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">la Mauritanie</text><text x=\"100\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Barrages : Diama,</text><text x=\"100\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Manantali</text>\n  <rect x=\"195\" y=\"45\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"275\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sine et Saloum</text><text x=\"275\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bras de mer</text><text x=\"275\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">très salés</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">delta, mangrove</text><text x=\"275\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parc du Delta</text><text x=\"275\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du Saloum</text>\n  <rect x=\"370\" y=\"45\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"450\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Gambie</text><text x=\"450\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">né au Fouta-Djalon</text><text x=\"450\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">traverse la Gambie</text><text x=\"450\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et le Sénégal</text><text x=\"450\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parc du Niokolo-</text><text x=\"450\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Koba</text>\n  <rect x=\"545\" y=\"45\" width=\"155\" height=\"160\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Casamance</text><text x=\"622\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">environ 300 km</text><text x=\"622\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuve court</text><text x=\"622\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">embouchure large</text><text x=\"622\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz, mangrove</text><text x=\"622\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ziguinchor</text>\n  <rect x=\"20\" y=\"225\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Crue d’août à octobre, étiage d’avril à juin : les débits varient beaucoup</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Eau de surface, nappes souterraines et lacs : trois réserves à protéger</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au nord, le fleuve Sénégal forme la frontière avec la Mauritanie."
+          },
+          {
+            "num": 2,
+            "label": "Au centre, le Saloum et la Gambie traversent des zones salées et le parc du Niokolo-Koba."
+          },
+          {
+            "num": 3,
+            "label": "Au sud, la Casamance est un petit fleuve à large estuaire."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-07-ecosystemes",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Les écosystèmes",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir les mots écosystème et biodiversité.",
+      "Localiser les principaux écosystèmes du Sénégal.",
+      "Décrire un écosystème : milieu, plantes, animaux.",
+      "Citer les menaces et les mesures de protection."
+    ],
+    "prerequis": [
+      "Connaître le climat et la végétation du Sénégal.",
+      "Connaître les principaux cours d’eau.",
+      "Savoir lire une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel parc voit-on pélicans et flamants roses ?",
+        "options": [
+          "Le Djoudj",
+          "Le Niokolo-Koba",
+          "Le Ferlo",
+          "Les Niayes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Djoudj est un grand sanctuaire d’oiseaux migrateurs."
+      },
+      {
+        "question": "Où trouve-t-on des éléphants et des lions ?",
+        "options": [
+          "Au Niokolo-Koba",
+          "Au Djoudj",
+          "À Gorée",
+          "Aux Niayes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Niokolo-Koba est le plus grand parc national du pays."
+      },
+      {
+        "question": "Quel mot désigne la variété des êtres vivants ?",
+        "options": [
+          "La biodiversité",
+          "Le climat",
+          "Le relief",
+          "Le débit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle comprend les espèces animales et végétales."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Qu’est-ce qu’un écosystème ?",
+        "introduction": [
+          "Un **écosystème** est un ensemble formé par un milieu physique (sol, eau, climat) et par tous les êtres vivants qui y habitent et dépendent les uns des autres. La **biodiversité** est la variété de ces êtres vivants : plantes, animaux, insectes, champignons. Le Sénégal, qui réunit désert, savane, fleuve, forêt et océan, possède des écosystèmes très variés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les écosystèmes du nord et du centre",
+            "contenu": [
+              "Dans le nord, le **delta du fleuve Sénégal** est une zone humide faite de marigots, de roseaux et de lacs. Le **parc national des oiseaux du Djoudj**, inscrit au patrimoine mondial de l’Unesco, accueille chaque hiver des centaines de milliers d’oiseaux venus d’Europe : pélicans blancs, flamants roses, spatules, canards. Ces oiseaux migrateurs fuient le froid et trouvent ici de l’eau et du poisson. Protégé depuis les années 1970, le parc couvre une zone humide protégée de plusieurs milliers d’hectares, avec des îlots où les pélicans nichent en grandes colonies. Les visiteurs le découvrent en pirogue à partir de Saint-Louis.",
+              "Plus au sud, le **Ferlo** est un vaste espace de steppe et de savane arbustive où vivent les éleveurs peuls avec leurs troupeaux. On y trouve des gazelles, des phacochères, des outardes et des hyènes ; la réserve de Gueumbeul et la réserve sylvo-pastorale de Doli protègent une partie de cette faune. Les **Niayes**, entre Dakar et Saint-Louis, sont des cuvettes humides entre les dunes : l’eau de la nappe permet les cultures de légumes (oignons, tomates, choux) qui nourrissent les marchés de Dakar.",
+              "Pour un habitant de Dakar, ces écosystèmes sont plus proches qu’on ne le croit : les oignons et les tomates vendus au marché Sandaga ou à Thiaroye viennent souvent des Niayes, et le poisson des repas de famille est péché dans les eaux du delta ou de la côte. Chaque écosystème nourrit donc des milliers de personnes bien au-delà de sa région."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les écosystèmes du littoral et du sud",
+            "contenu": [
+              "La **mangrove** du **delta du Saloum**, inscrit au patrimoine mondial de l’Unesco, est un labyrinthe de bras de mer, d’îles et de forêts de palétuviers. On y trouve des huîtres, des crevettes, des poissons, des dauphins et de nombreux oiseaux. En Casamance, la mangrove côtoie des rizières, des forêts claires et des forêts-galeries où vivent des singes et des perroquets.",
+              "Au sud-est, le **parc national du Niokolo-Koba**, créé en 1954 et inscrit au patrimoine mondial, est le plus grand parc du pays, avec environ 913 000 hectares. Il abrite lions, panthères, hippopotames, buffles, chimpanzés et des éléphants rares ; le fleuve Gambie le traverse. Les eaux côtières du Cap-Vert et de la Petite Côte hébergent aussi des tortues marines et des dauphins.",
+              "À Joal-Fadiouth, les îles construites sur des amas de coquillages de plusieurs siècles sont reliées à la terre par un pont de bois ; les femmes y récoltent des huîtres et des arches qu’elles font sécher. Ce savoir-faire montre comment les habitants vivent depuis longtemps en équilibre avec leur écosystème."
+            ],
+            "tableau": {
+              "titre": "Les écosystèmes du Sénégal",
+              "headers": [
+                "Écosystème",
+                "Localisation",
+                "Faune et flore",
+                "Intérêt"
+              ],
+              "rows": [
+                [
+                  "Delta et Djoudj",
+                  "Nord, près de Saint-Louis",
+                  "Pélicans, flamants, roseaux",
+                  "Oiseaux migrateurs"
+                ],
+                [
+                  "Niayes",
+                  "Grande Côte",
+                  "Palmiers à huile, légumes",
+                  "Maraîchage pour Dakar"
+                ],
+                [
+                  "Ferlo",
+                  "Nord et centre",
+                  "Gazelles, acacias, bétail",
+                  "Élevage"
+                ],
+                [
+                  "Mangrove",
+                  "Saloum, Casamance",
+                  "Palétuviers, huîtres, dauphins",
+                  "Pêche, tourisme"
+                ],
+                [
+                  "Niokolo-Koba",
+                  "Sud-Est",
+                  "Lions, éléphants, hippopotames",
+                  "Parc national"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-07-ecosystemes"
+        ]
+      },
+      {
+        "titre": "Des richesses menacées",
+        "introduction": [
+          "Ces écosystèmes sont fragiles : ils rendent de nombreux services aux hommes, mais la pression humaine les met en danger."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les services rendus et les menaces",
+            "contenu": [
+              "Les écosystèmes fournissent de la **nourriture** (poisson, huîtres, légumes), du **bois**, des **plantes médicinales**, de l’**eau** et de l’**ombre**. Ils protègent aussi les côtes contre l’érosion et attirent des touristes, ce qui crée des emplois pour les guides, piroguiers et artisans.",
+              "Plusieurs menaces pèsent sur eux : le **braconnage** (chasse illégale des animaux, notamment au Niokolo-Koba), la **surpêche**, les **feux de brousse**, la coupe du bois, la **pollution** par les déchets et les engrais, l’**avancée du sel** et le **changement climatique**. La pression démographique est aussi un facteur : quand la population augmente, il faut plus de bois, plus de poisson et plus de terres cultivables, et la nature recule. L’invasion de plantes aquatiques comme la salade d’eau (Salvinia) étouffe le delta du fleuve Sénégal. Dans plusieurs zones, des espèces sont devenues rares : la population d’éléphants du Niokolo-Koba, par exemple, ne compte plus que quelques individus."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas écosystème (milieu et êtres vivants qui y vivent ensemble) et simple paysage. Retenez aussi que le Djoudj abrite surtout des oiseaux et se trouve dans le delta du fleuve, alors que le Niokolo-Koba abrite de grands mammifères et se situe au Sud-Est. Ne placez pas la mangrove au nord : elle pousse dans les estuaires du Saloum et de la Casamance. Pour décrire un écosystème, indiquez toujours son milieu, sa faune, sa flore et son intérêt."
+          },
+          {
+            "numero": "2.2",
+            "titre": "Protéger la biodiversité",
+            "contenu": [
+              "Le Sénégal a créé des **aires protégées** : parcs nationaux (Djoudj, Niokolo-Koba, Delta du Saloum, Langue de Barbarie, îles de la Madeleine), réserves naturelles et aires marines protégées comme celles de Bamboung et de Joal-Fadiouth. Des gardes surveillent les parcs, et les villageois participent à la gestion. Les touristes qui visitent les parcs financent leur entretien. Un repos biologique est une période pendant laquelle la pêche est interdite pour laisser les poissons se reproduire. Chaque citoyen peut aussi protéger la nature en évitant de jeter des déchets dans les marigots et en respectant les périodes de repos biologique pour la pêche."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une superficie",
+                "enonce": "Le Niokolo-Koba couvre environ 913 000 hectares. Un hectare vaut 0,01 km². Quelle est sa superficie en km² ?",
+                "etapes": [
+                  "On calcule : $913\\,000 \\times 0{,}01 = 9\\,130$ km²."
+                ],
+                "conclusion": "Le parc couvre environ 9 130 km², soit près de 5 % du territoire du Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir un écosystème",
+        "enonce": "Définissez le mot écosystème et donnez un exemple sénégalais.",
+        "corrige_etapes": [
+          "Un écosystème est un ensemble formé par un milieu physique et par les êtres vivants qui y vivent ensemble.",
+          "Exemple : la mangrove du Saloum, où se mêlent eau salée, palétuviers, huîtres, poissons et oiseaux.",
+          "On parle de biodiversité pour désigner la variété de toutes ces espèces."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer parc et animaux",
+        "enonce": "Associez chaque parc à ses animaux : Djoudj, Niokolo-Koba, Ferlo.",
+        "corrige_etapes": [
+          "Le Djoudj abrite surtout des oiseaux migrateurs, comme les pélicans et les flamants roses.",
+          "Le Niokolo-Koba abrite lions, hippopotames, buffles, chimpanzés et éléphants.",
+          "Le Ferlo abrite des gazelles, des phacochères et des troupeaux d’élevage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une proportion",
+        "enonce": "Le Niokolo-Koba couvre 9 130 km² et le Sénégal 196 722 km². Quelle part du territoire le parc représente-t-il ?",
+        "corrige_etapes": [
+          "On divise : $9\\,130 \\div 196\\,722 \\approx 0{,}046$.",
+          "Soit environ 4,6 %.",
+          "Le parc occupe donc près de 5 % du pays, ce qui est important pour la protection de la faune."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les menaces sur la mangrove",
+        "enonce": "Expliquez pourquoi la mangrove du Saloum est menacée.",
+        "corrige_etapes": [
+          "La coupe de palétuviers pour le bois et la cuisson du poisson fumé détruit les forêts.",
+          "La remontée du sel, liée à la sécheresse et à la hausse du niveau de la mer, tue certains arbres.",
+          "La pollution et la surpêche réduisent les populations de poissons et d’huîtres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi protéger le Djoudj ?",
+        "enonce": "Montrez l’importance du parc du Djoudj pour les oiseaux et pour le Sénégal.",
+        "corrige_etapes": [
+          "Chaque hiver, des centaines de milliers d’oiseaux migrateurs d’Europe y trouvent eau et nourriture.",
+          "Le parc est inscrit au patrimoine mondial de l’Unesco, ce qui attire des touristes et des chercheurs.",
+          "Il crée des emplois locaux pour les guides, les piroguiers et les gardes, et protège la zone humide."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les écosystèmes du Sénégal",
+        "enonce": "Sujet : présentez trois écosystèmes du Sénégal et montrez la nécessité de les protéger.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal possède une grande diversité d’écosystèmes grâce à ses climats et à ses milieux.",
+          "Première partie : le delta et le Djoudj au nord, avec des oiseaux migrateurs ; le Ferlo au centre pour l’élevage.",
+          "Deuxième partie : la mangrove du Saloum et de la Casamance sur le littoral, et le Niokolo-Koba au Sud-Est.",
+          "Troisième partie : braconnage, feux, surpêche, pollution et changement climatique menacent ces milieux ; parcs et réserves les protègent.",
+          "Conclusion : la biodiversité est une richesse pour l’alimentation, le tourisme et l’avenir des Sénégalais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qu’est-ce qu’un écosystème ?",
+        "options": [
+          "Un milieu et ses êtres vivants",
+          "Une ville",
+          "Un fleuve seulement",
+          "Un type de roche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les deux sont liés."
+      },
+      {
+        "question": "Où se trouve le parc du Djoudj ?",
+        "options": [
+          "Près de Saint-Louis",
+          "Près de Kédougou",
+          "Près de Mbour",
+          "Près de Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le delta du fleuve Sénégal."
+      },
+      {
+        "question": "Quels oiseaux voit-on au Djoudj ?",
+        "options": [
+          "Pélicans et flamants roses",
+          "Autruches",
+          "Pingouins",
+          "Aigles des neiges"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oiseaux migrateurs."
+      },
+      {
+        "question": "Quel est le plus grand parc du Sénégal ?",
+        "options": [
+          "Le Niokolo-Koba",
+          "Le Djoudj",
+          "La Langue de Barbarie",
+          "Le Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 913 000 hectares."
+      },
+      {
+        "question": "Que cultive-t-on dans les Niayes ?",
+        "options": [
+          "Des légumes",
+          "Du café",
+          "Du cacao",
+          "Du coton uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour approvisionner Dakar."
+      },
+      {
+        "question": "Où pousse la mangrove ?",
+        "options": [
+          "Dans les estuaires du Saloum et de la Casamance",
+          "Au désert",
+          "Au sommet des collines",
+          "À Dakar-Plateau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle supporte l’eau salée."
+      },
+      {
+        "question": "Qu’est-ce que le braconnage ?",
+        "options": [
+          "La chasse illégale",
+          "La pêche autorisée",
+          "La plantation d’arbres",
+          "L’élevage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il menace les grands animaux."
+      },
+      {
+        "question": "Que désigne la biodiversité ?",
+        "options": [
+          "La variété des êtres vivants",
+          "Le climat",
+          "La pluie",
+          "Le relief"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plantes, animaux, etc."
+      },
+      {
+        "question": "Quelle plante invasive étouffe le delta du fleuve ?",
+        "options": [
+          "La salade d’eau",
+          "Le riz",
+          "Le baobab",
+          "Le mil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle couvre l’eau."
+      },
+      {
+        "question": "Quelle organisation classe certains sites au patrimoine mondial ?",
+        "options": [
+          "L’Unesco",
+          "L’OMS",
+          "L’OMVS",
+          "La FIFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "Djoudj, Niokolo-Koba, Saloum."
+      },
+      {
+        "question": "Quel peuple élève des troupeaux dans le Ferlo ?",
+        "options": [
+          "Les Peuls",
+          "Les Diolas",
+          "Les Bassari",
+          "Les Lébous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éleveurs traditionnels."
+      }
+    ],
+    "fiche_memo": [
+      "Écosystème : un milieu et les êtres vivants qui y vivent ensemble ; biodiversité : variété des espèces.",
+      "Djoudj : oiseaux migrateurs dans le delta du fleuve Sénégal.",
+      "Niokolo-Koba : grand parc du Sud-Est avec lions, éléphants et hippopotames.",
+      "Niayes : cuvettes de la Grande Côte pour le maraîchage.",
+      "Mangrove du Saloum et de la Casamance : huîtres, poissons, oiseaux.",
+      "Menaces : braconnage, feux, surpêche, pollution, salinisation ; réponse : aires protégées."
+    ],
+    "lexique": [
+      {
+        "terme": "Écosystème",
+        "definition": "Milieu et êtres vivants qui y vivent ensemble."
+      },
+      {
+        "terme": "Biodiversité",
+        "definition": "Variété des espèces vivantes d’un milieu."
+      },
+      {
+        "terme": "Parc national",
+        "definition": "Espace protégé où l’on surveille la faune et la flore."
+      },
+      {
+        "terme": "Braconnage",
+        "definition": "Chasse illégale d’animaux."
+      },
+      {
+        "terme": "Migrateur",
+        "definition": "Oiseau qui voyage entre deux régions selon les saisons."
+      },
+      {
+        "terme": "Zone humide",
+        "definition": "Terrain couvert d’eau une partie de l’année."
+      },
+      {
+        "terme": "Mangrove",
+        "definition": "Forêt de palétuviers de l’eau salée."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un écosystème ?",
+        "back": "Un milieu et les êtres vivants qui y vivent ensemble."
+      },
+      {
+        "tag": "Parc",
+        "front": "Quel parc protège les oiseaux migrateurs ?",
+        "back": "Le Djoudj."
+      },
+      {
+        "tag": "Parc",
+        "front": "Quel est le plus grand parc national ?",
+        "back": "Le Niokolo-Koba."
+      },
+      {
+        "tag": "Milieu",
+        "front": "Où trouve-t-on la mangrove ?",
+        "back": "Dans les estuaires du Saloum et de la Casamance."
+      },
+      {
+        "tag": "Zone",
+        "front": "Quelle zone fournit des légumes à Dakar ?",
+        "back": "Les Niayes."
+      },
+      {
+        "tag": "Menace",
+        "front": "Citez deux menaces pour la faune.",
+        "back": "Le braconnage et la surpêche."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le milieu naturel du Sénégal",
+    "resume_court": "Définir un écosystème et présenter les grands écosystèmes du Sénégal (Niayes, delta du fleuve et parc du Djoudj, Ferlo, mangrove du Saloum et de la Casamance, parc du Niokolo-Koba), leur biodiversité, les menaces et les aires protégées.",
+    "schemas": [
+      {
+        "id": "5e-geo-07-ecosystemes",
+        "titre": "Schéma : les grands écosystèmes du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique des grands écosystèmes du Sénégal : delta du fleuve et Djoudj au nord, Niayes sur la côte, Ferlo, Sine-Saloum, Niokolo-Koba au sud-est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands écosystèmes du Sénégal</text>\n  <rect x=\"20\" y=\"45\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"120\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Delta du fleuve Sénégal</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Parc du Djoudj : oiseaux</text><text x=\"120\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">migrateurs, pélicans</text>\n  <rect x=\"240\" y=\"45\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"340\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ferlo (steppe)</text><text x=\"340\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Élevage peul, antilopes,</text><text x=\"340\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">réserve de Gueumbeul</text>\n  <rect x=\"460\" y=\"45\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"580\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Parc du Niokolo-Koba</text><text x=\"580\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Éléphants, hippopotames, antilopes,</text><text x=\"580\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chimpanzés ; site du patrimoine mondial</text>\n  <rect x=\"20\" y=\"130\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"120\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Niayes</text><text x=\"120\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maraîchage sur la côte</text><text x=\"120\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entre Dakar et Saint-Louis</text>\n  <rect x=\"240\" y=\"130\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Delta du Saloum</text><text x=\"340\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mangrove, îles, huîtres</text><text x=\"340\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">site du patrimoine mondial</text>\n  <rect x=\"460\" y=\"130\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"580\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Casamance</text><text x=\"580\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mangrove, riz, forêts claires,</text><text x=\"580\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">oiseaux et singes</text>\n  <rect x=\"20\" y=\"220\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Un écosystème : un milieu physique et les êtres vivants qui y vivent ensemble</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Biodiversité à protéger : parcs nationaux, réserves, aires marines</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au nord, le delta du fleuve Sénégal et le Djoudj abritent des oiseaux migrateurs."
+          },
+          {
+            "num": 2,
+            "label": "Sur la côte, les Niayes et la mangrove du Saloum offrent des ressources de pêche et de maraîchage."
+          },
+          {
+            "num": 3,
+            "label": "Au Sud-Est, le Niokolo-Koba protège les grands mammifères."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-08-peuplement-langues-religions",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Le peuplement, les langues et les religions",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer les principaux groupes ethniques et leur localisation.",
+      "Distinguer langue officielle, langues nationales et langue véhiculaire.",
+      "Présenter les religions et les confréries musulmanes.",
+      "Expliquer le rôle de la laïcité et des alliances à plaisanterie."
+    ],
+    "prerequis": [
+      "Localiser les régions du Sénégal.",
+      "Savoir lire un pourcentage.",
+      "Connaître le mot laïcité."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le groupe ethnique le plus nombreux ?",
+        "options": [
+          "Les Wolofs",
+          "Les Diolas",
+          "Les Bassari",
+          "Les Mandingues"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Wolofs représentent environ 40 % de la population."
+      },
+      {
+        "question": "Quelle est la langue officielle du Sénégal ?",
+        "options": [
+          "Le français",
+          "Le wolof",
+          "L’anglais",
+          "L’arabe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le français est la langue officielle."
+      },
+      {
+        "question": "Quelle religion est la plus répandue ?",
+        "options": [
+          "L’islam",
+          "Le christianisme",
+          "Le bouddhisme",
+          "L’hindouisme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 95 % des Sénégalais sont musulmans."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les groupes ethniques du Sénégal",
+        "introduction": [
+          "Le **peuplement** est la façon dont les groupes humains se sont installés sur un territoire. Une **ethnie** est un groupe de personnes qui partagent une langue, une histoire, des traditions et des coutumes. Le Sénégal compte une vingtaine de groupes ethniques, répartis dans toutes les régions. Cette diversité est une richesse que l’on célèbre à Dakar comme dans les villages."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Wolofs, Peuls et Sérères",
+            "contenu": [
+              "Les **Wolofs**, environ 40 % de la population, vivent surtout dans le centre-ouest : Louga, Diourbel, Thiès, Kaolack et Dakar. Leur langue s’est répandue dans tout le pays. Ils sont surtout agriculteurs et commerçants. Les **Peuls** et les **Toucouleurs**, environ un quart des habitants, habitent le nord (vallée du fleuve, Ferlo) et le sud-est ; les Peuls sont éleveurs de bovins, les Toucouleurs plutôt cultivateurs et pêcheurs de la vallée du fleuve.",
+              "Les **Sérères**, environ 15 %, vivent dans le Sine-Saloum, autour de Fatick, de Joal et de Mbour, ainsi que sur la Petite Côte. Ils pratiquent l’agriculture et la pêche, et conservent de fortes traditions, comme la lutte et les cérémonies du Kooki. Les **Diolas** (environ 5 %) habitent la Casamance : ils sont riziculteurs, avec une organisation sociale très communautaire."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Mandingues, Soninkés et minorités",
+            "contenu": [
+              "Les **Mandingues** (environ 4 %) se trouvent surtout dans le sud-est et en Casamance, vers Kolda et Tambacounda ; leur culture a hérité de l’empire du Mali et du griot, gardien de la mémoire. Les **Soninkés** vivent dans la vallée du fleuve, vers Bakel ; ce sont de grands commerçants et migrants. Plusieurs petites minorités, comme les **Bassari**, les **Bédik** et les **Manjaques**, vivent dans le Sud-Est ou en Casamance et gardent des traditions originales.",
+              "Dakar est une ville de **brassage** : on y rencontre des personnes de tous les groupes, mais aussi des Libano-Syriens, des Français, des Maliens, des Guinéens et des Mauritaniens. Cette mixité nourrit la musique, la cuisine et les langues de la capitale."
+            ],
+            "tableau": {
+              "titre": "Les principaux groupes ethniques",
+              "headers": [
+                "Groupe",
+                "Part approximative",
+                "Régions",
+                "Activités"
+              ],
+              "rows": [
+                [
+                  "Wolofs",
+                  "Environ 40 %",
+                  "Centre-ouest, Dakar",
+                  "Agriculture, commerce"
+                ],
+                [
+                  "Peuls et Toucouleurs",
+                  "Environ 24 %",
+                  "Nord, vallée, Sud-Est",
+                  "Élevage, pêche, agriculture"
+                ],
+                [
+                  "Sérères",
+                  "Environ 15 %",
+                  "Sine-Saloum, Petite Côte",
+                  "Agriculture, pêche"
+                ],
+                [
+                  "Diolas",
+                  "Environ 5 %",
+                  "Casamance",
+                  "Riziculture"
+                ],
+                [
+                  "Mandingues et Soninkés",
+                  "Environ 5 %",
+                  "Sud-Est, vallée",
+                  "Commerce, agriculture"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-08-ethnies"
+        ]
+      },
+      {
+        "titre": "Les langues et les religions",
+        "introduction": [
+          "Malgré cette diversité, les Sénégalais se comprennent et vivent ensemble. Deux éléments y contribuent : des langues communes et une grande tolérance religieuse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Langue officielle, langues nationales et wolof",
+            "contenu": [
+              "Le **français** est la langue **officielle** : on l’utilise à l’école, dans l’administration, la justice et les journaux. Elle a été héritée de la colonisation. Les **langues nationales**, reconnues par la Constitution, sont le wolof, le pulaar, le sérère, le diola, le mandingue et le soninké, entre autres. On les écrit aujourd’hui avec l’alphabet latin.",
+              "Le **wolof** est une langue **véhiculaire** : même ceux qui ne sont pas Wolofs le parlent pour communiquer au marché, dans la rue ou dans les transports. On estime qu’environ 80 % des Sénégalais le comprennent. Cette langue commune renforce l’unité nationale, mais elle inquiète parfois ceux qui voient leurs langues maternelles reculer."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un pays majoritairement musulman et laïc",
+            "contenu": [
+              "Environ **95 %** des Sénégalais sont **musulmans**. L’islam est organisé autour de grandes **confréries** : la **Tidjaniyya**, très présente à Tivaouane et Kaolack, le **Mouridisme**, fondé par Cheikh Ahmadou Bamba, dont la ville sainte est Touba, la **Qadiriyya** et les **Layènes** de Yoff. Chaque année, le Grand Magal de Touba et le Gamou de Tivaouane réunissent des millions de fidèles. Les **chrétiens**, environ 4 à 5 %, sont surtout catholiques ; ils vivent en Casamance, à Dakar, à Joal-Fadiouth et dans le Sine. Une petite part de la population garde des religions traditionnelles.",
+              "Le Sénégal est un État **laïc** : la Constitution garantit la liberté de croyance et sépare l’État des religions. Les différentes communautés partagent leurs fêtes : des chrétiens et des musulmans se rendent visite à Noël, à la Tabaski ou à la Korité. Les **alliances à plaisanterie**, ou cousinage à plaisanterie, entre ethnies, comme Sérères et Peuls, permettent de se moquer gentiment les uns des autres et de désamorcer les conflits."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas langue officielle (le français), langue véhiculaire (le wolof, parlé par la majorité) et langues nationales (les langues des différentes ethnies reconnues par la Constitution). Ne dites pas non plus que tous les Wolofs sont musulmans ou que toutes les ethnies vivent chacune dans une seule région : les populations sont mélangées, surtout dans les villes. Pour donner un pourcentage, écrivez « environ » : ces chiffres sont des ordres de grandeur."
+          }
+        ]
+      },
+      {
+        "titre": "Vivre ensemble",
+        "introduction": [
+          "Les rapports entre les groupes ne sont pas toujours simples, mais le Sénégal est connu pour sa stabilité et pour sa teranga, l’hospitalité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La teranga et l’unité nationale",
+            "contenu": [
+              "La **teranga** désigne l’accueil généreux que l’on réserve à l’invité. Elle est vécue dans toutes les familles, quelle que soit leur ethnie. Les mariages entre groupes sont fréquents, et beaucoup de familles comptent à la fois des musulmans et des chrétiens. Les écoles, l’armée, le football et la musique rassemblent aussi les jeunes de toutes origines.",
+              "L’unité n’est pourtant jamais acquise : le conflit de Casamance, qui oppose depuis 1982 l’État à une partie de la population du Sud, rappelle qu’il faut écouter chaque région et lutter contre les inégalités."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un effectif",
+                "enonce": "Sur 18 millions d’habitants, 40 % sont Wolofs. Combien de personnes cela représente-t-il ?",
+                "etapes": [
+                  "On calcule : $18\\,000\\,000 \\times 0{,}4 = 7\\,200\\,000$."
+                ],
+                "conclusion": "Il y a environ 7,2 millions de Wolofs, soit plus de sept millions de personnes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Localiser les ethnies",
+        "enonce": "Associez chaque ethnie à sa région : Diolas, Sérères, Peuls.",
+        "corrige_etapes": [
+          "Les Diolas vivent surtout en Casamance et pratiquent la riziculture.",
+          "Les Sérères vivent dans le Sine-Saloum et sur la Petite Côte.",
+          "Les Peuls vivent au nord (Ferlo, vallée du fleuve) et au sud-est, où ils élèvent des bovins."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Distinguer les langues",
+        "enonce": "Expliquez la différence entre langue officielle, langue nationale et langue véhiculaire. Donnez un exemple pour chacune.",
+        "corrige_etapes": [
+          "La langue officielle est celle de l’État et de l’école : au Sénégal, c’est le français.",
+          "Les langues nationales sont reconnues par la Constitution : wolof, pulaar, sérère, diola, mandingue, soninké.",
+          "La langue véhiculaire sert à communiquer entre groupes : le wolof est compris par la majorité des habitants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un effectif",
+        "enonce": "Sur une population de 18 millions, 15 % sont Sérères. Calculez leur nombre.",
+        "corrige_etapes": [
+          "On calcule 15 % de 18 000 000 : $18\\,000\\,000 \\times 0{,}15 = 2\\,700\\,000$.",
+          "Il y a donc environ 2,7 millions de Sérères.",
+          "Ce chiffre est un ordre de grandeur, car les statistiques par ethnie varient selon les sources."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle de la laïcité",
+        "enonce": "Expliquez pourquoi la laïcité est importante dans un pays où coexistent plusieurs religions.",
+        "corrige_etapes": [
+          "La laïcité sépare l’État et les religions : personne n’est obligé de suivre une religion officielle.",
+          "Elle garantit la liberté de croyance aux musulmans, aux chrétiens et aux autres.",
+          "Elle évite que les différences religieuses ne deviennent des sources de conflit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les alliances à plaisanterie",
+        "enonce": "Expliquez en quoi le cousinage à plaisanterie aide le vivre-ensemble.",
+        "corrige_etapes": [
+          "Il lie deux ethnies ou familles qui se moquent amicalement l’une de l’autre.",
+          "Ces plaisanteries désamorcent les tensions et empêchent les disputes de s’envenimer.",
+          "Il renforce la cohésion nationale en reliant des groupes qui vivent dans des régions différentes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un peuple, plusieurs cultures",
+        "enonce": "Sujet : montrez que la population du Sénégal est diverse mais unie.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal compte une vingtaine de groupes ethniques et plusieurs religions.",
+          "Première partie : Wolofs (environ 40 %), Peuls, Sérères, Diolas, Mandingues, Soninkés ; chacun a sa région et ses activités.",
+          "Deuxième partie : le français est langue officielle, le wolof langue véhiculaire ; l’islam est majoritaire, avec des confréries, et le christianisme minoritaire.",
+          "Troisième partie : la laïcité, la teranga, les alliances à plaisanterie et les mariages mixtes favorisent l’unité.",
+          "Conclusion : la diversité est une richesse, mais il faut aussi lutter contre les inégalités entre régions."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel groupe ethnique est le plus nombreux ?",
+        "options": [
+          "Les Wolofs",
+          "Les Diolas",
+          "Les Bassari",
+          "Les Manjaques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 40 %."
+      },
+      {
+        "question": "Quelle ethnie vit surtout en Casamance et cultive le riz ?",
+        "options": [
+          "Les Diolas",
+          "Les Soninkés",
+          "Les Toucouleurs",
+          "Les Lébous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Société très communautaire."
+      },
+      {
+        "question": "Quelle langue est véhiculaire au Sénégal ?",
+        "options": [
+          "Le wolof",
+          "Le diola",
+          "Le soninké",
+          "Le latin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comprise par la majorité."
+      },
+      {
+        "question": "Quelle est la langue officielle ?",
+        "options": [
+          "Le français",
+          "Le wolof",
+          "L’arabe",
+          "Le portugais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Utilisée à l’école."
+      },
+      {
+        "question": "Quelle ville est la capitale du Mouridisme ?",
+        "options": [
+          "Touba",
+          "Tivaouane",
+          "Yoff",
+          "Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fondée par Cheikh Ahmadou Bamba."
+      },
+      {
+        "question": "Quelle confrérie est surtout liée à Tivaouane ?",
+        "options": [
+          "La Tidjaniyya",
+          "Le Mouridisme",
+          "Les Layènes",
+          "Le catholicisme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Gamou y est célébré."
+      },
+      {
+        "question": "Quelle part des Sénégalais est musulmane ?",
+        "options": [
+          "Environ 95 %",
+          "Environ 20 %",
+          "Environ 50 %",
+          "Environ 5 %"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ordre de grandeur."
+      },
+      {
+        "question": "Que veut dire laïcité ?",
+        "options": [
+          "Séparation de l’État et des religions",
+          "Obligation de prier",
+          "Interdiction de toute religion",
+          "Religion d’État"
+        ],
+        "correctIndex": 0,
+        "explanation": "Liberté de croyance."
+      },
+      {
+        "question": "Que désigne la teranga ?",
+        "options": [
+          "L’hospitalité",
+          "Un plat",
+          "Un fleuve",
+          "Une danse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Valeur sénégalaise."
+      },
+      {
+        "question": "Où vivent surtout les Sérères ?",
+        "options": [
+          "Dans le Sine-Saloum",
+          "En Casamance",
+          "À Matam",
+          "À Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aussi sur la Petite Côte."
+      },
+      {
+        "question": "Quel est le rôle du griot mandingue ?",
+        "options": [
+          "Garder la mémoire de la communauté",
+          "Pêcher",
+          "Cultiver le riz",
+          "Construire des maisons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il transmet l’histoire."
+      }
+    ],
+    "fiche_memo": [
+      "Une vingtaine d’ethnies : Wolofs (environ 40 %), Peuls et Toucouleurs (environ 24 %), Sérères (environ 15 %), Diolas, Mandingues, Soninkés.",
+      "Français : langue officielle ; wolof : langue véhiculaire ; langues nationales reconnues par la Constitution.",
+      "Islam : environ 95 % ; christianisme : environ 4 à 5 %.",
+      "Confréries : Tidjaniyya (Tivaouane), Mouridisme (Touba), Qadiriyya, Layènes (Yoff).",
+      "L’État est laïc : liberté de croyance pour tous.",
+      "Teranga et cousinage à plaisanterie favorisent le vivre-ensemble."
+    ],
+    "lexique": [
+      {
+        "terme": "Ethnie",
+        "definition": "Groupe humain qui partage langue, histoire et traditions."
+      },
+      {
+        "terme": "Peuplement",
+        "definition": "Manière dont un territoire a été occupé par les hommes."
+      },
+      {
+        "terme": "Langue véhiculaire",
+        "definition": "Langue commune utilisée entre locuteurs de langues différentes."
+      },
+      {
+        "terme": "Confrérie",
+        "definition": "Communauté religieuse musulmane dirigée par un guide."
+      },
+      {
+        "terme": "Laïcité",
+        "definition": "Séparation de l’État et des religions."
+      },
+      {
+        "terme": "Teranga",
+        "definition": "Hospitalité sénégalaise."
+      },
+      {
+        "terme": "Brassage",
+        "definition": "Mélange de populations d’origines différentes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle est la part des Wolofs ?",
+        "back": "Environ 40 %."
+      },
+      {
+        "tag": "Langue",
+        "front": "Quelle est la langue officielle ?",
+        "back": "Le français."
+      },
+      {
+        "tag": "Langue",
+        "front": "Quelle langue est véhiculaire ?",
+        "back": "Le wolof."
+      },
+      {
+        "tag": "Religion",
+        "front": "Quelle est la ville sainte du Mouridisme ?",
+        "back": "Touba."
+      },
+      {
+        "tag": "Valeur",
+        "front": "Que signifie teranga ?",
+        "back": "L’hospitalité."
+      },
+      {
+        "tag": "État",
+        "front": "Que signifie laïc ?",
+        "back": "L’État est séparé des religions."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La population du Sénégal",
+    "resume_court": "Présenter la diversité des groupes ethniques du Sénégal (Wolofs, Peuls, Sérères, Diolas, Mandingues, Soninkés), le rôle du français et du wolof, les confréries religieuses et la laïcité qui permet à chacun de vivre en paix.",
+    "schemas": [
+      {
+        "id": "5e-geo-08-ethnies",
+        "titre": "Schéma : ethnies, langues et religions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la composition des groupes ethniques du Sénégal : Wolofs environ 40 %, Peuls environ 24 %, Sérères environ 15 %, Diolas, Mandingues, Soninkés et autres\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les principaux groupes ethniques du Sénégal (ordres de grandeur)</text>\n  <rect x=\"40\" y=\"50\" width=\"400\" height=\"26\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">Wolofs : environ 40 %</text>\n  <rect x=\"40\" y=\"86\" width=\"240\" height=\"26\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"160\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">Peuls et Toucouleurs : environ 24 %</text>\n  <rect x=\"40\" y=\"122\" width=\"150\" height=\"26\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"115\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">Sérères : environ 15 %</text>\n  <rect x=\"40\" y=\"158\" width=\"50\" height=\"26\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diolas : environ 5 %</text>\n  <rect x=\"40\" y=\"194\" width=\"40\" height=\"26\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mandingues : environ 4 %</text>\n  <rect x=\"40\" y=\"230\" width=\"20\" height=\"26\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Soninkés, Bassari, autres : le reste</text>\n  <rect x=\"470\" y=\"50\" width=\"230\" height=\"206\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"585\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Langues</text>\n  <text x=\"585\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Français : langue officielle</text>\n  <text x=\"585\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Wolof : langue véhiculaire</text>\n  <text x=\"585\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langues nationales : pulaar,</text>\n  <text x=\"585\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sérère, diola, mandingue...</text>\n  <text x=\"585\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Religions</text>\n  <text x=\"585\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Islam : environ 95 %</text>\n  <text x=\"585\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Christianisme : environ 4 %</text>\n  <text x=\"585\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Religions traditionnelles</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Une nation, plusieurs langues et traditions, un pays laïc</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les Wolofs sont le premier groupe ethnique, suivis des Peuls et des Sérères."
+          },
+          {
+            "num": 2,
+            "label": "Le français est langue officielle, le wolof langue véhiculaire."
+          },
+          {
+            "num": 3,
+            "label": "L’islam est majoritaire, le christianisme minoritaire, dans un État laïc."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-09-accroissement-population",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 9,
+    "titre_chapitre": "L’accroissement de la population",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Lire l’évolution de la population du Sénégal depuis 1960.",
+      "Définir natalité, mortalité et taux d’accroissement naturel.",
+      "Calculer un taux d’accroissement naturel.",
+      "Expliquer les causes et les défis de la croissance démographique."
+    ],
+    "prerequis": [
+      "Savoir calculer un pourcentage.",
+      "Connaître le mot recensement.",
+      "Lire un diagramme en barres."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien d’habitants le Sénégal compte-t-il environ en 2023 ?",
+        "options": [
+          "Environ 18 millions",
+          "Environ 3 millions",
+          "Environ 100 millions",
+          "Environ 1 million"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le recensement de 2023 donne environ 18 millions d’habitants."
+      },
+      {
+        "question": "Comment calcule-t-on le taux d’accroissement naturel ?",
+        "options": [
+          "Natalité moins mortalité",
+          "Natalité plus mortalité",
+          "Natalité fois mortalité",
+          "Population divisée par superficie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On soustrait le taux de mortalité au taux de natalité."
+      },
+      {
+        "question": "Que mesure la natalité ?",
+        "options": [
+          "Les naissances",
+          "Les décès",
+          "Les mariages",
+          "Les départs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le nombre de naissances pour 1 000 habitants en un an."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une population en forte croissance",
+        "introduction": [
+          "La **démographie** est l’étude des populations : leur nombre, leur âge, leurs naissances et leurs décès. Un **recensement** compte tous les habitants d’un pays. Au Sénégal, les recensements montrent une croissance très rapide depuis l’indépendance, en 1960."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "De 3 à 18 millions d’habitants",
+            "contenu": [
+              "En 1960, le Sénégal comptait environ **3 millions** d’habitants. Au recensement de 2013, il en avait **13,5 millions**, et le recensement de 2023 en dénombre environ **18 millions**. En soixante ans, la population a donc été multipliée par six. Dakar, qui avait quelques centaines de milliers d’habitants à l’indépendance, dépasse aujourd’hui les trois millions pour sa région.",
+              "Pour comprendre cette évolution, on distingue deux mouvements : le **mouvement naturel**, c’est-à-dire les naissances et les décès, et le **mouvement migratoire**, c’est-à-dire les arrivées et les départs. Au Sénégal, c’est surtout le mouvement naturel qui explique la croissance.",
+              "Cette croissance se voit dans la vie quotidienne : les cars rapides de Dakar sont pleins, les classes comptent parfois plus de soixante élèves, et de nouveaux quartiers sortent de terre à Diamniadio, à Keur Massar ou autour de Touba. Chaque recensement permet à l’État de mesurer ces changements et de prévoir les besoins de demain."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Natalité, mortalité et accroissement naturel",
+            "contenu": [
+              "Le **taux de natalité** est le nombre de naissances pour 1 000 habitants en un an : il est d’environ **32 ‰** au Sénégal. Le **taux de mortalité** est le nombre de décès pour 1 000 habitants : il est d’environ **6 ‰**. La différence donne le **taux d’accroissement naturel** :",
+              "$$\\text{taux d'accroissement naturel} = \\text{natalité} - \\text{mortalité}$$",
+              "Avec ces chiffres, on obtient $32 - 6 = 26$ pour 1 000, soit **2,6 % par an**. Cette formule est la plus importante de la leçon : pour la retenir, pensez que la natalité ajoute des habitants et que la mortalité en retire. Cela signifie que, chaque année, la population augmente de 26 personnes pour 1 000 habitants. À ce rythme, elle double en moins de trente ans. Ces chiffres sont des ordres de grandeur : ils varient selon les années et les sources."
+            ],
+            "tableau": {
+              "titre": "Les indicateurs démographiques",
+              "headers": [
+                "Indicateur",
+                "Définition",
+                "Ordre de grandeur"
+              ],
+              "rows": [
+                [
+                  "Natalité",
+                  "Naissances pour 1 000 habitants par an",
+                  "Environ 32 ‰"
+                ],
+                [
+                  "Mortalité",
+                  "Décès pour 1 000 habitants par an",
+                  "Environ 6 ‰"
+                ],
+                [
+                  "Accroissement naturel",
+                  "Natalité moins mortalité",
+                  "Environ 26 ‰, soit 2,6 %"
+                ],
+                [
+                  "Fécondité",
+                  "Nombre moyen d’enfants par femme",
+                  "Plus de 4 enfants"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-09-evolution"
+        ]
+      },
+      {
+        "titre": "Les causes de la croissance",
+        "introduction": [
+          "Pourquoi la population augmente-t-elle si vite ? Il faut regarder à la fois ce qui fait naître beaucoup d’enfants et ce qui fait baisser la mortalité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une natalité qui reste élevée",
+            "contenu": [
+              "Les familles sénégalaises ont souvent de nombreux enfants, pour plusieurs raisons. Dans les campagnes, les enfants aident aux travaux des champs et s’occuperont des parents âgés. Les mariages sont précoces dans certaines régions, et la polygamie, autorisée par la loi, est pratiquée par une partie de la population. Enfin, la **planification familiale** (espacement des naissances, contraception) est encore peu utilisée dans les zones rurales, même si elle progresse dans les villes."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une mortalité qui baisse",
+            "contenu": [
+              "Depuis l’indépendance, la mortalité a nettement diminué grâce aux progrès de la **médecine** : vaccination des enfants, lutte contre le paludisme, construction de postes de santé et de maternités, meilleure hygiène et accès à l’eau potable. La **mortalité infantile**, qui touche les enfants de moins d’un an, a beaucoup reculé, même si elle reste élevée dans les régions éloignées. L’**espérance de vie**, qui était de moins de 40 ans en 1960, dépasse aujourd’hui 67 ans."
+            ],
+            "attention": "Méthode et pièges fréquents : le taux d’accroissement naturel se calcule en soustrayant (natalité moins mortalité), jamais en additionnant. Pensez à convertir : 26 pour 1 000 égale 2,6 %, car on divise par 10. Ne confondez pas accroissement naturel (naissances moins décès) et accroissement total, qui compte aussi les migrations. Et n’écrivez pas qu’une forte natalité est « mauvaise » en soi : elle devient un défi si l’économie ne crée pas assez d’écoles, d’emplois et de logements."
+          }
+        ]
+      },
+      {
+        "titre": "Les défis de la croissance",
+        "introduction": [
+          "Une population jeune et nombreuse est une chance, mais elle suppose de répondre à de nombreux besoins."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Des besoins immenses",
+            "contenu": [
+              "Chaque année, des centaines de milliers d’enfants doivent être scolarisés, ce qui demande des classes, des enseignants et des manuels. Les besoins de **santé** augmentent aussi : il faut plus de médecins, de maternités et de vaccins. Les jeunes qui arrivent sur le marché du travail cherchent un **emploi** : l’économie doit en créer des centaines de milliers. Il faut enfin des **logements**, de l’eau, de l’électricité et des transports, surtout dans les villes qui grandissent vite.",
+              "Quand ces besoins ne sont pas satisfaits, on observe des classes surchargées, du chômage et de la migration. Mais une jeunesse bien formée peut aussi devenir une force pour l’agriculture, le numérique et l’industrie : c’est ce qu’on appelle le **dividende démographique**."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une croissance",
+                "enonce": "Une ville de 800 000 habitants a une natalité de 30 ‰ et une mortalité de 6 ‰. Combien d’habitants en plus en un an, sans migration ?",
+                "etapes": [
+                  "Taux d’accroissement : $30 - 6 = 24$ pour 1 000, soit $0{,}024$.",
+                  "Gain : $800\\,000 \\times 0{,}024 = 19\\,200$."
+                ],
+                "conclusion": "La ville gagne environ 19 200 habitants par an."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les réponses des pouvoirs publics",
+            "contenu": [
+              "L’État et ses partenaires construisent des écoles et des centres de santé, développent la formation professionnelle, encouragent la planification familiale et soutiennent l’emploi des jeunes (agriculture moderne, numérique, artisanat). Les familles, les associations et les communautés de quartier participent aussi à ces efforts. L’éducation des filles joue un rôle clé : plus elles restent longtemps à l’école, plus elles se marient tard et plus elles choisissent le nombre de leurs enfants."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calculer le taux",
+        "enonce": "Un pays a une natalité de 35 ‰ et une mortalité de 9 ‰. Calculez son taux d’accroissement naturel en ‰ puis en %.",
+        "corrige_etapes": [
+          "On soustrait : $35 - 9 = 26$ ‰.",
+          "On convertit : 26 pour 1 000 égale $26 \\div 10 = 2{,}6$ %.",
+          "Le taux d’accroissement naturel est donc de 2,6 % par an."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Lire l’évolution",
+        "enonce": "La population du Sénégal passe de 3 millions en 1960 à 18 millions en 2023. Par combien a-t-elle été multipliée ?",
+        "corrige_etapes": [
+          "On divise : $18 \\div 3 = 6$.",
+          "La population a été multipliée par 6 en 63 ans.",
+          "Cette croissance rapide s’explique par une natalité élevée et une mortalité en baisse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez natalité, mortalité et espérance de vie.",
+        "corrige_etapes": [
+          "La natalité est le nombre de naissances pour 1 000 habitants en un an.",
+          "La mortalité est le nombre de décès pour 1 000 habitants en un an.",
+          "L’espérance de vie est l’âge moyen auquel on peut espérer vivre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la baisse de mortalité",
+        "enonce": "Expliquez pourquoi la mortalité a baissé au Sénégal depuis 1960.",
+        "corrige_etapes": [
+          "Les vaccinations et les soins ont protégé les enfants contre de nombreuses maladies.",
+          "Les maternités et postes de santé ont réduit les décès à la naissance.",
+          "L’hygiène et l’accès à l’eau potable ont limité les maladies comme le choléra."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les défis de la croissance",
+        "enonce": "Citez quatre besoins que crée une forte croissance démographique et proposez une solution pour deux d’entre eux.",
+        "corrige_etapes": [
+          "Besoins : écoles, santé, emplois, logements, eau et transports.",
+          "Pour l’éducation, on peut construire des classes et former davantage d’enseignants.",
+          "Pour l’emploi, on peut développer la formation professionnelle et soutenir l’agriculture et le numérique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La croissance démographique",
+        "enonce": "Sujet : montrez que la population du Sénégal croît très vite et présentez les défis que cela pose.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal est passé de 3 millions d’habitants en 1960 à environ 18 millions en 2023.",
+          "Première partie : la natalité est d’environ 32 ‰ et la mortalité d’environ 6 ‰ ; le taux d’accroissement naturel est de 2,6 % par an.",
+          "Deuxième partie : la natalité reste élevée, tandis que la mortalité baisse grâce aux progrès de la santé.",
+          "Troisième partie : la croissance impose de créer des écoles, des emplois, des logements et des services de santé.",
+          "Conclusion : bien formée, cette jeunesse nombreuse peut devenir une force pour le développement du pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle était la population en 1960 ?",
+        "options": [
+          "Environ 3 millions",
+          "Environ 13 millions",
+          "Environ 18 millions",
+          "Environ 100 000"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avant l’indépendance."
+      },
+      {
+        "question": "Quelle est la population en 2023 ?",
+        "options": [
+          "Environ 18 millions",
+          "Environ 5 millions",
+          "Environ 50 millions",
+          "Environ 1 million"
+        ],
+        "correctIndex": 0,
+        "explanation": "Recensement de 2023."
+      },
+      {
+        "question": "Comment calcule-t-on l’accroissement naturel ?",
+        "options": [
+          "Natalité moins mortalité",
+          "Natalité plus mortalité",
+          "Mortalité moins natalité",
+          "Natalité divisée par mortalité"
+        ],
+        "correctIndex": 0,
+        "explanation": "On soustrait."
+      },
+      {
+        "question": "26 pour 1 000 correspond à :",
+        "options": [
+          "2,6 %",
+          "26 %",
+          "0,26 %",
+          "260 %"
+        ],
+        "correctIndex": 0,
+        "explanation": "On divise par 10."
+      },
+      {
+        "question": "Que mesure la mortalité infantile ?",
+        "options": [
+          "Les décès avant un an",
+          "Les décès de vieillards",
+          "Les naissances",
+          "Les mariages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a baissé."
+      },
+      {
+        "question": "Qu’est-ce qu’un recensement ?",
+        "options": [
+          "Le comptage des habitants",
+          "Une élection",
+          "Un impôt",
+          "Une fête"
+        ],
+        "correctIndex": 0,
+        "explanation": "Celui de 2023 est le plus récent."
+      },
+      {
+        "question": "Quelle cause explique la baisse de la mortalité ?",
+        "options": [
+          "Les progrès de la médecine",
+          "Le manque de soins",
+          "La sécheresse",
+          "La guerre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vaccins, maternités, hygiène."
+      },
+      {
+        "question": "Que mesure l’espérance de vie ?",
+        "options": [
+          "L’âge moyen que l’on peut espérer atteindre",
+          "Le nombre d’enfants",
+          "La taille d’une famille",
+          "Le niveau de vie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle dépasse 67 ans."
+      },
+      {
+        "question": "Quel défi pose une population jeune et nombreuse ?",
+        "options": [
+          "Créer des écoles et des emplois",
+          "Fermer les écoles",
+          "Réduire les routes",
+          "Supprimer les hôpitaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les besoins augmentent."
+      },
+      {
+        "question": "Que désigne le mouvement migratoire ?",
+        "options": [
+          "Les arrivées et départs",
+          "Les naissances",
+          "Les décès",
+          "Les mariages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Distinct du mouvement naturel."
+      },
+      {
+        "question": "Qu’est-ce que la planification familiale ?",
+        "options": [
+          "L’espacement des naissances",
+          "Un plan de ville",
+          "Un budget scolaire",
+          "Un recensement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle utilise la contraception."
+      }
+    ],
+    "fiche_memo": [
+      "Population : environ 3 millions en 1960, 13,5 millions en 2013, environ 18 millions en 2023.",
+      "Natalité environ 32 ‰ ; mortalité environ 6 ‰.",
+      "Taux d’accroissement naturel = natalité − mortalité, soit environ 2,6 % par an.",
+      "La mortalité baisse grâce aux vaccins, aux maternités et à l’hygiène.",
+      "La natalité reste élevée : famille nombreuse, mariages précoces, peu de contraception.",
+      "Défis : écoles, santé, emploi, logement ; chance : dividende démographique."
+    ],
+    "lexique": [
+      {
+        "terme": "Démographie",
+        "definition": "Étude des populations humaines."
+      },
+      {
+        "terme": "Recensement",
+        "definition": "Comptage général de la population."
+      },
+      {
+        "terme": "Natalité",
+        "definition": "Naissances pour 1 000 habitants par an."
+      },
+      {
+        "terme": "Mortalité",
+        "definition": "Décès pour 1 000 habitants par an."
+      },
+      {
+        "terme": "Accroissement naturel",
+        "definition": "Différence entre natalité et mortalité."
+      },
+      {
+        "terme": "Espérance de vie",
+        "definition": "Âge moyen auquel on peut espérer vivre."
+      },
+      {
+        "terme": "Planification familiale",
+        "definition": "Espacement des naissances choisi par les couples."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Population du Sénégal en 2023 ?",
+        "back": "Environ 18 millions."
+      },
+      {
+        "tag": "Formule",
+        "front": "Taux d’accroissement naturel ?",
+        "back": "Natalité moins mortalité."
+      },
+      {
+        "tag": "Calcul",
+        "front": "32 ‰ − 6 ‰ = ?",
+        "back": "26 ‰, soit 2,6 % par an."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi la mortalité baisse-t-elle ?",
+        "back": "Progrès de la médecine et de l’hygiène."
+      },
+      {
+        "tag": "Défi",
+        "front": "Citez deux défis de la croissance.",
+        "back": "Écoles et emplois."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie recensement ?",
+        "back": "Comptage des habitants."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La population du Sénégal",
+    "resume_court": "Comprendre pourquoi la population du Sénégal augmente très vite : natalité forte, mortalité en baisse, calcul du taux d’accroissement naturel (natalité moins mortalité) et défis posés par cette croissance (école, santé, emploi, logement).",
+    "schemas": [
+      {
+        "id": "5e-geo-09-evolution",
+        "titre": "Schéma : évolution de la population du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’accroissement de la population du Sénégal : environ 3 millions en 1960, 13,5 millions en 2013, environ 18 millions en 2023, avec natalité, mortalité et taux d’accroissement naturel\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une population qui a été multipliée par six en 60 ans</text>\n  <rect x=\"60\" y=\"205\" width=\"70\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1960</text><text x=\"95\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3 M</text>\n  <rect x=\"190\" y=\"110\" width=\"70\" height=\"125\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"225\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2013</text><text x=\"225\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">13,5 M</text>\n  <rect x=\"320\" y=\"65\" width=\"70\" height=\"170\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"355\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2023</text><text x=\"355\" y=\"57\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">environ 18 M</text>\n  <rect x=\"440\" y=\"50\" width=\"260\" height=\"185\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"570\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Accroissement naturel</text>\n  <text x=\"570\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Natalité : environ 32 pour 1 000</text>\n  <text x=\"570\" y=\"125\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mortalité : environ 6 pour 1 000</text>\n  <text x=\"570\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Taux d’accroissement naturel</text>\n  <text x=\"570\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">= natalité − mortalité</text>\n  <text x=\"570\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">32 − 6 = 26 pour 1 000</text>\n  <text x=\"570\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">soit environ 2,6 % par an</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Natalité forte et mortalité en baisse : la population augmente vite</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La population passe d’environ 3 millions en 1960 à 13,5 millions en 2013, puis environ 18 millions en 2023."
+          },
+          {
+            "num": 2,
+            "label": "Le taux d’accroissement naturel se calcule en soustrayant la mortalité de la natalité."
+          },
+          {
+            "num": 3,
+            "label": "Avec 32 ‰ et 6 ‰, on obtient environ 2,6 % par an."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-10-structures-population",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Les structures de la population",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Lire et interpréter une pyramide des âges.",
+      "Caractériser la jeunesse de la population sénégalaise.",
+      "Distinguer les trois secteurs d’activité.",
+      "Calculer un rapport de dépendance."
+    ],
+    "prerequis": [
+      "Connaître natalité, mortalité et accroissement naturel.",
+      "Savoir calculer un pourcentage.",
+      "Lire un diagramme."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que montre une pyramide des âges ?",
+        "options": [
+          "La répartition par âge et par sexe",
+          "La pluie par mois",
+          "Les fleuves du pays",
+          "Les routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle classe la population par tranches d’âge, avec hommes et femmes."
+      },
+      {
+        "question": "Une base large signifie :",
+        "options": [
+          "Beaucoup de jeunes",
+          "Beaucoup de vieux",
+          "Peu de naissances",
+          "Une population qui diminue"
+        ],
+        "correctIndex": 0,
+        "explanation": "La natalité est forte."
+      },
+      {
+        "question": "Dans quel secteur travaillent les agriculteurs ?",
+        "options": [
+          "Le secteur primaire",
+          "Le secteur secondaire",
+          "Le secteur tertiaire",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’agriculture, l’élevage et la pêche forment le primaire."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une population très jeune",
+        "introduction": [
+          "La **structure** d’une population décrit sa composition : par âge, par sexe et par activité. Pour la représenter, les géographes utilisent un graphique particulier, la **pyramide des âges**, qui place les hommes à gauche, les femmes à droite et les âges du plus jeune au plus âgé de bas en haut."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Lire une pyramide des âges",
+            "contenu": [
+              "Chaque barre horizontale correspond à une tranche d’âge (0 à 4 ans, 5 à 9 ans, etc.). Plus elle est longue, plus il y a de personnes dans cette tranche. La **base** de la pyramide, qui représente les enfants, indique la natalité ; le **sommet** représente les personnes âgées et reflète l’espérance de vie. Une base large et un sommet étroit forment une vraie forme de **pyramide** : c’est le cas d’une population jeune.",
+              "Pour lire une pyramide, on procède en trois étapes : on repère la forme générale (large en bas ou non), on compare la base et le sommet, puis on cherche les différences entre les hommes et les femmes. On peut ensuite en déduire la natalité, l’espérance de vie et les besoins de la population.",
+              "Prenons un exemple : dans un village du Sine, une famille compte souvent cinq ou six enfants. Si l’on dessine la pyramide du village, la barre des 0 à 4 ans est la plus longue, et celle des plus de 60 ans la plus courte. En comparant avec la pyramide d’un pays européen, qui a une forme de toupie, on voit tout de suite la différence entre une population jeune et une population vieillissante."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le cas du Sénégal",
+            "contenu": [
+              "La pyramide du Sénégal a une **base très large** : plus de la moitié des habitants a moins de **20 ans** et environ 40 % moins de 15 ans. À l’inverse, les personnes de plus de 65 ans représentent moins de **4 %** de la population. Cette jeunesse résulte de la forte natalité et de la baisse récente de la mortalité infantile.",
+              "Les **femmes** sont un peu plus nombreuses que les hommes, mais l’écart est faible. On distingue aussi trois grandes classes d’âge : les **jeunes** (0 à 14 ans), les **adultes** (15 à 64 ans), qui forment la population en âge de travailler, et les **personnes âgées** (65 ans et plus)."
+            ],
+            "tableau": {
+              "titre": "Les classes d’âge",
+              "headers": [
+                "Classe d’âge",
+                "Âges",
+                "Part approximative",
+                "Besoins"
+              ],
+              "rows": [
+                [
+                  "Jeunes",
+                  "0 à 14 ans",
+                  "Environ 40 %",
+                  "Écoles, santé, vaccins"
+                ],
+                [
+                  "Adultes",
+                  "15 à 64 ans",
+                  "Environ 56 %",
+                  "Emploi, logement, transport"
+                ],
+                [
+                  "Personnes âgées",
+                  "65 ans et plus",
+                  "Moins de 4 %",
+                  "Retraites, soins"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-10-pyramide"
+        ]
+      },
+      {
+        "titre": "Population active et secteurs d’activité",
+        "introduction": [
+          "Quand on étudie la structure d’une population, on regarde aussi ce que font les gens : qui travaille, et dans quels domaines."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Actifs et inactifs",
+            "contenu": [
+              "La **population active** regroupe les personnes qui travaillent ou cherchent un emploi. Les **inactifs** sont les enfants, les élèves, les étudiants, les retraités et ceux qui ne travaillent pas, comme certaines mères au foyer. Comme la population est jeune, beaucoup d’inactifs sont des enfants : chaque actif doit faire vivre plusieurs personnes. On mesure cette charge avec le **rapport de dépendance** :",
+              "$$\\text{rapport de dépendance} = \\dfrac{\\text{jeunes} + \\text{personnes âgées}}{\\text{adultes}} \\times 100$$",
+              "Avec 40 % de jeunes, 4 % de personnes âgées et 56 % d’adultes, on obtient $\\dfrac{40+4}{56} \\times 100 \\approx 79$ : pour 100 adultes, il y a environ 79 personnes à charge."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les trois secteurs",
+            "contenu": [
+              "On classe les activités en trois **secteurs**. Le **secteur primaire** regroupe l’agriculture, l’élevage, la pêche et la forêt : il occupe encore une grande part des actifs, surtout dans les campagnes. Le **secteur secondaire** transforme les matières premières : industrie, mines, bâtiment, artisanat. Le **secteur tertiaire** regroupe les services : commerce, transport, administration, éducation, santé, tourisme, banques.",
+              "Au Sénégal, le tertiaire est le secteur qui produit le plus de richesses, surtout à Dakar, grâce au commerce, aux transports et aux services ; l’**informel** (petits commerces, taxis, ateliers de couture, vendeurs ambulants) y emploie énormément de monde sans contrat ni protection sociale. Beaucoup de jeunes de Dakar y trouvent leur premier travail : vendeur de crédit téléphonique, conducteur de moto-taxi, apprenti mécanicien ou couturier. Ces activités font vivre des familles entières, mais elles offrent peu de sécurité en cas de maladie ou de chômage."
+            ],
+            "attention": "Méthode et pièges fréquents : pour lire une pyramide, commencez toujours par la base (les jeunes) puis regardez le sommet. Ne confondez pas population active (qui travaille ou cherche un emploi) et population en âge de travailler (de 15 à 64 ans). Dans le rapport de dépendance, on divise les jeunes et les âgés par les adultes, pas l’inverse. Enfin, classez bien les activités : la pêche est du primaire, la fabrication de ciment du secondaire, la vente au marché du tertiaire."
+          }
+        ]
+      },
+      {
+        "titre": "Les enjeux d’une population jeune",
+        "introduction": [
+          "Avoir beaucoup de jeunes est un atout pour l’avenir, mais cela demande de gros efforts d’investissement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un atout et un défi",
+            "contenu": [
+              "Une population jeune est une **force** : elle fournit de la main-d’œuvre, de l’énergie et de l’innovation, et elle renouvelle la société. Mais elle est aussi un **défi** : il faut former tous ces jeunes, leur donner un emploi et des perspectives. Quand le travail manque, certains se tournent vers l’émigration ou vers l’économie informelle. Réussir l’emploi des jeunes est donc l’un des grands enjeux du pays.",
+              "Des solutions existent : développer l’agriculture irriguée de la vallée du fleuve, encourager les métiers du numérique, ouvrir davantage de centres de formation professionnelle et soutenir les petites entreprises. Si ces efforts réussissent, le Sénégal pourra profiter de ce que les économistes appellent le dividende démographique : beaucoup d’adultes qui travaillent et peu de personnes à charge."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un effectif par classe d’âge",
+                "enonce": "Sur 18 millions d’habitants, 40 % ont moins de 15 ans. Combien d’enfants cela représente-t-il ?",
+                "etapes": [
+                  "On calcule : $18\\,000\\,000 \\times 0{,}4 = 7\\,200\\,000$."
+                ],
+                "conclusion": "Environ 7,2 millions d’enfants ont moins de 15 ans au Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Lire une pyramide",
+        "enonce": "Expliquez ce que signifient une base large et un sommet étroit sur une pyramide des âges.",
+        "corrige_etapes": [
+          "La base large indique que les enfants sont très nombreux, donc que la natalité est forte.",
+          "Le sommet étroit indique que les personnes âgées sont peu nombreuses.",
+          "La population est donc très jeune, comme celle du Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer les activités",
+        "enonce": "Classez dans les trois secteurs : pêcheur, ouvrier d’une cimenterie, commerçante du marché Sandaga, éleveur peul.",
+        "corrige_etapes": [
+          "Le pêcheur et l’éleveur travaillent dans le secteur primaire.",
+          "L’ouvrier de la cimenterie travaille dans le secteur secondaire.",
+          "La commerçante de Sandaga travaille dans le secteur tertiaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un rapport de dépendance",
+        "enonce": "Une population compte 42 % de jeunes, 3 % de personnes âgées et 55 % d’adultes. Calculez le rapport de dépendance.",
+        "corrige_etapes": [
+          "On additionne les jeunes et les âgés : $42 + 3 = 45$.",
+          "On divise par les adultes : $45 \\div 55 \\times 100 \\approx 82$.",
+          "Il y a donc environ 82 personnes à charge pour 100 adultes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi si peu de personnes âgées ?",
+        "enonce": "Expliquez pourquoi les personnes de plus de 65 ans sont peu nombreuses au Sénégal.",
+        "corrige_etapes": [
+          "Les naissances sont très nombreuses, ce qui augmente la part des jeunes.",
+          "L’espérance de vie, bien qu’en hausse, reste modérée.",
+          "Beaucoup de personnes âgées sont nées à une époque où la population était plus petite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les besoins d’une population jeune",
+        "enonce": "Montrez que la jeunesse de la population crée des besoins importants dans trois domaines.",
+        "corrige_etapes": [
+          "Éducation : il faut construire des écoles et former des enseignants pour des millions d’enfants.",
+          "Santé : vaccins, maternités et centres de soins pour les jeunes et leurs mères.",
+          "Emploi : il faut créer des centaines de milliers d’emplois pour les jeunes qui arrivent sur le marché du travail."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Structures de la population",
+        "enonce": "Sujet : montrez que la population du Sénégal est très jeune et présentez ses conséquences économiques.",
+        "corrige_etapes": [
+          "Introduction : la pyramide des âges du Sénégal a une base très large, signe de forte natalité.",
+          "Première partie : plus de la moitié des habitants a moins de 20 ans, tandis que les plus de 65 ans sont moins de 4 %.",
+          "Deuxième partie : la population active travaille surtout dans l’agriculture, le commerce et l’informel ; le tertiaire domine la production.",
+          "Troisième partie : le rapport de dépendance est élevé et il faut créer des emplois, des écoles et des services de santé.",
+          "Conclusion : bien formée, cette jeunesse peut devenir une force, sinon elle risque de nourrir le chômage et l’émigration."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que représente la base d’une pyramide ?",
+        "options": [
+          "Les plus jeunes",
+          "Les plus âgés",
+          "Les adultes",
+          "Les étrangers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle reflète la natalité."
+      },
+      {
+        "question": "Quelle part a moins de 20 ans au Sénégal ?",
+        "options": [
+          "Plus de la moitié",
+          "Moins de 10 %",
+          "Un cinquième",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Population très jeune."
+      },
+      {
+        "question": "Quelle part a plus de 65 ans ?",
+        "options": [
+          "Moins de 4 %",
+          "Plus de 30 %",
+          "La moitié",
+          "Un quart"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peu nombreux."
+      },
+      {
+        "question": "Qui fait partie de la population active ?",
+        "options": [
+          "Ceux qui travaillent ou cherchent un emploi",
+          "Les enfants de 5 ans",
+          "Les retraités",
+          "Les bébés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle exclut les inactifs."
+      },
+      {
+        "question": "Dans quel secteur classe-t-on la pêche ?",
+        "options": [
+          "Primaire",
+          "Secondaire",
+          "Tertiaire",
+          "Quaternaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme l’agriculture."
+      },
+      {
+        "question": "Dans quel secteur classe-t-on l’industrie ?",
+        "options": [
+          "Secondaire",
+          "Primaire",
+          "Tertiaire",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transformation des matières premières."
+      },
+      {
+        "question": "Dans quel secteur classe-t-on le commerce ?",
+        "options": [
+          "Tertiaire",
+          "Primaire",
+          "Secondaire",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les services."
+      },
+      {
+        "question": "Que mesure le rapport de dépendance ?",
+        "options": [
+          "Les personnes à charge pour 100 adultes",
+          "La pluie",
+          "Le nombre de villes",
+          "Le PIB"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jeunes plus âgés divisés par adultes."
+      },
+      {
+        "question": "Que désigne l’économie informelle ?",
+        "options": [
+          "Les activités sans contrat ni protection sociale",
+          "Les grandes usines",
+          "Les ministères",
+          "Les banques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Petits commerces, taxis."
+      },
+      {
+        "question": "Quelle tranche d’âge forme les adultes ?",
+        "options": [
+          "15 à 64 ans",
+          "0 à 14 ans",
+          "65 ans et plus",
+          "80 ans et plus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Population en âge de travailler."
+      },
+      {
+        "question": "Que faut-il créer pour une population jeune ?",
+        "options": [
+          "Des écoles et des emplois",
+          "Des glaciers",
+          "Des volcans",
+          "Des déserts"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le grand défi."
+      }
+    ],
+    "fiche_memo": [
+      "Pyramide à base large : natalité forte et population jeune.",
+      "Plus de la moitié des Sénégalais a moins de 20 ans ; moins de 4 % ont plus de 65 ans.",
+      "Classes d’âge : jeunes 0 à 14 ans, adultes 15 à 64 ans, personnes âgées 65 ans et plus.",
+      "Rapport de dépendance = (jeunes + âgés) ÷ adultes × 100.",
+      "Secteurs : primaire (agriculture, pêche), secondaire (industrie), tertiaire (services).",
+      "L’emploi des jeunes est le grand défi ; l’informel occupe beaucoup d’actifs."
+    ],
+    "lexique": [
+      {
+        "terme": "Structure",
+        "definition": "Composition d’une population par âge, sexe et activité."
+      },
+      {
+        "terme": "Pyramide des âges",
+        "definition": "Graphique de la population par âge et par sexe."
+      },
+      {
+        "terme": "Population active",
+        "definition": "Personnes qui travaillent ou cherchent un emploi."
+      },
+      {
+        "terme": "Secteur primaire",
+        "definition": "Agriculture, élevage, pêche, forêt."
+      },
+      {
+        "terme": "Secteur tertiaire",
+        "definition": "Services : commerce, transport, administration."
+      },
+      {
+        "terme": "Informel",
+        "definition": "Activités sans contrat ni protection sociale."
+      },
+      {
+        "terme": "Rapport de dépendance",
+        "definition": "Personnes à charge pour 100 adultes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lecture",
+        "front": "Que montre une base large ?",
+        "back": "Une natalité forte et une population jeune."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Quelle part a moins de 20 ans ?",
+        "back": "Plus de la moitié."
+      },
+      {
+        "tag": "Secteur",
+        "front": "À quel secteur appartient la pêche ?",
+        "back": "Au primaire."
+      },
+      {
+        "tag": "Secteur",
+        "front": "À quel secteur appartient le commerce ?",
+        "back": "Au tertiaire."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on le rapport de dépendance ?",
+        "back": "(Jeunes + âgés) divisés par adultes, fois 100."
+      },
+      {
+        "tag": "Défi",
+        "front": "Quel est le grand défi ?",
+        "back": "Créer des emplois pour les jeunes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La population du Sénégal",
+    "resume_court": "Lire une pyramide des âges, caractériser une population très jeune (plus de la moitié a moins de 20 ans), distinguer population active et inactive, présenter la répartition par secteurs d’activité et calculer un rapport de dépendance.",
+    "schemas": [
+      {
+        "id": "5e-geo-10-pyramide",
+        "titre": "Schéma : la pyramide des âges du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide des âges schématique du Sénégal à base très large : beaucoup de jeunes, peu de personnes âgées, avec hommes à gauche et femmes à droite\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Pyramide des âges du Sénégal (schéma)</text>\n  <line x1=\"240\" y1=\"40\" x2=\"240\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"45\" width=\"200\" height=\"32\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"45\" width=\"200\" height=\"32\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">0-14 ans</text><rect x=\"80\" y=\"85\" width=\"160\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"85\" width=\"160\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">15-29 ans</text><rect x=\"130\" y=\"125\" width=\"110\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"125\" width=\"110\" height=\"32\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">30-44 ans</text><rect x=\"170\" y=\"165\" width=\"70\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"165\" width=\"70\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">45-59 ans</text><rect x=\"205\" y=\"205\" width=\"35\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"240\" y=\"205\" width=\"35\" height=\"32\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\" opacity=\"0.8\"/><text x=\"240\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">60 et +</text>\n  <text x=\"130\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hommes</text><text x=\"350\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Femmes</text>\n  <rect x=\"480\" y=\"45\" width=\"220\" height=\"190\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"590\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Lecture</text>\n  <text x=\"590\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Base large : natalité forte</text>\n  <text x=\"590\" y=\"115\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plus de la moitié a</text>\n  <text x=\"590\" y=\"131\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de 20 ans</text>\n  <text x=\"590\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sommet étroit :</text>\n  <text x=\"590\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de 4 % ont</text>\n  <text x=\"590\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus de 65 ans</text>\n  <text x=\"590\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Population très jeune</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plus la base est large, plus la population est jeune</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La base large indique une natalité forte."
+          },
+          {
+            "num": 2,
+            "label": "Plus de la moitié des habitants a moins de 20 ans."
+          },
+          {
+            "num": 3,
+            "label": "Le sommet étroit montre que les personnes âgées sont peu nombreuses."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-11-repartition-population",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 11,
+    "titre_chapitre": "La répartition de la population",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Calculer une densité de population.",
+      "Localiser les régions très peuplées et les régions peu peuplées.",
+      "Expliquer les facteurs de la répartition inégale.",
+      "Présenter les problèmes liés au surpeuplement de Dakar."
+    ],
+    "prerequis": [
+      "Connaître la population et la superficie du Sénégal.",
+      "Savoir faire une division.",
+      "Situer les régions sur la carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la formule de la densité ?",
+        "options": [
+          "Population divisée par superficie",
+          "Population multipliée par superficie",
+          "Superficie divisée par population",
+          "Natalité moins mortalité"
+        ],
+        "correctIndex": 0,
+        "explanation": "La densité s’exprime en habitants par km²."
+      },
+      {
+        "question": "Quelle région est la plus densément peuplée ?",
+        "options": [
+          "Dakar",
+          "Kédougou",
+          "Matam",
+          "Tambacounda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar concentre une grande part de la population sur un territoire minuscule."
+      },
+      {
+        "question": "Où trouve-t-on les zones les moins peuplées ?",
+        "options": [
+          "Dans le Nord-Est et le Sud-Est",
+          "À Dakar",
+          "À Thiès",
+          "À Mbour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Ferlo, Matam, Tambacounda et Kédougou ont de faibles densités."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Mesurer la densité",
+        "introduction": [
+          "La population d’un pays n’est jamais répartie de façon égale : certains endroits sont très peuplés, d’autres presque vides. Pour comparer des espaces de tailles différentes, on utilise la **densité de population**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La formule de la densité",
+            "contenu": [
+              "La **densité** indique le nombre moyen d’habitants sur chaque kilomètre carré. On la calcule ainsi :",
+              "$$\\text{densité} = \\dfrac{\\text{population}}{\\text{superficie en km}^2}$$",
+              "Pour le Sénégal, qui compte environ 18 millions d’habitants sur 196 722 km², on obtient $18\\,000\\,000 \\div 196\\,722 \\approx 92$ habitants par km². Mais cette moyenne cache de très grandes différences entre les régions : elle est utile pour comparer, jamais pour dire que le pays est uniformément peuplé.",
+              "Pour bien comprendre ce chiffre, imaginez un carré de un kilomètre de côté, soit environ un quart d’heure de marche d’un côté à l’autre. Dans le Ferlo, ce carré abrite une dizaine de personnes avec leurs troupeaux ; au Plateau ou à la Médina, il en abrite des dizaines de milliers qui partagent rues, marchés et immeubles. La densité traduit donc la manière dont on vit : espace, bruit, circulation, accès à l’eau."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des contrastes spectaculaires",
+            "contenu": [
+              "La **région de Dakar** ne couvre que 547 km², soit environ 0,3 % du territoire, mais elle abrite près de 4 millions d’habitants, soit plus d’un Sénégalais sur cinq. Sa densité dépasse **7 000 habitants par km²**. À l’opposé, les régions de **Matam**, de **Tambacounda** et de **Kédougou** comptent moins de 30 habitants par km², et le Ferlo est presque vide en saison sèche.",
+              "Entre ces extrêmes, les régions de **Thiès**, de **Diourbel** (avec la ville de Touba) et de **Kaolack** ont des densités de 100 à plus de 200 habitants par km², car elles forment le cœur du Bassin arachidier et l’axe Dakar-Touba.",
+              "La ville de **Touba**, capitale du Mouridisme, est un cas particulier : en quelques décennies, elle est devenue l’une des plus grandes villes du pays, avec plusieurs centaines de milliers d’habitants, grâce à l’attraction religieuse et aux activités commerciales qui l’entourent. À l’inverse, certaines zones rurales du nord connaissent un départ continu de leurs jeunes vers les villes."
+            ],
+            "tableau": {
+              "titre": "Des densités très différentes",
+              "headers": [
+                "Espace",
+                "Densité approximative",
+                "Peuplement",
+                "Raisons principales"
+              ],
+              "rows": [
+                [
+                  "Région de Dakar",
+                  "Plus de 7 000 hab./km²",
+                  "Très dense",
+                  "Capitale, port, emplois"
+                ],
+                [
+                  "Thiès, Diourbel, Kaolack",
+                  "100 à plus de 200 hab./km²",
+                  "Dense",
+                  "Arachide, Touba, routes"
+                ],
+                [
+                  "Casamance, Sud",
+                  "Environ 50 à 100 hab./km²",
+                  "Moyen",
+                  "Pluies, riz"
+                ],
+                [
+                  "Nord-Est, Sud-Est",
+                  "Moins de 30 hab./km²",
+                  "Faible",
+                  "Sécheresse, éloignement"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-11-densites"
+        ]
+      },
+      {
+        "titre": "Expliquer la répartition",
+        "introduction": [
+          "Pourquoi les Sénégalais vivent-ils surtout à l’ouest ? Plusieurs facteurs se combinent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Facteurs naturels et historiques",
+            "contenu": [
+              "Le **climat** joue un grand rôle : l’ouest, proche de l’océan, est plus tempéré et reçoit des pluies suffisantes pour l’agriculture ; le nord-est, aride, et le sud-est, éloigné et difficile d’accès, attirent moins. La **fertilité des sols** compte aussi : les sols dior du centre-ouest conviennent à l’arachide et au mil, alors que les sols du Ferlo sont pauvres.",
+              "L’**histoire** explique le reste. Pendant la colonisation, les Français ont développé le port de Dakar, la voie ferrée Dakar-Saint-Louis et le Bassin arachidier, ce qui a attiré populations et activités à l’ouest. Les capitales coloniales (Saint-Louis, puis Dakar) y étaient installées. Les régions de l’est sont restées à l’écart des grands axes, malgré la ligne de chemin de fer Dakar-Bamako qui traverse Tambacounda et Kidira.",
+              "Enfin, l’**eau** commande l’installation des hommes : on s’installe d’abord près des fleuves, des puits, des forages et des lacs. Dans le Ferlo, les villages se regroupent autour des forages creusés par l’État, et quand un forage tombe en panne, des familles s’en vont. À l’inverse, la proximité de la nappe des Niayes et du fleuve explique l’importance du peuplement le long de la Grande Côte et de la vallée."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Facteurs économiques et urbains",
+            "contenu": [
+              "Aujourd’hui, c’est l’**économie** qui attire les habitants : Dakar concentre le port, l’aéroport, les administrations, les universités, les hôpitaux et une grande part des emplois et des industries. Les migrants des campagnes y affluent. L’axe qui relie Dakar à Thiès, Touba et Mbour forme un grand couloir de peuplement. Les villes secondaires comme Kaolack, Saint-Louis et Ziguinchor attirent à leur tour."
+            ],
+            "attention": "Méthode et pièges fréquents : la densité se calcule en divisant la population par la superficie, et non l’inverse ; l’unité est « habitants par km² ». Ne confondez pas population (un nombre d’habitants) et densité (un rapport). Attention aussi aux ordres de grandeur : la moyenne nationale (environ 92) cache des écarts énormes, de moins de 30 à plus de 7 000. Enfin, citez toujours deux facteurs pour expliquer la répartition : un facteur naturel (climat, eau, sols) et un facteur humain (histoire, économie)."
+          }
+        ]
+      },
+      {
+        "titre": "Les conséquences du déséquilibre",
+        "introduction": [
+          "Cette répartition inégale pose des problèmes à la fois dans les régions très denses et dans celles qui se vident."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Dakar saturée, l’intérieur délaissé",
+            "contenu": [
+              "À Dakar, la concentration entraîne des **embouteillages**, des quartiers inondés, des logements insuffisants, des bidonvilles et une pression forte sur l’eau, l’électricité et les écoles. Dans l’intérieur, au contraire, le manque de population rend plus difficile la création d’écoles, de routes et de centres de santé, et ces régions sont souvent plus pauvres.",
+              "Pour rééquilibrer le territoire, l’État construit de nouveaux pôles, comme la ville nouvelle de **Diamniadio**, développe des **routes**, des autoroutes et le train express régional, et soutient les villes secondaires et l’agriculture dans les régions peu peuplées.",
+              "L’exode rural continue pourtant : chaque année, des milliers de jeunes quittent leur village pour tenter leur chance à Dakar. Pour les retenir, il faut y créer des emplois, y construire des écoles et des centres de santé, et y apporter l’eau et l’électricité. Un pays équilibré est un pays où l’on peut vivre dignement aussi bien à Kédougou qu’à Dakar."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité",
+                "enonce": "La région de Dakar compte environ 3 900 000 habitants sur 547 km². Quelle est sa densité ?",
+                "etapes": [
+                  "On divise : $3\\,900\\,000 \\div 547 \\approx 7\\,130$."
+                ],
+                "conclusion": "La densité de Dakar est d’environ 7 130 habitants par km², soit plus de 75 fois la moyenne nationale."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calculer la densité du pays",
+        "enonce": "Le Sénégal compte 18 millions d’habitants sur 196 722 km². Calculez la densité moyenne.",
+        "corrige_etapes": [
+          "On applique la formule : densité = population divisée par superficie.",
+          "On calcule : $18\\,000\\,000 \\div 196\\,722 \\approx 91{,}5$.",
+          "La densité moyenne est d’environ 92 habitants par km²."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Comparer deux régions",
+        "enonce": "Une région compte 600 000 habitants sur 12 000 km² et une autre 1 000 000 d’habitants sur 4 000 km². Calculez leurs densités.",
+        "corrige_etapes": [
+          "Première région : $600\\,000 \\div 12\\,000 = 50$ habitants par km².",
+          "Seconde région : $1\\,000\\,000 \\div 4\\,000 = 250$ habitants par km².",
+          "La seconde région est cinq fois plus dense que la première."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Localiser les densités",
+        "enonce": "Citez deux régions très peuplées et deux régions peu peuplées du Sénégal.",
+        "corrige_etapes": [
+          "Très peuplées : la région de Dakar et la région de Thiès ou de Diourbel.",
+          "Peu peuplées : Matam et Kédougou, ainsi que Tambacounda et le Ferlo.",
+          "L’ouest est donc dense et l’est presque vide."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi tant de monde à Dakar ?",
+        "enonce": "Expliquez pourquoi la région de Dakar est si densément peuplée.",
+        "corrige_etapes": [
+          "Dakar est la capitale, avec les ministères, le port et l’aéroport international.",
+          "Elle concentre la majorité des emplois, des industries, des universités et des hôpitaux.",
+          "Elle attire donc les migrants des campagnes, ce qui augmente encore sa population."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les problèmes du surpeuplement",
+        "enonce": "Citez trois conséquences d’une trop forte concentration de la population à Dakar et une solution.",
+        "corrige_etapes": [
+          "Conséquences : embouteillages, inondations, logements insuffisants et pression sur l’eau et l’électricité.",
+          "Solution : développer d’autres villes, comme Diamniadio, et créer des emplois dans les régions.",
+          "On peut aussi améliorer les transports pour mieux répartir la population."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une population inégalement répartie",
+        "enonce": "Sujet : montrez que la population du Sénégal est inégalement répartie et expliquez pourquoi.",
+        "corrige_etapes": [
+          "Introduction : avec 92 habitants par km² en moyenne, le Sénégal cache de très forts contrastes.",
+          "Première partie : Dakar dépasse 7 000 habitants par km², le centre-ouest en a plus de 100, le Nord-Est et le Sud-Est moins de 30.",
+          "Deuxième partie : le climat, les sols, l’histoire coloniale et l’économie expliquent cette répartition.",
+          "Troisième partie : Dakar est saturée, tandis que l’intérieur manque de services ; Diamniadio et les routes cherchent à rééquilibrer.",
+          "Conclusion : un aménagement équilibré du territoire est un enjeu pour le développement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la densité moyenne du Sénégal ?",
+        "options": [
+          "Environ 92 hab./km²",
+          "Environ 5 hab./km²",
+          "Environ 1 000 hab./km²",
+          "Environ 7 000 hab./km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "18 millions divisés par 196 722 km²."
+      },
+      {
+        "question": "Quelle est la superficie de la région de Dakar ?",
+        "options": [
+          "547 km²",
+          "5 470 km²",
+          "54 700 km²",
+          "54 km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "Très petite."
+      },
+      {
+        "question": "Quelle région dépasse 7 000 hab./km² ?",
+        "options": [
+          "Dakar",
+          "Matam",
+          "Kédougou",
+          "Tambacounda"
+        ],
+        "correctIndex": 0,
+        "explanation": "La plus dense."
+      },
+      {
+        "question": "Quelle région est peu peuplée ?",
+        "options": [
+          "Kédougou",
+          "Dakar",
+          "Thiès",
+          "Diourbel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de 30 hab./km²."
+      },
+      {
+        "question": "Comment calcule-t-on la densité ?",
+        "options": [
+          "Population ÷ superficie",
+          "Superficie ÷ population",
+          "Population × superficie",
+          "Natalité − mortalité"
+        ],
+        "correctIndex": 0,
+        "explanation": "En hab./km²."
+      },
+      {
+        "question": "Quelle ville sainte se trouve dans la région de Diourbel ?",
+        "options": [
+          "Touba",
+          "Tivaouane",
+          "Yoff",
+          "Joal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle attire beaucoup d’habitants."
+      },
+      {
+        "question": "Quel facteur historique explique la concentration à l’ouest ?",
+        "options": [
+          "Le port et les capitales coloniales",
+          "Les volcans",
+          "La mer de sable",
+          "Le climat glacial"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar et Saint-Louis."
+      },
+      {
+        "question": "Quelle ville nouvelle désengorge Dakar ?",
+        "options": [
+          "Diamniadio",
+          "Podor",
+          "Bakel",
+          "Kidira"
+        ],
+        "correctIndex": 0,
+        "explanation": "À l’est de Dakar."
+      },
+      {
+        "question": "Quel problème pose le surpeuplement de Dakar ?",
+        "options": [
+          "Embouteillages et logements insuffisants",
+          "Manque de population",
+          "Trop d’espace",
+          "Absence de routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pression sur les services."
+      },
+      {
+        "question": "Pourquoi le Nord-Est est-il peu peuplé ?",
+        "options": [
+          "Climat sec et peu d’eau",
+          "Trop de pluie",
+          "Trop de forêts",
+          "Trop de ports"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sahel et Ferlo."
+      },
+      {
+        "question": "Quelle unité exprime la densité ?",
+        "options": [
+          "Habitants par km²",
+          "Mètres",
+          "Millimètres",
+          "Degrés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Population par unité de surface."
+      }
+    ],
+    "fiche_memo": [
+      "Densité = population ÷ superficie, en habitants par km².",
+      "Moyenne du Sénégal : environ 92 hab./km².",
+      "Dakar : 547 km², plus de 7 000 hab./km².",
+      "Centre-ouest dense (Thiès, Diourbel, Kaolack) ; Nord-Est et Sud-Est presque vides (moins de 30 hab./km²).",
+      "Facteurs : climat, sols, histoire coloniale, économie.",
+      "Rééquilibrage : Diamniadio, routes, train express, villes secondaires."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité",
+        "definition": "Nombre moyen d’habitants par km²."
+      },
+      {
+        "terme": "Superficie",
+        "definition": "Surface d’un territoire."
+      },
+      {
+        "terme": "Répartition",
+        "definition": "Manière dont la population est distribuée sur un espace."
+      },
+      {
+        "terme": "Surpeuplement",
+        "definition": "Population trop nombreuse pour les ressources et services."
+      },
+      {
+        "terme": "Bidonville",
+        "definition": "Quartier précaire sans équipements."
+      },
+      {
+        "terme": "Aménagement du territoire",
+        "definition": "Organisation des équipements et activités dans l’espace."
+      },
+      {
+        "terme": "Axe de peuplement",
+        "definition": "Bande de territoire très peuplée."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on la densité ?",
+        "back": "Population divisée par superficie."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Densité moyenne du Sénégal ?",
+        "back": "Environ 92 habitants par km²."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Région la plus dense ?",
+        "back": "Dakar, plus de 7 000 hab./km²."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Régions peu peuplées ?",
+        "back": "Nord-Est et Sud-Est."
+      },
+      {
+        "tag": "Cause",
+        "front": "Citez un facteur de concentration à Dakar.",
+        "back": "Emplois, port, capitale."
+      },
+      {
+        "tag": "Solution",
+        "front": "Quelle ville nouvelle rééquilibre le territoire ?",
+        "back": "Diamniadio."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La population du Sénégal",
+    "resume_court": "Calculer et interpréter la densité de population (population divisée par superficie), localiser les régions très peuplées de l’ouest et du centre et les régions presque vides du Nord-Est et du Sud-Est, et expliquer ces contrastes par des facteurs historiques, climatiques et économiques.",
+    "schemas": [
+      {
+        "id": "5e-geo-11-densites",
+        "titre": "Schéma : densités de population au Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la répartition inégale de la population du Sénégal : très forte densité à Dakar, forte densité dans le centre-ouest, faible densité dans le Nord-Est et le Sud-Est\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Densité de population : des contrastes très forts</text>\n  <rect x=\"20\" y=\"45\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Région de Dakar</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">plus de 7 000 hab./km²</text><text x=\"125\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">547 km², près de 4 millions</text>\n  <rect x=\"250\" y=\"45\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Centre-ouest</text><text x=\"355\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Thiès, Diourbel, Kaolack</text><text x=\"355\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">100 à plus de 200 hab./km²</text>\n  <rect x=\"480\" y=\"45\" width=\"220\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Casamance et Sud</text><text x=\"590\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ziguinchor, Kolda</text><text x=\"590\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">environ 50 à 100 hab./km²</text>\n  <rect x=\"20\" y=\"140\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"163\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nord-Est : Matam, Ferlo</text><text x=\"185\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">moins de 30 hab./km²</text><text x=\"185\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">climat sec, peu d’eau</text>\n  <rect x=\"370\" y=\"140\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"163\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sud-Est : Kédougou, Tambacounda</text><text x=\"535\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">moins de 30 hab./km²</text><text x=\"535\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">éloignement, peu d’équipements</text>\n  <rect x=\"20\" y=\"228\" width=\"680\" height=\"34\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Densité = population ÷ superficie ; moyenne nationale : environ 92 hab./km²</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Le Sénégal est inégalement peuplé : l’ouest est dense, l’est est presque vide</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dakar est l’espace le plus dense du pays, avec plus de 7 000 habitants par km²."
+          },
+          {
+            "num": 2,
+            "label": "Le centre-ouest (Thiès, Diourbel, Kaolack) a une densité moyenne à forte."
+          },
+          {
+            "num": 3,
+            "label": "Le Nord-Est et le Sud-Est sont très peu peuplés, avec moins de 30 habitants par km²."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-12-mobilite-population",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 12,
+    "titre_chapitre": "La mobilité de la population",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir migration, exode rural, transhumance et diaspora.",
+      "Expliquer les causes des départs.",
+      "Présenter les conséquences pour les régions de départ et d’arrivée.",
+      "Comprendre les enjeux des transferts d’argent et de la migration irrégulière."
+    ],
+    "prerequis": [
+      "Connaître la répartition de la population.",
+      "Connaître la structure par âge.",
+      "Savoir calculer un pourcentage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que désigne l’exode rural ?",
+        "options": [
+          "Le départ des campagnes vers les villes",
+          "Le départ vers l’étranger",
+          "Le retour au village",
+          "Un voyage touristique"
+        ],
+        "correctIndex": 0,
+        "explanation": "On quitte le village pour la ville."
+      },
+      {
+        "question": "Que sont les navétanes ?",
+        "options": [
+          "Des travailleurs saisonniers de l’arachide",
+          "Des pêcheurs",
+          "Des policiers",
+          "Des commerçants de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils viennent travailler dans les champs pendant l’hivernage."
+      },
+      {
+        "question": "Que désigne la diaspora ?",
+        "options": [
+          "Les Sénégalais vivant à l’étranger",
+          "Les habitants de Dakar",
+          "Les habitants du Ferlo",
+          "Les touristes"
+        ],
+        "correctIndex": 0,
+        "explanation": "On compte des centaines de milliers de Sénégalais à l’étranger."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Se déplacer à l’intérieur du pays",
+        "introduction": [
+          "Une **migration** est un déplacement de personnes qui quittent leur lieu de vie pour s’installer ailleurs, pour une durée plus ou moins longue. Les Sénégalais ont toujours beaucoup bougé : pour cultiver, commercer, étudier ou travailler. On distingue les mouvements **internes**, à l’intérieur du pays, et les mouvements **externes**, vers l’étranger."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’exode rural",
+            "contenu": [
+              "L’**exode rural** est le départ des habitants des campagnes vers les villes. Chaque année, des milliers de jeunes quittent les villages du Ferlo, du fleuve, du Bassin arachidier ou de la Casamance pour Dakar, Thiès, Touba ou Saint-Louis. Leurs raisons sont nombreuses : les récoltes sont incertaines à cause de la sécheresse, les terres s’épuisent, les revenus agricoles sont faibles, et les écoles, les hôpitaux et les emplois sont plus rares au village. La ville attire par ses salaires, ses services et ses distractions.",
+              "Une fois arrivés, ces jeunes trouvent souvent un travail dans le commerce, le bâtiment ou les transports, parfois dans l’économie informelle. Les villes grandissent vite, mais elles manquent de logements, d’eau, d’écoles et d’emplois pour tous : on voit apparaître des quartiers précaires à la périphérie de Dakar, comme à Pikine ou à Keur Massar.",
+              "Le départ d’un jeune a aussi des effets sur le village : les bras manquent pour les travaux des champs, les familles restantes vieillissent, mais l’argent envoyé depuis la ville aide parfois à payer la nourriture, les médicaments ou la scolarité des plus jeunes. L’exode rural a donc des avantages et des coûts, que l’on doit toujours présenter ensemble."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Migrations saisonnières et transhumance",
+            "contenu": [
+              "Certaines migrations sont **temporaires**. Les **navétanes** sont des jeunes venus du Mali, de la Guinée ou des régions du nord qui viennent travailler dans les champs d’arachide du Bassin arachidier pendant l’hivernage, puis rentrent chez eux après la récolte. Dans le sens inverse, en saison sèche, des paysans du centre partent chercher du travail en ville.",
+              "La **transhumance** est le déplacement saisonnier des troupeaux et de leurs éleveurs, surtout peuls. En saison des pluies, ils restent dans le Ferlo où l’herbe pousse et où des mares se forment ; en saison sèche, ils descendent vers le sud ou vers le fleuve pour chercher de l’eau et du fourrage. Ce mouvement est vital pour l’élevage mais il peut provoquer des conflits avec les agriculteurs quand les troupeaux piétinent les champs."
+            ],
+            "tableau": {
+              "titre": "Les formes de mobilité",
+              "headers": [
+                "Forme",
+                "Définition",
+                "Durée",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Exode rural",
+                  "Départ du village vers la ville",
+                  "Longue ou définitive",
+                  "Du Ferlo vers Dakar"
+                ],
+                [
+                  "Migration saisonnière",
+                  "Travail pendant une saison",
+                  "Quelques mois",
+                  "Navétanes de l’arachide"
+                ],
+                [
+                  "Transhumance",
+                  "Déplacement des troupeaux",
+                  "Saisonnière",
+                  "Du Ferlo vers le fleuve"
+                ],
+                [
+                  "Émigration",
+                  "Départ à l’étranger",
+                  "Longue",
+                  "Vers la France ou la Côte d’Ivoire"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-12-migrations"
+        ]
+      },
+      {
+        "titre": "Partir à l’étranger : l’émigration",
+        "introduction": [
+          "Beaucoup de Sénégalais vont aussi vivre hors du pays. L’ensemble de ces expatriés forme la **diaspora** sénégalaise."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Où vont les émigrés ?",
+            "contenu": [
+              "Une grande partie des émigrés reste en **Afrique** : en Côte d’Ivoire, au Gabon, en Mauritanie, en Gambie, au Mali et au Maroc. Les autres vont en **Europe** (France, Italie, Espagne) et en **Amérique du Nord** (États-Unis, Canada). Les Soninkés de la vallée du fleuve, les Wolofs du Baol et les Peuls sont parmi les groupes les plus mobiles. Les raisons sont l’emploi, les études, le regroupement familial et parfois l’aventure.",
+              "Les Sénégalais de l’étranger envoient de l’argent à leurs familles : ce sont les **transferts d’argent**. Ils représentent plusieurs centaines de milliards de francs CFA par an, souvent plus que l’aide publique au développement. Cet argent sert à nourrir la famille, à payer les frais de scolarité, à construire des maisons et parfois à créer de petites entreprises, grâce à des services comme Wave ou Orange Money."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Bilan et risques",
+            "contenu": [
+              "L’émigration a des **avantages** : transferts d’argent, savoir-faire rapportés, réseaux à l’étranger et allègement du chômage. Mais elle a aussi des **inconvénients** : perte de **bras valides** dans les campagnes, fuite de personnes qualifiées (médecins, ingénieurs), séparation des familles et vieillissement de certains villages.",
+              "La **migration irrégulière** est la plus dangereuse. Des jeunes embarquent en pirogue vers les îles Canaries, au prix de longues traversées, de sommes très élevées payées aux passeurs et d’un risque de naufrage. Pour la freiner, l’État et ses partenaires créent des emplois pour les jeunes, développent la formation et informent sur les dangers du voyage."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas migration interne (à l’intérieur du Sénégal, comme l’exode rural) et émigration (départ vers un autre pays). Ne confondez pas non plus migration définitive et migration saisonnière : les navétanes et la transhumance reviennent à leur point de départ. Pour décrire un mouvement, indiquez toujours le lieu de départ, le lieu d’arrivée, la durée et la cause. Enfin, présentez toujours à la fois les avantages et les inconvénients de la migration."
+          }
+        ]
+      },
+      {
+        "titre": "Conséquences et enjeux",
+        "introduction": [
+          "Les migrations transforment à la fois les régions de départ et celles d’arrivée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Régions de départ et régions d’arrivée",
+            "contenu": [
+              "Dans les régions de **départ**, le départ des jeunes prive les villages de main-d’œuvre : des champs sont abandonnés et des familles dépendent de l’argent envoyé. Dans les régions d’**arrivée**, les villes grandissent trop vite : il faut construire des logements, des écoles, des routes et des réseaux d’eau, et la pression sur l’emploi augmente. Les migrations contribuent aussi au brassage culturel : on retrouve à Dakar toutes les langues et toutes les cuisines du pays.",
+              "Pour que la mobilité soit un atout, il faut offrir aux jeunes des perspectives dans leur région : irrigation, formation professionnelle, petites industries de transformation et services de base."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un transfert d’argent",
+                "enonce": "Un émigré envoie 50 000 FCFA par mois à sa famille à Louga. Combien envoie-t-il en une année ?",
+                "etapes": [
+                  "On multiplie : $50\\,000 \\times 12 = 600\\,000$ FCFA."
+                ],
+                "conclusion": "Il envoie 600 000 FCFA par an, ce qui représente une aide importante pour sa famille."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez exode rural, transhumance et diaspora.",
+        "corrige_etapes": [
+          "L’exode rural est le départ des habitants des campagnes vers les villes.",
+          "La transhumance est le déplacement saisonnier des troupeaux à la recherche d’eau et d’herbe.",
+          "La diaspora est l’ensemble des Sénégalais qui vivent à l’étranger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer les mouvements",
+        "enonce": "Classez : un éleveur peul qui descend vers le fleuve en saison sèche, un jeune de Matam qui s’installe à Pikine, un Sénégalais qui part travailler en Italie.",
+        "corrige_etapes": [
+          "L’éleveur pratique la transhumance : un déplacement saisonnier avec retour.",
+          "Le jeune de Matam participe à l’exode rural, une migration interne durable.",
+          "Le Sénégalais qui part en Italie fait partie de l’émigration, un départ à l’étranger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer des transferts",
+        "enonce": "Une famille reçoit 75 000 FCFA par mois de son fils émigré. Calculez la somme reçue en un an.",
+        "corrige_etapes": [
+          "On multiplie par 12 mois : $75\\,000 \\times 12 = 900\\,000$ FCFA.",
+          "La famille reçoit donc 900 000 FCFA par an.",
+          "Cet argent sert à nourrir la famille, payer l’école et parfois construire une maison."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de l’exode rural",
+        "enonce": "Expliquez pourquoi tant de jeunes quittent les campagnes pour les villes.",
+        "corrige_etapes": [
+          "Les revenus agricoles sont faibles et dépendent d’une pluie irrégulière.",
+          "Les services de base (école, santé, électricité) sont plus rares au village.",
+          "La ville offre des emplois, même informels, et un espoir de réussite sociale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Avantages et inconvénients de l’émigration",
+        "enonce": "Montrez que l’émigration a des effets positifs et négatifs pour le Sénégal.",
+        "corrige_etapes": [
+          "Positifs : transferts d’argent, réseaux à l’étranger, baisse de la pression sur l’emploi.",
+          "Négatifs : perte de bras valides et de personnes qualifiées, familles séparées.",
+          "La migration irrégulière est dangereuse : il faut offrir des emplois et informer les jeunes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les migrations au Sénégal",
+        "enonce": "Sujet : présentez les différentes formes de mobilité de la population sénégalaise et leurs conséquences.",
+        "corrige_etapes": [
+          "Introduction : les Sénégalais se déplacent beaucoup, à l’intérieur et à l’extérieur du pays.",
+          "Première partie : exode rural vers Dakar, migrations saisonnières des navétanes et transhumance des éleveurs peuls.",
+          "Deuxième partie : l’émigration vers l’Afrique, l’Europe et l’Amérique crée la diaspora et des transferts d’argent importants.",
+          "Troisième partie : les conséquences sont la saturation des villes, la perte de bras valides et les risques de la migration irrégulière.",
+          "Conclusion : créer des emplois dans les régions de départ permettra de faire de la mobilité un choix et non une nécessité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qu’est-ce que l’exode rural ?",
+        "options": [
+          "Le départ des campagnes vers les villes",
+          "Le retour au village",
+          "Un voyage touristique",
+          "Un déplacement de troupeaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Migration interne."
+      },
+      {
+        "question": "Que sont les navétanes ?",
+        "options": [
+          "Des travailleurs saisonniers",
+          "Des pêcheurs de Joal",
+          "Des policiers",
+          "Des griots"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils travaillent pendant l’hivernage."
+      },
+      {
+        "question": "Qu’est-ce que la transhumance ?",
+        "options": [
+          "Le déplacement saisonnier des troupeaux",
+          "Un voyage en avion",
+          "Un exode définitif",
+          "Un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout dans le Ferlo."
+      },
+      {
+        "question": "Que désigne la diaspora ?",
+        "options": [
+          "Les Sénégalais à l’étranger",
+          "Les habitants de Dakar",
+          "Les touristes",
+          "Les réfugiés étrangers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Envoient de l’argent."
+      },
+      {
+        "question": "Vers quelle ville vont le plus les migrants internes ?",
+        "options": [
+          "Dakar",
+          "Podor",
+          "Bakel",
+          "Kidira"
+        ],
+        "correctIndex": 0,
+        "explanation": "La capitale attire."
+      },
+      {
+        "question": "Que sont les transferts d’argent ?",
+        "options": [
+          "L’argent envoyé aux familles",
+          "Des impôts",
+          "Des prêts bancaires",
+          "Des salaires de ministres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souvent plus que l’aide publique."
+      },
+      {
+        "question": "Quel est un danger de la migration irrégulière ?",
+        "options": [
+          "Les naufrages en pirogue",
+          "Un excès de loisirs",
+          "La neige",
+          "La trop grande pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Traversées vers les Canaries."
+      },
+      {
+        "question": "Où vont beaucoup d’émigrés sénégalais en Afrique ?",
+        "options": [
+          "En Côte d’Ivoire et au Gabon",
+          "Au Groenland",
+          "En Chine",
+          "Au Chili"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aussi en Mauritanie et au Maroc."
+      },
+      {
+        "question": "Quel groupe est réputé très mobile dans la vallée du fleuve ?",
+        "options": [
+          "Les Soninkés",
+          "Les Bassari",
+          "Les Bédik",
+          "Les Manjaques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Commerçants et migrants."
+      },
+      {
+        "question": "Que perd un village quand ses jeunes partent ?",
+        "options": [
+          "Ses bras valides",
+          "Ses fleuves",
+          "Son climat",
+          "Son relief"
+        ],
+        "correctIndex": 0,
+        "explanation": "Champs abandonnés."
+      },
+      {
+        "question": "Quelle solution freine l’exode rural ?",
+        "options": [
+          "Créer des emplois et des services au village",
+          "Fermer les écoles",
+          "Détruire les routes",
+          "Interdire de voyager"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rendre le village attractif."
+      }
+    ],
+    "fiche_memo": [
+      "Migration : déplacement d’un lieu de vie vers un autre ; interne ou externe.",
+      "Exode rural : départ des campagnes vers les villes, surtout Dakar.",
+      "Navétanes et transhumance : migrations saisonnières avec retour.",
+      "Émigration : vers la Côte d’Ivoire, le Gabon, la France, l’Italie, l’Espagne, les États-Unis.",
+      "Transferts d’argent de la diaspora : ressource importante pour les familles.",
+      "Risques : perte de bras valides, villes saturées, migration irrégulière en pirogue."
+    ],
+    "lexique": [
+      {
+        "terme": "Migration",
+        "definition": "Déplacement de personnes d’un lieu de vie à un autre."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des campagnes vers les villes."
+      },
+      {
+        "terme": "Émigration",
+        "definition": "Départ vers un autre pays."
+      },
+      {
+        "terme": "Diaspora",
+        "definition": "Ensemble des ressortissants d’un pays vivant à l’étranger."
+      },
+      {
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux."
+      },
+      {
+        "terme": "Navétane",
+        "definition": "Travailleur saisonnier de l’arachide."
+      },
+      {
+        "terme": "Transfert d’argent",
+        "definition": "Somme envoyée par un migrant à sa famille."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’exode rural ?",
+        "back": "Le départ des campagnes vers les villes."
+      },
+      {
+        "tag": "Mot",
+        "front": "Qui sont les navétanes ?",
+        "back": "Des travailleurs saisonniers de l’arachide."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que désigne la transhumance ?",
+        "back": "Le déplacement saisonnier des troupeaux."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que désigne la diaspora ?",
+        "back": "Les Sénégalais vivant à l’étranger."
+      },
+      {
+        "tag": "Atout",
+        "front": "Citez un avantage de l’émigration.",
+        "back": "Les transferts d’argent."
+      },
+      {
+        "tag": "Risque",
+        "front": "Citez un risque.",
+        "back": "La migration irrégulière en pirogue."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La population du Sénégal",
+    "resume_court": "Distinguer les formes de mobilité de la population sénégalaise (exode rural, migrations saisonnières, transhumance, émigration et diaspora), en expliquer les causes, mesurer les conséquences pour les villes, les villages et l’économie, et présenter les risques de la migration irrégulière.",
+    "schemas": [
+      {
+        "id": "5e-geo-12-migrations",
+        "titre": "Schéma : les mobilités de la population",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des migrations des Sénégalais : exode rural des campagnes vers Dakar, migrations saisonnières, transhumance dans le Ferlo, émigration vers l’Afrique et l’Europe\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands mouvements de population</text>\n  <rect x=\"20\" y=\"45\" width=\"210\" height=\"95\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exode rural</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">campagnes → villes</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vers Dakar surtout</text><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">définitif ou long</text>\n  <rect x=\"250\" y=\"45\" width=\"210\" height=\"95\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Migrations saisonnières</text><text x=\"355\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">navétanes : saison des</text><text x=\"355\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pluies, retour ensuite</text><text x=\"355\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transhumance des éleveurs</text>\n  <rect x=\"480\" y=\"45\" width=\"220\" height=\"95\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Émigration</text><text x=\"590\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vers l’Afrique : Côte d’Ivoire,</text><text x=\"590\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gabon, Mauritanie</text><text x=\"590\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vers l’Europe et l’Amérique</text>\n  <rect x=\"20\" y=\"155\" width=\"330\" height=\"65\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Atouts : transferts d’argent,</text><text x=\"185\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">diaspora, ouverture au monde</text>\n  <rect x=\"370\" y=\"155\" width=\"330\" height=\"65\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Risques : départ des jeunes,</text><text x=\"535\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">migration irrégulière, villes saturées</text>\n  <rect x=\"20\" y=\"238\" width=\"680\" height=\"34\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Migrer, c’est quitter son lieu de vie pour un autre, pour une durée variable</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Les migrations ont des causes, des formes et des conséquences</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’exode rural conduit les jeunes des campagnes vers Dakar et les grandes villes."
+          },
+          {
+            "num": 2,
+            "label": "Les navétanes et la transhumance sont des migrations saisonnières avec retour."
+          },
+          {
+            "num": 3,
+            "label": "L’émigration vers l’étranger crée la diaspora, qui envoie des transferts d’argent."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "5eme-hist-01-monde-fin-vie-siecle",
     "niveau": "5eme",
     "serie": "Tronc Commun",

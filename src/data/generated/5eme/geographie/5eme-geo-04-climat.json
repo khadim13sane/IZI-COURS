@@ -1,0 +1,472 @@
+{
+  "id": "5eme-geo-04-climat",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Le climat",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer la saison sèche et l’hivernage.",
+    "Nommer les vents : alizé maritime, harmattan et mousson.",
+    "Expliquer la répartition des pluies du nord au sud.",
+    "Citer les risques climatiques : sécheresse et inondations."
+  ],
+  "prerequis": [
+    "Connaître la différence entre temps et climat.",
+    "Situer le Sénégal dans la zone tropicale.",
+    "Savoir lire un tableau de chiffres."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien de saisons le Sénégal a-t-il ?",
+      "options": [
+        "Deux",
+        "Quatre",
+        "Une",
+        "Six"
+      ],
+      "correctIndex": 0,
+      "explanation": "La saison sèche et la saison des pluies, appelée hivernage."
+    },
+    {
+      "question": "Quel vent chaud et sec vient du Sahara ?",
+      "options": [
+        "L’harmattan",
+        "La mousson",
+        "L’alizé maritime",
+        "Le mistral"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’harmattan souffle en saison sèche."
+    },
+    {
+      "question": "Où pleut-il le plus au Sénégal ?",
+      "options": [
+        "Au sud",
+        "Au nord",
+        "Au centre-nord",
+        "Au Sahara"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Casamance, les pluies dépassent 1 000 mm par an."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un climat tropical à deux saisons",
+      "introduction": [
+        "Le **climat** est l’ensemble des conditions de température, de pluie et de vent qu’on observe dans un lieu pendant de nombreuses années. Le **temps** désigne ce qu’il fait aujourd’hui. Le Sénégal est situé entre l’équateur et le tropique du Cancer : son climat est donc **tropical**, chaud toute l’année, avec une alternance très nette entre une saison sèche et une saison des pluies."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La saison sèche et l’hivernage",
+          "contenu": [
+            "La **saison sèche** dure environ de novembre à mai, soit sept mois : il ne pleut presque pas, le ciel est dégagé, la végétation se dessèche et les mares disparaissent. Les mois de décembre et janvier sont les plus frais, surtout sur la côte et la nuit, tandis que mars à mai sont très chauds dans l’intérieur du pays, où les températures dépassent souvent 40 °C à Matam ou à Tambacounda.",
+            "L’**hivernage** correspond à la saison des pluies : il dure de juin à octobre, avec un maximum en août et septembre. Les pluies tombent surtout sous forme d’**orages** violents, parfois en quelques heures. Le mot « hivernage » surprend : il n’a rien à voir avec l’hiver froid d’Europe. Au Sénégal, c’est la saison la plus chaude et humide, celle des semis de mil, d’arachide et de riz, et celle où les paysans travaillent leurs champs."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les trois vents du Sénégal",
+          "contenu": [
+            "Trois vents commandent le climat. L’**alizé maritime** est un vent frais et humide qui souffle de l’océan vers la côte, du nord-ouest vers le sud-est ; il adoucit les températures de Dakar, de Saint-Louis et de la Grande Côte, où l’on ne dépasse que rarement 30 °C. L’**harmattan** est un vent chaud, très sec et chargé de poussière qui vient du Sahara ; il souffle de novembre à mai, dessèche la peau et les sols, et donne un ciel voilé de brume.",
+            "La **mousson** est un vent humide qui vient de l’océan Atlantique, du sud-ouest vers l’intérieur, entre juin et octobre. Elle apporte l’humidité nécessaire aux nuages et aux orages. Quand la mousson est forte et arrive tôt, la saison des pluies est bonne ; quand elle est faible ou tardive, les récoltes sont menacées."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-04-saisons"
+      ]
+    },
+    {
+      "titre": "Des pluies qui augmentent du nord au sud",
+      "introduction": [
+        "Si les deux saisons sont les mêmes sur tout le territoire, la **quantité de pluie** varie beaucoup selon l’endroit où l’on se trouve : c’est elle qui décide de la végétation et des cultures possibles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Trois domaines climatiques",
+          "contenu": [
+            "Au nord, dans la vallée du fleuve et le Ferlo, le climat est **sahélien** : il tombe moins de 400 mm de pluie par an, répartis sur deux ou trois mois seulement. Au centre, dans le Bassin arachidier, le climat est **soudanien** : on reçoit entre 400 et 900 mm. Au sud, en Casamance et à Kédougou, le climat est **subguinéen** : les pluies dépassent 1 000 mm, parfois 1 500 mm, et la saison humide dure plus de cinq mois.",
+            "Sur la côte, entre Dakar et Saint-Louis, un climat **subcanarien** est influencé par l’alizé maritime : les températures sont plus douces et l’humidité de l’air plus grande, même si les pluies restent faibles."
+          ],
+          "tableau": {
+            "titre": "Les domaines climatiques du Sénégal",
+            "headers": [
+              "Domaine",
+              "Localisation",
+              "Pluie par an",
+              "Saison des pluies"
+            ],
+            "rows": [
+              [
+                "Sahélien",
+                "Nord : Podor, Matam, Ferlo",
+                "Moins de 400 mm",
+                "2 à 3 mois"
+              ],
+              [
+                "Soudanien",
+                "Centre : Kaolack, Tambacounda",
+                "400 à 900 mm",
+                "4 mois"
+              ],
+              [
+                "Subguinéen",
+                "Sud : Ziguinchor, Kédougou",
+                "Plus de 1 000 mm",
+                "Plus de 5 mois"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pourquoi le sud est plus arrosé ?",
+          "contenu": [
+            "La mousson arrive du sud-ouest : elle touche d’abord la Casamance, où elle reste le plus longtemps, puis monte vers le nord en perdant de son humidité. Plus on s’éloigne de l’équateur et de l’océan, plus la saison des pluies est courte. C’est la raison pour laquelle on cultive du riz et des arbres fruitiers au sud, du mil et de l’arachide au centre, et on pratique surtout l’élevage au nord.",
+            "Cette différence se voit dans le paysage : en voyageant de Saint-Louis à Ziguinchor, on passe d’une steppe d’arbustes épineux à une savane arborée, puis à de grands arbres et à des rizières. À Dakar, la pluie annuelle tourne autour de 400 mm, ce qui place la capitale dans un climat de transition entre le nord sec et le sud humide."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les aléas climatiques",
+      "introduction": [
+        "Le climat du Sénégal est irrégulier : d’une année à l’autre, la quantité de pluie peut varier considérablement, ce qui expose le pays à des risques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Sécheresse et variabilité",
+          "contenu": [
+            "Dans les années 1970 et 1980, le Sahel a connu de graves **sécheresses** : les pluies ont fortement diminué, les récoltes ont échoué, le bétail est mort et beaucoup de familles ont quitté les villages pour Dakar. Aujourd’hui encore, une saison des pluies trop courte ou mal répartie peut ruiner une récolte. Les agriculteurs observent le ciel, attendent la première grosse pluie pour semer, et un retard de deux semaines peut suffire à compromettre la récolte de mil ou d’arachide. On parle de **variabilité** du climat : deux années successives peuvent être très différentes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas climat et temps. Le temps change d’un jour à l’autre ; le climat décrit une moyenne sur des décennies. Ne confondez pas non plus l’hivernage sénégalais (saison chaude et pluvieuse) avec l’hiver européen (saison froide). Pour décrire un climat, indiquez toujours les saisons, les températures, les pluies en millimètres et les vents. Enfin, retenez que les pluies augmentent du nord vers le sud, et non l’inverse."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Inondations et changement climatique",
+          "contenu": [
+            "Le contraire de la sécheresse existe aussi : lors de pluies exceptionnelles, comme en 2009 ou en 2022, des quartiers de Dakar, de Pikine ou de Touba ont été inondés. Le **changement climatique** accentue ces extrêmes : épisodes de chaleur plus fréquents, pluies plus violentes et élévation du niveau de la mer qui menace le littoral. Pour s’adapter, le pays construit des bassins de rétention, plante des arbres et diffuse des semences résistantes à la sécheresse."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux pluviométries",
+              "enonce": "Ziguinchor reçoit environ 1 400 mm de pluie par an et Podor environ 250 mm. Combien de fois la première ville est-elle plus arrosée ?",
+              "etapes": [
+                "On calcule : $1\\,400 \\div 250 = 5{,}6$."
+              ],
+              "conclusion": "Ziguinchor reçoit environ 5,6 fois plus de pluie que Podor."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les deux saisons",
+      "enonce": "Nommez les deux saisons du Sénégal et indiquez leur durée approximative.",
+      "corrige_etapes": [
+        "La saison sèche dure environ de novembre à mai, soit sept mois, sans pluie notable.",
+        "L’hivernage ou saison des pluies dure environ de juin à octobre, soit cinq mois.",
+        "Le pays n’a donc que deux saisons, contrairement aux régions tempérées qui en ont quatre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer un vent",
+      "enonce": "Associez chaque vent à sa description : alizé maritime, harmattan, mousson.",
+      "corrige_etapes": [
+        "L’alizé maritime est un vent frais et humide venu de l’océan qui adoucit la côte.",
+        "L’harmattan est un vent chaud, sec et poussiéreux venu du Sahara, en saison sèche.",
+        "La mousson est un vent humide du sud-ouest qui apporte les pluies en hivernage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un écart de pluie",
+      "enonce": "Kédougou reçoit environ 1 200 mm de pluie par an et Matam environ 300 mm. Calculez l’écart.",
+      "corrige_etapes": [
+        "On soustrait : $1\\,200 - 300 = 900$ mm.",
+        "Kédougou reçoit donc 900 mm de plus que Matam chaque année.",
+        "Cela montre que les pluies augmentent nettement du nord vers le sud."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi le sud est-il plus arrosé ?",
+      "enonce": "Expliquez pourquoi la Casamance reçoit plus de pluie que le Ferlo.",
+      "corrige_etapes": [
+        "La Casamance est proche de l’océan et de l’équateur : la mousson y arrive la première et y reste longtemps.",
+        "Le Ferlo, au nord, est plus éloigné ; la mousson arrive affaiblie et la saison des pluies est courte.",
+        "L’harmattan, vent sec, y souffle plus longtemps, ce qui accentue l’aridité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les effets de la sécheresse",
+      "enonce": "Montrez les conséquences d’une saison des pluies trop courte sur les paysans du Bassin arachidier.",
+      "corrige_etapes": [
+        "Les semis d’arachide et de mil lèvent mal et les rendements baissent.",
+        "Les revenus des familles diminuent et certains jeunes partent vers les villes.",
+        "Le pays doit importer plus de céréales, ce qui augmente le prix de la nourriture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le climat du Sénégal",
+      "enonce": "Sujet : présentez le climat du Sénégal et expliquez les différences de pluie du nord au sud.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal a un climat tropical chaud avec deux saisons nettement séparées.",
+        "Première partie : saison sèche de novembre à mai (harmattan, alizé) et hivernage de juin à octobre (mousson, orages).",
+        "Deuxième partie : les pluies passent de moins de 400 mm au nord à plus de 1 000 mm au sud ; trois domaines : sahélien, soudanien et subguinéen.",
+        "Troisième partie : les risques sont la sécheresse, les inondations et le changement climatique.",
+        "Conclusion : le climat décide des paysages, des cultures et de l’avenir de l’agriculture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la durée approximative de l’hivernage ?",
+      "options": [
+        "Cinq mois",
+        "Un mois",
+        "Dix mois",
+        "Deux semaines"
+      ],
+      "correctIndex": 0,
+      "explanation": "De juin à octobre."
+    },
+    {
+      "question": "Quel vent est chaud et sec ?",
+      "options": [
+        "L’harmattan",
+        "La mousson",
+        "L’alizé maritime",
+        "Le sirocco"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il vient du Sahara."
+    },
+    {
+      "question": "Quel vent apporte la pluie ?",
+      "options": [
+        "La mousson",
+        "L’harmattan",
+        "Le simoun",
+        "Le blizzard"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle vient de l’océan."
+    },
+    {
+      "question": "Quel domaine climatique reçoit moins de 400 mm ?",
+      "options": [
+        "Sahélien",
+        "Soudanien",
+        "Subguinéen",
+        "Équatorial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le nord du pays."
+    },
+    {
+      "question": "Quel domaine est le plus arrosé ?",
+      "options": [
+        "Subguinéen",
+        "Sahélien",
+        "Subcanarien",
+        "Désertique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de 1 000 mm en Casamance."
+    },
+    {
+      "question": "Que signifie « hivernage » au Sénégal ?",
+      "options": [
+        "Saison des pluies",
+        "Saison froide",
+        "Saison des récoltes",
+        "Saison du sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la saison chaude et humide."
+    },
+    {
+      "question": "Quel vent adoucit la côte de Dakar ?",
+      "options": [
+        "L’alizé maritime",
+        "L’harmattan",
+        "Le chergui",
+        "Le foehn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est frais et humide."
+    },
+    {
+      "question": "Quand ont eu lieu les grandes sécheresses du Sahel ?",
+      "options": [
+        "Années 1970 et 1980",
+        "Années 1920",
+        "Années 2020",
+        "Années 1800"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont poussé beaucoup de ruraux vers les villes."
+    },
+    {
+      "question": "Dans quelle zone le climat est-il soudanien ?",
+      "options": [
+        "Le centre",
+        "Le désert",
+        "Le delta",
+        "La côte du Cap-Vert"
+      ],
+      "correctIndex": 0,
+      "explanation": "De 400 à 900 mm de pluie."
+    },
+    {
+      "question": "Quelles cultures dominent au centre ?",
+      "options": [
+        "Mil et arachide",
+        "Cacao et café",
+        "Blé et orge",
+        "Betterave"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Bassin arachidier."
+    },
+    {
+      "question": "Que provoque le changement climatique ?",
+      "options": [
+        "Plus d’extrêmes",
+        "Moins de chaleur",
+        "Plus de neige",
+        "Plus de glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaleur, pluies violentes, hausse du niveau de la mer."
+    }
+  ],
+  "fiche_memo": [
+    "Climat tropical : chaud toute l’année, deux saisons.",
+    "Saison sèche : novembre à mai ; hivernage : juin à octobre.",
+    "Trois vents : alizé maritime (frais), harmattan (chaud et sec), mousson (humide).",
+    "Pluies : moins de 400 mm au nord, 400 à 900 mm au centre, plus de 1 000 mm au sud.",
+    "Trois domaines : sahélien, soudanien, subguinéen ; côte subcanarienne.",
+    "Risques : sécheresse, inondations, hausse du niveau de la mer."
+  ],
+  "lexique": [
+    {
+      "terme": "Climat",
+      "definition": "Conditions moyennes de température et de pluie sur de longues années."
+    },
+    {
+      "terme": "Hivernage",
+      "definition": "Saison des pluies, de juin à octobre."
+    },
+    {
+      "terme": "Harmattan",
+      "definition": "Vent chaud, sec et poussiéreux venu du Sahara."
+    },
+    {
+      "terme": "Mousson",
+      "definition": "Vent humide venu de l’océan qui apporte la pluie."
+    },
+    {
+      "terme": "Alizé",
+      "definition": "Vent régulier, frais et humide venu de l’océan."
+    },
+    {
+      "terme": "Sahélien",
+      "definition": "Climat sec de la bordure sud du Sahara."
+    },
+    {
+      "terme": "Pluviométrie",
+      "definition": "Quantité de pluie tombée, en millimètres."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Saisons",
+      "front": "Combien de saisons au Sénégal ?",
+      "back": "Deux : saison sèche et hivernage."
+    },
+    {
+      "tag": "Vent",
+      "front": "Quel vent vient du Sahara ?",
+      "back": "L’harmattan."
+    },
+    {
+      "tag": "Vent",
+      "front": "Quel vent apporte la pluie ?",
+      "back": "La mousson."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Combien de pluie au sud ?",
+      "back": "Plus de 1 000 mm par an."
+    },
+    {
+      "tag": "Zone",
+      "front": "Quel climat au nord ?",
+      "back": "Sahélien, moins de 400 mm."
+    },
+    {
+      "tag": "Risque",
+      "front": "Citez deux risques climatiques.",
+      "back": "Sécheresse et inondations."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le milieu naturel du Sénégal",
+  "resume_court": "Décrire le climat tropical du Sénégal : deux saisons (saison sèche et hivernage), trois grands vents (alizé, harmattan, mousson), des pluies qui augmentent du nord vers le sud et des risques de sécheresse et d’inondation.",
+  "schemas": [
+    {
+      "id": "5e-geo-04-saisons",
+      "titre": "Schéma : saisons et vents du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des vents et des saisons au Sénégal : harmattan sec en saison sèche, mousson humide en hivernage, alizé maritime sur la côte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les vents et les deux saisons du Sénégal</text>\n  <rect x=\"20\" y=\"45\" width=\"325\" height=\"190\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"182\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SAISON SÈCHE (novembre à mai)</text>\n  <text x=\"182\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Harmattan : vent chaud, sec,</text>\n  <text x=\"182\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">venu du Sahara (nord-est)</text>\n  <text x=\"182\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Alizé maritime : frais et humide</text>\n  <text x=\"182\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sur la côte (Dakar, Saint-Louis)</text>\n  <text x=\"182\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ciel dégagé, pas de pluie,</text>\n  <text x=\"182\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poussière et brume sèche</text>\n  <rect x=\"375\" y=\"45\" width=\"325\" height=\"190\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"537\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">HIVERNAGE (juin à octobre)</text>\n  <text x=\"537\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mousson : vent humide</text>\n  <text x=\"537\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">venu de l’océan (sud-ouest)</text>\n  <text x=\"537\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Orages, pluies abondantes</text>\n  <text x=\"537\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">surtout en août et septembre</text>\n  <text x=\"537\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plus de pluie au sud</text>\n  <text x=\"537\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qu’au nord du pays</text>\n  <rect x=\"20\" y=\"255\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Deux saisons seulement : la saison sèche et la saison des pluies</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La saison sèche dure de novembre à mai, avec l’harmattan et l’alizé maritime."
+        },
+        {
+          "num": 2,
+          "label": "L’hivernage dure de juin à octobre, avec la mousson et les orages."
+        },
+        {
+          "num": 3,
+          "label": "Le climat reste chaud toute l’année ; seule la pluie change."
+        }
+      ]
+    }
+  ]
+}
