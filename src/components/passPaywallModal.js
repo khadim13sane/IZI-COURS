@@ -37,7 +37,7 @@ function renderPaywallInner() {
             </li>
             <li>
               <span class="paywall-check">${renderIcon('check', { size: 14 })}</span>
-              <span><strong>Annales BFEM &amp; BAC</strong> 2020–2026 corrigées, sans publicité</span>
+              <span><strong>Annales BFEM &amp; BAC</strong> avec des corrigés, sans publicité</span>
             </li>
           </ul>
 

@@ -377,7 +377,7 @@ export function renderHomeView(store) {
 
           <details class="card faq-item">
             <summary>Comment fonctionnent les tarifs de DaradjiSN ?</summary>
-            <p class="muted">Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass Daradji débloque les TD corrigés, les annales BFEM et BAC corrigées et l’Assistant illimité. Tu choisis la durée (mois, trimestre ou, à la rentrée, année scolaire), tu paies par Wave ou Orange Money, et rien n’est prélevé automatiquement. Les prix à jour sont sur la page <a href="#/tarifs">Tarifs</a>.</p>
+            <p class="muted">Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass Daradji débloque les TD corrigés, les corrigés des annales BFEM et BAC qui en ont un, et l’Assistant illimité. Tu choisis la durée (mois, trimestre ou, à la rentrée, année scolaire), tu paies par Wave ou Orange Money, et rien n’est prélevé automatiquement. Les prix à jour sont sur la page <a href="#/tarifs">Tarifs</a>.</p>
           </details>
         </div>
       </div>

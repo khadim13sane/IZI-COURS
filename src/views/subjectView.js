@@ -508,7 +508,7 @@ export function renderSubjectView(store, classId, subjectId) {
                   label: 'Annales',
                   tone: 'tone-night',
                   href: `#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/annales`,
-                  meta: cls.id === '3eme' ? 'BFEM corrigés' : 'BAC corrigés'
+                  meta: cls.id === '3eme' ? 'Annales BFEM' : 'Annales BAC'
                 }]
               : []),
             ...(methodoMetaForTiles

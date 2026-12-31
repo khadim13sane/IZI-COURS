@@ -57,6 +57,21 @@ function annaleSubjectsOf(store, classId) {
 }
 
 /** Convertit ?exam= / ?classe= (anciens liens) en identifiant de classe. */
+const CORRECTION_KEY = /solution|correction|corrig|finalresult|answer|justification/i;
+const hasInlineCorrection = (value) =>
+  Array.isArray(value)
+    ? value.some(hasInlineCorrection)
+    : value && typeof value === 'object'
+      ? Object.entries(value).some(([k, v]) => (CORRECTION_KEY.test(k) && typeof v === 'string' ? v.trim() !== '' : CORRECTION_KEY.test(k) && v && typeof v === 'object' ? Object.keys(v).length > 0 : hasInlineCorrection(v)))
+      : false;
+
+/** Libellé « Corrigé disponible » : seulement si le sujet a vraiment un corrigé (PDF, serveur ou texte). */
+function correctionNote(paper) {
+  const has = paper.correctionPdfUrl || (paper.correctionPdfs && paper.correctionPdfs.length) || paper.corrigesServeur === true || hasInlineCorrection(paper.exercises);
+  if (!has) return '';
+  return paper.correctionKind === 'grille' ? 'Grille de correction disponible' : 'Corrigé disponible';
+}
+
 export function classIdFromAnnalesParams(params = {}) {
   const v = String(params.classe || params.exam || '').toLowerCase();
   if (v === '3eme' || v === '3ème' || v === 'bfem') return '3eme';
@@ -165,12 +180,13 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
       status = !paper.subjectPdfUrl && hasCorr ? `PDF officiel · ${corr} seul` : hasCorr ? `PDF officiel · sujet + ${corr}` : 'PDF officiel · sujet';
     }
     else status = 'Sujet officiel';
+    const corrNote = /corrigé|correction/.test(status) ? '' : correctionNote(paper);
     return `
         <a class="cl-row" href="#/annales/${encodeURIComponent(paper.id)}">
           <span class="cl-num">${idx + 1}</span>
           <span class="cl-body">
             <span class="cl-title">${escapeHtml(paper.title)}</span>
-            <span class="cl-meta">${escapeHtml(examShort(paper.exam))} ${escapeHtml(String(paper.year))}${escapeHtml(serie)} · <span class="${official ? 'cl-ok' : 'cl-training'}">${status}</span></span>
+            <span class="cl-meta">${escapeHtml(examShort(paper.exam))} ${escapeHtml(String(paper.year))}${escapeHtml(serie)} · <span class="${official ? 'cl-ok' : 'cl-training'}">${status}</span>${corrNote ? ` · <span class="cl-corr">${corrNote}</span>` : ''}</span>
           </span>
           <span class="cl-chev" aria-hidden="true">›</span>
         </a>`;
@@ -236,7 +252,7 @@ export function bindAnnalesView(container, renderApp, paperId = null) {
   if (!paperId) {
     bindBreadcrumbShare(container, {
       title: 'DaradjiSN — Annales BFEM & Baccalauréat',
-      text: 'Annales BFEM et Baccalauréat avec corrigés détaillés sur DaradjiSN'
+      text: "Annales BFEM et Baccalauréat : sujets officiels et d'entraînement, avec des corrigés, sur DaradjiSN"
     });
     container.querySelectorAll('[data-annale-series]').forEach((btn) => {
       btn.addEventListener('click', () => {

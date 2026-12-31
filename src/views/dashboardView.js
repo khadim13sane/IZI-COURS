@@ -213,7 +213,7 @@ export function renderDashboardView(store) {
 
           <section class="dash-annales">
             <span class="dash-annales-icon">${dashIcon('archive', 22)}</span>
-            <div><strong>Annales ${examName === 'BFEM' ? 'BFEM' : 'BAC'}${annalesRange ? ` — ${annalesRange}` : ''}</strong><small>${passActive ? 'Corrigés détaillés inclus avec ton Pass Daradji' : 'Corrigés disponibles avec le Pass Daradji'}</small></div>
+            <div><strong>Annales ${examName === 'BFEM' ? 'BFEM' : 'BAC'}${annalesRange ? ` — ${annalesRange}` : ''}</strong><small>${passActive ? 'Corrigés inclus avec ton Pass Daradji, quand le sujet en a un' : 'Corrigés disponibles avec le Pass Daradji, quand le sujet en a un'}</small></div>
             <a class="dash-btn dash-btn--outline" href="${annalesHref}">Parcourir les annales</a>
           </section>
 
