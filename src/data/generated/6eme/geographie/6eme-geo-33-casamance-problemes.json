@@ -1,0 +1,505 @@
+{
+  "id": "6eme-geo-33-casamance-problemes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 33,
+  "titre_chapitre": "Problèmes et perspectives de développement",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les problèmes de la Casamance et leurs causes.",
+    "Expliquer leurs conséquences sur le milieu et les habitants.",
+    "Présenter des solutions concrètes.",
+    "Calculer un pourcentage de perte et un reboisement."
+  ],
+  "prerequis": [
+    "Connaître le milieu et les activités de la Casamance.",
+    "Savoir calculer un pourcentage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les feux de brousse :",
+      "options": [
+        "détruisent la végétation",
+        "font pousser le riz",
+        "refroidissent le sol",
+        "arrêtent le vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils brûlent forêts et pâturages."
+    },
+    {
+      "question": "La mangrove peut être restaurée par :",
+      "options": [
+        "le reboisement de palétuviers",
+        "la coupe totale",
+        "la construction de routes",
+        "l’élevage"
+      ],
+      "correctIndex": 0,
+      "explanation": "On replante des propagules."
+    },
+    {
+      "question": "Transformer les mangues sur place permet de :",
+      "options": [
+        "créer des emplois",
+        "perdre des revenus",
+        "fermer les marchés",
+        "importer plus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jus, confitures, mangues séchées."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes de la Casamance",
+      "introduction": [
+        "Malgré ses richesses, la Casamance rencontre des difficultés qui freinent son développement. Elles viennent du milieu, des activités humaines et de l’histoire récente de la région."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La pression sur la forêt et la mangrove",
+          "contenu": [
+            "Les forêts de Casamance reculent à cause de la **coupe de bois** : bois de chauffe, charbon de bois, bois de construction et exploitation, parfois illégale, d’arbres précieux comme le vène, dont le bois est vendu à l’étranger. Quand les arbres disparaissent, le sol n’est plus protégé, la pluie l’emporte et la faune perd son habitat.",
+            "Chaque année, des **feux de brousse** brûlent des milliers d’hectares. Ils sont allumés pour chasser, nettoyer les champs ou récolter le miel, mais échappent souvent au contrôle. Ils détruisent les jeunes arbres, appauvrissent les sols et enfument les villages. La mangrove est coupée pour le bois ou pour gagner des terres, ce qui fait reculer les poissons et les huîtres."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le sel, la pêche et le littoral",
+          "contenu": [
+            "Les années de faible pluie ont fait avancer l’eau salée dans les bolongs et sur les rizières. Les sols salés et acides donnent de faibles récoltes, et des familles abandonnent des parcelles. Le climat plus irrégulier aggrave le problème : des pluies tardives retardent le repiquage et des pluies trop courtes laissent la terre sèche.",
+            "La **surpêche**, la pêche avec des filets trop fins et la pollution des bolongs réduisent les stocks de poissons. Sur la côte, la montée de la mer et les tempêtes grignotent les plages, ce qui menace les hôtels et les villages du littoral. Le tourisme, qui dépend de ces plages, est directement concerné."
+          ],
+          "tableau": {
+            "titre": "Problème, cause, conséquence",
+            "headers": [
+              "Problème",
+              "Cause principale",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Recul de la forêt",
+                "coupe de bois, charbon",
+                "érosion, perte de faune"
+              ],
+              [
+                "Feux de brousse",
+                "chasse, nettoyage des champs",
+                "sols appauvris, pâturages détruits"
+              ],
+              [
+                "Salinisation",
+                "sécheresses, remontée de l’eau salée",
+                "rizières abandonnées"
+              ],
+              [
+                "Manque de transformation",
+                "peu d’usines, coût de l’énergie",
+                "fruits perdus, faibles revenus"
+              ],
+              [
+                "Enclavement",
+                "Gambie, routes en mauvais état",
+                "transport cher et long"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "L’enclavement, la transformation et la sécurité",
+          "contenu": [
+            "Beaucoup de mangues et de noix de cajou sont vendues brutes, à bas prix, ou pourrissent faute de moyens de conservation. Il y a peu d’usines de transformation : le jus, la confiture, la mangue séchée et le décorticage du cajou pourraient apporter plus de valeur et d’emplois. L’électricité est chère et parfois irrégulière. Les routes de campagne se dégradent pendant l’hivernage.",
+            "Depuis 1982, un conflit armé a touché une partie de la Casamance. Il a causé des morts, déplacé des familles, laissé des mines dans certaines zones et ralenti les investissements. Des efforts de paix et de déminage sont en cours, et une grande partie de la région vit désormais en sécurité, mais le retour complet de la confiance demande du temps. La paix est une condition du développement."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-33-defis"
+      ]
+    },
+    {
+      "titre": "Les solutions et les perspectives",
+      "introduction": [
+        "Pour valoriser la région, l’État, les collectivités, les associations et les habitants agissent sur le milieu, l’économie et la paix."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Protéger la nature",
+          "contenu": [
+            "Pour restaurer la **mangrove**, des villages et des associations replantent chaque année des milliers de palétuviers (on plante des propagules, c’est-à-dire des petites tiges prêtes à pousser) et surveillent les coupes. Les femmes ont un rôle essentiel dans ces actions, car elles ramassent les huîtres et connaissent bien le milieu. On interdit aussi la coupe d’arbres précieux et on lutte contre le commerce illégal de bois.",
+            "Contre les feux de brousse, on ouvre des **pare-feu**, on sensibilise les villages et on forme des comités de surveillance. Pour réduire la coupe de bois, on diffuse les **foyers améliorés** qui consomment moins de charbon et on plante des arbres près des villages. Les barrages et diguettes anti-sel continuent de protéger les rizières."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un reboisement",
+              "enonce": "Un village plante 12 000 propagules de palétuviers sur une zone et 70 % d’entre elles survivent. Combien de plants vivants obtient-on ? Si la zone mesure 6 hectares, combien y a-t-il de plants par hectare ?",
+              "etapes": [
+                "Plants vivants : $12\\,000 \\times 0{,}7 = 8\\,400$.",
+                "Par hectare : $\\dfrac{8\\,400}{6} = 1\\,400$ plants."
+              ],
+              "conclusion": "On obtient 8 400 plants vivants, soit 1 400 plants par hectare."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Transformer et valoriser",
+          "contenu": [
+            "Transformer sur place les mangues et les noix de cajou crée des emplois, surtout pour les femmes et les jeunes, et garde la valeur ajoutée dans la région. Des unités de séchage, de jus et de décorticage apparaissent grâce à des coopératives et à des projets d’appui. Mieux stocker, conserver et vendre ensemble permet d’obtenir de meilleurs prix.",
+            "L’**écotourisme** est une autre piste : visiter la mangrove en pirogue, dormir dans un campement villageois, découvrir les traditions diolas et observer les oiseaux. Il rapporte des revenus directement aux villages et donne envie de protéger le milieu. L’agriculture peut aussi se renforcer avec de meilleures semences et des aménagements de bas-fonds."
+          ],
+          "tableau": {
+            "titre": "Problème et solution",
+            "headers": [
+              "Problème",
+              "Solution",
+              "Qui agit ?"
+            ],
+            "rows": [
+              [
+                "Recul de la mangrove",
+                "reboisement et surveillance",
+                "villages, femmes, associations"
+              ],
+              [
+                "Feux de brousse",
+                "pare-feu et comités",
+                "villages, eaux et forêts"
+              ],
+              [
+                "Salinisation",
+                "barrages et diguettes anti-sel",
+                "État, villages"
+              ],
+              [
+                "Fruits perdus",
+                "séchage, jus, décorticage",
+                "coopératives, projets"
+              ],
+              [
+                "Enclavement",
+                "routes, pont, navire, avion",
+                "État, partenaires"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Désenclaver et construire la paix",
+          "contenu": [
+            "Le **désenclavement** se poursuit : routes goudronnées, pistes rurales entretenues, ports modernisés et liaisons maritimes et aériennes régulières. Plus les liaisons sont sûres, plus les produits circulent facilement vers Dakar et les marchés voisins. La **paix** est aussi une priorité : déminage, dialogue, retour des familles, aide à la reconstruction des villages et accès à l’école et à la santé.",
+            "La Casamance a de grands atouts : de l’eau, des terres, des forêts, une culture riche et des habitants courageux. Si elle protège son milieu, transforme ses produits et vit en paix, elle peut devenir une des régions les plus dynamiques du pays. Étudier la Casamance, c’est comprendre qu’un territoire se développe quand on le protège et qu’on l’ouvre aux autres."
+          ],
+          "attention": "Méthode et pièges fréquents : pour chaque problème, donne la cause, la conséquence et une solution, dans cet ordre. Ne confonds pas déforestation (la perte des arbres) et salinisation (le sel dans les sols), ni reboisement (replanter) et feu de brousse (brûler). Pour un pourcentage, multiplie par le taux écrit en nombre décimal (70 % = 0,7). Parle de la paix avec respect : le conflit a touché de nombreuses familles."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Problème, cause, solution",
+      "enonce": "Associe chaque problème à une solution : a) mangrove qui recule ; b) feux de brousse ; c) fruits perdus. Solutions : 1) pare-feu et comités de surveillance ; 2) séchage, jus et décorticage sur place ; 3) reboisement de palétuviers.",
+      "corrige_etapes": [
+        "a) Mangrove qui recule : solution 3, le reboisement de palétuviers et la surveillance.",
+        "b) Feux de brousse : solution 1, les pare-feu et les comités de surveillance des villages.",
+        "c) Fruits perdus : solution 2, le séchage, le jus et le décorticage sur place."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pourquoi protéger la mangrove ?",
+      "enonce": "Donne deux raisons de protéger la mangrove.",
+      "corrige_etapes": [
+        "La mangrove protège les rives contre l’érosion et retient la vase.",
+        "Elle sert de pouponnière aux poissons, aux crevettes et aux huîtres, qui font vivre les pêcheurs et les femmes ramasseuses."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) La salinisation rend les rizières plus productives. b) Les foyers améliorés réduisent la coupe de bois. c) L’écotourisme profite aux villages.",
+      "corrige_etapes": [
+        "a) Faux : le sel fait mourir le riz et rend les sols stériles.",
+        "b) Vrai : ils consomment moins de charbon et donc moins de bois.",
+        "c) Vrai : visites, campements et guides apportent des revenus aux habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer une perte de forêt",
+      "enonce": "Une zone de forêt couvrait 5 000 hectares. En vingt ans, 1 250 hectares ont disparu. 1) Quel pourcentage a disparu ? 2) Quelle surface reste-t-il ? 3) Si la perte continue au même rythme pendant vingt ans de plus, quelle surface restera-t-il ?",
+      "corrige_etapes": [
+        "1) $\\dfrac{1\\,250}{5\\,000} = 0{,}25$, soit 25 % de la forêt.",
+        "2) $5\\,000 - 1\\,250 = 3\\,750$ hectares.",
+        "3) La perte est de 1 250 hectares par période de vingt ans ; il restera $3\\,750 - 1\\,250 = 2\\,500$ hectares."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une unité de transformation",
+      "enonce": "Une coopérative récolte 90 tonnes de mangues, dont 30 % se perdent faute de conservation. Une unité de séchage permettrait de sauver les deux tiers de ces pertes. 1) Quelle quantité est perdue ? 2) Quelle quantité serait sauvée ? 3) Quel gain si la tonne séchée se vend 400 000 FCFA ?",
+      "corrige_etapes": [
+        "1) $90 \\times 0{,}3 = 27$ tonnes perdues.",
+        "2) Les deux tiers de 27 tonnes : $27 \\times \\dfrac{2}{3} = 18$ tonnes sauvées.",
+        "3) $18 \\times 400\\,000 = 7\\,200\\,000$ FCFA de revenu supplémentaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : développer la Casamance",
+      "enonce": "Sujet : a) Cite trois problèmes de la Casamance. b) Explique un problème avec sa cause et sa conséquence. c) Propose deux solutions. d) Pourquoi le désenclavement est-il important ?",
+      "corrige_etapes": [
+        "a) Le recul de la forêt et de la mangrove, les feux de brousse et la salinisation des rizières (ou l’enclavement, le manque d’usines, l’insécurité).",
+        "b) La salinisation : les années sèches, l’eau de mer remonte, le sel s’accumule et les rizières donnent peu de riz.",
+        "c) Les barrages anti-sel et le reboisement de la mangrove ; la transformation locale des fruits crée aussi des emplois.",
+        "d) Il rend les liaisons plus rapides et moins chères, ce qui permet de vendre les produits et d’attirer les touristes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les feux de brousse :",
+      "options": [
+        "détruisent la végétation",
+        "font pousser le riz",
+        "fabriquent du sel",
+        "arrosent les champs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils brûlent forêts et pâturages."
+    },
+    {
+      "question": "La coupe de bois provoque :",
+      "options": [
+        "l’érosion des sols",
+        "plus de pluie",
+        "plus de poissons",
+        "plus de mangrove"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les sols ne sont plus protégés."
+    },
+    {
+      "question": "La salinisation des rizières vient :",
+      "options": [
+        "de l’eau salée qui remonte",
+        "d’un excès d’engrais",
+        "du vent froid",
+        "de la neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout en années sèches."
+    },
+    {
+      "question": "Pour restaurer la mangrove, on :",
+      "options": [
+        "replante des palétuviers",
+        "plante des cactus",
+        "creuse des mines",
+        "construit un aéroport"
+      ],
+      "correctIndex": 0,
+      "explanation": "On plante des propagules."
+    },
+    {
+      "question": "Un pare-feu sert à :",
+      "options": [
+        "empêcher la propagation des feux",
+        "arroser les champs",
+        "fabriquer du charbon",
+        "vendre du bois"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une bande sans herbe."
+    },
+    {
+      "question": "Un foyer amélioré :",
+      "options": [
+        "consomme moins de charbon",
+        "consomme plus de bois",
+        "brûle les forêts",
+        "produit du sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il protège les arbres."
+    },
+    {
+      "question": "Pourquoi transformer les mangues sur place ?",
+      "options": [
+        "Pour créer des emplois et plus de revenus",
+        "Pour les perdre",
+        "Pour les cacher",
+        "Pour arrêter la culture"
+      ],
+      "correctIndex": 0,
+      "explanation": "La valeur ajoutée reste dans la région."
+    },
+    {
+      "question": "L’écotourisme consiste à :",
+      "options": [
+        "visiter la nature en la respectant",
+        "couper les arbres",
+        "bétonner la plage",
+        "polluer les bolongs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Campements villageois, pirogues."
+    },
+    {
+      "question": "Désenclaver la Casamance permet de :",
+      "options": [
+        "mieux vendre les produits",
+        "fermer les routes",
+        "isoler les villages",
+        "supprimer les marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transport moins cher et plus rapide."
+    },
+    {
+      "question": "Le conflit en Casamance a débuté en :",
+      "options": [
+        "1982",
+        "1960",
+        "2010",
+        "1900"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il a touché une partie de la région."
+    },
+    {
+      "question": "70 % de 12 000 plants égalent :",
+      "options": [
+        "8 400",
+        "7 000",
+        "840",
+        "84 000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$12\\,000 \\times 0{,}7 = 8\\,400$."
+    }
+  ],
+  "fiche_memo": [
+    "Problèmes : coupe de bois, feux de brousse, mangrove qui recule, salinisation, enclavement, manque de transformation, insécurité.",
+    "Causes : besoin de bois et de charbon, sécheresses, peu d’usines, routes insuffisantes, conflit depuis 1982.",
+    "Solutions : reboisement de la mangrove, pare-feu, foyers améliorés, barrages anti-sel.",
+    "Valoriser : séchage, jus, décorticage du cajou, écotourisme, de meilleures semences.",
+    "Désenclaver : routes, pont de Farafenni, navire, avion, ports.",
+    "La paix et le déminage sont des conditions du développement."
+  ],
+  "lexique": [
+    {
+      "terme": "Déforestation",
+      "definition": "Disparition des arbres d’une forêt."
+    },
+    {
+      "terme": "Feu de brousse",
+      "definition": "Incendie de la végétation, souvent allumé par l’homme."
+    },
+    {
+      "terme": "Propagule",
+      "definition": "Petite tige de palétuvier que l’on replante."
+    },
+    {
+      "terme": "Pare-feu",
+      "definition": "Bande débroussaillée qui arrête les feux."
+    },
+    {
+      "terme": "Écotourisme",
+      "definition": "Tourisme qui respecte la nature et les habitants."
+    },
+    {
+      "terme": "Valeur ajoutée",
+      "definition": "Gain obtenu en transformant un produit."
+    },
+    {
+      "terme": "Déminage",
+      "definition": "Retrait des mines laissées dans le sol."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Forêt",
+      "front": "Quelles causes de la déforestation ?",
+      "back": "La coupe de bois, le charbon et les feux de brousse."
+    },
+    {
+      "tag": "Sol",
+      "front": "Que provoque la salinisation ?",
+      "back": "Des rizières abandonnées et de faibles récoltes."
+    },
+    {
+      "tag": "Mangrove",
+      "front": "Comment la restaurer ?",
+      "back": "En replantant des palétuviers et en la surveillant."
+    },
+    {
+      "tag": "Économie",
+      "front": "Pourquoi transformer sur place ?",
+      "back": "Pour créer des emplois et plus de revenus."
+    },
+    {
+      "tag": "Tourisme",
+      "front": "Qu’est-ce que l’écotourisme ?",
+      "back": "Un tourisme qui respecte la nature et profite aux villages."
+    },
+    {
+      "tag": "Condition",
+      "front": "Quelle condition du développement ?",
+      "back": "La paix, avec le déminage et le retour des familles."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : La Casamance",
+  "resume_court": "Identifier les problèmes de la Casamance (coupe de bois, feux de brousse, salinisation, enclavement, manque de transformation, insécurité), en comprendre les causes et les conséquences, et présenter les solutions et les perspectives : reboisement, protection de la mangrove, transformation locale, écotourisme, désenclavement et paix.",
+  "schemas": [
+    {
+      "id": "6g-33-defis",
+      "titre": "Les problèmes de la Casamance et leurs solutions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de la Casamance (coupe de bois, feux de brousse, salinisation, enclavement, manque d’usines, insécurité) et des solutions (reboisement de la mangrove, protection de la forêt, transformation locale, écotourisme, désenclavement, paix)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les défis de la Casamance et les réponses</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coupe de bois et feux de brousse</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mangrove et forêts qui reculent</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sols salés et acidifiés</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu d’usines de transformation</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">enclavement et coût du transport</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">insécurité dans certaines zones</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">baisse des revenus, départ des jeunes</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">replanter la mangrove et la forêt</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surveiller et éteindre les feux</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrages et diguettes anti-sel</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">usines de jus et de cajou</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">routes, pont, navire, avion</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paix, déminage, retour des familles</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">plus de revenus et d’emplois sur place</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objectif : une Casamance verte, ouverte et en paix, qui valorise ses fruits et son riz</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les habitants, l’État et les associations doivent agir ensemble</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Coupe de bois, feux, salinisation, enclavement et insécurité freinent le développement."
+        },
+        {
+          "num": 2,
+          "label": "Reboisement, pare-feu, barrages, transformation, désenclavement et paix apportent des réponses."
+        },
+        {
+          "num": 3,
+          "label": "L’objectif est une Casamance verte, ouverte et en paix."
+        }
+      ]
+    }
+  ]
+}

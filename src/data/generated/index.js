@@ -173887,6 +173887,2899 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-geo-28-casamance-situation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 28,
+    "titre_chapitre": "Localisation et carte",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Situer la Casamance par rapport à la Gambie, à la Guinée-Bissau et à l’océan.",
+      "Distinguer la Basse, la Moyenne et la Haute-Casamance et leurs chefs-lieux.",
+      "Expliquer pourquoi la Gambie crée un quasi-enclavement.",
+      "Calculer une distance réelle à partir d’une carte et de son échelle."
+    ],
+    "prerequis": [
+      "Savoir lire une carte et son échelle.",
+      "Connaître les points cardinaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel pays sépare la Casamance du nord du Sénégal ?",
+        "options": [
+          "La Gambie",
+          "Le Mali",
+          "La Mauritanie",
+          "Le Maroc"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Gambie forme une bande entre le nord et le sud."
+      },
+      {
+        "question": "Quel est le chef-lieu de la Basse-Casamance ?",
+        "options": [
+          "Ziguinchor",
+          "Kolda",
+          "Matam",
+          "Thiès"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ziguinchor est la grande ville du sud-ouest."
+      },
+      {
+        "question": "La Casamance est située :",
+        "options": [
+          "au sud du pays",
+          "au nord du pays",
+          "au centre du pays",
+          "dans le désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle occupe le sud et le sud-ouest."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La position de la Casamance",
+        "introduction": [
+          "La Casamance est la région naturelle du sud du Sénégal. Pour la situer, on utilise les points cardinaux, les pays voisins et les repères de la carte : c’est la première étape de toute étude de situation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Ses limites",
+            "contenu": [
+              "La Casamance occupe tout le **sud-ouest** et le **sud** du Sénégal. À l’ouest, elle est bordée par l’**océan Atlantique**. Au nord, elle touche la **Gambie**, un petit pays étroit qui suit le fleuve Gambie et s’enfonce dans le Sénégal. Au sud, elle a pour voisine la **Guinée-Bissau**, et à l’extrême sud-est, la Guinée. À l’est, elle s’arrête aux portes de la région de Tambacounda.",
+              "Cette position fait de la Casamance une région de **frontière** : elle a des échanges anciens avec ses voisins, par les marchés, les familles et les cultures qui traversent les limites. Elle est aussi la région la plus éloignée de Dakar, la capitale, ce qui pèse sur ses liaisons et sur son développement."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un territoire en trois parties",
+            "contenu": [
+              "On découpe la Casamance d’ouest en est en trois sous-ensembles, qui suivent le cours du fleuve **Casamance**. Ce fleuve, long d’environ 300 km, naît dans la zone de Kolda et se jette dans l’océan près de Ziguinchor, en formant un large estuaire. Chaque sous-ensemble correspond aujourd’hui à une **région administrative**.",
+              "Ces trois parties ne se ressemblent pas. À l’ouest, la Basse-Casamance est très arrosée, couverte de mangrove et de forêt. À l’est, la Haute-Casamance est plus sèche, avec des plateaux et des cultures comme le coton. La Moyenne-Casamance fait la transition entre les deux. Étudier la Casamance, c’est donc comprendre trois paysages dans une seule région."
+            ],
+            "tableau": {
+              "titre": "Les trois sous-ensembles",
+              "headers": [
+                "Sous-ensemble",
+                "Région",
+                "Chef-lieu",
+                "Position"
+              ],
+              "rows": [
+                [
+                  "Basse-Casamance",
+                  "Ziguinchor",
+                  "Ziguinchor",
+                  "ouest, près de l’océan"
+                ],
+                [
+                  "Moyenne-Casamance",
+                  "Sédhiou",
+                  "Sédhiou",
+                  "centre, vallée du fleuve"
+                ],
+                [
+                  "Haute-Casamance",
+                  "Kolda",
+                  "Kolda",
+                  "est, à l’intérieur des terres"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Lire une carte de la Casamance",
+            "contenu": [
+              "Sur une carte, on repère d’abord le **titre**, la **légende** et l’**échelle**, puis l’orientation. La Casamance se reconnaît à la forme du fleuve, qui s’ouvre vers l’océan en un estuaire découpé par de nombreux bras de mer. Les villes sont marquées par des points, les routes par des traits et les frontières par des lignes de tirets.",
+              "L’échelle permet de passer de la carte à la réalité. Si elle indique que 1 cm représente 50 km, il suffit de mesurer une distance sur la carte avec une règle puis de multiplier par 50 pour obtenir la distance sur le terrain. C’est un calcul de proportionnalité que tu dois savoir faire sans erreur."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une distance avec l’échelle",
+                "enonce": "Sur une carte à l’échelle 1 cm pour 50 km, la distance entre Ziguinchor et Kolda mesure 4,8 cm. Quelle est la distance réelle à vol d’oiseau ?",
+                "etapes": [
+                  "On multiplie la mesure par l’échelle : $4{,}8 \\times 50 = 240$.",
+                  "Chaque centimètre représente 50 km, donc la distance est de 240 km."
+                ],
+                "conclusion": "La distance à vol d’oiseau entre Ziguinchor et Kolda est d’environ 240 km. Par la route, qui contourne les obstacles, elle est plus longue."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-28-situation"
+        ]
+      },
+      {
+        "titre": "Une région à l’écart de la capitale",
+        "introduction": [
+          "La Casamance est séparée du reste du pays par la Gambie. Cette situation explique l’importance des liaisons avec Dakar et la place particulière de la région."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le rôle de la Gambie",
+            "contenu": [
+              "La Gambie est un pays enclavé dans le Sénégal, qui s’étire sur environ 300 km le long du fleuve Gambie. Elle coupe le territoire sénégalais en deux : au nord, Dakar, le Bassin arachidier et le Sine-Saloum ; au sud, la Casamance. Pour aller de l’un à l’autre par la route directe, il faut traverser la Gambie, ses frontières et le fleuve, ce qui a longtemps demandé de prendre un bac.",
+              "On dit que la Casamance est **quasi enclavée**, car la route la plus courte passe par un pays étranger. Pour éviter la Gambie, on peut contourner par Tambacounda, mais le trajet est beaucoup plus long. La région a aussi besoin de liaisons par mer et par avion. Ce mot de désenclavement reviendra dans les chapitres suivants."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les distances avec Dakar",
+            "contenu": [
+              "À vol d’oiseau, Ziguinchor se trouve à environ 260 km de Dakar, mais personne ne voyage en ligne droite. Par la route qui traverse la Gambie, il faut compter environ 450 km. En contournant la Gambie par Tambacounda, le trajet dépasse 1 000 km. Par la mer, les navires font le voyage de nuit en une quinzaine d’heures.",
+              "Ces écarts montrent que la **distance** ne se mesure pas seulement en kilomètres : elle dépend du chemin, des frontières, des routes et du temps de traversée. Un habitant de Kolda ou de Ziguinchor et un habitant de Thiès ne sont pas à égalité pour rejoindre la capitale."
+            ],
+            "tableau": {
+              "titre": "Ziguinchor – Dakar : plusieurs trajets",
+              "headers": [
+                "Trajet",
+                "Distance approximative",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "Vol d’oiseau",
+                  "environ 260 km",
+                  "ligne droite sur la carte"
+                ],
+                [
+                  "Route par la Gambie",
+                  "environ 450 km",
+                  "passage de la frontière et du fleuve"
+                ],
+                [
+                  "Route par Tambacounda",
+                  "plus de 1 000 km",
+                  "contournement de la Gambie"
+                ],
+                [
+                  "Mer",
+                  "une quinzaine d’heures",
+                  "liaison par navire"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Pourquoi étudier la Casamance",
+            "contenu": [
+              "La Casamance est souvent appelée le **grenier** et le **jardin** du Sénégal : elle reçoit beaucoup de pluie, ses terres sont fertiles, ses forêts et ses fleuves sont riches et elle attire les visiteurs. Elle a aussi une histoire et des cultures très variées. Elle montre comment un milieu naturel, des habitants et des liaisons se combinent pour former un territoire.",
+              "Elle compte aussi parmi les régions les plus étendues en espaces verts : forêts, vergers de manguiers et d’anacardiers, rizières et mangrove s’y côtoient. Cette richesse naturelle, combinée à sa position frontalière, en fait un sujet d’étude idéal pour apprendre à décrire un territoire : on commence par le situer, puis on explique son milieu, ses habitants, ses liaisons et ses problèmes.",
+              "Dans les chapitres qui suivent, tu étudieras son milieu physique, sa population, l’organisation de son espace, ses activités et ses défis. Chaque fois, pars de la situation : où est le lieu étudié, quels sont ses voisins, comment y arrive-t-on ?"
+            ],
+            "attention": "Méthode et pièges fréquents : pour situer la Casamance, cite toujours les quatre limites dans l’ordre : nord (la Gambie), sud (la Guinée-Bissau), ouest (l’océan Atlantique) et est (la région de Tambacounda). Ne confonds pas la Gambie, qui est un pays, avec le fleuve Gambie, ni la Casamance, une région naturelle, avec le fleuve Casamance. Dans un calcul avec l’échelle, multiplie la mesure en centimètres par la valeur d’un centimètre et écris l’unité."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les limites de la Casamance",
+        "enonce": "Complète : a) Au nord, la Casamance touche ... ; b) au sud, elle touche ... ; c) à l’ouest, elle est bordée par ... ; d) à l’est, elle s’arrête près de la région de ...",
+        "corrige_etapes": [
+          "a) la Gambie, un petit pays qui sépare la Casamance du nord du Sénégal ;",
+          "b) la Guinée-Bissau ;",
+          "c) l’océan Atlantique, où se jette le fleuve Casamance ;",
+          "d) Tambacounda, la grande région de l’est du pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer région et chef-lieu",
+        "enonce": "Associe chaque sous-ensemble à sa région et à son chef-lieu : Basse-Casamance, Moyenne-Casamance, Haute-Casamance.",
+        "corrige_etapes": [
+          "Basse-Casamance : région de Ziguinchor, chef-lieu Ziguinchor.",
+          "Moyenne-Casamance : région de Sédhiou, chef-lieu Sédhiou.",
+          "Haute-Casamance : région de Kolda, chef-lieu Kolda."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) La Casamance est au nord du Sénégal. b) La Gambie sépare la Casamance du nord du pays. c) Le fleuve Casamance se jette dans l’océan Atlantique.",
+        "corrige_etapes": [
+          "a) Faux : la Casamance est au sud et au sud-ouest.",
+          "b) Vrai : la Gambie forme une bande entre le nord et le sud.",
+          "c) Vrai : il se jette dans l’océan à l’ouest, près de Ziguinchor."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Distance avec l’échelle",
+        "enonce": "Une carte est à l’échelle 1 cm pour 40 km. 1) Ziguinchor et Sédhiou sont distantes de 3,5 cm sur la carte : quelle est la distance réelle ? 2) Sédhiou et Kolda sont distantes de 90 km : quelle est la longueur sur la carte ?",
+        "corrige_etapes": [
+          "1) On multiplie la mesure par l’échelle : $3{,}5 \\times 40 = 140$ km entre Ziguinchor et Sédhiou.",
+          "2) On divise la distance réelle par l’échelle : $\\dfrac{90}{40} = 2{,}25$ cm sur la carte entre Sédhiou et Kolda."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer les trajets",
+        "enonce": "De Ziguinchor à Dakar, il y a environ 450 km par la route qui traverse la Gambie et plus de 1 000 km en contournant par Tambacounda. 1) Quelle distance supplémentaire parcourt-on en contournant ? 2) Un car roule à 60 km/h de moyenne sur 450 km : combien de temps dure le trajet en route directe ? 3) Pourquoi cette situation gêne-t-elle la région ?",
+        "corrige_etapes": [
+          "1) Au moins $1\\,000 - 450 = 550$ km de plus.",
+          "2) $\\dfrac{450}{60} = 7{,}5$ heures, soit 7 h 30 min, sans compter les arrêts et la frontière.",
+          "3) La route directe traverse un autre pays et ses frontières, et le contournement est très long : les personnes et les marchandises perdent du temps et de l’argent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : situer la Casamance",
+        "enonce": "Sujet : a) Situe la Casamance dans le Sénégal. b) Cite ses trois sous-ensembles avec leurs chefs-lieux. c) Pourquoi dit-on que la Casamance est quasi enclavée ? d) Cite un moyen de relier Ziguinchor à Dakar.",
+        "corrige_etapes": [
+          "a) La Casamance occupe le sud-ouest et le sud du Sénégal, au sud de la Gambie, au nord de la Guinée-Bissau, à l’est de l’océan Atlantique.",
+          "b) Basse-Casamance (Ziguinchor), Moyenne-Casamance (Sédhiou) et Haute-Casamance (Kolda).",
+          "c) Parce que la Gambie la sépare du nord du pays : la route la plus courte traverse un pays étranger.",
+          "d) La route par la Gambie, la liaison maritime en navire ou l’avion."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La Casamance occupe :",
+        "options": [
+          "le sud et le sud-ouest du Sénégal",
+          "le nord du Sénégal",
+          "le centre du pays",
+          "la côte de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est au sud du pays."
+      },
+      {
+        "question": "Quel pays est situé au nord de la Casamance ?",
+        "options": [
+          "La Gambie",
+          "La Guinée-Bissau",
+          "Le Mali",
+          "La Mauritanie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle sépare la Casamance du Sénégal du nord."
+      },
+      {
+        "question": "Quel pays est situé au sud de la Casamance ?",
+        "options": [
+          "La Guinée-Bissau",
+          "La Gambie",
+          "Le Maroc",
+          "L’Algérie"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est son voisin du sud."
+      },
+      {
+        "question": "À l’ouest, la Casamance est bordée par :",
+        "options": [
+          "l’océan Atlantique",
+          "le désert",
+          "le lac de Guiers",
+          "le fleuve Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "La côte est à l’ouest."
+      },
+      {
+        "question": "Le chef-lieu de la Basse-Casamance est :",
+        "options": [
+          "Ziguinchor",
+          "Sédhiou",
+          "Kolda",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la grande ville de l’ouest."
+      },
+      {
+        "question": "Le chef-lieu de la Haute-Casamance est :",
+        "options": [
+          "Kolda",
+          "Ziguinchor",
+          "Saint-Louis",
+          "Thiès"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kolda est à l’est."
+      },
+      {
+        "question": "La région de Sédhiou correspond à :",
+        "options": [
+          "la Moyenne-Casamance",
+          "la Basse-Casamance",
+          "la Haute-Casamance",
+          "le Ferlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est au centre."
+      },
+      {
+        "question": "Pourquoi la Casamance est-elle quasi enclavée ?",
+        "options": [
+          "La Gambie la sépare du nord du pays",
+          "Elle est entourée de montagnes",
+          "Elle n’a pas de route",
+          "Elle est une île"
+        ],
+        "correctIndex": 0,
+        "explanation": "La route directe traverse la Gambie."
+      },
+      {
+        "question": "Le fleuve Casamance se jette :",
+        "options": [
+          "dans l’océan Atlantique",
+          "dans le lac de Guiers",
+          "dans le fleuve Sénégal",
+          "dans le désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il forme un estuaire à l’ouest."
+      },
+      {
+        "question": "Sur une carte à 1 cm pour 50 km, 2 cm représentent :",
+        "options": [
+          "100 km",
+          "25 km",
+          "52 km",
+          "2 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times 50 = 100$ km."
+      },
+      {
+        "question": "La route Ziguinchor–Dakar la plus directe passe par :",
+        "options": [
+          "la Gambie",
+          "la Mauritanie",
+          "le Mali",
+          "le Maroc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 450 km."
+      }
+    ],
+    "fiche_memo": [
+      "La Casamance : sud et sud-ouest du Sénégal.",
+      "Limites : Gambie au nord, Guinée-Bissau au sud, océan Atlantique à l’ouest, région de Tambacounda à l’est.",
+      "Trois sous-ensembles : Basse-Casamance (Ziguinchor), Moyenne-Casamance (Sédhiou), Haute-Casamance (Kolda).",
+      "La Gambie sépare la Casamance du nord : quasi-enclavement.",
+      "Ziguinchor–Dakar : environ 450 km par la Gambie, plus de 1 000 km par Tambacounda.",
+      "Distance réelle = mesure sur la carte × valeur de l’échelle."
+    ],
+    "lexique": [
+      {
+        "terme": "Casamance",
+        "definition": "Région naturelle du sud et du sud-ouest du Sénégal."
+      },
+      {
+        "terme": "Estuaire",
+        "definition": "Large embouchure d’un fleuve soumise aux marées."
+      },
+      {
+        "terme": "Quasi-enclavement",
+        "definition": "Situation d’une région presque coupée du reste du pays."
+      },
+      {
+        "terme": "Frontière",
+        "definition": "Ligne qui sépare deux pays."
+      },
+      {
+        "terme": "Chef-lieu",
+        "definition": "Ville principale d’une région."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre la carte et la réalité."
+      },
+      {
+        "terme": "Vol d’oiseau",
+        "definition": "Distance en ligne droite entre deux points."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Situation",
+        "front": "Où se trouve la Casamance ?",
+        "back": "Au sud et au sud-ouest du Sénégal."
+      },
+      {
+        "tag": "Limites",
+        "front": "Quels sont ses voisins ?",
+        "back": "La Gambie au nord, la Guinée-Bissau au sud, l’océan à l’ouest."
+      },
+      {
+        "tag": "Divisions",
+        "front": "Quels sont ses trois sous-ensembles ?",
+        "back": "Basse, Moyenne et Haute-Casamance."
+      },
+      {
+        "tag": "Villes",
+        "front": "Quels sont les chefs-lieux ?",
+        "back": "Ziguinchor, Sédhiou et Kolda."
+      },
+      {
+        "tag": "Enclavement",
+        "front": "Pourquoi quasi enclavée ?",
+        "back": "La Gambie la sépare du nord du pays."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment trouver une distance réelle ?",
+        "back": "Multiplier la mesure sur la carte par la valeur de l’échelle."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : La Casamance",
+    "resume_court": "Situer la Casamance dans le Sénégal et en Afrique de l’Ouest : ses limites (Gambie, Guinée-Bissau, océan Atlantique, région de Tambacounda), ses trois sous-ensembles (Basse, Moyenne et Haute-Casamance) et ses régions (Ziguinchor, Sédhiou, Kolda), puis lire une carte et calculer une distance avec l’échelle.",
+    "schemas": [
+      {
+        "id": "6g-28-situation",
+        "titre": "La Casamance : limites et trois sous-ensembles",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Casamance : au nord la Gambie, au sud la Guinée-Bissau, à l’ouest l’océan Atlantique, à l’est la région de Tambacounda ; de l’ouest vers l’est la Basse-Casamance (Ziguinchor), la Moyenne-Casamance (Sédhiou) et la Haute-Casamance (Kolda)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Casamance : position et trois sous-ensembles</text>\n  <rect x=\"150\" y=\"36\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nord : la Gambie (et le Bassin arachidier au-delà)</text>\n  <rect x=\"20\" y=\"84\" width=\"100\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"70\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"70\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ouest</text>\n  <rect x=\"130\" y=\"84\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"200\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Basse-Casamance</text><text x=\"200\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ziguinchor</text><text x=\"200\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Oussouye, Bignona</text><text x=\"200\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mangrove, bolongs</text><text x=\"200\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cap Skirring</text><text x=\"200\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pluies > 1 200 mm</text>\n  <rect x=\"280\" y=\"84\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"350\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Moyenne-Casamance</text><text x=\"350\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sédhiou</text><text x=\"350\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Goudomp, Bounkiling</text><text x=\"350\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallée du fleuve</text><text x=\"350\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rizières, vergers</text><text x=\"350\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">zone intermédiaire</text>\n  <rect x=\"430\" y=\"84\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"500\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Haute-Casamance</text><text x=\"500\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kolda</text><text x=\"500\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vélingara</text><text x=\"500\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plateaux, forêt claire</text><text x=\"500\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coton, maïs, élevage</text><text x=\"500\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">climat soudanien</text>\n  <rect x=\"580\" y=\"84\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"640\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Est :</text><text x=\"640\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">région de</text><text x=\"640\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tambacounda</text>\n  <line x1=\"140\" y1=\"252\" x2=\"546\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"546,244 560,252 546,260\" fill=\"#0F172A\"/>\n  <text x=\"350\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ouest → est : le fleuve Casamance se jette dans l’océan à l’ouest</text>\n  <rect x=\"150\" y=\"288\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud : la Guinée-Bissau (et la Guinée à l’extrême sud-est)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au nord la Gambie, au sud la Guinée-Bissau, à l’ouest l’océan Atlantique et à l’est la région de Tambacounda."
+          },
+          {
+            "num": 2,
+            "label": "De l’ouest vers l’est : la Basse-Casamance (Ziguinchor), la Moyenne-Casamance (Sédhiou) et la Haute-Casamance (Kolda)."
+          },
+          {
+            "num": 3,
+            "label": "Le fleuve Casamance suit cette direction et se jette dans l’océan à l’ouest."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-29-casamance-physique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 29,
+    "titre_chapitre": "Les conditions physiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire le relief et le climat de la Casamance.",
+      "Expliquer ce qu’est un bolong et le rôle de la mangrove.",
+      "Distinguer la végétation de la Basse et de la Haute-Casamance.",
+      "Lire un diagramme de pluies et calculer un total."
+    ],
+    "prerequis": [
+      "Connaître la situation de la Casamance.",
+      "Savoir lire un tableau de données."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La Casamance reçoit des pluies :",
+        "options": [
+          "abondantes",
+          "très rares",
+          "inexistantes",
+          "seulement en hiver"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la région la plus arrosée du pays."
+      },
+      {
+        "question": "Un bolong est :",
+        "options": [
+          "un bras de mer bordé de mangrove",
+          "une montagne",
+          "un désert",
+          "un lac salé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il découpe l’estuaire."
+      },
+      {
+        "question": "Les palétuviers forment :",
+        "options": [
+          "la mangrove",
+          "la savane",
+          "le désert",
+          "une steppe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils poussent dans l’eau salée."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un relief plat et un climat humide",
+        "introduction": [
+          "La Casamance est la région la plus verte du Sénégal. Cette image vient de deux faits : un relief très plat, où l’eau stagne et pénètre loin dans les terres, et un climat qui apporte beaucoup de pluie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un relief de plaine",
+            "contenu": [
+              "Le relief de la Casamance est une vaste **plaine**, presque sans pente. Les altitudes dépassent rarement quelques dizaines de mètres, et les terres les plus hautes se trouvent à l’est, vers Kolda et Vélingara. Cette platitude fait que le fleuve Casamance coule très lentement et que la marée remonte très loin vers l’intérieur, jusqu’à plus de 150 km de l’embouchure.",
+              "On distingue les **plateaux**, où l’eau s’infiltre et où poussent les forêts, les **versants**, les **bas-fonds**, où l’eau de pluie s’accumule et où l’on cultive le riz, et les zones de bord de fleuve, inondées par la marée. Chaque niveau du relief a donc son usage."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un climat de plus en plus humide vers l’ouest",
+            "contenu": [
+              "Le climat est tropical, avec une longue **saison des pluies**, de mai ou juin à octobre ou novembre, et une saison sèche. Mais les pluies sont bien plus abondantes qu’au nord du pays. En Basse-Casamance, le climat est de type **subguinéen** : il tombe plus de 1 200 mm d’eau par an, parfois jusqu’à 1 500 mm. En Haute-Casamance, le climat est de type **soudanien** : les pluies diminuent et se rapprochent de 1 000 mm.",
+              "Les températures restent chaudes toute l’année, mais l’air est plus humide qu’ailleurs. En saison sèche, souffle l’**harmattan**, un vent chaud et sec venu du nord-est, qui dessèche la végétation. Les pluies sont toutefois moins régulières qu’autrefois : depuis les grandes sécheresses des années 1970 et 1980, certaines années sont déficitaires, ce qui a des conséquences sur les rizières."
+            ],
+            "tableau": {
+              "titre": "Pluies annuelles et climat",
+              "headers": [
+                "Zone",
+                "Pluie annuelle",
+                "Climat",
+                "Saison des pluies"
+              ],
+              "rows": [
+                [
+                  "Basse-Casamance",
+                  "1 200 à 1 500 mm",
+                  "subguinéen",
+                  "5 à 6 mois"
+                ],
+                [
+                  "Moyenne-Casamance",
+                  "1 000 à 1 300 mm",
+                  "de transition",
+                  "5 mois"
+                ],
+                [
+                  "Haute-Casamance",
+                  "environ 1 000 mm",
+                  "soudanien",
+                  "4 à 5 mois"
+                ],
+                [
+                  "Nord du Sénégal (comparaison)",
+                  "moins de 400 mm",
+                  "sahélien",
+                  "3 mois"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Lire des données de pluie",
+            "contenu": [
+              "Pour décrire un climat, on utilise un tableau ou un diagramme de pluies. On lit les mois de la saison des pluies, on repère le mois le plus arrosé et on calcule le **total annuel**. On compare ensuite avec une autre région pour montrer les différences.",
+              "En Casamance, le mois d’août est le plus arrosé, souvent plus de 400 mm à lui seul en Basse-Casamance. Ces pluies concentrées en peu de mois peuvent provoquer des inondations dans les bas-fonds, mais elles remplissent les rizières et les nappes d’eau douce."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un total de pluies",
+                "enonce": "Une station de Ziguinchor note, en millimètres : juin 150, juillet 330, août 440, septembre 360, octobre 140, autres mois 20 au total. Quel est le total annuel ? Quelle part de l’année tombe en juillet, août et septembre ?",
+                "etapes": [
+                  "Total : $150 + 330 + 440 + 360 + 140 + 20 = 1\\,440$ mm.",
+                  "Trois mois : $330 + 440 + 360 = 1\\,130$ mm, donc $\\dfrac{1\\,130}{1\\,440} \\approx 0{,}78$, soit 78 %."
+                ],
+                "conclusion": "La station reçoit 1 440 mm par an, dont près de 78 % en trois mois seulement."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-29-paysages"
+        ]
+      },
+      {
+        "titre": "L’eau, la mangrove et les forêts",
+        "introduction": [
+          "Le fleuve, la marée et la pluie dessinent les paysages de la Casamance. On passe de la mangrove des bords de mer aux forêts des plateaux en suivant la distance à l’océan."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le fleuve Casamance et les bolongs",
+            "contenu": [
+              "Le fleuve **Casamance** est long d’environ 300 km. Il naît dans la région de Kolda, coule vers l’ouest et se jette dans l’océan Atlantique. Dans son cours inférieur, il s’élargit en un **estuaire** de plusieurs kilomètres. Comme la plaine est très plate, l’eau de mer remonte avec la marée, et le fleuve est salé sur une grande partie de son cours.",
+              "Le fleuve est entouré d’un réseau de bras de mer appelés **bolongs** (ou marigots). Ils pénètrent dans les terres, servent de routes aux pirogues et abritent une grande richesse de poissons, de crevettes et d’huîtres. Certains villages ne sont accessibles que par ces cours d’eau."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La mangrove",
+            "contenu": [
+              "Au bord des bolongs pousse la **mangrove**, une forêt de **palétuviers**, arbres qui supportent l’eau salée et dont les racines hautes plongent dans la vase. La mangrove protège les rives contre l’érosion, retient les sédiments et sert de pouponnière aux poissons, aux crevettes et aux huîtres. Elle fournit aussi du bois, du miel et des coquillages aux habitants.",
+              "Derrière la mangrove, dans les zones atteintes par les marées exceptionnelles mais rarement inondées, se forment les **tannes** : de vastes surfaces de sol nu, blanc de sel, où presque rien ne pousse. Les tannes sont devenues plus étendues pendant les années sèches, quand l’eau de mer a gagné sur l’eau douce."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les forêts, la savane et les sols",
+            "contenu": [
+              "Sur les plateaux, la végétation dépend des pluies. En Basse-Casamance, on trouve une **forêt dense** de grands arbres : fromagers, caïlcédrats, palmiers à huile. En allant vers l’est, elle devient une **forêt claire** et une **savane boisée**, avec des rôniers, des karités et des herbes hautes. Plus on va vers Kolda et Vélingara, plus les arbres sont espacés.",
+              "Cette végétation est une ressource. Les forêts fournissent du bois de chauffe et de construction, des fruits sauvages, du miel, de l’huile de palme et des plantes médicinales. Elles abritent aussi une faune riche, que l’on protège dans le **parc national de Basse-Casamance**, près d’Oussouye. Ces forêts jouent un rôle de réserve d’eau et retiennent les sols contre l’érosion.",
+              "Les sols sont variés. Les sols des plateaux, sableux ou argileux, conviennent à l’arachide, au maïs et au coton. Les sols de bas-fonds, argileux et humides, conviennent au riz. Les sols de mangrove sont vaseux, riches mais salés. Une partie des sols est **acide** et fragile, ce qui demande de bien les protéger."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire un milieu, présente dans l’ordre le relief, le climat, l’eau, la végétation, puis dis ce que cela permet. Ne confonds pas bolong (un bras de mer) et fleuve (qui coule vers la mer), ni mangrove (la forêt de palétuviers) et tanne (le sol nu et salé), ni climat subguinéen (plus de 1 200 mm) et climat soudanien (environ 1 000 mm). Pour un total de pluies, additionne tous les mois et écris « mm »."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots du milieu",
+        "enonce": "Donne une définition courte de : a) bolong ; b) mangrove ; c) tanne.",
+        "corrige_etapes": [
+          "a) Un bolong est un bras de mer étroit qui pénètre dans les terres, où monte la marée.",
+          "b) La mangrove est une forêt de palétuviers qui pousse dans l’eau salée, au bord des bolongs.",
+          "c) Un tanne est une surface de sol nu, salé et blanc, où presque rien ne pousse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Décrire le climat",
+        "enonce": "Complète : en Basse-Casamance, le climat est de type ... et les pluies dépassent ... mm par an ; en Haute-Casamance, il est de type ... et les pluies sont proches de ... mm.",
+        "corrige_etapes": [
+          "En Basse-Casamance, le climat est de type subguinéen et les pluies dépassent 1 200 mm par an.",
+          "En Haute-Casamance, il est de type soudanien et les pluies sont proches de 1 000 mm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le relief de la Casamance est très montagneux. b) La mangrove protège les rives. c) Le fleuve Casamance reste d’eau douce sur tout son cours.",
+        "corrige_etapes": [
+          "a) Faux : le relief est une plaine presque plate.",
+          "b) Vrai : ses racines retiennent la vase et freinent l’érosion.",
+          "c) Faux : la marée remonte loin et le fleuve est salé dans sa partie basse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer et comparer",
+        "enonce": "Une station de Kolda note : juin 120, juillet 230, août 310, septembre 250, octobre 90, autres mois 10 au total. 1) Calcule le total annuel. 2) Compare-le au total de Ziguinchor (1 440 mm). 3) Quelle différence en pourcentage de Ziguinchor ?",
+        "corrige_etapes": [
+          "1) $120 + 230 + 310 + 250 + 90 + 10 = 1\\,010$ mm.",
+          "2) Kolda reçoit moins de pluie que Ziguinchor : $1\\,440 - 1\\,010 = 430$ mm d’écart.",
+          "3) $\\dfrac{430}{1\\,440} \\approx 0{,}30$, soit environ 30 % de moins que Ziguinchor."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Expliquer le rôle de la mangrove",
+        "enonce": "Explique en quelques lignes pourquoi la mangrove est utile aux habitants de la Basse-Casamance et ce qui arrive si on la coupe.",
+        "corrige_etapes": [
+          "La mangrove protège les rives de l’érosion et sert de pouponnière aux poissons, aux crevettes et aux huîtres, que les femmes et les pêcheurs récoltent.",
+          "Elle donne aussi du bois et du miel. Si on la coupe, les berges s’érodent, la pêche diminue et l’eau salée avance dans les rizières."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les conditions physiques de la Casamance",
+        "enonce": "Sujet : a) Décris le relief de la Casamance. b) Compare le climat de la Basse et de la Haute-Casamance. c) Cite deux types de végétation et un lieu où ils se trouvent. d) Pourquoi la Casamance convient-elle bien à la culture du riz ?",
+        "corrige_etapes": [
+          "a) Le relief est une plaine presque plate, avec quelques plateaux à l’est et des bas-fonds.",
+          "b) La Basse-Casamance a un climat subguinéen avec plus de 1 200 mm de pluie ; la Haute-Casamance a un climat soudanien et environ 1 000 mm.",
+          "c) La mangrove dans les bolongs de la Basse-Casamance et la savane boisée vers Kolda.",
+          "d) Parce que les pluies abondantes remplissent les bas-fonds argileux qui gardent l’eau douce."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le relief de la Casamance est surtout :",
+        "options": [
+          "une plaine presque plate",
+          "une haute montagne",
+          "un volcan",
+          "un désert de dunes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les altitudes sont faibles."
+      },
+      {
+        "question": "En Basse-Casamance, les pluies dépassent :",
+        "options": [
+          "1 200 mm par an",
+          "100 mm par an",
+          "300 mm par an",
+          "50 mm par an"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la zone la plus arrosée."
+      },
+      {
+        "question": "Le climat de la Basse-Casamance est :",
+        "options": [
+          "subguinéen",
+          "sahélien",
+          "désertique",
+          "polaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est très humide."
+      },
+      {
+        "question": "Le climat de la Haute-Casamance est :",
+        "options": [
+          "soudanien",
+          "subguinéen",
+          "polaire",
+          "méditerranéen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est un peu plus sec."
+      },
+      {
+        "question": "Un bolong est :",
+        "options": [
+          "un bras de mer qui pénètre dans les terres",
+          "un village",
+          "une forêt",
+          "une montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’appelle aussi marigot."
+      },
+      {
+        "question": "La mangrove est formée de :",
+        "options": [
+          "palétuviers",
+          "baobabs",
+          "cactus",
+          "sapins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils supportent l’eau salée."
+      },
+      {
+        "question": "La mangrove sert de pouponnière aux :",
+        "options": [
+          "poissons, crevettes et huîtres",
+          "chameaux",
+          "moutons",
+          "éléphants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège les jeunes."
+      },
+      {
+        "question": "Un tanne est :",
+        "options": [
+          "un sol nu et salé",
+          "une forêt dense",
+          "un bateau",
+          "une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est blanc de sel."
+      },
+      {
+        "question": "Dans les bas-fonds on cultive surtout :",
+        "options": [
+          "le riz",
+          "le cacao",
+          "les dattes",
+          "le blé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils gardent l’eau de pluie."
+      },
+      {
+        "question": "Le mois le plus arrosé en Casamance est :",
+        "options": [
+          "août",
+          "janvier",
+          "mars",
+          "décembre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le cœur de la saison des pluies."
+      },
+      {
+        "question": "Le vent chaud et sec de la saison sèche est :",
+        "options": [
+          "l’harmattan",
+          "la mousson de mer",
+          "le blizzard",
+          "le mistral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient du nord-est."
+      }
+    ],
+    "fiche_memo": [
+      "Relief : plaine très plate, quelques plateaux à l’est, bas-fonds pour le riz.",
+      "Climat : subguinéen à l’ouest (plus de 1 200 mm), soudanien à l’est (environ 1 000 mm) ; saison des pluies de mai-juin à octobre-novembre.",
+      "Le fleuve Casamance, long d’environ 300 km, forme un estuaire découpé en bolongs.",
+      "La mangrove (palétuviers) protège les rives et abrite les poissons ; les tannes sont des sols nus et salés.",
+      "Végétation : forêt dense et mangrove à l’ouest, forêt claire et savane boisée à l’est.",
+      "Un total de pluies = somme de tous les mois, en mm."
+    ],
+    "lexique": [
+      {
+        "terme": "Bolong",
+        "definition": "Bras de mer étroit qui pénètre dans les terres."
+      },
+      {
+        "terme": "Mangrove",
+        "definition": "Forêt de palétuviers des bords de mer."
+      },
+      {
+        "terme": "Tanne",
+        "definition": "Sol nu, salé et blanc, sans végétation."
+      },
+      {
+        "terme": "Estuaire",
+        "definition": "Embouchure large d’un fleuve soumise aux marées."
+      },
+      {
+        "terme": "Climat subguinéen",
+        "definition": "Climat chaud et très pluvieux, avec une longue saison des pluies."
+      },
+      {
+        "terme": "Bas-fond",
+        "definition": "Zone basse où l’eau de pluie s’accumule."
+      },
+      {
+        "terme": "Harmattan",
+        "definition": "Vent chaud et sec de la saison sèche."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Relief",
+        "front": "Comment est le relief de la Casamance ?",
+        "back": "Une plaine presque plate."
+      },
+      {
+        "tag": "Climat",
+        "front": "Quelle pluie en Basse-Casamance ?",
+        "back": "Plus de 1 200 mm par an, climat subguinéen."
+      },
+      {
+        "tag": "Eau",
+        "front": "Qu’est-ce qu’un bolong ?",
+        "back": "Un bras de mer étroit qui pénètre dans les terres."
+      },
+      {
+        "tag": "Plante",
+        "front": "De quoi est faite la mangrove ?",
+        "back": "De palétuviers qui poussent dans l’eau salée."
+      },
+      {
+        "tag": "Sol",
+        "front": "Qu’est-ce qu’un tanne ?",
+        "back": "Un sol nu, salé et blanc."
+      },
+      {
+        "tag": "Usage",
+        "front": "Où cultive-t-on le riz ?",
+        "back": "Dans les bas-fonds, qui gardent l’eau de pluie."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : La Casamance",
+    "resume_court": "Décrire le milieu physique de la Casamance : un relief très plat, un climat subguinéen puis soudanien avec de fortes pluies, un fleuve en estuaire découpé en bolongs, la mangrove, les forêts et les sols, et expliquer comment ces conditions favorisent la riziculture et l’arboriculture.",
+    "schemas": [
+      {
+        "id": "6g-29-paysages",
+        "titre": "Les paysages de la Casamance, de l’océan vers l’intérieur",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique de l’océan vers l’intérieur de la Casamance : l’estuaire avec la mangrove et les bolongs, les rizières de bas-fonds, les tannes salées, puis les plateaux couverts de forêt et de savane boisée\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du bolong au plateau : les paysages de la Casamance</text>\n  <path d=\"M20 200 L20 150 Q120 150 160 170 L260 175 Q300 140 360 140 L520 120 L700 100 L700 250 L20 250 Z\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M20 200 Q90 188 160 200 L160 250 L20 250 Z\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"90\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bolong (bras de mer)</text>\n  <rect x=\"168\" y=\"150\" width=\"100\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"218\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">mangrove</text><text x=\"218\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">palétuviers</text>\n  <rect x=\"278\" y=\"112\" width=\"110\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"333\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">tanne salée</text><text x=\"333\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">sol nu et blanc</text>\n  <rect x=\"398\" y=\"100\" width=\"130\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"463\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rizières de bas-fonds</text><text x=\"463\" y=\"131\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">eau douce des pluies</text>\n  <rect x=\"540\" y=\"62\" width=\"150\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">plateau : forêt et savane</text><text x=\"615\" y=\"93\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">fromagers, rôniers, palmiers</text>\n  <line x1=\"40\" y1=\"290\" x2=\"666\" y2=\"290\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"666,282 680,290 666,298\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">océan</text><text x=\"660\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">intérieur</text>\n  <rect x=\"60\" y=\"296\" width=\"600\" height=\"28\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">La marée salée remonte dans les bolongs ; les pluies donnent l’eau douce aux rizières</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les bolongs découpent le littoral et la marée salée y remonte très loin."
+          },
+          {
+            "num": 2,
+            "label": "La mangrove borde les bolongs ; derrière elle s’étendent les tannes, sols nus et salés."
+          },
+          {
+            "num": 3,
+            "label": "Les rizières occupent les bas-fonds et la forêt couvre les plateaux."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-30-casamance-population",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 30,
+    "titre_chapitre": "La population",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les principaux groupes de population et où ils vivent.",
+      "Décrire l’habitat et les traditions de la Casamance.",
+      "Expliquer les mouvements de population.",
+      "Calculer et interpréter une densité."
+    ],
+    "prerequis": [
+      "Connaître la situation de la Casamance.",
+      "Savoir calculer une densité."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel groupe est majoritaire en Basse-Casamance ?",
+        "options": [
+          "Les Diolas",
+          "Les Maures",
+          "Les Toucouleurs",
+          "Les Berbères"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils sont nombreux autour de Ziguinchor et d’Oussouye."
+      },
+      {
+        "question": "Quel groupe est très présent en Haute-Casamance ?",
+        "options": [
+          "Les Peuls",
+          "Les Diolas uniquement",
+          "Les Maures",
+          "Les Touaregs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Kolda et Vélingara."
+      },
+      {
+        "question": "La densité de population est :",
+        "options": [
+          "le nombre d’habitants par km²",
+          "la taille d’un village",
+          "l’âge moyen",
+          "le revenu moyen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Habitants ÷ superficie."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un peuplement très varié",
+        "introduction": [
+          "La Casamance est connue pour la diversité de ses habitants. Plusieurs peuples y vivent côte à côte, avec leurs langues, leurs traditions et leurs façons de cultiver la terre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les principaux groupes",
+            "contenu": [
+              "En **Basse-Casamance**, autour de Ziguinchor, d’Oussouye et de Bignona, vivent surtout les **Diolas**, agriculteurs de riz et de palmiers. On y trouve aussi des **Balantes**, des **Manjaques**, des **Mancagnes** et des **Bainouks**, dont des familles sont installées de part et d’autre de la frontière avec la Guinée-Bissau. En **Moyenne-Casamance**, autour de Sédhiou, les **Mandingues** sont nombreux, à côté de Diolas et de Peuls.",
+              "En **Haute-Casamance**, autour de Kolda et de Vélingara, dominent les **Peuls**, éleveurs et agriculteurs, appelés Peuls du Fouladou, avec des Mandingues et des Diakhankés. Dans toutes les villes, on rencontre aussi des Wolofs, des Sérères, des Soninkés et des commerçants venus de tout le pays. Aucun groupe n’occupe seul la région."
+            ],
+            "tableau": {
+              "titre": "Les groupes et leurs zones",
+              "headers": [
+                "Groupe",
+                "Zone principale",
+                "Activités"
+              ],
+              "rows": [
+                [
+                  "Diolas",
+                  "Basse-Casamance",
+                  "riziculture, palmier, pêche"
+                ],
+                [
+                  "Balantes, Manjaques, Bainouks",
+                  "Basse et Moyenne-Casamance",
+                  "riz, élevage, arboriculture"
+                ],
+                [
+                  "Mandingues",
+                  "Moyenne-Casamance",
+                  "riz, arachide, commerce"
+                ],
+                [
+                  "Peuls",
+                  "Haute-Casamance",
+                  "élevage, coton, maïs"
+                ],
+                [
+                  "Wolofs et autres",
+                  "villes de la région",
+                  "commerce, administration"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Langues, religions et traditions",
+            "contenu": [
+              "On parle en Casamance le diola, le mandingue, le pulaar, le balante, le wolof, qui sert de langue commune, et le français, langue officielle. Dans les villes proches de la Guinée-Bissau, on entend aussi le créole portugais. La plupart des habitants sont musulmans, d’autres sont chrétiens, et certains pratiquent des croyances traditionnelles. Dans une même famille, il arrive que l’on trouve plusieurs religions, qui se respectent.",
+              "Les traditions sont riches : cases à **impluvium** de Basse-Casamance, qui récoltent l’eau de pluie dans une cour intérieure, **bois sacrés** où se déroulent des cérémonies, rites d’initiation, lutte traditionnelle, danses, chants et masques. Cette culture attire de nombreux visiteurs et fait partie du patrimoine du Sénégal."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les villages et les concessions",
+            "contenu": [
+              "Les villages de la Basse-Casamance sont souvent **groupés**, avec des quartiers organisés autour de familles, entourés de rizières, de palmeraies et de forêts. Dans la forêt, certains hameaux sont presque cachés. En Haute-Casamance, les villages sont plus étendus, avec de grandes **concessions** familiales, des enclos pour le bétail et des champs autour.",
+              "La vie de village suit le rythme des saisons. Pendant l’hivernage, les femmes repiquent le riz dans les bas-fonds pendant que les hommes préparent les champs de plateau ; en saison sèche, on récolte les fruits, on fabrique l’huile de palme, on répare les maisons et on organise les cérémonies. Chaque famille participe, et les enfants apprennent très tôt les gestes de la culture et de la pêche.",
+              "Les matériaux varient selon les ressources : briques de terre, toits de chaume ou de tôle, parfois ciment dans les villes. L’eau vient de puits, de forages ou de pompes. Les marchés hebdomadaires, appelés loumas dans d’autres régions, réunissent les habitants de plusieurs villages et font circuler produits et nouvelles."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-30-peuples"
+        ]
+      },
+      {
+        "titre": "Répartition, densité et mouvements",
+        "introduction": [
+          "La population se répartit de façon inégale entre le littoral, les rives des bolongs, les villes et les zones plus sèches de l’intérieur. Elle bouge aussi beaucoup, pour étudier, travailler ou fuir l’insécurité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Où les gens vivent-ils ?",
+            "contenu": [
+              "La population est plus dense en Basse-Casamance, où les pluies, les rizières et les palmeraies nourrissent beaucoup de familles, et dans les villes, comme Ziguinchor, Bignona, Kolda et Sédhiou. Elle est moins dense dans les forêts de l’intérieur et dans certaines zones de Haute-Casamance, où les villages sont plus éloignés.",
+              "La région est jeune : une grande partie des habitants a moins de vingt ans. Cela signifie beaucoup d’enfants à scolariser et de jeunes à qui il faut offrir des emplois. Le nombre d’habitants augmente chaque année, ce qui demande davantage d’écoles, de centres de santé, de logements et de terres cultivables."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité",
+                "enonce": "Un département de 4 800 km² compte 360 000 habitants. Quelle est sa densité de population ?",
+                "etapes": [
+                  "On divise le nombre d’habitants par la superficie : $\\dfrac{360\\,000}{4\\,800} = 75$.",
+                  "On écrit l’unité : habitants par kilomètre carré."
+                ],
+                "conclusion": "La densité est de 75 habitants par km². Pour dire si elle est forte ou faible, on la compare à la moyenne du pays ou d’une autre région."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les migrations",
+            "contenu": [
+              "Beaucoup de jeunes quittent leur village pour étudier à Ziguinchor, à l’université Assane Seck, ou pour chercher du travail à Dakar, à Thiès ou à l’étranger. Des migrations saisonnières ont lieu aussi : on part en saison sèche, quand les travaux des champs sont terminés, et on revient avant les premières pluies.",
+              "Le conflit qui touche une partie de la Casamance depuis 1982 a aussi obligé des familles à quitter leurs villages, parfois pour Ziguinchor, la Gambie ou la Guinée-Bissau. Certaines sont revenues depuis l’amélioration de la sécurité. Ces départs et ces retours ont modifié la répartition des habitants et la vie dans les villages."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Une diversité qui fait la force de la région",
+            "contenu": [
+              "La cohabitation des communautés est une richesse : on se marie entre groupes, on partage des fêtes, on se rend visite et on utilise des plantes ou des savoir-faire différents. Les familles s’appuient sur les liens de **parenté à plaisanterie** et sur les anciens pour régler les conflits. La Casamance rappelle ainsi que le Sénégal est une nation de plusieurs cultures unies par la même citoyenneté.",
+              "Pour ton étude, retiens qu’un groupe ne se définit pas seulement par sa langue : il se définit aussi par ses activités, son habitat et ses traditions, qui dépendent du milieu où il vit."
+            ],
+            "attention": "Méthode et pièges fréquents : pour présenter la population, associe toujours un groupe à une zone et à une activité (par exemple Diolas, Basse-Casamance, riz). Ne confonds pas ethnie (un groupe culturel) et région administrative, ni densité (habitants par km²) et population totale. Pour une densité, divise le nombre d’habitants par la superficie et écris l’unité. Évite de parler d’un groupe en bloc : les familles d’une même communauté ont des métiers et des religions variés."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer groupe et zone",
+        "enonce": "Associe : a) Diolas ; b) Mandingues ; c) Peuls du Fouladou. Zones : 1) Haute-Casamance ; 2) Basse-Casamance ; 3) Moyenne-Casamance.",
+        "corrige_etapes": [
+          "a) Diolas : zone 2, la Basse-Casamance, où ils cultivent le riz et le palmier.",
+          "b) Mandingues : zone 3, la Moyenne-Casamance, autour de Sédhiou.",
+          "c) Peuls du Fouladou : zone 1, la Haute-Casamance, autour de Kolda et de Vélingara."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Habitat et traditions",
+        "enonce": "Explique ce qu’est une case à impluvium et à quoi sert un bois sacré.",
+        "corrige_etapes": [
+          "Une case à impluvium est une maison de Basse-Casamance dont le toit recueille l’eau de pluie dans une cour intérieure.",
+          "Un bois sacré est une petite forêt protégée où se déroulent des cérémonies et des rites, et où l’on ne coupe pas les arbres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Il n’y a qu’un seul groupe en Casamance. b) Le wolof sert de langue commune. c) La région est plutôt jeune.",
+        "corrige_etapes": [
+          "a) Faux : plusieurs peuples y vivent, dont les Diolas, les Mandingues et les Peuls.",
+          "b) Vrai : on l’utilise dans les villes et les marchés entre groupes différents.",
+          "c) Vrai : beaucoup d’habitants ont moins de vingt ans, d’où des besoins en écoles et en emplois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer et comparer des densités",
+        "enonce": "Le département A a 5 500 km² et 275 000 habitants. Le département B a 8 000 km² et 240 000 habitants. 1) Calcule la densité de A et de B. 2) Lequel est le plus densément peuplé ? 3) Propose une raison de cette différence.",
+        "corrige_etapes": [
+          "1) $\\dfrac{275\\,000}{5\\,500} = 50$ hab./km² pour A ; $\\dfrac{240\\,000}{8\\,000} = 30$ hab./km² pour B.",
+          "2) Le département A est plus densément peuplé que B.",
+          "3) Le département A peut avoir plus de rizières, de villes et de marchés qui attirent les habitants, tandis que B a davantage de forêts et de savanes peu peuplées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Étudier une migration",
+        "enonce": "Un village de 800 habitants voit partir 120 jeunes vers Ziguinchor et Dakar. 1) Quel pourcentage de la population cela représente-t-il ? 2) Cite deux conséquences pour le village et deux pour la ville d’accueil.",
+        "corrige_etapes": [
+          "1) $\\dfrac{120}{800} = 0{,}15$, soit 15 % de la population.",
+          "2) Pour le village : moins de bras pour les champs et plus d’argent envoyé par les migrants. Pour la ville : plus de logements, de transports et d’emplois à trouver, mais aussi plus de main-d’œuvre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la population de la Casamance",
+        "enonce": "Sujet : a) Cite quatre groupes de population de la Casamance. b) Où vivent les Peuls ? c) Pourquoi dit-on que la région est diverse ? d) Donne deux raisons des migrations.",
+        "corrige_etapes": [
+          "a) Les Diolas, les Mandingues, les Peuls et les Balantes (ou les Manjaques, les Bainouks).",
+          "b) Les Peuls vivent surtout en Haute-Casamance, autour de Kolda et de Vélingara, où ils pratiquent l’élevage.",
+          "c) Parce que plusieurs peuples avec des langues, des religions et des traditions différentes y vivent ensemble.",
+          "d) Les études et la recherche de travail, et aussi l’insécurité dans certaines zones."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel groupe est majoritaire en Basse-Casamance ?",
+        "options": [
+          "Les Diolas",
+          "Les Maures",
+          "Les Touaregs",
+          "Les Berbères"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils vivent autour de Ziguinchor et d’Oussouye."
+      },
+      {
+        "question": "Quel groupe est très présent à Kolda et Vélingara ?",
+        "options": [
+          "Les Peuls",
+          "Les Diolas uniquement",
+          "Les Maures",
+          "Les Touaregs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peuls du Fouladou."
+      },
+      {
+        "question": "Les Mandingues sont nombreux en :",
+        "options": [
+          "Moyenne-Casamance",
+          "Mauritanie",
+          "Gambie du nord uniquement",
+          "Haute-Normandie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Sédhiou."
+      },
+      {
+        "question": "La langue commune entre groupes est souvent :",
+        "options": [
+          "le wolof",
+          "l’arabe",
+          "le latin",
+          "l’anglais"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’utilise aux marchés."
+      },
+      {
+        "question": "Une case à impluvium sert à :",
+        "options": [
+          "recueillir l’eau de pluie dans une cour",
+          "garder des chameaux",
+          "fabriquer du sel",
+          "sécher le poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "On la trouve en Basse-Casamance."
+      },
+      {
+        "question": "Un bois sacré est :",
+        "options": [
+          "une forêt protégée pour des rites",
+          "une scierie",
+          "un marché",
+          "un stade"
+        ],
+        "correctIndex": 0,
+        "explanation": "On n’y coupe pas les arbres."
+      },
+      {
+        "question": "La densité de population se calcule :",
+        "options": [
+          "habitants ÷ superficie",
+          "superficie ÷ habitants",
+          "habitants × superficie",
+          "habitants − superficie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle s’exprime en hab./km²."
+      },
+      {
+        "question": "La population de la Casamance est plutôt :",
+        "options": [
+          "jeune",
+          "très âgée",
+          "inexistante",
+          "uniquement urbaine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup d’habitants ont moins de vingt ans."
+      },
+      {
+        "question": "L’université Assane Seck se trouve à :",
+        "options": [
+          "Ziguinchor",
+          "Saint-Louis",
+          "Matam",
+          "Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle accueille de nombreux étudiants."
+      },
+      {
+        "question": "Les migrations saisonnières ont lieu surtout :",
+        "options": [
+          "en saison sèche",
+          "pendant les semis",
+          "en pleine récolte",
+          "pendant la pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les travaux des champs sont terminés."
+      },
+      {
+        "question": "La diversité des peuples de la Casamance est :",
+        "options": [
+          "une richesse culturelle",
+          "un obstacle impossible",
+          "une invention",
+          "inexistante"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle enrichit le Sénégal."
+      }
+    ],
+    "fiche_memo": [
+      "Basse-Casamance : Diolas surtout, avec Balantes, Manjaques, Bainouks et Mancagnes.",
+      "Moyenne-Casamance : Mandingues nombreux, avec des Diolas et des Peuls.",
+      "Haute-Casamance : Peuls du Fouladou, Mandingues, Diakhankés.",
+      "Langues : diola, mandingue, pulaar, wolof, français ; religions : islam, christianisme, croyances traditionnelles.",
+      "Habitat : cases à impluvium, villages groupés, grandes concessions ; traditions : bois sacrés, initiation, lutte.",
+      "Densité = nombre d’habitants ÷ superficie (hab./km²)."
+    ],
+    "lexique": [
+      {
+        "terme": "Diolas",
+        "definition": "Peuple majoritaire de la Basse-Casamance."
+      },
+      {
+        "terme": "Fouladou",
+        "definition": "Zone de la Haute-Casamance où vivent surtout des Peuls."
+      },
+      {
+        "terme": "Impluvium",
+        "definition": "Cour intérieure qui recueille l’eau de pluie."
+      },
+      {
+        "terme": "Bois sacré",
+        "definition": "Forêt protégée où se déroulent des rites."
+      },
+      {
+        "terme": "Densité",
+        "definition": "Nombre d’habitants par kilomètre carré."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Ensemble d’habitations d’une même famille."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement de population d’un lieu vers un autre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Peuple",
+        "front": "Qui vit en Basse-Casamance ?",
+        "back": "Surtout les Diolas, avec Balantes, Manjaques et Bainouks."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Qui vit en Haute-Casamance ?",
+        "back": "Surtout les Peuls du Fouladou et des Mandingues."
+      },
+      {
+        "tag": "Langue",
+        "front": "Quelle langue sert de lien ?",
+        "back": "Le wolof, avec le français comme langue officielle."
+      },
+      {
+        "tag": "Habitat",
+        "front": "Que sont les cases à impluvium ?",
+        "back": "Des maisons qui recueillent l’eau de pluie dans une cour."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on la densité ?",
+        "back": "Nombre d’habitants divisé par la superficie en km²."
+      },
+      {
+        "tag": "Migration",
+        "front": "Pourquoi partent les jeunes ?",
+        "back": "Pour étudier, travailler ou par insécurité."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : La Casamance",
+    "resume_court": "Présenter la population de la Casamance : sa diversité (Diolas, Balantes, Manjaques, Bainouks, Mandingues, Peuls et autres), ses langues et ses religions, ses villages et son habitat, la répartition et la densité, et les migrations vers les villes, dont Dakar.",
+    "schemas": [
+      {
+        "id": "6g-30-peuples",
+        "titre": "Les groupes de population de la Casamance",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des peuples de la Casamance : Diolas, Balantes, Manjaques et Bainouks surtout à l’ouest et au sud-ouest, Mandingues au centre, Peuls à l’est, avec des Wolofs et d’autres groupes dans les villes ; cohabitation et échanges\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les groupes de population de la Casamance</text>\n  <rect x=\"20\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Basse-Casamance</text><text x=\"120\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diolas (majoritaires)</text><text x=\"120\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Balantes, Manjaques</text><text x=\"120\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bainouks, Mancagnes</text><text x=\"120\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">riz, palmier, pêche</text><text x=\"120\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">cases à impluvium</text><text x=\"120\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">bois sacrés</text>\n  <rect x=\"260\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Moyenne-Casamance</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mandingues (majoritaires)</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diolas, Peuls</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Balantes</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">riz, vergers, commerce</text><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">griots, tradition orale</text>\n  <rect x=\"500\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Haute-Casamance</text><text x=\"600\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Peuls du Fouladou</text><text x=\"600\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mandingues, Diakhankés</text><text x=\"600\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Wolofs (commerce)</text><text x=\"600\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">élevage, coton, maïs</text><text x=\"600\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">grandes concessions</text>\n  <rect x=\"20\" y=\"226\" width=\"680\" height=\"88\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une région de cohabitation</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">langues : diola, mandingue, pulaar, wolof, créole, français</text><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">religions : islam, christianisme et croyances traditionnelles</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mariages, marchés et fêtes qui réunissent les communautés</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les Diolas dominent la Basse-Casamance, avec des Balantes, Manjaques et Bainouks."
+          },
+          {
+            "num": 2,
+            "label": "Les Mandingues sont nombreux en Moyenne-Casamance et les Peuls en Haute-Casamance."
+          },
+          {
+            "num": 3,
+            "label": "Les langues, les religions et les traditions se côtoient et s’enrichissent."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-31-casamance-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 31,
+    "titre_chapitre": "L’organisation de l’espace",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les principales villes de Casamance et leur rôle.",
+      "Décrire les liaisons routières, maritimes et aériennes.",
+      "Expliquer le désenclavement de la Casamance.",
+      "Calculer une durée et une vitesse moyenne."
+    ],
+    "prerequis": [
+      "Connaître la situation de la Casamance.",
+      "Savoir calculer vitesse, durée et distance."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la grande ville de la Casamance ?",
+        "options": [
+          "Ziguinchor",
+          "Podor",
+          "Matam",
+          "Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la capitale régionale du sud."
+      },
+      {
+        "question": "Comment relier Dakar à Ziguinchor par la mer ?",
+        "options": [
+          "Avec un navire",
+          "Avec un train",
+          "Avec un métro",
+          "À pied"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le navire Aline Sitoé Diatta fait la traversée."
+      },
+      {
+        "question": "Désenclaver une région signifie :",
+        "options": [
+          "améliorer ses liaisons avec le reste du pays",
+          "l’isoler",
+          "fermer ses routes",
+          "la déplacer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes, ponts, navires, avions."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les villes et les villages",
+        "introduction": [
+          "L’espace de la Casamance est organisé autour de quelques villes qui commandent un grand nombre de villages. Les routes, les ports et les aéroports relient ces lieux entre eux et au reste du pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les villes de Casamance",
+            "contenu": [
+              "**Ziguinchor** est la grande ville de la région. Elle est située sur la rive sud du fleuve Casamance, à une centaine de kilomètres de l’océan, et elle possède un port fluvial, un aéroport, une université (Assane Seck), des hôpitaux et un grand marché. Elle commande toute la Basse-Casamance. **Bignona** est une ville de marché et de commerce au nord de Ziguinchor, sur la route de la Gambie. **Oussouye** est la porte du tourisme du littoral et du pays diola.",
+              "**Sédhiou**, chef-lieu de la Moyenne-Casamance, est une ville tranquille sur la rive du fleuve, avec un port et des activités administratives et commerciales. **Kolda**, chef-lieu de la Haute-Casamance, est un carrefour routier et un centre de commerce du coton, du bétail et des produits agricoles. **Vélingara**, à l’est de Kolda, est un marché frontalier avec la Guinée-Bissau et la Guinée."
+            ],
+            "tableau": {
+              "titre": "Quelques villes et leurs fonctions",
+              "headers": [
+                "Ville",
+                "Région",
+                "Fonctions principales"
+              ],
+              "rows": [
+                [
+                  "Ziguinchor",
+                  "Ziguinchor",
+                  "port, aéroport, université, commerce"
+                ],
+                [
+                  "Bignona",
+                  "Ziguinchor",
+                  "marché, route de la Gambie"
+                ],
+                [
+                  "Oussouye",
+                  "Ziguinchor",
+                  "tourisme, culture diola"
+                ],
+                [
+                  "Sédhiou",
+                  "Sédhiou",
+                  "administration, port fluvial"
+                ],
+                [
+                  "Kolda",
+                  "Kolda",
+                  "carrefour routier, commerce du coton et du bétail"
+                ],
+                [
+                  "Vélingara",
+                  "Kolda",
+                  "marché frontalier, élevage"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les villages et les routes de l’intérieur",
+            "contenu": [
+              "Autour des villes, des milliers de villages vivent de l’agriculture, de la pêche et de la cueillette. Beaucoup sont reliés par des pistes de latérite, parfois coupées par les eaux en saison des pluies. Dans les bolongs, certains villages ne sont accessibles qu’en pirogue. On y vient au marché pour vendre ses produits et acheter du sel, du sucre et des outils.",
+              "Les **routes nationales** structurent l’espace. La route de Ziguinchor à Kolda et à Tambacounda traverse tout le sud et relie la Casamance à l’est du pays. La route du nord part de Ziguinchor vers Bignona et la frontière gambienne. Une route relie aussi Ziguinchor à la Guinée-Bissau, par la frontière de Mpack. Les pistes rurales sont indispensables pour sortir les récoltes."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Calculer un temps de trajet",
+            "contenu": [
+              "Pour comparer les liaisons, on utilise la formule de la vitesse moyenne : $v = \\dfrac{d}{t}$, avec la distance $d$ en kilomètres, la durée $t$ en heures et la vitesse $v$ en km/h. On en déduit la durée : $t = \\dfrac{d}{v}$.",
+              "Ce calcul donne une idée du temps de trajet, mais il ne tient pas compte des arrêts, des postes de douane et des routes dégradées. Dans la pratique, les trajets durent plus longtemps que le calcul."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée de trajet",
+                "enonce": "Un car quitte Ziguinchor pour Kolda, distantes d’environ 200 km, à la vitesse moyenne de 50 km/h. Quelle est la durée du trajet ? À quelle heure arrive-t-il s’il part à 7 h 30 ?",
+                "etapes": [
+                  "On utilise $t = \\dfrac{d}{v} = \\dfrac{200}{50} = 4$ heures.",
+                  "Arrivée : 7 h 30 + 4 h = 11 h 30."
+                ],
+                "conclusion": "Le trajet dure 4 heures et le car arrive à 11 h 30, sans compter les arrêts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les liaisons avec Dakar et le désenclavement",
+        "introduction": [
+          "Séparée du nord du pays par la Gambie, la Casamance dépend de ses liaisons avec Dakar. Elles utilisent la route, la mer et l’air et se sont améliorées ces dernières années."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La route et le pont",
+            "contenu": [
+              "La route la plus courte relie Dakar à Ziguinchor par Kaolack et la Gambie, soit environ 450 km. Il fallait autrefois traverser le fleuve Gambie en **bac** à Farafenni, ce qui faisait perdre des heures. Depuis l’ouverture du **pont de Farafenni**, appelé pont Sénégambie, en 2019, on passe le fleuve en quelques minutes, et le trajet est devenu plus sûr et plus rapide.",
+              "Il reste la frontière avec la Gambie, avec ses contrôles, et l’état de certains tronçons de route. Pour éviter la Gambie, on peut passer par Kaolack, Tambacounda et Kolda, mais le détour dépasse 1 000 km. Le pont a donc beaucoup réduit l’isolement, mais ne l’a pas supprimé."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La mer et l’air",
+            "contenu": [
+              "Par mer, le navire **Aline Sitoé Diatta**, mis en service en 2008, relie le port de Dakar au port de Ziguinchor en une quinzaine d’heures. Il transporte des passagers, des voitures et des marchandises. Son nom rend hommage à une héroïne diola de la résistance à la colonisation. La liaison a été créée après le naufrage du **Joola** en 2002, l’une des plus grandes catastrophes maritimes de l’histoire, qui a rappelé l’importance de la sécurité des transports.",
+              "Par air, des vols relient Dakar à l’aéroport de Ziguinchor en environ une heure. L’aéroport de **Cap Skirring** accueille des vols touristiques. L’avion est rapide, mais cher et peu utilisé par les familles. Pour les marchandises lourdes, la route et la mer restent les plus employées."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Pourquoi désenclaver la Casamance",
+            "contenu": [
+              "Désenclaver signifie **rendre une région plus facilement accessible**. Cela permet de vendre les mangues, les noix de cajou et le poisson aux marchés de Dakar à moindre coût, de faire venir les touristes, de rapprocher les familles et d’offrir aux jeunes de nouvelles possibilités d’études et d’emplois. Les routes, les ponts et les ports sont des investissements qui profitent à toute la région.",
+              "Plusieurs projets ont été lancés : la construction du pont de Farafenni, la rénovation de routes, l’amélioration des ports de Ziguinchor et de Sédhiou, l’entretien des pistes rurales et l’ouverture de nouvelles dessertes aériennes. Chaque projet est un moyen de réduire la distance en temps et en coût entre la Casamance et le reste du Sénégal."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire une liaison, indique le mode de transport, les lieux reliés, la distance ou la durée et ses limites. Ne confonds pas le pont de Farafenni (qui franchit le fleuve Gambie) avec le fleuve Casamance, ni le désenclavement (améliorer les liaisons) avec l’isolement. Dans un calcul de vitesse, convertis d’abord les minutes en heures, puis applique $v = d/t$ ou $t = d/v$ et écris l’unité."
+          }
+        ],
+        "schema_ids": [
+          "6g-31-liaisons"
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Villes et fonctions",
+        "enonce": "Associe chaque ville à sa fonction : a) Ziguinchor ; b) Kolda ; c) Oussouye. Fonctions : 1) carrefour routier et commerce du coton ; 2) port, aéroport et université ; 3) porte du tourisme et du pays diola.",
+        "corrige_etapes": [
+          "a) Ziguinchor : fonction 2, car elle a un port, un aéroport et une université.",
+          "b) Kolda : fonction 1, car c’est un carrefour routier et un centre de commerce.",
+          "c) Oussouye : fonction 3, car c’est la porte du tourisme et du pays diola."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les modes de transport",
+        "enonce": "Cite trois façons de relier Dakar à Ziguinchor et donne un avantage de chacune.",
+        "corrige_etapes": [
+          "La route par la Gambie est la plus directe et permet de transporter les marchandises sur environ 450 km.",
+          "Le navire Aline Sitoé Diatta transporte passagers et véhicules et évite la traversée de la Gambie.",
+          "L’avion est le plus rapide, en environ une heure."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le pont de Farafenni remplace l’ancien bac. b) Le navire Aline Sitoé Diatta relie Dakar à Kolda. c) Désenclaver veut dire isoler.",
+        "corrige_etapes": [
+          "a) Vrai : il permet de franchir le fleuve Gambie en quelques minutes depuis 2019.",
+          "b) Faux : il relie Dakar à Ziguinchor, par la mer.",
+          "c) Faux : désenclaver, c’est rendre une région plus accessible."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer une vitesse et une durée",
+        "enonce": "1) Un car parcourt 450 km entre Ziguinchor et Dakar en 7 h 30. Quelle est sa vitesse moyenne ? 2) Le navire met 15 heures pour un trajet de 450 km. Quelle est sa vitesse moyenne ? 3) Compare les deux.",
+        "corrige_etapes": [
+          "1) 7 h 30 = 7,5 h, donc $v = \\dfrac{450}{7{,}5} = 60$ km/h.",
+          "2) $v = \\dfrac{450}{15} = 30$ km/h.",
+          "3) Le car va deux fois plus vite que le navire en moyenne, mais le navire évite la Gambie et permet de dormir pendant le trajet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un trajet avec escale",
+        "enonce": "Un camion de mangues quitte Kolda à 6 h pour Ziguinchor (200 km) à 40 km/h, puis repart de Ziguinchor vers Dakar (450 km) à 60 km/h après 2 heures de pause. 1) Durée du premier trajet. 2) Durée du second trajet. 3) Heure d’arrivée à Dakar.",
+        "corrige_etapes": [
+          "1) $\\dfrac{200}{40} = 5$ heures, donc arrivée à 11 h à Ziguinchor.",
+          "2) $\\dfrac{450}{60} = 7{,}5$ heures, soit 7 h 30.",
+          "3) Départ de Ziguinchor à 13 h après 2 h de pause ; arrivée à Dakar à 13 h + 7 h 30 = 20 h 30."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : organiser l’espace de la Casamance",
+        "enonce": "Sujet : a) Cite trois villes de Casamance et leur rôle. b) Décris trois liaisons avec Dakar. c) Pourquoi le pont de Farafenni est-il important ? d) Explique ce que veut dire désenclaver.",
+        "corrige_etapes": [
+          "a) Ziguinchor (port, aéroport, université), Kolda (carrefour et commerce) et Sédhiou (administration et port fluvial).",
+          "b) La route par la Gambie, le navire Aline Sitoé Diatta et l’avion entre Dakar et Ziguinchor.",
+          "c) Il permet de franchir le fleuve Gambie en peu de temps, ce qui réduit la durée du trajet vers Dakar.",
+          "d) Désenclaver, c’est améliorer routes, ports et aéroports pour que la région soit moins isolée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La grande ville du sud-ouest est :",
+        "options": [
+          "Ziguinchor",
+          "Podor",
+          "Louga",
+          "Thiès"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a un port et un aéroport."
+      },
+      {
+        "question": "Le chef-lieu de la Haute-Casamance est :",
+        "options": [
+          "Kolda",
+          "Sédhiou",
+          "Bignona",
+          "Oussouye"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un carrefour routier."
+      },
+      {
+        "question": "Oussouye est surtout connue pour :",
+        "options": [
+          "le tourisme et la culture diola",
+          "les mines",
+          "le sel",
+          "l’industrie lourde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est la porte du littoral."
+      },
+      {
+        "question": "Le navire de la liaison Dakar–Ziguinchor est :",
+        "options": [
+          "l’Aline Sitoé Diatta",
+          "le Titanic",
+          "le Boeing",
+          "le Concorde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fait le voyage en une quinzaine d’heures."
+      },
+      {
+        "question": "Le pont de Farafenni franchit :",
+        "options": [
+          "le fleuve Gambie",
+          "le fleuve Sénégal",
+          "le lac de Guiers",
+          "le fleuve Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il remplace l’ancien bac."
+      },
+      {
+        "question": "Dakar–Ziguinchor par la Gambie fait environ :",
+        "options": [
+          "450 km",
+          "45 km",
+          "45 000 km",
+          "4 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "La route directe est la plus courte."
+      },
+      {
+        "question": "Un détour par Tambacounda dépasse :",
+        "options": [
+          "1 000 km",
+          "100 km",
+          "10 km",
+          "1 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il évite la Gambie."
+      },
+      {
+        "question": "Désenclaver une région c’est :",
+        "options": [
+          "améliorer ses liaisons",
+          "fermer ses routes",
+          "supprimer ses villes",
+          "l’isoler"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes, ponts, ports, aéroports."
+      },
+      {
+        "question": "La formule de la vitesse moyenne est :",
+        "options": [
+          "$v = d / t$",
+          "$v = d \\times t$",
+          "$v = t / d$",
+          "$v = d + t$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Distance divisée par durée."
+      },
+      {
+        "question": "Un car fait 300 km en 5 h. Sa vitesse est :",
+        "options": [
+          "60 km/h",
+          "15 km/h",
+          "1 500 km/h",
+          "6 km/h"
+        ],
+        "correctIndex": 0,
+        "explanation": "$300 / 5 = 60$."
+      },
+      {
+        "question": "Un aéroport touristique du littoral est :",
+        "options": [
+          "Cap Skirring",
+          "Podor",
+          "Matam",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il accueille des vols touristiques."
+      }
+    ],
+    "fiche_memo": [
+      "Villes : Ziguinchor (port, aéroport, université), Sédhiou, Kolda, Bignona, Oussouye, Vélingara.",
+      "Routes : Dakar–Kaolack–Gambie–Ziguinchor (environ 450 km) ; contournement par Tambacounda (plus de 1 000 km).",
+      "Le pont de Farafenni (2019) remplace le bac sur le fleuve Gambie.",
+      "Mer : navire Aline Sitoé Diatta, environ 15 h ; air : Dakar–Ziguinchor, environ 1 h.",
+      "Désenclaver : améliorer les liaisons pour que la région soit moins isolée.",
+      "Vitesse moyenne $v = d / t$ ; durée $t = d / v$."
+    ],
+    "lexique": [
+      {
+        "terme": "Désenclavement",
+        "definition": "Action de rendre une région plus facilement accessible."
+      },
+      {
+        "terme": "Carrefour",
+        "definition": "Lieu où se croisent plusieurs routes."
+      },
+      {
+        "terme": "Port fluvial",
+        "definition": "Port situé sur un fleuve."
+      },
+      {
+        "terme": "Bac",
+        "definition": "Bateau qui fait traverser un cours d’eau."
+      },
+      {
+        "terme": "Piste rurale",
+        "definition": "Chemin non goudronné reliant des villages."
+      },
+      {
+        "terme": "Vitesse moyenne",
+        "definition": "Distance parcourue divisée par la durée du trajet."
+      },
+      {
+        "terme": "Liaison",
+        "definition": "Moyen de communication entre deux lieux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Ville",
+        "front": "Quelle est la grande ville de Casamance ?",
+        "back": "Ziguinchor, avec son port, son aéroport et son université."
+      },
+      {
+        "tag": "Route",
+        "front": "Quelle est la route directe vers Dakar ?",
+        "back": "Celle qui traverse la Gambie, environ 450 km."
+      },
+      {
+        "tag": "Pont",
+        "front": "Que franchit le pont de Farafenni ?",
+        "back": "Le fleuve Gambie, depuis 2019."
+      },
+      {
+        "tag": "Mer",
+        "front": "Quel navire relie Dakar à Ziguinchor ?",
+        "back": "L’Aline Sitoé Diatta, en une quinzaine d’heures."
+      },
+      {
+        "tag": "But",
+        "front": "Que veut dire désenclaver ?",
+        "back": "Améliorer les liaisons pour rendre la région accessible."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on une durée ?",
+        "back": "Distance divisée par vitesse : $t = d / v$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : La Casamance",
+    "resume_court": "Décrire l’organisation de l’espace en Casamance : les villes (Ziguinchor, Sédhiou, Kolda, Bignona, Vélingara, Oussouye) et leurs fonctions, les villages, puis les liaisons avec Dakar par la route et le pont de Farafenni, par la mer avec le navire Aline Sitoé Diatta et par avion, et les efforts de désenclavement.",
+    "schemas": [
+      {
+        "id": "6g-31-liaisons",
+        "titre": "Les liaisons entre Dakar et Ziguinchor",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des liaisons entre Dakar et Ziguinchor : par la route directe qui traverse la Gambie avec le pont de Farafenni, par la route de contournement via Kaolack, Tambacounda et Kolda, par la mer avec le navire Aline Sitoé Diatta et par avion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Relier Dakar et la Casamance</text>\n  <rect x=\"20\" y=\"130\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dakar</text><text x=\"75\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capitale</text>\n  <rect x=\"590\" y=\"130\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"645\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ziguinchor</text><text x=\"645\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ville du sud</text>\n  <rect x=\"190\" y=\"36\" width=\"340\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Route par la Gambie, pont de Farafenni</text><text x=\"360\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 450 km, 7 à 9 heures</text>\n  <rect x=\"190\" y=\"106\" width=\"340\" height=\"46\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mer : navire Aline Sitoé Diatta</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 15 heures, de nuit</text>\n  <rect x=\"190\" y=\"172\" width=\"340\" height=\"46\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Avion : Dakar – Ziguinchor, environ 1 heure</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Cap Skirring pour le tourisme</text>\n  <rect x=\"190\" y=\"238\" width=\"340\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Route de contournement : Kaolack, Tambacounda, Kolda</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de 1 000 km, évite la Gambie, desserte de l’intérieur</text>\n  <line x1=\"135\" y1=\"165\" x2=\"171\" y2=\"165\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"171,157 185,165 171,173\" fill=\"#0F172A\"/><line x1=\"535\" y1=\"165\" x2=\"571\" y2=\"165\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"571,157 585,165 571,173\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Plus les liaisons sont variées, moins la région est isolée</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La route par la Gambie et le pont de Farafenni est la plus courte, environ 450 km."
+          },
+          {
+            "num": 2,
+            "label": "Le navire et l’avion offrent d’autres moyens de rejoindre Ziguinchor."
+          },
+          {
+            "num": 3,
+            "label": "La route de contournement par Tambacounda dépasse 1 000 km mais dessert l’intérieur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-32-casamance-activites",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 32,
+    "titre_chapitre": "Activités traditionnelles et aménagements modernes",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire les principales activités de la Casamance.",
+      "Expliquer le fonctionnement et l’utilité d’un barrage anti-sel.",
+      "Distinguer les activités selon les zones.",
+      "Calculer une production avec le rendement et la surface."
+    ],
+    "prerequis": [
+      "Connaître le milieu physique de la Casamance.",
+      "Savoir calculer avec des unités de surface."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La culture traditionnelle principale des bas-fonds est :",
+        "options": [
+          "le riz",
+          "le blé",
+          "les dattes",
+          "le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les bas-fonds gardent l’eau de pluie."
+      },
+      {
+        "question": "La noix de cajou provient :",
+        "options": [
+          "de l’anacardier",
+          "du baobab",
+          "du palmier à huile",
+          "du sorgho"
+        ],
+        "correctIndex": 0,
+        "explanation": "On en cultive beaucoup en Casamance."
+      },
+      {
+        "question": "Un barrage anti-sel sert à :",
+        "options": [
+          "arrêter l’eau salée de la marée",
+          "produire du sel",
+          "arroser le désert",
+          "pêcher du poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il protège les rizières."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les activités traditionnelles",
+        "introduction": [
+          "La Casamance vit surtout de l’agriculture, de la cueillette, de l’élevage et de la pêche. Grâce à ses pluies, elle possède des produits que l’on trouve peu dans le reste du pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La riziculture et les cultures de plateau",
+            "contenu": [
+              "Le **riz** est la culture la plus ancienne et la plus importante, surtout chez les Diolas. Il est cultivé dans les **bas-fonds** inondés par la pluie et dans des **rizières de mangrove** protégées par des digues de terre. Les femmes repiquent les jeunes plants et récoltent, les hommes préparent le sol avec une longue houe. Le riz de Casamance sert d’abord à nourrir les familles.",
+              "Le calendrier suit les saisons. Les pépinières de riz sont semées au début des pluies, en juin ; le repiquage a lieu en juillet et août, quand l’eau est abondante ; la récolte se fait en novembre et décembre, puis on bat et on stocke le riz dans des greniers. Chaque étape demande beaucoup de bras, ce qui explique l’importance du travail familial et de l’entraide entre voisins.",
+              "Sur les plateaux, on cultive l’**arachide**, le **mil**, le **maïs** et le **sorgho**. En Haute-Casamance, le **coton** est aussi une culture importante, vendue à une société de transformation. Ces cultures de plateau dépendent de la pluie : une mauvaise saison fait baisser les récoltes et les revenus."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’arboriculture et la cueillette",
+            "contenu": [
+              "La Casamance est la grande région des **arbres fruitiers**. On y cultive le manguier, les agrumes, le bananier et surtout l’**anacardier**, dont la noix de cajou se vend en grande quantité aux marchés du pays et à l’exportation. La plupart des plantations sont petites et familiales. Les mangues voyagent par camion vers Dakar.",
+              "La **cueillette** reste vivante : huile et vin de palme, fruits sauvages, miel, plantes médicinales, bois de chauffe et huîtres de mangrove ramassées à marée basse, surtout par les femmes. Ces produits complètent l’alimentation et apportent des revenus, mais ils dépendent de la préservation des forêts et de la mangrove."
+            ],
+            "tableau": {
+              "titre": "Activités et zones",
+              "headers": [
+                "Activité",
+                "Produits",
+                "Zone principale"
+              ],
+              "rows": [
+                [
+                  "Riziculture",
+                  "riz de bas-fonds et de mangrove",
+                  "Basse-Casamance"
+                ],
+                [
+                  "Cultures de plateau",
+                  "arachide, maïs, mil, coton",
+                  "Moyenne et Haute-Casamance"
+                ],
+                [
+                  "Arboriculture",
+                  "mangue, agrumes, noix de cajou",
+                  "toute la région"
+                ],
+                [
+                  "Cueillette",
+                  "huile de palme, miel, huîtres",
+                  "forêts et mangrove"
+                ],
+                [
+                  "Élevage",
+                  "bovins Ndama, moutons, volailles",
+                  "Haute-Casamance"
+                ],
+                [
+                  "Pêche",
+                  "poissons, crevettes, huîtres",
+                  "Basse-Casamance et littoral"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "L’élevage, la pêche et le tourisme",
+            "contenu": [
+              "Dans la région vivent des bovins de race **Ndama**, de petite taille et résistants à la maladie transmise par la mouche tsé-tsé, très fréquente en zone humide. L’élevage est aussi pratiqué avec des moutons, des chèvres et des volailles. La **pêche** se pratique dans les bolongs, le fleuve et sur la côte, avec des pirogues. Le poisson est fumé, séché ou vendu frais sur les marchés.",
+              "Le **tourisme** est une ressource importante autour de **Cap Skirring** et d’Oussouye : plages, hôtels, campements villageois, visites des villages diolas et de la mangrove. Il crée des emplois pour les guides, les cuisinières, les chauffeurs et les artisans, et apporte des revenus aux villages."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les aménagements modernes",
+        "introduction": [
+          "Pour mieux utiliser les terres et protéger les récoltes, l’État et les villages ont réalisé des aménagements, notamment contre le sel."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les barrages et digues anti-sel",
+            "contenu": [
+              "Les sécheresses des années 1970 et 1980 ont fait remonter l’eau salée loin dans les bolongs, ce qui a salé et acidifié de nombreuses rizières. Pour les reconquérir, on a construit des **digues** et des **barrages anti-sel**, comme ceux de **Guidel**, d’**Affiniam** et de **Bignona**. Ces ouvrages arrêtent l’eau de mer à marée haute et retiennent l’eau douce des pluies.",
+              "Pourquoi le sel est-il un danger ? Quand l’eau de mer entre dans une rizière, les plants de riz meurent, car ils ne supportent pas le sel. Après la saison, l’eau s’évapore, le sel reste en surface et le sol devient un tanne stérile. Il faut alors des années de pluies et de lessivage pour retrouver une terre cultivable, d’où l’importance de bloquer la marée à temps.",
+              "Un barrage anti-sel comporte des **vannes** que l’on ouvre ou ferme selon la marée et la pluie. En saison des pluies, on les ouvre pour évacuer le trop-plein d’eau. En saison sèche, on les ferme pour garder l’eau douce et empêcher le sel de remonter. Les terres protégées peuvent de nouveau être cultivées en riz."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "D’autres aménagements",
+            "contenu": [
+              "On a aussi aménagé des **bas-fonds** avec des petites diguettes qui retiennent l’eau de pluie, ouvert des **pistes rurales** pour sortir les récoltes, installé des **forages** et des puits pour l’eau potable, et créé des **centres de transformation** de mangues et de noix de cajou. Des associations et des projets forment les producteurs aux bonnes pratiques et aident à stocker et à vendre les récoltes.",
+              "Ces aménagements demandent un entretien régulier et une bonne entente entre villages, car l’eau d’un barrage profite à plusieurs communautés. Quand un ouvrage n’est pas entretenu, il se dégrade vite et les terres sont perdues de nouveau."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une production de riz",
+                "enonce": "Un barrage anti-sel protège 120 hectares de rizières. Avec un rendement de 2,5 tonnes par hectare, quelle est la production ? Quelle quantité est consommée si les familles gardent 60 % pour elles ?",
+                "etapes": [
+                  "Production : $120 \\times 2{,}5 = 300$ tonnes.",
+                  "Part gardée : $300 \\times 0{,}6 = 180$ tonnes ; part vendue : $300 - 180 = 120$ tonnes."
+                ],
+                "conclusion": "La production est de 300 tonnes de riz, dont 180 tonnes consommées par les familles et 120 tonnes vendues."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Forces et limites",
+            "contenu": [
+              "Les aménagements ont permis de reconquérir des terres, de stabiliser la production de riz et de créer des revenus. Mais ils coûtent cher, doivent être entretenus et peuvent modifier la vie des poissons et de la mangrove si l’eau ne circule plus librement. Il faut donc choisir les sites avec soin et associer les habitants.",
+              "Pour étudier une activité, retiens la méthode suivante : où se pratique-t-elle, avec quels moyens, pour quel marché, et quels problèmes rencontre-t-elle ? Elle s’applique au riz, à la noix de cajou, à la pêche comme au tourisme."
+            ],
+            "attention": "Méthode et pièges fréquents : décris toujours une activité avec sa zone, ses produits, ses acteurs et ses limites. Ne confonds pas cultures de bas-fond (le riz) et cultures de plateau (l’arachide, le mil, le coton), ni barrage anti-sel (qui arrête l’eau salée) et barrage de retenue d’eau douce. Pour une production, multiplie la surface par le rendement et écris l’unité (tonnes)."
+          }
+        ],
+        "schema_ids": [
+          "6g-32-antisel"
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Activités et zones",
+        "enonce": "Associe : a) riziculture ; b) coton ; c) tourisme balnéaire. Zones : 1) Haute-Casamance ; 2) Basse-Casamance (bas-fonds) ; 3) Cap Skirring.",
+        "corrige_etapes": [
+          "a) Riziculture : zone 2, les bas-fonds et la mangrove de la Basse-Casamance.",
+          "b) Coton : zone 1, la Haute-Casamance, plus sèche, qui convient aux cultures de plateau.",
+          "c) Tourisme balnéaire : zone 3, Cap Skirring et ses plages."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Le rôle d’un barrage anti-sel",
+        "enonce": "Explique en deux phrases à quoi sert un barrage anti-sel et à quel moment on ferme les vannes.",
+        "corrige_etapes": [
+          "Un barrage anti-sel arrête l’eau salée de la marée et retient l’eau douce de la pluie pour protéger les rizières.",
+          "On ferme les vannes en saison sèche pour garder l’eau douce et empêcher le sel de remonter, et on les ouvre en saison des pluies pour évacuer le trop-plein."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le riz est cultivé surtout sur les plateaux secs. b) Les vaches Ndama résistent à la mouche tsé-tsé. c) L’anacardier produit la noix de cajou.",
+        "corrige_etapes": [
+          "a) Faux : le riz se cultive surtout dans les bas-fonds et la mangrove.",
+          "b) Vrai : cette race est adaptée aux zones humides où vit la mouche tsé-tsé.",
+          "c) Vrai : la noix de cajou est le fruit de l’anacardier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Production et revenu",
+        "enonce": "Une coopérative cultive 80 hectares de rizières avec un rendement de 3 tonnes par hectare. 1) Calcule la production. 2) Elle vend 40 % à 250 000 FCFA la tonne : quel revenu ? 3) Combien de riz reste aux familles ?",
+        "corrige_etapes": [
+          "1) $80 \\times 3 = 240$ tonnes.",
+          "2) $240 \\times 0{,}4 = 96$ tonnes vendues ; $96 \\times 250\\,000 = 24\\,000\\,000$ FCFA.",
+          "3) $240 - 96 = 144$ tonnes de riz restent aux familles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer deux situations",
+        "enonce": "Avant le barrage, une rizière de 50 hectares donnait 1 tonne par hectare à cause du sel. Après le barrage, elle donne 2,4 tonnes par hectare. 1) Calcule les deux productions. 2) De combien a-t-elle augmenté en pourcentage ?",
+        "corrige_etapes": [
+          "1) Avant : $50 \\times 1 = 50$ tonnes. Après : $50 \\times 2{,}4 = 120$ tonnes.",
+          "2) Hausse : $\\dfrac{120 - 50}{50} = 1{,}4$, soit 140 %. Le barrage a plus que doublé la production."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : activités et aménagements de la Casamance",
+        "enonce": "Sujet : a) Cite quatre activités de la Casamance. b) Explique le fonctionnement d’un barrage anti-sel. c) Pourquoi la noix de cajou est-elle importante ? d) Donne une limite des aménagements.",
+        "corrige_etapes": [
+          "a) La riziculture, l’arboriculture, la pêche et le tourisme (ou l’élevage et la cueillette).",
+          "b) Il arrête l’eau salée à marée haute et retient l’eau douce, grâce à des vannes qu’on ouvre ou ferme selon la saison.",
+          "c) C’est un produit de vente, utile aux revenus des familles et à l’exportation.",
+          "d) Ils coûtent cher et doivent être entretenus, sinon ils se dégradent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La culture traditionnelle principale en Basse-Casamance est :",
+        "options": [
+          "le riz",
+          "le blé",
+          "les dattes",
+          "le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans les bas-fonds et la mangrove."
+      },
+      {
+        "question": "Quelle culture est typique des plateaux ?",
+        "options": [
+          "L’arachide",
+          "Le riz inondé",
+          "La mangrove",
+          "Le sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme le mil et le maïs."
+      },
+      {
+        "question": "Le coton est surtout cultivé en :",
+        "options": [
+          "Haute-Casamance",
+          "Basse-Casamance",
+          "Mauritanie",
+          "Gambie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Kolda."
+      },
+      {
+        "question": "Les bovins Ndama sont réputés :",
+        "options": [
+          "résistants à la mouche tsé-tsé",
+          "très grands",
+          "sans cornes",
+          "sauvages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils vivent en zone humide."
+      },
+      {
+        "question": "La noix de cajou vient :",
+        "options": [
+          "de l’anacardier",
+          "du palmier",
+          "du baobab",
+          "du coton"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une grande production en Casamance."
+      },
+      {
+        "question": "La cueillette comprend :",
+        "options": [
+          "l’huile de palme et les huîtres de mangrove",
+          "les automobiles",
+          "le pétrole",
+          "l’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout pratiquée par les femmes."
+      },
+      {
+        "question": "Le tourisme est important autour de :",
+        "options": [
+          "Cap Skirring",
+          "Matam",
+          "Podor",
+          "Linguère"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plages, hôtels et campements villageois."
+      },
+      {
+        "question": "Un barrage anti-sel :",
+        "options": [
+          "arrête l’eau salée de la marée",
+          "produit du sel",
+          "transforme le riz",
+          "arrose le désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il protège les rizières."
+      },
+      {
+        "question": "Les vannes du barrage servent à :",
+        "options": [
+          "régler le niveau de l’eau",
+          "pêcher",
+          "vendre le riz",
+          "fabriquer du sucre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On les ouvre ou on les ferme."
+      },
+      {
+        "question": "Le barrage de Guidel est situé en :",
+        "options": [
+          "Basse-Casamance",
+          "Haute-Casamance",
+          "Mauritanie",
+          "Gambie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme ceux d’Affiniam et de Bignona."
+      },
+      {
+        "question": "Production = :",
+        "options": [
+          "surface × rendement",
+          "surface + rendement",
+          "surface ÷ rendement",
+          "rendement − surface"
+        ],
+        "correctIndex": 0,
+        "explanation": "On obtient des tonnes."
+      }
+    ],
+    "fiche_memo": [
+      "Riz de bas-fonds et de mangrove : culture principale de la Basse-Casamance, surtout des femmes.",
+      "Plateaux : arachide, mil, maïs, coton (Haute-Casamance).",
+      "Arboriculture : mangues, agrumes, noix de cajou ; cueillette : huile de palme, miel, huîtres.",
+      "Élevage Ndama (résistant à la tsé-tsé) ; pêche dans les bolongs ; tourisme à Cap Skirring.",
+      "Barrages anti-sel (Guidel, Affiniam, Bignona) : arrêter le sel, retenir l’eau douce, récupérer des rizières.",
+      "Production = surface × rendement."
+    ],
+    "lexique": [
+      {
+        "terme": "Rizière de mangrove",
+        "definition": "Rizière protégée par une digue près de la mangrove."
+      },
+      {
+        "terme": "Anacardier",
+        "definition": "Arbre qui donne la noix de cajou."
+      },
+      {
+        "terme": "Barrage anti-sel",
+        "definition": "Ouvrage qui arrête l’eau de mer et retient l’eau douce."
+      },
+      {
+        "terme": "Vanne",
+        "definition": "Porte que l’on ouvre ou ferme pour régler l’eau."
+      },
+      {
+        "terme": "Rendement",
+        "definition": "Production par hectare."
+      },
+      {
+        "terme": "Cueillette",
+        "definition": "Récolte de produits naturels sans les planter."
+      },
+      {
+        "terme": "Ndama",
+        "definition": "Race de bovins résistante à la mouche tsé-tsé."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Culture",
+        "front": "Quelle est la culture traditionnelle des bas-fonds ?",
+        "back": "Le riz."
+      },
+      {
+        "tag": "Arbre",
+        "front": "Que produit l’anacardier ?",
+        "back": "La noix de cajou."
+      },
+      {
+        "tag": "Élevage",
+        "front": "Pourquoi les bovins Ndama ?",
+        "back": "Ils résistent à la mouche tsé-tsé."
+      },
+      {
+        "tag": "Tourisme",
+        "front": "Où se concentre le tourisme balnéaire ?",
+        "back": "À Cap Skirring et Oussouye."
+      },
+      {
+        "tag": "Ouvrage",
+        "front": "À quoi sert un barrage anti-sel ?",
+        "back": "À arrêter l’eau salée et retenir l’eau douce."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment trouver la production ?",
+        "back": "Surface multipliée par rendement."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : La Casamance",
+    "resume_court": "Présenter les activités économiques de la Casamance : riziculture de bas-fonds et de mangrove, cultures de plateau, arboriculture (mangue, anacarde), cueillette, élevage, pêche et tourisme ; expliquer le rôle des digues et des barrages anti-sel et calculer une production à partir d’un rendement.",
+    "schemas": [
+      {
+        "id": "6g-32-antisel",
+        "titre": "Le principe d’un barrage anti-sel",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d’un barrage anti-sel : l’eau salée de la marée venant du bolong est arrêtée par le barrage ; en amont les eaux douces des pluies remplissent la rizière protégée ; en aval la mangrove\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un barrage anti-sel protège la rizière</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aval : bolong salé</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la marée apporte l’eau de mer</text><text x=\"115\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mangrove sur les rives</text><text x=\"115\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sel : NaCl</text>\n  <rect x=\"250\" y=\"50\" width=\"40\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"270\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\" transform=\"rotate(-90 270 112)\">barrage</text>\n  <rect x=\"330\" y=\"50\" width=\"370\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"515\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Amont : rizière protégée</text><text x=\"515\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau douce des pluies retenue</text><text x=\"515\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz repiqué dans la vase</text><text x=\"515\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vannes pour régler le niveau</text><text x=\"515\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">terres récupérées pour la culture</text>\n  <line x1=\"40\" y1=\"220\" x2=\"231\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"231,212 245,220 231,228\" fill=\"#0F172A\"/><text x=\"140\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marée salée bloquée</text>\n  <text x=\"515\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau douce des pluies gardée derrière le barrage</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Résultat : moins de sel dans les sols, plus de riz, et des terres reconquises</text><text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mais il faut entretenir les vannes et gérer l’eau avec les villages voisins</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "En aval, la marée amène l’eau salée dans le bolong."
+          },
+          {
+            "num": 2,
+            "label": "Le barrage et ses vannes arrêtent le sel et retiennent l’eau douce."
+          },
+          {
+            "num": 3,
+            "label": "En amont, la rizière protégée peut être cultivée et donne du riz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-33-casamance-problemes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 33,
+    "titre_chapitre": "Problèmes et perspectives de développement",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les problèmes de la Casamance et leurs causes.",
+      "Expliquer leurs conséquences sur le milieu et les habitants.",
+      "Présenter des solutions concrètes.",
+      "Calculer un pourcentage de perte et un reboisement."
+    ],
+    "prerequis": [
+      "Connaître le milieu et les activités de la Casamance.",
+      "Savoir calculer un pourcentage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les feux de brousse :",
+        "options": [
+          "détruisent la végétation",
+          "font pousser le riz",
+          "refroidissent le sol",
+          "arrêtent le vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils brûlent forêts et pâturages."
+      },
+      {
+        "question": "La mangrove peut être restaurée par :",
+        "options": [
+          "le reboisement de palétuviers",
+          "la coupe totale",
+          "la construction de routes",
+          "l’élevage"
+        ],
+        "correctIndex": 0,
+        "explanation": "On replante des propagules."
+      },
+      {
+        "question": "Transformer les mangues sur place permet de :",
+        "options": [
+          "créer des emplois",
+          "perdre des revenus",
+          "fermer les marchés",
+          "importer plus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jus, confitures, mangues séchées."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes de la Casamance",
+        "introduction": [
+          "Malgré ses richesses, la Casamance rencontre des difficultés qui freinent son développement. Elles viennent du milieu, des activités humaines et de l’histoire récente de la région."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La pression sur la forêt et la mangrove",
+            "contenu": [
+              "Les forêts de Casamance reculent à cause de la **coupe de bois** : bois de chauffe, charbon de bois, bois de construction et exploitation, parfois illégale, d’arbres précieux comme le vène, dont le bois est vendu à l’étranger. Quand les arbres disparaissent, le sol n’est plus protégé, la pluie l’emporte et la faune perd son habitat.",
+              "Chaque année, des **feux de brousse** brûlent des milliers d’hectares. Ils sont allumés pour chasser, nettoyer les champs ou récolter le miel, mais échappent souvent au contrôle. Ils détruisent les jeunes arbres, appauvrissent les sols et enfument les villages. La mangrove est coupée pour le bois ou pour gagner des terres, ce qui fait reculer les poissons et les huîtres."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le sel, la pêche et le littoral",
+            "contenu": [
+              "Les années de faible pluie ont fait avancer l’eau salée dans les bolongs et sur les rizières. Les sols salés et acides donnent de faibles récoltes, et des familles abandonnent des parcelles. Le climat plus irrégulier aggrave le problème : des pluies tardives retardent le repiquage et des pluies trop courtes laissent la terre sèche.",
+              "La **surpêche**, la pêche avec des filets trop fins et la pollution des bolongs réduisent les stocks de poissons. Sur la côte, la montée de la mer et les tempêtes grignotent les plages, ce qui menace les hôtels et les villages du littoral. Le tourisme, qui dépend de ces plages, est directement concerné."
+            ],
+            "tableau": {
+              "titre": "Problème, cause, conséquence",
+              "headers": [
+                "Problème",
+                "Cause principale",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Recul de la forêt",
+                  "coupe de bois, charbon",
+                  "érosion, perte de faune"
+                ],
+                [
+                  "Feux de brousse",
+                  "chasse, nettoyage des champs",
+                  "sols appauvris, pâturages détruits"
+                ],
+                [
+                  "Salinisation",
+                  "sécheresses, remontée de l’eau salée",
+                  "rizières abandonnées"
+                ],
+                [
+                  "Manque de transformation",
+                  "peu d’usines, coût de l’énergie",
+                  "fruits perdus, faibles revenus"
+                ],
+                [
+                  "Enclavement",
+                  "Gambie, routes en mauvais état",
+                  "transport cher et long"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "L’enclavement, la transformation et la sécurité",
+            "contenu": [
+              "Beaucoup de mangues et de noix de cajou sont vendues brutes, à bas prix, ou pourrissent faute de moyens de conservation. Il y a peu d’usines de transformation : le jus, la confiture, la mangue séchée et le décorticage du cajou pourraient apporter plus de valeur et d’emplois. L’électricité est chère et parfois irrégulière. Les routes de campagne se dégradent pendant l’hivernage.",
+              "Depuis 1982, un conflit armé a touché une partie de la Casamance. Il a causé des morts, déplacé des familles, laissé des mines dans certaines zones et ralenti les investissements. Des efforts de paix et de déminage sont en cours, et une grande partie de la région vit désormais en sécurité, mais le retour complet de la confiance demande du temps. La paix est une condition du développement."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-33-defis"
+        ]
+      },
+      {
+        "titre": "Les solutions et les perspectives",
+        "introduction": [
+          "Pour valoriser la région, l’État, les collectivités, les associations et les habitants agissent sur le milieu, l’économie et la paix."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Protéger la nature",
+            "contenu": [
+              "Pour restaurer la **mangrove**, des villages et des associations replantent chaque année des milliers de palétuviers (on plante des propagules, c’est-à-dire des petites tiges prêtes à pousser) et surveillent les coupes. Les femmes ont un rôle essentiel dans ces actions, car elles ramassent les huîtres et connaissent bien le milieu. On interdit aussi la coupe d’arbres précieux et on lutte contre le commerce illégal de bois.",
+              "Contre les feux de brousse, on ouvre des **pare-feu**, on sensibilise les villages et on forme des comités de surveillance. Pour réduire la coupe de bois, on diffuse les **foyers améliorés** qui consomment moins de charbon et on plante des arbres près des villages. Les barrages et diguettes anti-sel continuent de protéger les rizières."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un reboisement",
+                "enonce": "Un village plante 12 000 propagules de palétuviers sur une zone et 70 % d’entre elles survivent. Combien de plants vivants obtient-on ? Si la zone mesure 6 hectares, combien y a-t-il de plants par hectare ?",
+                "etapes": [
+                  "Plants vivants : $12\\,000 \\times 0{,}7 = 8\\,400$.",
+                  "Par hectare : $\\dfrac{8\\,400}{6} = 1\\,400$ plants."
+                ],
+                "conclusion": "On obtient 8 400 plants vivants, soit 1 400 plants par hectare."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Transformer et valoriser",
+            "contenu": [
+              "Transformer sur place les mangues et les noix de cajou crée des emplois, surtout pour les femmes et les jeunes, et garde la valeur ajoutée dans la région. Des unités de séchage, de jus et de décorticage apparaissent grâce à des coopératives et à des projets d’appui. Mieux stocker, conserver et vendre ensemble permet d’obtenir de meilleurs prix.",
+              "L’**écotourisme** est une autre piste : visiter la mangrove en pirogue, dormir dans un campement villageois, découvrir les traditions diolas et observer les oiseaux. Il rapporte des revenus directement aux villages et donne envie de protéger le milieu. L’agriculture peut aussi se renforcer avec de meilleures semences et des aménagements de bas-fonds."
+            ],
+            "tableau": {
+              "titre": "Problème et solution",
+              "headers": [
+                "Problème",
+                "Solution",
+                "Qui agit ?"
+              ],
+              "rows": [
+                [
+                  "Recul de la mangrove",
+                  "reboisement et surveillance",
+                  "villages, femmes, associations"
+                ],
+                [
+                  "Feux de brousse",
+                  "pare-feu et comités",
+                  "villages, eaux et forêts"
+                ],
+                [
+                  "Salinisation",
+                  "barrages et diguettes anti-sel",
+                  "État, villages"
+                ],
+                [
+                  "Fruits perdus",
+                  "séchage, jus, décorticage",
+                  "coopératives, projets"
+                ],
+                [
+                  "Enclavement",
+                  "routes, pont, navire, avion",
+                  "État, partenaires"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Désenclaver et construire la paix",
+            "contenu": [
+              "Le **désenclavement** se poursuit : routes goudronnées, pistes rurales entretenues, ports modernisés et liaisons maritimes et aériennes régulières. Plus les liaisons sont sûres, plus les produits circulent facilement vers Dakar et les marchés voisins. La **paix** est aussi une priorité : déminage, dialogue, retour des familles, aide à la reconstruction des villages et accès à l’école et à la santé.",
+              "La Casamance a de grands atouts : de l’eau, des terres, des forêts, une culture riche et des habitants courageux. Si elle protège son milieu, transforme ses produits et vit en paix, elle peut devenir une des régions les plus dynamiques du pays. Étudier la Casamance, c’est comprendre qu’un territoire se développe quand on le protège et qu’on l’ouvre aux autres."
+            ],
+            "attention": "Méthode et pièges fréquents : pour chaque problème, donne la cause, la conséquence et une solution, dans cet ordre. Ne confonds pas déforestation (la perte des arbres) et salinisation (le sel dans les sols), ni reboisement (replanter) et feu de brousse (brûler). Pour un pourcentage, multiplie par le taux écrit en nombre décimal (70 % = 0,7). Parle de la paix avec respect : le conflit a touché de nombreuses familles."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Problème, cause, solution",
+        "enonce": "Associe chaque problème à une solution : a) mangrove qui recule ; b) feux de brousse ; c) fruits perdus. Solutions : 1) pare-feu et comités de surveillance ; 2) séchage, jus et décorticage sur place ; 3) reboisement de palétuviers.",
+        "corrige_etapes": [
+          "a) Mangrove qui recule : solution 3, le reboisement de palétuviers et la surveillance.",
+          "b) Feux de brousse : solution 1, les pare-feu et les comités de surveillance des villages.",
+          "c) Fruits perdus : solution 2, le séchage, le jus et le décorticage sur place."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pourquoi protéger la mangrove ?",
+        "enonce": "Donne deux raisons de protéger la mangrove.",
+        "corrige_etapes": [
+          "La mangrove protège les rives contre l’érosion et retient la vase.",
+          "Elle sert de pouponnière aux poissons, aux crevettes et aux huîtres, qui font vivre les pêcheurs et les femmes ramasseuses."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) La salinisation rend les rizières plus productives. b) Les foyers améliorés réduisent la coupe de bois. c) L’écotourisme profite aux villages.",
+        "corrige_etapes": [
+          "a) Faux : le sel fait mourir le riz et rend les sols stériles.",
+          "b) Vrai : ils consomment moins de charbon et donc moins de bois.",
+          "c) Vrai : visites, campements et guides apportent des revenus aux habitants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer une perte de forêt",
+        "enonce": "Une zone de forêt couvrait 5 000 hectares. En vingt ans, 1 250 hectares ont disparu. 1) Quel pourcentage a disparu ? 2) Quelle surface reste-t-il ? 3) Si la perte continue au même rythme pendant vingt ans de plus, quelle surface restera-t-il ?",
+        "corrige_etapes": [
+          "1) $\\dfrac{1\\,250}{5\\,000} = 0{,}25$, soit 25 % de la forêt.",
+          "2) $5\\,000 - 1\\,250 = 3\\,750$ hectares.",
+          "3) La perte est de 1 250 hectares par période de vingt ans ; il restera $3\\,750 - 1\\,250 = 2\\,500$ hectares."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une unité de transformation",
+        "enonce": "Une coopérative récolte 90 tonnes de mangues, dont 30 % se perdent faute de conservation. Une unité de séchage permettrait de sauver les deux tiers de ces pertes. 1) Quelle quantité est perdue ? 2) Quelle quantité serait sauvée ? 3) Quel gain si la tonne séchée se vend 400 000 FCFA ?",
+        "corrige_etapes": [
+          "1) $90 \\times 0{,}3 = 27$ tonnes perdues.",
+          "2) Les deux tiers de 27 tonnes : $27 \\times \\dfrac{2}{3} = 18$ tonnes sauvées.",
+          "3) $18 \\times 400\\,000 = 7\\,200\\,000$ FCFA de revenu supplémentaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : développer la Casamance",
+        "enonce": "Sujet : a) Cite trois problèmes de la Casamance. b) Explique un problème avec sa cause et sa conséquence. c) Propose deux solutions. d) Pourquoi le désenclavement est-il important ?",
+        "corrige_etapes": [
+          "a) Le recul de la forêt et de la mangrove, les feux de brousse et la salinisation des rizières (ou l’enclavement, le manque d’usines, l’insécurité).",
+          "b) La salinisation : les années sèches, l’eau de mer remonte, le sel s’accumule et les rizières donnent peu de riz.",
+          "c) Les barrages anti-sel et le reboisement de la mangrove ; la transformation locale des fruits crée aussi des emplois.",
+          "d) Il rend les liaisons plus rapides et moins chères, ce qui permet de vendre les produits et d’attirer les touristes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les feux de brousse :",
+        "options": [
+          "détruisent la végétation",
+          "font pousser le riz",
+          "fabriquent du sel",
+          "arrosent les champs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils brûlent forêts et pâturages."
+      },
+      {
+        "question": "La coupe de bois provoque :",
+        "options": [
+          "l’érosion des sols",
+          "plus de pluie",
+          "plus de poissons",
+          "plus de mangrove"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les sols ne sont plus protégés."
+      },
+      {
+        "question": "La salinisation des rizières vient :",
+        "options": [
+          "de l’eau salée qui remonte",
+          "d’un excès d’engrais",
+          "du vent froid",
+          "de la neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout en années sèches."
+      },
+      {
+        "question": "Pour restaurer la mangrove, on :",
+        "options": [
+          "replante des palétuviers",
+          "plante des cactus",
+          "creuse des mines",
+          "construit un aéroport"
+        ],
+        "correctIndex": 0,
+        "explanation": "On plante des propagules."
+      },
+      {
+        "question": "Un pare-feu sert à :",
+        "options": [
+          "empêcher la propagation des feux",
+          "arroser les champs",
+          "fabriquer du charbon",
+          "vendre du bois"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une bande sans herbe."
+      },
+      {
+        "question": "Un foyer amélioré :",
+        "options": [
+          "consomme moins de charbon",
+          "consomme plus de bois",
+          "brûle les forêts",
+          "produit du sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il protège les arbres."
+      },
+      {
+        "question": "Pourquoi transformer les mangues sur place ?",
+        "options": [
+          "Pour créer des emplois et plus de revenus",
+          "Pour les perdre",
+          "Pour les cacher",
+          "Pour arrêter la culture"
+        ],
+        "correctIndex": 0,
+        "explanation": "La valeur ajoutée reste dans la région."
+      },
+      {
+        "question": "L’écotourisme consiste à :",
+        "options": [
+          "visiter la nature en la respectant",
+          "couper les arbres",
+          "bétonner la plage",
+          "polluer les bolongs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Campements villageois, pirogues."
+      },
+      {
+        "question": "Désenclaver la Casamance permet de :",
+        "options": [
+          "mieux vendre les produits",
+          "fermer les routes",
+          "isoler les villages",
+          "supprimer les marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transport moins cher et plus rapide."
+      },
+      {
+        "question": "Le conflit en Casamance a débuté en :",
+        "options": [
+          "1982",
+          "1960",
+          "2010",
+          "1900"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il a touché une partie de la région."
+      },
+      {
+        "question": "70 % de 12 000 plants égalent :",
+        "options": [
+          "8 400",
+          "7 000",
+          "840",
+          "84 000"
+        ],
+        "correctIndex": 0,
+        "explanation": "$12\\,000 \\times 0{,}7 = 8\\,400$."
+      }
+    ],
+    "fiche_memo": [
+      "Problèmes : coupe de bois, feux de brousse, mangrove qui recule, salinisation, enclavement, manque de transformation, insécurité.",
+      "Causes : besoin de bois et de charbon, sécheresses, peu d’usines, routes insuffisantes, conflit depuis 1982.",
+      "Solutions : reboisement de la mangrove, pare-feu, foyers améliorés, barrages anti-sel.",
+      "Valoriser : séchage, jus, décorticage du cajou, écotourisme, de meilleures semences.",
+      "Désenclaver : routes, pont de Farafenni, navire, avion, ports.",
+      "La paix et le déminage sont des conditions du développement."
+    ],
+    "lexique": [
+      {
+        "terme": "Déforestation",
+        "definition": "Disparition des arbres d’une forêt."
+      },
+      {
+        "terme": "Feu de brousse",
+        "definition": "Incendie de la végétation, souvent allumé par l’homme."
+      },
+      {
+        "terme": "Propagule",
+        "definition": "Petite tige de palétuvier que l’on replante."
+      },
+      {
+        "terme": "Pare-feu",
+        "definition": "Bande débroussaillée qui arrête les feux."
+      },
+      {
+        "terme": "Écotourisme",
+        "definition": "Tourisme qui respecte la nature et les habitants."
+      },
+      {
+        "terme": "Valeur ajoutée",
+        "definition": "Gain obtenu en transformant un produit."
+      },
+      {
+        "terme": "Déminage",
+        "definition": "Retrait des mines laissées dans le sol."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Forêt",
+        "front": "Quelles causes de la déforestation ?",
+        "back": "La coupe de bois, le charbon et les feux de brousse."
+      },
+      {
+        "tag": "Sol",
+        "front": "Que provoque la salinisation ?",
+        "back": "Des rizières abandonnées et de faibles récoltes."
+      },
+      {
+        "tag": "Mangrove",
+        "front": "Comment la restaurer ?",
+        "back": "En replantant des palétuviers et en la surveillant."
+      },
+      {
+        "tag": "Économie",
+        "front": "Pourquoi transformer sur place ?",
+        "back": "Pour créer des emplois et plus de revenus."
+      },
+      {
+        "tag": "Tourisme",
+        "front": "Qu’est-ce que l’écotourisme ?",
+        "back": "Un tourisme qui respecte la nature et profite aux villages."
+      },
+      {
+        "tag": "Condition",
+        "front": "Quelle condition du développement ?",
+        "back": "La paix, avec le déminage et le retour des familles."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : La Casamance",
+    "resume_court": "Identifier les problèmes de la Casamance (coupe de bois, feux de brousse, salinisation, enclavement, manque de transformation, insécurité), en comprendre les causes et les conséquences, et présenter les solutions et les perspectives : reboisement, protection de la mangrove, transformation locale, écotourisme, désenclavement et paix.",
+    "schemas": [
+      {
+        "id": "6g-33-defis",
+        "titre": "Les problèmes de la Casamance et leurs solutions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de la Casamance (coupe de bois, feux de brousse, salinisation, enclavement, manque d’usines, insécurité) et des solutions (reboisement de la mangrove, protection de la forêt, transformation locale, écotourisme, désenclavement, paix)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les défis de la Casamance et les réponses</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coupe de bois et feux de brousse</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mangrove et forêts qui reculent</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sols salés et acidifiés</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu d’usines de transformation</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">enclavement et coût du transport</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">insécurité dans certaines zones</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">baisse des revenus, départ des jeunes</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">replanter la mangrove et la forêt</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surveiller et éteindre les feux</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrages et diguettes anti-sel</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">usines de jus et de cajou</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">routes, pont, navire, avion</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paix, déminage, retour des familles</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">plus de revenus et d’emplois sur place</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objectif : une Casamance verte, ouverte et en paix, qui valorise ses fruits et son riz</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les habitants, l’État et les associations doivent agir ensemble</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Coupe de bois, feux, salinisation, enclavement et insécurité freinent le développement."
+          },
+          {
+            "num": 2,
+            "label": "Reboisement, pare-feu, barrages, transformation, désenclavement et paix apportent des réponses."
+          },
+          {
+            "num": 3,
+            "label": "L’objectif est une Casamance verte, ouverte et en paix."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-hist-01-intro-histoire",
     "niveau": "6eme",
     "serie": "Tronc Commun",

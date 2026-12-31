@@ -1,0 +1,496 @@
+{
+  "id": "6eme-geo-28-casamance-situation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 28,
+  "titre_chapitre": "Localisation et carte",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Situer la Casamance par rapport à la Gambie, à la Guinée-Bissau et à l’océan.",
+    "Distinguer la Basse, la Moyenne et la Haute-Casamance et leurs chefs-lieux.",
+    "Expliquer pourquoi la Gambie crée un quasi-enclavement.",
+    "Calculer une distance réelle à partir d’une carte et de son échelle."
+  ],
+  "prerequis": [
+    "Savoir lire une carte et son échelle.",
+    "Connaître les points cardinaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel pays sépare la Casamance du nord du Sénégal ?",
+      "options": [
+        "La Gambie",
+        "Le Mali",
+        "La Mauritanie",
+        "Le Maroc"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Gambie forme une bande entre le nord et le sud."
+    },
+    {
+      "question": "Quel est le chef-lieu de la Basse-Casamance ?",
+      "options": [
+        "Ziguinchor",
+        "Kolda",
+        "Matam",
+        "Thiès"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ziguinchor est la grande ville du sud-ouest."
+    },
+    {
+      "question": "La Casamance est située :",
+      "options": [
+        "au sud du pays",
+        "au nord du pays",
+        "au centre du pays",
+        "dans le désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle occupe le sud et le sud-ouest."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La position de la Casamance",
+      "introduction": [
+        "La Casamance est la région naturelle du sud du Sénégal. Pour la situer, on utilise les points cardinaux, les pays voisins et les repères de la carte : c’est la première étape de toute étude de situation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Ses limites",
+          "contenu": [
+            "La Casamance occupe tout le **sud-ouest** et le **sud** du Sénégal. À l’ouest, elle est bordée par l’**océan Atlantique**. Au nord, elle touche la **Gambie**, un petit pays étroit qui suit le fleuve Gambie et s’enfonce dans le Sénégal. Au sud, elle a pour voisine la **Guinée-Bissau**, et à l’extrême sud-est, la Guinée. À l’est, elle s’arrête aux portes de la région de Tambacounda.",
+            "Cette position fait de la Casamance une région de **frontière** : elle a des échanges anciens avec ses voisins, par les marchés, les familles et les cultures qui traversent les limites. Elle est aussi la région la plus éloignée de Dakar, la capitale, ce qui pèse sur ses liaisons et sur son développement."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un territoire en trois parties",
+          "contenu": [
+            "On découpe la Casamance d’ouest en est en trois sous-ensembles, qui suivent le cours du fleuve **Casamance**. Ce fleuve, long d’environ 300 km, naît dans la zone de Kolda et se jette dans l’océan près de Ziguinchor, en formant un large estuaire. Chaque sous-ensemble correspond aujourd’hui à une **région administrative**.",
+            "Ces trois parties ne se ressemblent pas. À l’ouest, la Basse-Casamance est très arrosée, couverte de mangrove et de forêt. À l’est, la Haute-Casamance est plus sèche, avec des plateaux et des cultures comme le coton. La Moyenne-Casamance fait la transition entre les deux. Étudier la Casamance, c’est donc comprendre trois paysages dans une seule région."
+          ],
+          "tableau": {
+            "titre": "Les trois sous-ensembles",
+            "headers": [
+              "Sous-ensemble",
+              "Région",
+              "Chef-lieu",
+              "Position"
+            ],
+            "rows": [
+              [
+                "Basse-Casamance",
+                "Ziguinchor",
+                "Ziguinchor",
+                "ouest, près de l’océan"
+              ],
+              [
+                "Moyenne-Casamance",
+                "Sédhiou",
+                "Sédhiou",
+                "centre, vallée du fleuve"
+              ],
+              [
+                "Haute-Casamance",
+                "Kolda",
+                "Kolda",
+                "est, à l’intérieur des terres"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Lire une carte de la Casamance",
+          "contenu": [
+            "Sur une carte, on repère d’abord le **titre**, la **légende** et l’**échelle**, puis l’orientation. La Casamance se reconnaît à la forme du fleuve, qui s’ouvre vers l’océan en un estuaire découpé par de nombreux bras de mer. Les villes sont marquées par des points, les routes par des traits et les frontières par des lignes de tirets.",
+            "L’échelle permet de passer de la carte à la réalité. Si elle indique que 1 cm représente 50 km, il suffit de mesurer une distance sur la carte avec une règle puis de multiplier par 50 pour obtenir la distance sur le terrain. C’est un calcul de proportionnalité que tu dois savoir faire sans erreur."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance avec l’échelle",
+              "enonce": "Sur une carte à l’échelle 1 cm pour 50 km, la distance entre Ziguinchor et Kolda mesure 4,8 cm. Quelle est la distance réelle à vol d’oiseau ?",
+              "etapes": [
+                "On multiplie la mesure par l’échelle : $4{,}8 \\times 50 = 240$.",
+                "Chaque centimètre représente 50 km, donc la distance est de 240 km."
+              ],
+              "conclusion": "La distance à vol d’oiseau entre Ziguinchor et Kolda est d’environ 240 km. Par la route, qui contourne les obstacles, elle est plus longue."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-28-situation"
+      ]
+    },
+    {
+      "titre": "Une région à l’écart de la capitale",
+      "introduction": [
+        "La Casamance est séparée du reste du pays par la Gambie. Cette situation explique l’importance des liaisons avec Dakar et la place particulière de la région."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le rôle de la Gambie",
+          "contenu": [
+            "La Gambie est un pays enclavé dans le Sénégal, qui s’étire sur environ 300 km le long du fleuve Gambie. Elle coupe le territoire sénégalais en deux : au nord, Dakar, le Bassin arachidier et le Sine-Saloum ; au sud, la Casamance. Pour aller de l’un à l’autre par la route directe, il faut traverser la Gambie, ses frontières et le fleuve, ce qui a longtemps demandé de prendre un bac.",
+            "On dit que la Casamance est **quasi enclavée**, car la route la plus courte passe par un pays étranger. Pour éviter la Gambie, on peut contourner par Tambacounda, mais le trajet est beaucoup plus long. La région a aussi besoin de liaisons par mer et par avion. Ce mot de désenclavement reviendra dans les chapitres suivants."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les distances avec Dakar",
+          "contenu": [
+            "À vol d’oiseau, Ziguinchor se trouve à environ 260 km de Dakar, mais personne ne voyage en ligne droite. Par la route qui traverse la Gambie, il faut compter environ 450 km. En contournant la Gambie par Tambacounda, le trajet dépasse 1 000 km. Par la mer, les navires font le voyage de nuit en une quinzaine d’heures.",
+            "Ces écarts montrent que la **distance** ne se mesure pas seulement en kilomètres : elle dépend du chemin, des frontières, des routes et du temps de traversée. Un habitant de Kolda ou de Ziguinchor et un habitant de Thiès ne sont pas à égalité pour rejoindre la capitale."
+          ],
+          "tableau": {
+            "titre": "Ziguinchor – Dakar : plusieurs trajets",
+            "headers": [
+              "Trajet",
+              "Distance approximative",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "Vol d’oiseau",
+                "environ 260 km",
+                "ligne droite sur la carte"
+              ],
+              [
+                "Route par la Gambie",
+                "environ 450 km",
+                "passage de la frontière et du fleuve"
+              ],
+              [
+                "Route par Tambacounda",
+                "plus de 1 000 km",
+                "contournement de la Gambie"
+              ],
+              [
+                "Mer",
+                "une quinzaine d’heures",
+                "liaison par navire"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Pourquoi étudier la Casamance",
+          "contenu": [
+            "La Casamance est souvent appelée le **grenier** et le **jardin** du Sénégal : elle reçoit beaucoup de pluie, ses terres sont fertiles, ses forêts et ses fleuves sont riches et elle attire les visiteurs. Elle a aussi une histoire et des cultures très variées. Elle montre comment un milieu naturel, des habitants et des liaisons se combinent pour former un territoire.",
+            "Elle compte aussi parmi les régions les plus étendues en espaces verts : forêts, vergers de manguiers et d’anacardiers, rizières et mangrove s’y côtoient. Cette richesse naturelle, combinée à sa position frontalière, en fait un sujet d’étude idéal pour apprendre à décrire un territoire : on commence par le situer, puis on explique son milieu, ses habitants, ses liaisons et ses problèmes.",
+            "Dans les chapitres qui suivent, tu étudieras son milieu physique, sa population, l’organisation de son espace, ses activités et ses défis. Chaque fois, pars de la situation : où est le lieu étudié, quels sont ses voisins, comment y arrive-t-on ?"
+          ],
+          "attention": "Méthode et pièges fréquents : pour situer la Casamance, cite toujours les quatre limites dans l’ordre : nord (la Gambie), sud (la Guinée-Bissau), ouest (l’océan Atlantique) et est (la région de Tambacounda). Ne confonds pas la Gambie, qui est un pays, avec le fleuve Gambie, ni la Casamance, une région naturelle, avec le fleuve Casamance. Dans un calcul avec l’échelle, multiplie la mesure en centimètres par la valeur d’un centimètre et écris l’unité."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les limites de la Casamance",
+      "enonce": "Complète : a) Au nord, la Casamance touche ... ; b) au sud, elle touche ... ; c) à l’ouest, elle est bordée par ... ; d) à l’est, elle s’arrête près de la région de ...",
+      "corrige_etapes": [
+        "a) la Gambie, un petit pays qui sépare la Casamance du nord du Sénégal ;",
+        "b) la Guinée-Bissau ;",
+        "c) l’océan Atlantique, où se jette le fleuve Casamance ;",
+        "d) Tambacounda, la grande région de l’est du pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer région et chef-lieu",
+      "enonce": "Associe chaque sous-ensemble à sa région et à son chef-lieu : Basse-Casamance, Moyenne-Casamance, Haute-Casamance.",
+      "corrige_etapes": [
+        "Basse-Casamance : région de Ziguinchor, chef-lieu Ziguinchor.",
+        "Moyenne-Casamance : région de Sédhiou, chef-lieu Sédhiou.",
+        "Haute-Casamance : région de Kolda, chef-lieu Kolda."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) La Casamance est au nord du Sénégal. b) La Gambie sépare la Casamance du nord du pays. c) Le fleuve Casamance se jette dans l’océan Atlantique.",
+      "corrige_etapes": [
+        "a) Faux : la Casamance est au sud et au sud-ouest.",
+        "b) Vrai : la Gambie forme une bande entre le nord et le sud.",
+        "c) Vrai : il se jette dans l’océan à l’ouest, près de Ziguinchor."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Distance avec l’échelle",
+      "enonce": "Une carte est à l’échelle 1 cm pour 40 km. 1) Ziguinchor et Sédhiou sont distantes de 3,5 cm sur la carte : quelle est la distance réelle ? 2) Sédhiou et Kolda sont distantes de 90 km : quelle est la longueur sur la carte ?",
+      "corrige_etapes": [
+        "1) On multiplie la mesure par l’échelle : $3{,}5 \\times 40 = 140$ km entre Ziguinchor et Sédhiou.",
+        "2) On divise la distance réelle par l’échelle : $\\dfrac{90}{40} = 2{,}25$ cm sur la carte entre Sédhiou et Kolda."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer les trajets",
+      "enonce": "De Ziguinchor à Dakar, il y a environ 450 km par la route qui traverse la Gambie et plus de 1 000 km en contournant par Tambacounda. 1) Quelle distance supplémentaire parcourt-on en contournant ? 2) Un car roule à 60 km/h de moyenne sur 450 km : combien de temps dure le trajet en route directe ? 3) Pourquoi cette situation gêne-t-elle la région ?",
+      "corrige_etapes": [
+        "1) Au moins $1\\,000 - 450 = 550$ km de plus.",
+        "2) $\\dfrac{450}{60} = 7{,}5$ heures, soit 7 h 30 min, sans compter les arrêts et la frontière.",
+        "3) La route directe traverse un autre pays et ses frontières, et le contournement est très long : les personnes et les marchandises perdent du temps et de l’argent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : situer la Casamance",
+      "enonce": "Sujet : a) Situe la Casamance dans le Sénégal. b) Cite ses trois sous-ensembles avec leurs chefs-lieux. c) Pourquoi dit-on que la Casamance est quasi enclavée ? d) Cite un moyen de relier Ziguinchor à Dakar.",
+      "corrige_etapes": [
+        "a) La Casamance occupe le sud-ouest et le sud du Sénégal, au sud de la Gambie, au nord de la Guinée-Bissau, à l’est de l’océan Atlantique.",
+        "b) Basse-Casamance (Ziguinchor), Moyenne-Casamance (Sédhiou) et Haute-Casamance (Kolda).",
+        "c) Parce que la Gambie la sépare du nord du pays : la route la plus courte traverse un pays étranger.",
+        "d) La route par la Gambie, la liaison maritime en navire ou l’avion."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La Casamance occupe :",
+      "options": [
+        "le sud et le sud-ouest du Sénégal",
+        "le nord du Sénégal",
+        "le centre du pays",
+        "la côte de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est au sud du pays."
+    },
+    {
+      "question": "Quel pays est situé au nord de la Casamance ?",
+      "options": [
+        "La Gambie",
+        "La Guinée-Bissau",
+        "Le Mali",
+        "La Mauritanie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle sépare la Casamance du Sénégal du nord."
+    },
+    {
+      "question": "Quel pays est situé au sud de la Casamance ?",
+      "options": [
+        "La Guinée-Bissau",
+        "La Gambie",
+        "Le Maroc",
+        "L’Algérie"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est son voisin du sud."
+    },
+    {
+      "question": "À l’ouest, la Casamance est bordée par :",
+      "options": [
+        "l’océan Atlantique",
+        "le désert",
+        "le lac de Guiers",
+        "le fleuve Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "La côte est à l’ouest."
+    },
+    {
+      "question": "Le chef-lieu de la Basse-Casamance est :",
+      "options": [
+        "Ziguinchor",
+        "Sédhiou",
+        "Kolda",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la grande ville de l’ouest."
+    },
+    {
+      "question": "Le chef-lieu de la Haute-Casamance est :",
+      "options": [
+        "Kolda",
+        "Ziguinchor",
+        "Saint-Louis",
+        "Thiès"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kolda est à l’est."
+    },
+    {
+      "question": "La région de Sédhiou correspond à :",
+      "options": [
+        "la Moyenne-Casamance",
+        "la Basse-Casamance",
+        "la Haute-Casamance",
+        "le Ferlo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est au centre."
+    },
+    {
+      "question": "Pourquoi la Casamance est-elle quasi enclavée ?",
+      "options": [
+        "La Gambie la sépare du nord du pays",
+        "Elle est entourée de montagnes",
+        "Elle n’a pas de route",
+        "Elle est une île"
+      ],
+      "correctIndex": 0,
+      "explanation": "La route directe traverse la Gambie."
+    },
+    {
+      "question": "Le fleuve Casamance se jette :",
+      "options": [
+        "dans l’océan Atlantique",
+        "dans le lac de Guiers",
+        "dans le fleuve Sénégal",
+        "dans le désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il forme un estuaire à l’ouest."
+    },
+    {
+      "question": "Sur une carte à 1 cm pour 50 km, 2 cm représentent :",
+      "options": [
+        "100 km",
+        "25 km",
+        "52 km",
+        "2 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2 \\times 50 = 100$ km."
+    },
+    {
+      "question": "La route Ziguinchor–Dakar la plus directe passe par :",
+      "options": [
+        "la Gambie",
+        "la Mauritanie",
+        "le Mali",
+        "le Maroc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 450 km."
+    }
+  ],
+  "fiche_memo": [
+    "La Casamance : sud et sud-ouest du Sénégal.",
+    "Limites : Gambie au nord, Guinée-Bissau au sud, océan Atlantique à l’ouest, région de Tambacounda à l’est.",
+    "Trois sous-ensembles : Basse-Casamance (Ziguinchor), Moyenne-Casamance (Sédhiou), Haute-Casamance (Kolda).",
+    "La Gambie sépare la Casamance du nord : quasi-enclavement.",
+    "Ziguinchor–Dakar : environ 450 km par la Gambie, plus de 1 000 km par Tambacounda.",
+    "Distance réelle = mesure sur la carte × valeur de l’échelle."
+  ],
+  "lexique": [
+    {
+      "terme": "Casamance",
+      "definition": "Région naturelle du sud et du sud-ouest du Sénégal."
+    },
+    {
+      "terme": "Estuaire",
+      "definition": "Large embouchure d’un fleuve soumise aux marées."
+    },
+    {
+      "terme": "Quasi-enclavement",
+      "definition": "Situation d’une région presque coupée du reste du pays."
+    },
+    {
+      "terme": "Frontière",
+      "definition": "Ligne qui sépare deux pays."
+    },
+    {
+      "terme": "Chef-lieu",
+      "definition": "Ville principale d’une région."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre la carte et la réalité."
+    },
+    {
+      "terme": "Vol d’oiseau",
+      "definition": "Distance en ligne droite entre deux points."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Situation",
+      "front": "Où se trouve la Casamance ?",
+      "back": "Au sud et au sud-ouest du Sénégal."
+    },
+    {
+      "tag": "Limites",
+      "front": "Quels sont ses voisins ?",
+      "back": "La Gambie au nord, la Guinée-Bissau au sud, l’océan à l’ouest."
+    },
+    {
+      "tag": "Divisions",
+      "front": "Quels sont ses trois sous-ensembles ?",
+      "back": "Basse, Moyenne et Haute-Casamance."
+    },
+    {
+      "tag": "Villes",
+      "front": "Quels sont les chefs-lieux ?",
+      "back": "Ziguinchor, Sédhiou et Kolda."
+    },
+    {
+      "tag": "Enclavement",
+      "front": "Pourquoi quasi enclavée ?",
+      "back": "La Gambie la sépare du nord du pays."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment trouver une distance réelle ?",
+      "back": "Multiplier la mesure sur la carte par la valeur de l’échelle."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : La Casamance",
+  "resume_court": "Situer la Casamance dans le Sénégal et en Afrique de l’Ouest : ses limites (Gambie, Guinée-Bissau, océan Atlantique, région de Tambacounda), ses trois sous-ensembles (Basse, Moyenne et Haute-Casamance) et ses régions (Ziguinchor, Sédhiou, Kolda), puis lire une carte et calculer une distance avec l’échelle.",
+  "schemas": [
+    {
+      "id": "6g-28-situation",
+      "titre": "La Casamance : limites et trois sous-ensembles",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Casamance : au nord la Gambie, au sud la Guinée-Bissau, à l’ouest l’océan Atlantique, à l’est la région de Tambacounda ; de l’ouest vers l’est la Basse-Casamance (Ziguinchor), la Moyenne-Casamance (Sédhiou) et la Haute-Casamance (Kolda)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Casamance : position et trois sous-ensembles</text>\n  <rect x=\"150\" y=\"36\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nord : la Gambie (et le Bassin arachidier au-delà)</text>\n  <rect x=\"20\" y=\"84\" width=\"100\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"70\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"70\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ouest</text>\n  <rect x=\"130\" y=\"84\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"200\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Basse-Casamance</text><text x=\"200\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ziguinchor</text><text x=\"200\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Oussouye, Bignona</text><text x=\"200\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mangrove, bolongs</text><text x=\"200\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cap Skirring</text><text x=\"200\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pluies > 1 200 mm</text>\n  <rect x=\"280\" y=\"84\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"350\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Moyenne-Casamance</text><text x=\"350\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sédhiou</text><text x=\"350\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Goudomp, Bounkiling</text><text x=\"350\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallée du fleuve</text><text x=\"350\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rizières, vergers</text><text x=\"350\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">zone intermédiaire</text>\n  <rect x=\"430\" y=\"84\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"500\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Haute-Casamance</text><text x=\"500\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kolda</text><text x=\"500\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vélingara</text><text x=\"500\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plateaux, forêt claire</text><text x=\"500\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coton, maïs, élevage</text><text x=\"500\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">climat soudanien</text>\n  <rect x=\"580\" y=\"84\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"640\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Est :</text><text x=\"640\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">région de</text><text x=\"640\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tambacounda</text>\n  <line x1=\"140\" y1=\"252\" x2=\"546\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"546,244 560,252 546,260\" fill=\"#0F172A\"/>\n  <text x=\"350\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ouest → est : le fleuve Casamance se jette dans l’océan à l’ouest</text>\n  <rect x=\"150\" y=\"288\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud : la Guinée-Bissau (et la Guinée à l’extrême sud-est)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au nord la Gambie, au sud la Guinée-Bissau, à l’ouest l’océan Atlantique et à l’est la région de Tambacounda."
+        },
+        {
+          "num": 2,
+          "label": "De l’ouest vers l’est : la Basse-Casamance (Ziguinchor), la Moyenne-Casamance (Sédhiou) et la Haute-Casamance (Kolda)."
+        },
+        {
+          "num": 3,
+          "label": "Le fleuve Casamance suit cette direction et se jette dans l’océan à l’ouest."
+        }
+      ]
+    }
+  ]
+}

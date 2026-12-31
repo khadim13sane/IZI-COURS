@@ -1,0 +1,476 @@
+{
+  "id": "6eme-geo-32-casamance-activites",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 32,
+  "titre_chapitre": "Activités traditionnelles et aménagements modernes",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire les principales activités de la Casamance.",
+    "Expliquer le fonctionnement et l’utilité d’un barrage anti-sel.",
+    "Distinguer les activités selon les zones.",
+    "Calculer une production avec le rendement et la surface."
+  ],
+  "prerequis": [
+    "Connaître le milieu physique de la Casamance.",
+    "Savoir calculer avec des unités de surface."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La culture traditionnelle principale des bas-fonds est :",
+      "options": [
+        "le riz",
+        "le blé",
+        "les dattes",
+        "le thé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les bas-fonds gardent l’eau de pluie."
+    },
+    {
+      "question": "La noix de cajou provient :",
+      "options": [
+        "de l’anacardier",
+        "du baobab",
+        "du palmier à huile",
+        "du sorgho"
+      ],
+      "correctIndex": 0,
+      "explanation": "On en cultive beaucoup en Casamance."
+    },
+    {
+      "question": "Un barrage anti-sel sert à :",
+      "options": [
+        "arrêter l’eau salée de la marée",
+        "produire du sel",
+        "arroser le désert",
+        "pêcher du poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il protège les rizières."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les activités traditionnelles",
+      "introduction": [
+        "La Casamance vit surtout de l’agriculture, de la cueillette, de l’élevage et de la pêche. Grâce à ses pluies, elle possède des produits que l’on trouve peu dans le reste du pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La riziculture et les cultures de plateau",
+          "contenu": [
+            "Le **riz** est la culture la plus ancienne et la plus importante, surtout chez les Diolas. Il est cultivé dans les **bas-fonds** inondés par la pluie et dans des **rizières de mangrove** protégées par des digues de terre. Les femmes repiquent les jeunes plants et récoltent, les hommes préparent le sol avec une longue houe. Le riz de Casamance sert d’abord à nourrir les familles.",
+            "Le calendrier suit les saisons. Les pépinières de riz sont semées au début des pluies, en juin ; le repiquage a lieu en juillet et août, quand l’eau est abondante ; la récolte se fait en novembre et décembre, puis on bat et on stocke le riz dans des greniers. Chaque étape demande beaucoup de bras, ce qui explique l’importance du travail familial et de l’entraide entre voisins.",
+            "Sur les plateaux, on cultive l’**arachide**, le **mil**, le **maïs** et le **sorgho**. En Haute-Casamance, le **coton** est aussi une culture importante, vendue à une société de transformation. Ces cultures de plateau dépendent de la pluie : une mauvaise saison fait baisser les récoltes et les revenus."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’arboriculture et la cueillette",
+          "contenu": [
+            "La Casamance est la grande région des **arbres fruitiers**. On y cultive le manguier, les agrumes, le bananier et surtout l’**anacardier**, dont la noix de cajou se vend en grande quantité aux marchés du pays et à l’exportation. La plupart des plantations sont petites et familiales. Les mangues voyagent par camion vers Dakar.",
+            "La **cueillette** reste vivante : huile et vin de palme, fruits sauvages, miel, plantes médicinales, bois de chauffe et huîtres de mangrove ramassées à marée basse, surtout par les femmes. Ces produits complètent l’alimentation et apportent des revenus, mais ils dépendent de la préservation des forêts et de la mangrove."
+          ],
+          "tableau": {
+            "titre": "Activités et zones",
+            "headers": [
+              "Activité",
+              "Produits",
+              "Zone principale"
+            ],
+            "rows": [
+              [
+                "Riziculture",
+                "riz de bas-fonds et de mangrove",
+                "Basse-Casamance"
+              ],
+              [
+                "Cultures de plateau",
+                "arachide, maïs, mil, coton",
+                "Moyenne et Haute-Casamance"
+              ],
+              [
+                "Arboriculture",
+                "mangue, agrumes, noix de cajou",
+                "toute la région"
+              ],
+              [
+                "Cueillette",
+                "huile de palme, miel, huîtres",
+                "forêts et mangrove"
+              ],
+              [
+                "Élevage",
+                "bovins Ndama, moutons, volailles",
+                "Haute-Casamance"
+              ],
+              [
+                "Pêche",
+                "poissons, crevettes, huîtres",
+                "Basse-Casamance et littoral"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "L’élevage, la pêche et le tourisme",
+          "contenu": [
+            "Dans la région vivent des bovins de race **Ndama**, de petite taille et résistants à la maladie transmise par la mouche tsé-tsé, très fréquente en zone humide. L’élevage est aussi pratiqué avec des moutons, des chèvres et des volailles. La **pêche** se pratique dans les bolongs, le fleuve et sur la côte, avec des pirogues. Le poisson est fumé, séché ou vendu frais sur les marchés.",
+            "Le **tourisme** est une ressource importante autour de **Cap Skirring** et d’Oussouye : plages, hôtels, campements villageois, visites des villages diolas et de la mangrove. Il crée des emplois pour les guides, les cuisinières, les chauffeurs et les artisans, et apporte des revenus aux villages."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les aménagements modernes",
+      "introduction": [
+        "Pour mieux utiliser les terres et protéger les récoltes, l’État et les villages ont réalisé des aménagements, notamment contre le sel."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les barrages et digues anti-sel",
+          "contenu": [
+            "Les sécheresses des années 1970 et 1980 ont fait remonter l’eau salée loin dans les bolongs, ce qui a salé et acidifié de nombreuses rizières. Pour les reconquérir, on a construit des **digues** et des **barrages anti-sel**, comme ceux de **Guidel**, d’**Affiniam** et de **Bignona**. Ces ouvrages arrêtent l’eau de mer à marée haute et retiennent l’eau douce des pluies.",
+            "Pourquoi le sel est-il un danger ? Quand l’eau de mer entre dans une rizière, les plants de riz meurent, car ils ne supportent pas le sel. Après la saison, l’eau s’évapore, le sel reste en surface et le sol devient un tanne stérile. Il faut alors des années de pluies et de lessivage pour retrouver une terre cultivable, d’où l’importance de bloquer la marée à temps.",
+            "Un barrage anti-sel comporte des **vannes** que l’on ouvre ou ferme selon la marée et la pluie. En saison des pluies, on les ouvre pour évacuer le trop-plein d’eau. En saison sèche, on les ferme pour garder l’eau douce et empêcher le sel de remonter. Les terres protégées peuvent de nouveau être cultivées en riz."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "D’autres aménagements",
+          "contenu": [
+            "On a aussi aménagé des **bas-fonds** avec des petites diguettes qui retiennent l’eau de pluie, ouvert des **pistes rurales** pour sortir les récoltes, installé des **forages** et des puits pour l’eau potable, et créé des **centres de transformation** de mangues et de noix de cajou. Des associations et des projets forment les producteurs aux bonnes pratiques et aident à stocker et à vendre les récoltes.",
+            "Ces aménagements demandent un entretien régulier et une bonne entente entre villages, car l’eau d’un barrage profite à plusieurs communautés. Quand un ouvrage n’est pas entretenu, il se dégrade vite et les terres sont perdues de nouveau."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une production de riz",
+              "enonce": "Un barrage anti-sel protège 120 hectares de rizières. Avec un rendement de 2,5 tonnes par hectare, quelle est la production ? Quelle quantité est consommée si les familles gardent 60 % pour elles ?",
+              "etapes": [
+                "Production : $120 \\times 2{,}5 = 300$ tonnes.",
+                "Part gardée : $300 \\times 0{,}6 = 180$ tonnes ; part vendue : $300 - 180 = 120$ tonnes."
+              ],
+              "conclusion": "La production est de 300 tonnes de riz, dont 180 tonnes consommées par les familles et 120 tonnes vendues."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Forces et limites",
+          "contenu": [
+            "Les aménagements ont permis de reconquérir des terres, de stabiliser la production de riz et de créer des revenus. Mais ils coûtent cher, doivent être entretenus et peuvent modifier la vie des poissons et de la mangrove si l’eau ne circule plus librement. Il faut donc choisir les sites avec soin et associer les habitants.",
+            "Pour étudier une activité, retiens la méthode suivante : où se pratique-t-elle, avec quels moyens, pour quel marché, et quels problèmes rencontre-t-elle ? Elle s’applique au riz, à la noix de cajou, à la pêche comme au tourisme."
+          ],
+          "attention": "Méthode et pièges fréquents : décris toujours une activité avec sa zone, ses produits, ses acteurs et ses limites. Ne confonds pas cultures de bas-fond (le riz) et cultures de plateau (l’arachide, le mil, le coton), ni barrage anti-sel (qui arrête l’eau salée) et barrage de retenue d’eau douce. Pour une production, multiplie la surface par le rendement et écris l’unité (tonnes)."
+        }
+      ],
+      "schema_ids": [
+        "6g-32-antisel"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Activités et zones",
+      "enonce": "Associe : a) riziculture ; b) coton ; c) tourisme balnéaire. Zones : 1) Haute-Casamance ; 2) Basse-Casamance (bas-fonds) ; 3) Cap Skirring.",
+      "corrige_etapes": [
+        "a) Riziculture : zone 2, les bas-fonds et la mangrove de la Basse-Casamance.",
+        "b) Coton : zone 1, la Haute-Casamance, plus sèche, qui convient aux cultures de plateau.",
+        "c) Tourisme balnéaire : zone 3, Cap Skirring et ses plages."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le rôle d’un barrage anti-sel",
+      "enonce": "Explique en deux phrases à quoi sert un barrage anti-sel et à quel moment on ferme les vannes.",
+      "corrige_etapes": [
+        "Un barrage anti-sel arrête l’eau salée de la marée et retient l’eau douce de la pluie pour protéger les rizières.",
+        "On ferme les vannes en saison sèche pour garder l’eau douce et empêcher le sel de remonter, et on les ouvre en saison des pluies pour évacuer le trop-plein."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le riz est cultivé surtout sur les plateaux secs. b) Les vaches Ndama résistent à la mouche tsé-tsé. c) L’anacardier produit la noix de cajou.",
+      "corrige_etapes": [
+        "a) Faux : le riz se cultive surtout dans les bas-fonds et la mangrove.",
+        "b) Vrai : cette race est adaptée aux zones humides où vit la mouche tsé-tsé.",
+        "c) Vrai : la noix de cajou est le fruit de l’anacardier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Production et revenu",
+      "enonce": "Une coopérative cultive 80 hectares de rizières avec un rendement de 3 tonnes par hectare. 1) Calcule la production. 2) Elle vend 40 % à 250 000 FCFA la tonne : quel revenu ? 3) Combien de riz reste aux familles ?",
+      "corrige_etapes": [
+        "1) $80 \\times 3 = 240$ tonnes.",
+        "2) $240 \\times 0{,}4 = 96$ tonnes vendues ; $96 \\times 250\\,000 = 24\\,000\\,000$ FCFA.",
+        "3) $240 - 96 = 144$ tonnes de riz restent aux familles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer deux situations",
+      "enonce": "Avant le barrage, une rizière de 50 hectares donnait 1 tonne par hectare à cause du sel. Après le barrage, elle donne 2,4 tonnes par hectare. 1) Calcule les deux productions. 2) De combien a-t-elle augmenté en pourcentage ?",
+      "corrige_etapes": [
+        "1) Avant : $50 \\times 1 = 50$ tonnes. Après : $50 \\times 2{,}4 = 120$ tonnes.",
+        "2) Hausse : $\\dfrac{120 - 50}{50} = 1{,}4$, soit 140 %. Le barrage a plus que doublé la production."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : activités et aménagements de la Casamance",
+      "enonce": "Sujet : a) Cite quatre activités de la Casamance. b) Explique le fonctionnement d’un barrage anti-sel. c) Pourquoi la noix de cajou est-elle importante ? d) Donne une limite des aménagements.",
+      "corrige_etapes": [
+        "a) La riziculture, l’arboriculture, la pêche et le tourisme (ou l’élevage et la cueillette).",
+        "b) Il arrête l’eau salée à marée haute et retient l’eau douce, grâce à des vannes qu’on ouvre ou ferme selon la saison.",
+        "c) C’est un produit de vente, utile aux revenus des familles et à l’exportation.",
+        "d) Ils coûtent cher et doivent être entretenus, sinon ils se dégradent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La culture traditionnelle principale en Basse-Casamance est :",
+      "options": [
+        "le riz",
+        "le blé",
+        "les dattes",
+        "le thé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans les bas-fonds et la mangrove."
+    },
+    {
+      "question": "Quelle culture est typique des plateaux ?",
+      "options": [
+        "L’arachide",
+        "Le riz inondé",
+        "La mangrove",
+        "Le sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme le mil et le maïs."
+    },
+    {
+      "question": "Le coton est surtout cultivé en :",
+      "options": [
+        "Haute-Casamance",
+        "Basse-Casamance",
+        "Mauritanie",
+        "Gambie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Kolda."
+    },
+    {
+      "question": "Les bovins Ndama sont réputés :",
+      "options": [
+        "résistants à la mouche tsé-tsé",
+        "très grands",
+        "sans cornes",
+        "sauvages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils vivent en zone humide."
+    },
+    {
+      "question": "La noix de cajou vient :",
+      "options": [
+        "de l’anacardier",
+        "du palmier",
+        "du baobab",
+        "du coton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une grande production en Casamance."
+    },
+    {
+      "question": "La cueillette comprend :",
+      "options": [
+        "l’huile de palme et les huîtres de mangrove",
+        "les automobiles",
+        "le pétrole",
+        "l’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout pratiquée par les femmes."
+    },
+    {
+      "question": "Le tourisme est important autour de :",
+      "options": [
+        "Cap Skirring",
+        "Matam",
+        "Podor",
+        "Linguère"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plages, hôtels et campements villageois."
+    },
+    {
+      "question": "Un barrage anti-sel :",
+      "options": [
+        "arrête l’eau salée de la marée",
+        "produit du sel",
+        "transforme le riz",
+        "arrose le désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il protège les rizières."
+    },
+    {
+      "question": "Les vannes du barrage servent à :",
+      "options": [
+        "régler le niveau de l’eau",
+        "pêcher",
+        "vendre le riz",
+        "fabriquer du sucre"
+      ],
+      "correctIndex": 0,
+      "explanation": "On les ouvre ou on les ferme."
+    },
+    {
+      "question": "Le barrage de Guidel est situé en :",
+      "options": [
+        "Basse-Casamance",
+        "Haute-Casamance",
+        "Mauritanie",
+        "Gambie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme ceux d’Affiniam et de Bignona."
+    },
+    {
+      "question": "Production = :",
+      "options": [
+        "surface × rendement",
+        "surface + rendement",
+        "surface ÷ rendement",
+        "rendement − surface"
+      ],
+      "correctIndex": 0,
+      "explanation": "On obtient des tonnes."
+    }
+  ],
+  "fiche_memo": [
+    "Riz de bas-fonds et de mangrove : culture principale de la Basse-Casamance, surtout des femmes.",
+    "Plateaux : arachide, mil, maïs, coton (Haute-Casamance).",
+    "Arboriculture : mangues, agrumes, noix de cajou ; cueillette : huile de palme, miel, huîtres.",
+    "Élevage Ndama (résistant à la tsé-tsé) ; pêche dans les bolongs ; tourisme à Cap Skirring.",
+    "Barrages anti-sel (Guidel, Affiniam, Bignona) : arrêter le sel, retenir l’eau douce, récupérer des rizières.",
+    "Production = surface × rendement."
+  ],
+  "lexique": [
+    {
+      "terme": "Rizière de mangrove",
+      "definition": "Rizière protégée par une digue près de la mangrove."
+    },
+    {
+      "terme": "Anacardier",
+      "definition": "Arbre qui donne la noix de cajou."
+    },
+    {
+      "terme": "Barrage anti-sel",
+      "definition": "Ouvrage qui arrête l’eau de mer et retient l’eau douce."
+    },
+    {
+      "terme": "Vanne",
+      "definition": "Porte que l’on ouvre ou ferme pour régler l’eau."
+    },
+    {
+      "terme": "Rendement",
+      "definition": "Production par hectare."
+    },
+    {
+      "terme": "Cueillette",
+      "definition": "Récolte de produits naturels sans les planter."
+    },
+    {
+      "terme": "Ndama",
+      "definition": "Race de bovins résistante à la mouche tsé-tsé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Culture",
+      "front": "Quelle est la culture traditionnelle des bas-fonds ?",
+      "back": "Le riz."
+    },
+    {
+      "tag": "Arbre",
+      "front": "Que produit l’anacardier ?",
+      "back": "La noix de cajou."
+    },
+    {
+      "tag": "Élevage",
+      "front": "Pourquoi les bovins Ndama ?",
+      "back": "Ils résistent à la mouche tsé-tsé."
+    },
+    {
+      "tag": "Tourisme",
+      "front": "Où se concentre le tourisme balnéaire ?",
+      "back": "À Cap Skirring et Oussouye."
+    },
+    {
+      "tag": "Ouvrage",
+      "front": "À quoi sert un barrage anti-sel ?",
+      "back": "À arrêter l’eau salée et retenir l’eau douce."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment trouver la production ?",
+      "back": "Surface multipliée par rendement."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : La Casamance",
+  "resume_court": "Présenter les activités économiques de la Casamance : riziculture de bas-fonds et de mangrove, cultures de plateau, arboriculture (mangue, anacarde), cueillette, élevage, pêche et tourisme ; expliquer le rôle des digues et des barrages anti-sel et calculer une production à partir d’un rendement.",
+  "schemas": [
+    {
+      "id": "6g-32-antisel",
+      "titre": "Le principe d’un barrage anti-sel",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d’un barrage anti-sel : l’eau salée de la marée venant du bolong est arrêtée par le barrage ; en amont les eaux douces des pluies remplissent la rizière protégée ; en aval la mangrove\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un barrage anti-sel protège la rizière</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aval : bolong salé</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la marée apporte l’eau de mer</text><text x=\"115\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mangrove sur les rives</text><text x=\"115\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sel : NaCl</text>\n  <rect x=\"250\" y=\"50\" width=\"40\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"270\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\" transform=\"rotate(-90 270 112)\">barrage</text>\n  <rect x=\"330\" y=\"50\" width=\"370\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"515\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Amont : rizière protégée</text><text x=\"515\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau douce des pluies retenue</text><text x=\"515\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz repiqué dans la vase</text><text x=\"515\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vannes pour régler le niveau</text><text x=\"515\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">terres récupérées pour la culture</text>\n  <line x1=\"40\" y1=\"220\" x2=\"231\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"231,212 245,220 231,228\" fill=\"#0F172A\"/><text x=\"140\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marée salée bloquée</text>\n  <text x=\"515\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau douce des pluies gardée derrière le barrage</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Résultat : moins de sel dans les sols, plus de riz, et des terres reconquises</text><text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mais il faut entretenir les vannes et gérer l’eau avec les villages voisins</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "En aval, la marée amène l’eau salée dans le bolong."
+        },
+        {
+          "num": 2,
+          "label": "Le barrage et ses vannes arrêtent le sel et retiennent l’eau douce."
+        },
+        {
+          "num": 3,
+          "label": "En amont, la rizière protégée peut être cultivée et donne du riz."
+        }
+      ]
+    }
+  ]
+}

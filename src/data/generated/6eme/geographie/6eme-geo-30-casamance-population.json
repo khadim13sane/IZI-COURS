@@ -1,0 +1,470 @@
+{
+  "id": "6eme-geo-30-casamance-population",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 30,
+  "titre_chapitre": "La population",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les principaux groupes de population et où ils vivent.",
+    "Décrire l’habitat et les traditions de la Casamance.",
+    "Expliquer les mouvements de population.",
+    "Calculer et interpréter une densité."
+  ],
+  "prerequis": [
+    "Connaître la situation de la Casamance.",
+    "Savoir calculer une densité."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel groupe est majoritaire en Basse-Casamance ?",
+      "options": [
+        "Les Diolas",
+        "Les Maures",
+        "Les Toucouleurs",
+        "Les Berbères"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils sont nombreux autour de Ziguinchor et d’Oussouye."
+    },
+    {
+      "question": "Quel groupe est très présent en Haute-Casamance ?",
+      "options": [
+        "Les Peuls",
+        "Les Diolas uniquement",
+        "Les Maures",
+        "Les Touaregs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Kolda et Vélingara."
+    },
+    {
+      "question": "La densité de population est :",
+      "options": [
+        "le nombre d’habitants par km²",
+        "la taille d’un village",
+        "l’âge moyen",
+        "le revenu moyen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Habitants ÷ superficie."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un peuplement très varié",
+      "introduction": [
+        "La Casamance est connue pour la diversité de ses habitants. Plusieurs peuples y vivent côte à côte, avec leurs langues, leurs traditions et leurs façons de cultiver la terre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les principaux groupes",
+          "contenu": [
+            "En **Basse-Casamance**, autour de Ziguinchor, d’Oussouye et de Bignona, vivent surtout les **Diolas**, agriculteurs de riz et de palmiers. On y trouve aussi des **Balantes**, des **Manjaques**, des **Mancagnes** et des **Bainouks**, dont des familles sont installées de part et d’autre de la frontière avec la Guinée-Bissau. En **Moyenne-Casamance**, autour de Sédhiou, les **Mandingues** sont nombreux, à côté de Diolas et de Peuls.",
+            "En **Haute-Casamance**, autour de Kolda et de Vélingara, dominent les **Peuls**, éleveurs et agriculteurs, appelés Peuls du Fouladou, avec des Mandingues et des Diakhankés. Dans toutes les villes, on rencontre aussi des Wolofs, des Sérères, des Soninkés et des commerçants venus de tout le pays. Aucun groupe n’occupe seul la région."
+          ],
+          "tableau": {
+            "titre": "Les groupes et leurs zones",
+            "headers": [
+              "Groupe",
+              "Zone principale",
+              "Activités"
+            ],
+            "rows": [
+              [
+                "Diolas",
+                "Basse-Casamance",
+                "riziculture, palmier, pêche"
+              ],
+              [
+                "Balantes, Manjaques, Bainouks",
+                "Basse et Moyenne-Casamance",
+                "riz, élevage, arboriculture"
+              ],
+              [
+                "Mandingues",
+                "Moyenne-Casamance",
+                "riz, arachide, commerce"
+              ],
+              [
+                "Peuls",
+                "Haute-Casamance",
+                "élevage, coton, maïs"
+              ],
+              [
+                "Wolofs et autres",
+                "villes de la région",
+                "commerce, administration"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Langues, religions et traditions",
+          "contenu": [
+            "On parle en Casamance le diola, le mandingue, le pulaar, le balante, le wolof, qui sert de langue commune, et le français, langue officielle. Dans les villes proches de la Guinée-Bissau, on entend aussi le créole portugais. La plupart des habitants sont musulmans, d’autres sont chrétiens, et certains pratiquent des croyances traditionnelles. Dans une même famille, il arrive que l’on trouve plusieurs religions, qui se respectent.",
+            "Les traditions sont riches : cases à **impluvium** de Basse-Casamance, qui récoltent l’eau de pluie dans une cour intérieure, **bois sacrés** où se déroulent des cérémonies, rites d’initiation, lutte traditionnelle, danses, chants et masques. Cette culture attire de nombreux visiteurs et fait partie du patrimoine du Sénégal."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les villages et les concessions",
+          "contenu": [
+            "Les villages de la Basse-Casamance sont souvent **groupés**, avec des quartiers organisés autour de familles, entourés de rizières, de palmeraies et de forêts. Dans la forêt, certains hameaux sont presque cachés. En Haute-Casamance, les villages sont plus étendus, avec de grandes **concessions** familiales, des enclos pour le bétail et des champs autour.",
+            "La vie de village suit le rythme des saisons. Pendant l’hivernage, les femmes repiquent le riz dans les bas-fonds pendant que les hommes préparent les champs de plateau ; en saison sèche, on récolte les fruits, on fabrique l’huile de palme, on répare les maisons et on organise les cérémonies. Chaque famille participe, et les enfants apprennent très tôt les gestes de la culture et de la pêche.",
+            "Les matériaux varient selon les ressources : briques de terre, toits de chaume ou de tôle, parfois ciment dans les villes. L’eau vient de puits, de forages ou de pompes. Les marchés hebdomadaires, appelés loumas dans d’autres régions, réunissent les habitants de plusieurs villages et font circuler produits et nouvelles."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-30-peuples"
+      ]
+    },
+    {
+      "titre": "Répartition, densité et mouvements",
+      "introduction": [
+        "La population se répartit de façon inégale entre le littoral, les rives des bolongs, les villes et les zones plus sèches de l’intérieur. Elle bouge aussi beaucoup, pour étudier, travailler ou fuir l’insécurité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Où les gens vivent-ils ?",
+          "contenu": [
+            "La population est plus dense en Basse-Casamance, où les pluies, les rizières et les palmeraies nourrissent beaucoup de familles, et dans les villes, comme Ziguinchor, Bignona, Kolda et Sédhiou. Elle est moins dense dans les forêts de l’intérieur et dans certaines zones de Haute-Casamance, où les villages sont plus éloignés.",
+            "La région est jeune : une grande partie des habitants a moins de vingt ans. Cela signifie beaucoup d’enfants à scolariser et de jeunes à qui il faut offrir des emplois. Le nombre d’habitants augmente chaque année, ce qui demande davantage d’écoles, de centres de santé, de logements et de terres cultivables."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "Un département de 4 800 km² compte 360 000 habitants. Quelle est sa densité de population ?",
+              "etapes": [
+                "On divise le nombre d’habitants par la superficie : $\\dfrac{360\\,000}{4\\,800} = 75$.",
+                "On écrit l’unité : habitants par kilomètre carré."
+              ],
+              "conclusion": "La densité est de 75 habitants par km². Pour dire si elle est forte ou faible, on la compare à la moyenne du pays ou d’une autre région."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les migrations",
+          "contenu": [
+            "Beaucoup de jeunes quittent leur village pour étudier à Ziguinchor, à l’université Assane Seck, ou pour chercher du travail à Dakar, à Thiès ou à l’étranger. Des migrations saisonnières ont lieu aussi : on part en saison sèche, quand les travaux des champs sont terminés, et on revient avant les premières pluies.",
+            "Le conflit qui touche une partie de la Casamance depuis 1982 a aussi obligé des familles à quitter leurs villages, parfois pour Ziguinchor, la Gambie ou la Guinée-Bissau. Certaines sont revenues depuis l’amélioration de la sécurité. Ces départs et ces retours ont modifié la répartition des habitants et la vie dans les villages."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Une diversité qui fait la force de la région",
+          "contenu": [
+            "La cohabitation des communautés est une richesse : on se marie entre groupes, on partage des fêtes, on se rend visite et on utilise des plantes ou des savoir-faire différents. Les familles s’appuient sur les liens de **parenté à plaisanterie** et sur les anciens pour régler les conflits. La Casamance rappelle ainsi que le Sénégal est une nation de plusieurs cultures unies par la même citoyenneté.",
+            "Pour ton étude, retiens qu’un groupe ne se définit pas seulement par sa langue : il se définit aussi par ses activités, son habitat et ses traditions, qui dépendent du milieu où il vit."
+          ],
+          "attention": "Méthode et pièges fréquents : pour présenter la population, associe toujours un groupe à une zone et à une activité (par exemple Diolas, Basse-Casamance, riz). Ne confonds pas ethnie (un groupe culturel) et région administrative, ni densité (habitants par km²) et population totale. Pour une densité, divise le nombre d’habitants par la superficie et écris l’unité. Évite de parler d’un groupe en bloc : les familles d’une même communauté ont des métiers et des religions variés."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer groupe et zone",
+      "enonce": "Associe : a) Diolas ; b) Mandingues ; c) Peuls du Fouladou. Zones : 1) Haute-Casamance ; 2) Basse-Casamance ; 3) Moyenne-Casamance.",
+      "corrige_etapes": [
+        "a) Diolas : zone 2, la Basse-Casamance, où ils cultivent le riz et le palmier.",
+        "b) Mandingues : zone 3, la Moyenne-Casamance, autour de Sédhiou.",
+        "c) Peuls du Fouladou : zone 1, la Haute-Casamance, autour de Kolda et de Vélingara."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Habitat et traditions",
+      "enonce": "Explique ce qu’est une case à impluvium et à quoi sert un bois sacré.",
+      "corrige_etapes": [
+        "Une case à impluvium est une maison de Basse-Casamance dont le toit recueille l’eau de pluie dans une cour intérieure.",
+        "Un bois sacré est une petite forêt protégée où se déroulent des cérémonies et des rites, et où l’on ne coupe pas les arbres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Il n’y a qu’un seul groupe en Casamance. b) Le wolof sert de langue commune. c) La région est plutôt jeune.",
+      "corrige_etapes": [
+        "a) Faux : plusieurs peuples y vivent, dont les Diolas, les Mandingues et les Peuls.",
+        "b) Vrai : on l’utilise dans les villes et les marchés entre groupes différents.",
+        "c) Vrai : beaucoup d’habitants ont moins de vingt ans, d’où des besoins en écoles et en emplois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer et comparer des densités",
+      "enonce": "Le département A a 5 500 km² et 275 000 habitants. Le département B a 8 000 km² et 240 000 habitants. 1) Calcule la densité de A et de B. 2) Lequel est le plus densément peuplé ? 3) Propose une raison de cette différence.",
+      "corrige_etapes": [
+        "1) $\\dfrac{275\\,000}{5\\,500} = 50$ hab./km² pour A ; $\\dfrac{240\\,000}{8\\,000} = 30$ hab./km² pour B.",
+        "2) Le département A est plus densément peuplé que B.",
+        "3) Le département A peut avoir plus de rizières, de villes et de marchés qui attirent les habitants, tandis que B a davantage de forêts et de savanes peu peuplées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Étudier une migration",
+      "enonce": "Un village de 800 habitants voit partir 120 jeunes vers Ziguinchor et Dakar. 1) Quel pourcentage de la population cela représente-t-il ? 2) Cite deux conséquences pour le village et deux pour la ville d’accueil.",
+      "corrige_etapes": [
+        "1) $\\dfrac{120}{800} = 0{,}15$, soit 15 % de la population.",
+        "2) Pour le village : moins de bras pour les champs et plus d’argent envoyé par les migrants. Pour la ville : plus de logements, de transports et d’emplois à trouver, mais aussi plus de main-d’œuvre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la population de la Casamance",
+      "enonce": "Sujet : a) Cite quatre groupes de population de la Casamance. b) Où vivent les Peuls ? c) Pourquoi dit-on que la région est diverse ? d) Donne deux raisons des migrations.",
+      "corrige_etapes": [
+        "a) Les Diolas, les Mandingues, les Peuls et les Balantes (ou les Manjaques, les Bainouks).",
+        "b) Les Peuls vivent surtout en Haute-Casamance, autour de Kolda et de Vélingara, où ils pratiquent l’élevage.",
+        "c) Parce que plusieurs peuples avec des langues, des religions et des traditions différentes y vivent ensemble.",
+        "d) Les études et la recherche de travail, et aussi l’insécurité dans certaines zones."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel groupe est majoritaire en Basse-Casamance ?",
+      "options": [
+        "Les Diolas",
+        "Les Maures",
+        "Les Touaregs",
+        "Les Berbères"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils vivent autour de Ziguinchor et d’Oussouye."
+    },
+    {
+      "question": "Quel groupe est très présent à Kolda et Vélingara ?",
+      "options": [
+        "Les Peuls",
+        "Les Diolas uniquement",
+        "Les Maures",
+        "Les Touaregs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peuls du Fouladou."
+    },
+    {
+      "question": "Les Mandingues sont nombreux en :",
+      "options": [
+        "Moyenne-Casamance",
+        "Mauritanie",
+        "Gambie du nord uniquement",
+        "Haute-Normandie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Sédhiou."
+    },
+    {
+      "question": "La langue commune entre groupes est souvent :",
+      "options": [
+        "le wolof",
+        "l’arabe",
+        "le latin",
+        "l’anglais"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’utilise aux marchés."
+    },
+    {
+      "question": "Une case à impluvium sert à :",
+      "options": [
+        "recueillir l’eau de pluie dans une cour",
+        "garder des chameaux",
+        "fabriquer du sel",
+        "sécher le poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "On la trouve en Basse-Casamance."
+    },
+    {
+      "question": "Un bois sacré est :",
+      "options": [
+        "une forêt protégée pour des rites",
+        "une scierie",
+        "un marché",
+        "un stade"
+      ],
+      "correctIndex": 0,
+      "explanation": "On n’y coupe pas les arbres."
+    },
+    {
+      "question": "La densité de population se calcule :",
+      "options": [
+        "habitants ÷ superficie",
+        "superficie ÷ habitants",
+        "habitants × superficie",
+        "habitants − superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle s’exprime en hab./km²."
+    },
+    {
+      "question": "La population de la Casamance est plutôt :",
+      "options": [
+        "jeune",
+        "très âgée",
+        "inexistante",
+        "uniquement urbaine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup d’habitants ont moins de vingt ans."
+    },
+    {
+      "question": "L’université Assane Seck se trouve à :",
+      "options": [
+        "Ziguinchor",
+        "Saint-Louis",
+        "Matam",
+        "Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle accueille de nombreux étudiants."
+    },
+    {
+      "question": "Les migrations saisonnières ont lieu surtout :",
+      "options": [
+        "en saison sèche",
+        "pendant les semis",
+        "en pleine récolte",
+        "pendant la pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les travaux des champs sont terminés."
+    },
+    {
+      "question": "La diversité des peuples de la Casamance est :",
+      "options": [
+        "une richesse culturelle",
+        "un obstacle impossible",
+        "une invention",
+        "inexistante"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle enrichit le Sénégal."
+    }
+  ],
+  "fiche_memo": [
+    "Basse-Casamance : Diolas surtout, avec Balantes, Manjaques, Bainouks et Mancagnes.",
+    "Moyenne-Casamance : Mandingues nombreux, avec des Diolas et des Peuls.",
+    "Haute-Casamance : Peuls du Fouladou, Mandingues, Diakhankés.",
+    "Langues : diola, mandingue, pulaar, wolof, français ; religions : islam, christianisme, croyances traditionnelles.",
+    "Habitat : cases à impluvium, villages groupés, grandes concessions ; traditions : bois sacrés, initiation, lutte.",
+    "Densité = nombre d’habitants ÷ superficie (hab./km²)."
+  ],
+  "lexique": [
+    {
+      "terme": "Diolas",
+      "definition": "Peuple majoritaire de la Basse-Casamance."
+    },
+    {
+      "terme": "Fouladou",
+      "definition": "Zone de la Haute-Casamance où vivent surtout des Peuls."
+    },
+    {
+      "terme": "Impluvium",
+      "definition": "Cour intérieure qui recueille l’eau de pluie."
+    },
+    {
+      "terme": "Bois sacré",
+      "definition": "Forêt protégée où se déroulent des rites."
+    },
+    {
+      "terme": "Densité",
+      "definition": "Nombre d’habitants par kilomètre carré."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Ensemble d’habitations d’une même famille."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement de population d’un lieu vers un autre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Peuple",
+      "front": "Qui vit en Basse-Casamance ?",
+      "back": "Surtout les Diolas, avec Balantes, Manjaques et Bainouks."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Qui vit en Haute-Casamance ?",
+      "back": "Surtout les Peuls du Fouladou et des Mandingues."
+    },
+    {
+      "tag": "Langue",
+      "front": "Quelle langue sert de lien ?",
+      "back": "Le wolof, avec le français comme langue officielle."
+    },
+    {
+      "tag": "Habitat",
+      "front": "Que sont les cases à impluvium ?",
+      "back": "Des maisons qui recueillent l’eau de pluie dans une cour."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on la densité ?",
+      "back": "Nombre d’habitants divisé par la superficie en km²."
+    },
+    {
+      "tag": "Migration",
+      "front": "Pourquoi partent les jeunes ?",
+      "back": "Pour étudier, travailler ou par insécurité."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : La Casamance",
+  "resume_court": "Présenter la population de la Casamance : sa diversité (Diolas, Balantes, Manjaques, Bainouks, Mandingues, Peuls et autres), ses langues et ses religions, ses villages et son habitat, la répartition et la densité, et les migrations vers les villes, dont Dakar.",
+  "schemas": [
+    {
+      "id": "6g-30-peuples",
+      "titre": "Les groupes de population de la Casamance",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des peuples de la Casamance : Diolas, Balantes, Manjaques et Bainouks surtout à l’ouest et au sud-ouest, Mandingues au centre, Peuls à l’est, avec des Wolofs et d’autres groupes dans les villes ; cohabitation et échanges\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les groupes de population de la Casamance</text>\n  <rect x=\"20\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Basse-Casamance</text><text x=\"120\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diolas (majoritaires)</text><text x=\"120\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Balantes, Manjaques</text><text x=\"120\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bainouks, Mancagnes</text><text x=\"120\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">riz, palmier, pêche</text><text x=\"120\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">cases à impluvium</text><text x=\"120\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">bois sacrés</text>\n  <rect x=\"260\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Moyenne-Casamance</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mandingues (majoritaires)</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diolas, Peuls</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Balantes</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">riz, vergers, commerce</text><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">griots, tradition orale</text>\n  <rect x=\"500\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Haute-Casamance</text><text x=\"600\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Peuls du Fouladou</text><text x=\"600\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mandingues, Diakhankés</text><text x=\"600\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Wolofs (commerce)</text><text x=\"600\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">élevage, coton, maïs</text><text x=\"600\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">grandes concessions</text>\n  <rect x=\"20\" y=\"226\" width=\"680\" height=\"88\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une région de cohabitation</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">langues : diola, mandingue, pulaar, wolof, créole, français</text><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">religions : islam, christianisme et croyances traditionnelles</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mariages, marchés et fêtes qui réunissent les communautés</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les Diolas dominent la Basse-Casamance, avec des Balantes, Manjaques et Bainouks."
+        },
+        {
+          "num": 2,
+          "label": "Les Mandingues sont nombreux en Moyenne-Casamance et les Peuls en Haute-Casamance."
+        },
+        {
+          "num": 3,
+          "label": "Les langues, les religions et les traditions se côtoient et s’enrichissent."
+        }
+      ]
+    }
+  ]
+}

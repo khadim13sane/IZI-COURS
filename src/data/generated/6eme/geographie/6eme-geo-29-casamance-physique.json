@@ -1,0 +1,470 @@
+{
+  "id": "6eme-geo-29-casamance-physique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 29,
+  "titre_chapitre": "Les conditions physiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire le relief et le climat de la Casamance.",
+    "Expliquer ce qu’est un bolong et le rôle de la mangrove.",
+    "Distinguer la végétation de la Basse et de la Haute-Casamance.",
+    "Lire un diagramme de pluies et calculer un total."
+  ],
+  "prerequis": [
+    "Connaître la situation de la Casamance.",
+    "Savoir lire un tableau de données."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La Casamance reçoit des pluies :",
+      "options": [
+        "abondantes",
+        "très rares",
+        "inexistantes",
+        "seulement en hiver"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la région la plus arrosée du pays."
+    },
+    {
+      "question": "Un bolong est :",
+      "options": [
+        "un bras de mer bordé de mangrove",
+        "une montagne",
+        "un désert",
+        "un lac salé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il découpe l’estuaire."
+    },
+    {
+      "question": "Les palétuviers forment :",
+      "options": [
+        "la mangrove",
+        "la savane",
+        "le désert",
+        "une steppe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils poussent dans l’eau salée."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un relief plat et un climat humide",
+      "introduction": [
+        "La Casamance est la région la plus verte du Sénégal. Cette image vient de deux faits : un relief très plat, où l’eau stagne et pénètre loin dans les terres, et un climat qui apporte beaucoup de pluie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un relief de plaine",
+          "contenu": [
+            "Le relief de la Casamance est une vaste **plaine**, presque sans pente. Les altitudes dépassent rarement quelques dizaines de mètres, et les terres les plus hautes se trouvent à l’est, vers Kolda et Vélingara. Cette platitude fait que le fleuve Casamance coule très lentement et que la marée remonte très loin vers l’intérieur, jusqu’à plus de 150 km de l’embouchure.",
+            "On distingue les **plateaux**, où l’eau s’infiltre et où poussent les forêts, les **versants**, les **bas-fonds**, où l’eau de pluie s’accumule et où l’on cultive le riz, et les zones de bord de fleuve, inondées par la marée. Chaque niveau du relief a donc son usage."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un climat de plus en plus humide vers l’ouest",
+          "contenu": [
+            "Le climat est tropical, avec une longue **saison des pluies**, de mai ou juin à octobre ou novembre, et une saison sèche. Mais les pluies sont bien plus abondantes qu’au nord du pays. En Basse-Casamance, le climat est de type **subguinéen** : il tombe plus de 1 200 mm d’eau par an, parfois jusqu’à 1 500 mm. En Haute-Casamance, le climat est de type **soudanien** : les pluies diminuent et se rapprochent de 1 000 mm.",
+            "Les températures restent chaudes toute l’année, mais l’air est plus humide qu’ailleurs. En saison sèche, souffle l’**harmattan**, un vent chaud et sec venu du nord-est, qui dessèche la végétation. Les pluies sont toutefois moins régulières qu’autrefois : depuis les grandes sécheresses des années 1970 et 1980, certaines années sont déficitaires, ce qui a des conséquences sur les rizières."
+          ],
+          "tableau": {
+            "titre": "Pluies annuelles et climat",
+            "headers": [
+              "Zone",
+              "Pluie annuelle",
+              "Climat",
+              "Saison des pluies"
+            ],
+            "rows": [
+              [
+                "Basse-Casamance",
+                "1 200 à 1 500 mm",
+                "subguinéen",
+                "5 à 6 mois"
+              ],
+              [
+                "Moyenne-Casamance",
+                "1 000 à 1 300 mm",
+                "de transition",
+                "5 mois"
+              ],
+              [
+                "Haute-Casamance",
+                "environ 1 000 mm",
+                "soudanien",
+                "4 à 5 mois"
+              ],
+              [
+                "Nord du Sénégal (comparaison)",
+                "moins de 400 mm",
+                "sahélien",
+                "3 mois"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Lire des données de pluie",
+          "contenu": [
+            "Pour décrire un climat, on utilise un tableau ou un diagramme de pluies. On lit les mois de la saison des pluies, on repère le mois le plus arrosé et on calcule le **total annuel**. On compare ensuite avec une autre région pour montrer les différences.",
+            "En Casamance, le mois d’août est le plus arrosé, souvent plus de 400 mm à lui seul en Basse-Casamance. Ces pluies concentrées en peu de mois peuvent provoquer des inondations dans les bas-fonds, mais elles remplissent les rizières et les nappes d’eau douce."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un total de pluies",
+              "enonce": "Une station de Ziguinchor note, en millimètres : juin 150, juillet 330, août 440, septembre 360, octobre 140, autres mois 20 au total. Quel est le total annuel ? Quelle part de l’année tombe en juillet, août et septembre ?",
+              "etapes": [
+                "Total : $150 + 330 + 440 + 360 + 140 + 20 = 1\\,440$ mm.",
+                "Trois mois : $330 + 440 + 360 = 1\\,130$ mm, donc $\\dfrac{1\\,130}{1\\,440} \\approx 0{,}78$, soit 78 %."
+              ],
+              "conclusion": "La station reçoit 1 440 mm par an, dont près de 78 % en trois mois seulement."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-29-paysages"
+      ]
+    },
+    {
+      "titre": "L’eau, la mangrove et les forêts",
+      "introduction": [
+        "Le fleuve, la marée et la pluie dessinent les paysages de la Casamance. On passe de la mangrove des bords de mer aux forêts des plateaux en suivant la distance à l’océan."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le fleuve Casamance et les bolongs",
+          "contenu": [
+            "Le fleuve **Casamance** est long d’environ 300 km. Il naît dans la région de Kolda, coule vers l’ouest et se jette dans l’océan Atlantique. Dans son cours inférieur, il s’élargit en un **estuaire** de plusieurs kilomètres. Comme la plaine est très plate, l’eau de mer remonte avec la marée, et le fleuve est salé sur une grande partie de son cours.",
+            "Le fleuve est entouré d’un réseau de bras de mer appelés **bolongs** (ou marigots). Ils pénètrent dans les terres, servent de routes aux pirogues et abritent une grande richesse de poissons, de crevettes et d’huîtres. Certains villages ne sont accessibles que par ces cours d’eau."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La mangrove",
+          "contenu": [
+            "Au bord des bolongs pousse la **mangrove**, une forêt de **palétuviers**, arbres qui supportent l’eau salée et dont les racines hautes plongent dans la vase. La mangrove protège les rives contre l’érosion, retient les sédiments et sert de pouponnière aux poissons, aux crevettes et aux huîtres. Elle fournit aussi du bois, du miel et des coquillages aux habitants.",
+            "Derrière la mangrove, dans les zones atteintes par les marées exceptionnelles mais rarement inondées, se forment les **tannes** : de vastes surfaces de sol nu, blanc de sel, où presque rien ne pousse. Les tannes sont devenues plus étendues pendant les années sèches, quand l’eau de mer a gagné sur l’eau douce."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les forêts, la savane et les sols",
+          "contenu": [
+            "Sur les plateaux, la végétation dépend des pluies. En Basse-Casamance, on trouve une **forêt dense** de grands arbres : fromagers, caïlcédrats, palmiers à huile. En allant vers l’est, elle devient une **forêt claire** et une **savane boisée**, avec des rôniers, des karités et des herbes hautes. Plus on va vers Kolda et Vélingara, plus les arbres sont espacés.",
+            "Cette végétation est une ressource. Les forêts fournissent du bois de chauffe et de construction, des fruits sauvages, du miel, de l’huile de palme et des plantes médicinales. Elles abritent aussi une faune riche, que l’on protège dans le **parc national de Basse-Casamance**, près d’Oussouye. Ces forêts jouent un rôle de réserve d’eau et retiennent les sols contre l’érosion.",
+            "Les sols sont variés. Les sols des plateaux, sableux ou argileux, conviennent à l’arachide, au maïs et au coton. Les sols de bas-fonds, argileux et humides, conviennent au riz. Les sols de mangrove sont vaseux, riches mais salés. Une partie des sols est **acide** et fragile, ce qui demande de bien les protéger."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire un milieu, présente dans l’ordre le relief, le climat, l’eau, la végétation, puis dis ce que cela permet. Ne confonds pas bolong (un bras de mer) et fleuve (qui coule vers la mer), ni mangrove (la forêt de palétuviers) et tanne (le sol nu et salé), ni climat subguinéen (plus de 1 200 mm) et climat soudanien (environ 1 000 mm). Pour un total de pluies, additionne tous les mois et écris « mm »."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots du milieu",
+      "enonce": "Donne une définition courte de : a) bolong ; b) mangrove ; c) tanne.",
+      "corrige_etapes": [
+        "a) Un bolong est un bras de mer étroit qui pénètre dans les terres, où monte la marée.",
+        "b) La mangrove est une forêt de palétuviers qui pousse dans l’eau salée, au bord des bolongs.",
+        "c) Un tanne est une surface de sol nu, salé et blanc, où presque rien ne pousse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Décrire le climat",
+      "enonce": "Complète : en Basse-Casamance, le climat est de type ... et les pluies dépassent ... mm par an ; en Haute-Casamance, il est de type ... et les pluies sont proches de ... mm.",
+      "corrige_etapes": [
+        "En Basse-Casamance, le climat est de type subguinéen et les pluies dépassent 1 200 mm par an.",
+        "En Haute-Casamance, il est de type soudanien et les pluies sont proches de 1 000 mm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le relief de la Casamance est très montagneux. b) La mangrove protège les rives. c) Le fleuve Casamance reste d’eau douce sur tout son cours.",
+      "corrige_etapes": [
+        "a) Faux : le relief est une plaine presque plate.",
+        "b) Vrai : ses racines retiennent la vase et freinent l’érosion.",
+        "c) Faux : la marée remonte loin et le fleuve est salé dans sa partie basse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer et comparer",
+      "enonce": "Une station de Kolda note : juin 120, juillet 230, août 310, septembre 250, octobre 90, autres mois 10 au total. 1) Calcule le total annuel. 2) Compare-le au total de Ziguinchor (1 440 mm). 3) Quelle différence en pourcentage de Ziguinchor ?",
+      "corrige_etapes": [
+        "1) $120 + 230 + 310 + 250 + 90 + 10 = 1\\,010$ mm.",
+        "2) Kolda reçoit moins de pluie que Ziguinchor : $1\\,440 - 1\\,010 = 430$ mm d’écart.",
+        "3) $\\dfrac{430}{1\\,440} \\approx 0{,}30$, soit environ 30 % de moins que Ziguinchor."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Expliquer le rôle de la mangrove",
+      "enonce": "Explique en quelques lignes pourquoi la mangrove est utile aux habitants de la Basse-Casamance et ce qui arrive si on la coupe.",
+      "corrige_etapes": [
+        "La mangrove protège les rives de l’érosion et sert de pouponnière aux poissons, aux crevettes et aux huîtres, que les femmes et les pêcheurs récoltent.",
+        "Elle donne aussi du bois et du miel. Si on la coupe, les berges s’érodent, la pêche diminue et l’eau salée avance dans les rizières."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les conditions physiques de la Casamance",
+      "enonce": "Sujet : a) Décris le relief de la Casamance. b) Compare le climat de la Basse et de la Haute-Casamance. c) Cite deux types de végétation et un lieu où ils se trouvent. d) Pourquoi la Casamance convient-elle bien à la culture du riz ?",
+      "corrige_etapes": [
+        "a) Le relief est une plaine presque plate, avec quelques plateaux à l’est et des bas-fonds.",
+        "b) La Basse-Casamance a un climat subguinéen avec plus de 1 200 mm de pluie ; la Haute-Casamance a un climat soudanien et environ 1 000 mm.",
+        "c) La mangrove dans les bolongs de la Basse-Casamance et la savane boisée vers Kolda.",
+        "d) Parce que les pluies abondantes remplissent les bas-fonds argileux qui gardent l’eau douce."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le relief de la Casamance est surtout :",
+      "options": [
+        "une plaine presque plate",
+        "une haute montagne",
+        "un volcan",
+        "un désert de dunes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les altitudes sont faibles."
+    },
+    {
+      "question": "En Basse-Casamance, les pluies dépassent :",
+      "options": [
+        "1 200 mm par an",
+        "100 mm par an",
+        "300 mm par an",
+        "50 mm par an"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la zone la plus arrosée."
+    },
+    {
+      "question": "Le climat de la Basse-Casamance est :",
+      "options": [
+        "subguinéen",
+        "sahélien",
+        "désertique",
+        "polaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est très humide."
+    },
+    {
+      "question": "Le climat de la Haute-Casamance est :",
+      "options": [
+        "soudanien",
+        "subguinéen",
+        "polaire",
+        "méditerranéen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est un peu plus sec."
+    },
+    {
+      "question": "Un bolong est :",
+      "options": [
+        "un bras de mer qui pénètre dans les terres",
+        "un village",
+        "une forêt",
+        "une montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’appelle aussi marigot."
+    },
+    {
+      "question": "La mangrove est formée de :",
+      "options": [
+        "palétuviers",
+        "baobabs",
+        "cactus",
+        "sapins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils supportent l’eau salée."
+    },
+    {
+      "question": "La mangrove sert de pouponnière aux :",
+      "options": [
+        "poissons, crevettes et huîtres",
+        "chameaux",
+        "moutons",
+        "éléphants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège les jeunes."
+    },
+    {
+      "question": "Un tanne est :",
+      "options": [
+        "un sol nu et salé",
+        "une forêt dense",
+        "un bateau",
+        "une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est blanc de sel."
+    },
+    {
+      "question": "Dans les bas-fonds on cultive surtout :",
+      "options": [
+        "le riz",
+        "le cacao",
+        "les dattes",
+        "le blé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils gardent l’eau de pluie."
+    },
+    {
+      "question": "Le mois le plus arrosé en Casamance est :",
+      "options": [
+        "août",
+        "janvier",
+        "mars",
+        "décembre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le cœur de la saison des pluies."
+    },
+    {
+      "question": "Le vent chaud et sec de la saison sèche est :",
+      "options": [
+        "l’harmattan",
+        "la mousson de mer",
+        "le blizzard",
+        "le mistral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il vient du nord-est."
+    }
+  ],
+  "fiche_memo": [
+    "Relief : plaine très plate, quelques plateaux à l’est, bas-fonds pour le riz.",
+    "Climat : subguinéen à l’ouest (plus de 1 200 mm), soudanien à l’est (environ 1 000 mm) ; saison des pluies de mai-juin à octobre-novembre.",
+    "Le fleuve Casamance, long d’environ 300 km, forme un estuaire découpé en bolongs.",
+    "La mangrove (palétuviers) protège les rives et abrite les poissons ; les tannes sont des sols nus et salés.",
+    "Végétation : forêt dense et mangrove à l’ouest, forêt claire et savane boisée à l’est.",
+    "Un total de pluies = somme de tous les mois, en mm."
+  ],
+  "lexique": [
+    {
+      "terme": "Bolong",
+      "definition": "Bras de mer étroit qui pénètre dans les terres."
+    },
+    {
+      "terme": "Mangrove",
+      "definition": "Forêt de palétuviers des bords de mer."
+    },
+    {
+      "terme": "Tanne",
+      "definition": "Sol nu, salé et blanc, sans végétation."
+    },
+    {
+      "terme": "Estuaire",
+      "definition": "Embouchure large d’un fleuve soumise aux marées."
+    },
+    {
+      "terme": "Climat subguinéen",
+      "definition": "Climat chaud et très pluvieux, avec une longue saison des pluies."
+    },
+    {
+      "terme": "Bas-fond",
+      "definition": "Zone basse où l’eau de pluie s’accumule."
+    },
+    {
+      "terme": "Harmattan",
+      "definition": "Vent chaud et sec de la saison sèche."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Relief",
+      "front": "Comment est le relief de la Casamance ?",
+      "back": "Une plaine presque plate."
+    },
+    {
+      "tag": "Climat",
+      "front": "Quelle pluie en Basse-Casamance ?",
+      "back": "Plus de 1 200 mm par an, climat subguinéen."
+    },
+    {
+      "tag": "Eau",
+      "front": "Qu’est-ce qu’un bolong ?",
+      "back": "Un bras de mer étroit qui pénètre dans les terres."
+    },
+    {
+      "tag": "Plante",
+      "front": "De quoi est faite la mangrove ?",
+      "back": "De palétuviers qui poussent dans l’eau salée."
+    },
+    {
+      "tag": "Sol",
+      "front": "Qu’est-ce qu’un tanne ?",
+      "back": "Un sol nu, salé et blanc."
+    },
+    {
+      "tag": "Usage",
+      "front": "Où cultive-t-on le riz ?",
+      "back": "Dans les bas-fonds, qui gardent l’eau de pluie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : La Casamance",
+  "resume_court": "Décrire le milieu physique de la Casamance : un relief très plat, un climat subguinéen puis soudanien avec de fortes pluies, un fleuve en estuaire découpé en bolongs, la mangrove, les forêts et les sols, et expliquer comment ces conditions favorisent la riziculture et l’arboriculture.",
+  "schemas": [
+    {
+      "id": "6g-29-paysages",
+      "titre": "Les paysages de la Casamance, de l’océan vers l’intérieur",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique de l’océan vers l’intérieur de la Casamance : l’estuaire avec la mangrove et les bolongs, les rizières de bas-fonds, les tannes salées, puis les plateaux couverts de forêt et de savane boisée\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du bolong au plateau : les paysages de la Casamance</text>\n  <path d=\"M20 200 L20 150 Q120 150 160 170 L260 175 Q300 140 360 140 L520 120 L700 100 L700 250 L20 250 Z\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M20 200 Q90 188 160 200 L160 250 L20 250 Z\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"90\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bolong (bras de mer)</text>\n  <rect x=\"168\" y=\"150\" width=\"100\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"218\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">mangrove</text><text x=\"218\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">palétuviers</text>\n  <rect x=\"278\" y=\"112\" width=\"110\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"333\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">tanne salée</text><text x=\"333\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">sol nu et blanc</text>\n  <rect x=\"398\" y=\"100\" width=\"130\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"463\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rizières de bas-fonds</text><text x=\"463\" y=\"131\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">eau douce des pluies</text>\n  <rect x=\"540\" y=\"62\" width=\"150\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">plateau : forêt et savane</text><text x=\"615\" y=\"93\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">fromagers, rôniers, palmiers</text>\n  <line x1=\"40\" y1=\"290\" x2=\"666\" y2=\"290\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"666,282 680,290 666,298\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">océan</text><text x=\"660\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">intérieur</text>\n  <rect x=\"60\" y=\"296\" width=\"600\" height=\"28\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">La marée salée remonte dans les bolongs ; les pluies donnent l’eau douce aux rizières</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les bolongs découpent le littoral et la marée salée y remonte très loin."
+        },
+        {
+          "num": 2,
+          "label": "La mangrove borde les bolongs ; derrière elle s’étendent les tannes, sols nus et salés."
+        },
+        {
+          "num": 3,
+          "label": "Les rizières occupent les bas-fonds et la forêt couvre les plateaux."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "id": "6eme-geo-31-casamance-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 31,
+  "titre_chapitre": "L’organisation de l’espace",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les principales villes de Casamance et leur rôle.",
+    "Décrire les liaisons routières, maritimes et aériennes.",
+    "Expliquer le désenclavement de la Casamance.",
+    "Calculer une durée et une vitesse moyenne."
+  ],
+  "prerequis": [
+    "Connaître la situation de la Casamance.",
+    "Savoir calculer vitesse, durée et distance."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la grande ville de la Casamance ?",
+      "options": [
+        "Ziguinchor",
+        "Podor",
+        "Matam",
+        "Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la capitale régionale du sud."
+    },
+    {
+      "question": "Comment relier Dakar à Ziguinchor par la mer ?",
+      "options": [
+        "Avec un navire",
+        "Avec un train",
+        "Avec un métro",
+        "À pied"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le navire Aline Sitoé Diatta fait la traversée."
+    },
+    {
+      "question": "Désenclaver une région signifie :",
+      "options": [
+        "améliorer ses liaisons avec le reste du pays",
+        "l’isoler",
+        "fermer ses routes",
+        "la déplacer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes, ponts, navires, avions."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les villes et les villages",
+      "introduction": [
+        "L’espace de la Casamance est organisé autour de quelques villes qui commandent un grand nombre de villages. Les routes, les ports et les aéroports relient ces lieux entre eux et au reste du pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les villes de Casamance",
+          "contenu": [
+            "**Ziguinchor** est la grande ville de la région. Elle est située sur la rive sud du fleuve Casamance, à une centaine de kilomètres de l’océan, et elle possède un port fluvial, un aéroport, une université (Assane Seck), des hôpitaux et un grand marché. Elle commande toute la Basse-Casamance. **Bignona** est une ville de marché et de commerce au nord de Ziguinchor, sur la route de la Gambie. **Oussouye** est la porte du tourisme du littoral et du pays diola.",
+            "**Sédhiou**, chef-lieu de la Moyenne-Casamance, est une ville tranquille sur la rive du fleuve, avec un port et des activités administratives et commerciales. **Kolda**, chef-lieu de la Haute-Casamance, est un carrefour routier et un centre de commerce du coton, du bétail et des produits agricoles. **Vélingara**, à l’est de Kolda, est un marché frontalier avec la Guinée-Bissau et la Guinée."
+          ],
+          "tableau": {
+            "titre": "Quelques villes et leurs fonctions",
+            "headers": [
+              "Ville",
+              "Région",
+              "Fonctions principales"
+            ],
+            "rows": [
+              [
+                "Ziguinchor",
+                "Ziguinchor",
+                "port, aéroport, université, commerce"
+              ],
+              [
+                "Bignona",
+                "Ziguinchor",
+                "marché, route de la Gambie"
+              ],
+              [
+                "Oussouye",
+                "Ziguinchor",
+                "tourisme, culture diola"
+              ],
+              [
+                "Sédhiou",
+                "Sédhiou",
+                "administration, port fluvial"
+              ],
+              [
+                "Kolda",
+                "Kolda",
+                "carrefour routier, commerce du coton et du bétail"
+              ],
+              [
+                "Vélingara",
+                "Kolda",
+                "marché frontalier, élevage"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les villages et les routes de l’intérieur",
+          "contenu": [
+            "Autour des villes, des milliers de villages vivent de l’agriculture, de la pêche et de la cueillette. Beaucoup sont reliés par des pistes de latérite, parfois coupées par les eaux en saison des pluies. Dans les bolongs, certains villages ne sont accessibles qu’en pirogue. On y vient au marché pour vendre ses produits et acheter du sel, du sucre et des outils.",
+            "Les **routes nationales** structurent l’espace. La route de Ziguinchor à Kolda et à Tambacounda traverse tout le sud et relie la Casamance à l’est du pays. La route du nord part de Ziguinchor vers Bignona et la frontière gambienne. Une route relie aussi Ziguinchor à la Guinée-Bissau, par la frontière de Mpack. Les pistes rurales sont indispensables pour sortir les récoltes."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Calculer un temps de trajet",
+          "contenu": [
+            "Pour comparer les liaisons, on utilise la formule de la vitesse moyenne : $v = \\dfrac{d}{t}$, avec la distance $d$ en kilomètres, la durée $t$ en heures et la vitesse $v$ en km/h. On en déduit la durée : $t = \\dfrac{d}{v}$.",
+            "Ce calcul donne une idée du temps de trajet, mais il ne tient pas compte des arrêts, des postes de douane et des routes dégradées. Dans la pratique, les trajets durent plus longtemps que le calcul."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée de trajet",
+              "enonce": "Un car quitte Ziguinchor pour Kolda, distantes d’environ 200 km, à la vitesse moyenne de 50 km/h. Quelle est la durée du trajet ? À quelle heure arrive-t-il s’il part à 7 h 30 ?",
+              "etapes": [
+                "On utilise $t = \\dfrac{d}{v} = \\dfrac{200}{50} = 4$ heures.",
+                "Arrivée : 7 h 30 + 4 h = 11 h 30."
+              ],
+              "conclusion": "Le trajet dure 4 heures et le car arrive à 11 h 30, sans compter les arrêts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les liaisons avec Dakar et le désenclavement",
+      "introduction": [
+        "Séparée du nord du pays par la Gambie, la Casamance dépend de ses liaisons avec Dakar. Elles utilisent la route, la mer et l’air et se sont améliorées ces dernières années."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La route et le pont",
+          "contenu": [
+            "La route la plus courte relie Dakar à Ziguinchor par Kaolack et la Gambie, soit environ 450 km. Il fallait autrefois traverser le fleuve Gambie en **bac** à Farafenni, ce qui faisait perdre des heures. Depuis l’ouverture du **pont de Farafenni**, appelé pont Sénégambie, en 2019, on passe le fleuve en quelques minutes, et le trajet est devenu plus sûr et plus rapide.",
+            "Il reste la frontière avec la Gambie, avec ses contrôles, et l’état de certains tronçons de route. Pour éviter la Gambie, on peut passer par Kaolack, Tambacounda et Kolda, mais le détour dépasse 1 000 km. Le pont a donc beaucoup réduit l’isolement, mais ne l’a pas supprimé."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La mer et l’air",
+          "contenu": [
+            "Par mer, le navire **Aline Sitoé Diatta**, mis en service en 2008, relie le port de Dakar au port de Ziguinchor en une quinzaine d’heures. Il transporte des passagers, des voitures et des marchandises. Son nom rend hommage à une héroïne diola de la résistance à la colonisation. La liaison a été créée après le naufrage du **Joola** en 2002, l’une des plus grandes catastrophes maritimes de l’histoire, qui a rappelé l’importance de la sécurité des transports.",
+            "Par air, des vols relient Dakar à l’aéroport de Ziguinchor en environ une heure. L’aéroport de **Cap Skirring** accueille des vols touristiques. L’avion est rapide, mais cher et peu utilisé par les familles. Pour les marchandises lourdes, la route et la mer restent les plus employées."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Pourquoi désenclaver la Casamance",
+          "contenu": [
+            "Désenclaver signifie **rendre une région plus facilement accessible**. Cela permet de vendre les mangues, les noix de cajou et le poisson aux marchés de Dakar à moindre coût, de faire venir les touristes, de rapprocher les familles et d’offrir aux jeunes de nouvelles possibilités d’études et d’emplois. Les routes, les ponts et les ports sont des investissements qui profitent à toute la région.",
+            "Plusieurs projets ont été lancés : la construction du pont de Farafenni, la rénovation de routes, l’amélioration des ports de Ziguinchor et de Sédhiou, l’entretien des pistes rurales et l’ouverture de nouvelles dessertes aériennes. Chaque projet est un moyen de réduire la distance en temps et en coût entre la Casamance et le reste du Sénégal."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire une liaison, indique le mode de transport, les lieux reliés, la distance ou la durée et ses limites. Ne confonds pas le pont de Farafenni (qui franchit le fleuve Gambie) avec le fleuve Casamance, ni le désenclavement (améliorer les liaisons) avec l’isolement. Dans un calcul de vitesse, convertis d’abord les minutes en heures, puis applique $v = d/t$ ou $t = d/v$ et écris l’unité."
+        }
+      ],
+      "schema_ids": [
+        "6g-31-liaisons"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Villes et fonctions",
+      "enonce": "Associe chaque ville à sa fonction : a) Ziguinchor ; b) Kolda ; c) Oussouye. Fonctions : 1) carrefour routier et commerce du coton ; 2) port, aéroport et université ; 3) porte du tourisme et du pays diola.",
+      "corrige_etapes": [
+        "a) Ziguinchor : fonction 2, car elle a un port, un aéroport et une université.",
+        "b) Kolda : fonction 1, car c’est un carrefour routier et un centre de commerce.",
+        "c) Oussouye : fonction 3, car c’est la porte du tourisme et du pays diola."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les modes de transport",
+      "enonce": "Cite trois façons de relier Dakar à Ziguinchor et donne un avantage de chacune.",
+      "corrige_etapes": [
+        "La route par la Gambie est la plus directe et permet de transporter les marchandises sur environ 450 km.",
+        "Le navire Aline Sitoé Diatta transporte passagers et véhicules et évite la traversée de la Gambie.",
+        "L’avion est le plus rapide, en environ une heure."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le pont de Farafenni remplace l’ancien bac. b) Le navire Aline Sitoé Diatta relie Dakar à Kolda. c) Désenclaver veut dire isoler.",
+      "corrige_etapes": [
+        "a) Vrai : il permet de franchir le fleuve Gambie en quelques minutes depuis 2019.",
+        "b) Faux : il relie Dakar à Ziguinchor, par la mer.",
+        "c) Faux : désenclaver, c’est rendre une région plus accessible."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer une vitesse et une durée",
+      "enonce": "1) Un car parcourt 450 km entre Ziguinchor et Dakar en 7 h 30. Quelle est sa vitesse moyenne ? 2) Le navire met 15 heures pour un trajet de 450 km. Quelle est sa vitesse moyenne ? 3) Compare les deux.",
+      "corrige_etapes": [
+        "1) 7 h 30 = 7,5 h, donc $v = \\dfrac{450}{7{,}5} = 60$ km/h.",
+        "2) $v = \\dfrac{450}{15} = 30$ km/h.",
+        "3) Le car va deux fois plus vite que le navire en moyenne, mais le navire évite la Gambie et permet de dormir pendant le trajet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un trajet avec escale",
+      "enonce": "Un camion de mangues quitte Kolda à 6 h pour Ziguinchor (200 km) à 40 km/h, puis repart de Ziguinchor vers Dakar (450 km) à 60 km/h après 2 heures de pause. 1) Durée du premier trajet. 2) Durée du second trajet. 3) Heure d’arrivée à Dakar.",
+      "corrige_etapes": [
+        "1) $\\dfrac{200}{40} = 5$ heures, donc arrivée à 11 h à Ziguinchor.",
+        "2) $\\dfrac{450}{60} = 7{,}5$ heures, soit 7 h 30.",
+        "3) Départ de Ziguinchor à 13 h après 2 h de pause ; arrivée à Dakar à 13 h + 7 h 30 = 20 h 30."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : organiser l’espace de la Casamance",
+      "enonce": "Sujet : a) Cite trois villes de Casamance et leur rôle. b) Décris trois liaisons avec Dakar. c) Pourquoi le pont de Farafenni est-il important ? d) Explique ce que veut dire désenclaver.",
+      "corrige_etapes": [
+        "a) Ziguinchor (port, aéroport, université), Kolda (carrefour et commerce) et Sédhiou (administration et port fluvial).",
+        "b) La route par la Gambie, le navire Aline Sitoé Diatta et l’avion entre Dakar et Ziguinchor.",
+        "c) Il permet de franchir le fleuve Gambie en peu de temps, ce qui réduit la durée du trajet vers Dakar.",
+        "d) Désenclaver, c’est améliorer routes, ports et aéroports pour que la région soit moins isolée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La grande ville du sud-ouest est :",
+      "options": [
+        "Ziguinchor",
+        "Podor",
+        "Louga",
+        "Thiès"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a un port et un aéroport."
+    },
+    {
+      "question": "Le chef-lieu de la Haute-Casamance est :",
+      "options": [
+        "Kolda",
+        "Sédhiou",
+        "Bignona",
+        "Oussouye"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un carrefour routier."
+    },
+    {
+      "question": "Oussouye est surtout connue pour :",
+      "options": [
+        "le tourisme et la culture diola",
+        "les mines",
+        "le sel",
+        "l’industrie lourde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est la porte du littoral."
+    },
+    {
+      "question": "Le navire de la liaison Dakar–Ziguinchor est :",
+      "options": [
+        "l’Aline Sitoé Diatta",
+        "le Titanic",
+        "le Boeing",
+        "le Concorde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fait le voyage en une quinzaine d’heures."
+    },
+    {
+      "question": "Le pont de Farafenni franchit :",
+      "options": [
+        "le fleuve Gambie",
+        "le fleuve Sénégal",
+        "le lac de Guiers",
+        "le fleuve Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il remplace l’ancien bac."
+    },
+    {
+      "question": "Dakar–Ziguinchor par la Gambie fait environ :",
+      "options": [
+        "450 km",
+        "45 km",
+        "45 000 km",
+        "4 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "La route directe est la plus courte."
+    },
+    {
+      "question": "Un détour par Tambacounda dépasse :",
+      "options": [
+        "1 000 km",
+        "100 km",
+        "10 km",
+        "1 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il évite la Gambie."
+    },
+    {
+      "question": "Désenclaver une région c’est :",
+      "options": [
+        "améliorer ses liaisons",
+        "fermer ses routes",
+        "supprimer ses villes",
+        "l’isoler"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes, ponts, ports, aéroports."
+    },
+    {
+      "question": "La formule de la vitesse moyenne est :",
+      "options": [
+        "$v = d / t$",
+        "$v = d \\times t$",
+        "$v = t / d$",
+        "$v = d + t$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance divisée par durée."
+    },
+    {
+      "question": "Un car fait 300 km en 5 h. Sa vitesse est :",
+      "options": [
+        "60 km/h",
+        "15 km/h",
+        "1 500 km/h",
+        "6 km/h"
+      ],
+      "correctIndex": 0,
+      "explanation": "$300 / 5 = 60$."
+    },
+    {
+      "question": "Un aéroport touristique du littoral est :",
+      "options": [
+        "Cap Skirring",
+        "Podor",
+        "Matam",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il accueille des vols touristiques."
+    }
+  ],
+  "fiche_memo": [
+    "Villes : Ziguinchor (port, aéroport, université), Sédhiou, Kolda, Bignona, Oussouye, Vélingara.",
+    "Routes : Dakar–Kaolack–Gambie–Ziguinchor (environ 450 km) ; contournement par Tambacounda (plus de 1 000 km).",
+    "Le pont de Farafenni (2019) remplace le bac sur le fleuve Gambie.",
+    "Mer : navire Aline Sitoé Diatta, environ 15 h ; air : Dakar–Ziguinchor, environ 1 h.",
+    "Désenclaver : améliorer les liaisons pour que la région soit moins isolée.",
+    "Vitesse moyenne $v = d / t$ ; durée $t = d / v$."
+  ],
+  "lexique": [
+    {
+      "terme": "Désenclavement",
+      "definition": "Action de rendre une région plus facilement accessible."
+    },
+    {
+      "terme": "Carrefour",
+      "definition": "Lieu où se croisent plusieurs routes."
+    },
+    {
+      "terme": "Port fluvial",
+      "definition": "Port situé sur un fleuve."
+    },
+    {
+      "terme": "Bac",
+      "definition": "Bateau qui fait traverser un cours d’eau."
+    },
+    {
+      "terme": "Piste rurale",
+      "definition": "Chemin non goudronné reliant des villages."
+    },
+    {
+      "terme": "Vitesse moyenne",
+      "definition": "Distance parcourue divisée par la durée du trajet."
+    },
+    {
+      "terme": "Liaison",
+      "definition": "Moyen de communication entre deux lieux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Ville",
+      "front": "Quelle est la grande ville de Casamance ?",
+      "back": "Ziguinchor, avec son port, son aéroport et son université."
+    },
+    {
+      "tag": "Route",
+      "front": "Quelle est la route directe vers Dakar ?",
+      "back": "Celle qui traverse la Gambie, environ 450 km."
+    },
+    {
+      "tag": "Pont",
+      "front": "Que franchit le pont de Farafenni ?",
+      "back": "Le fleuve Gambie, depuis 2019."
+    },
+    {
+      "tag": "Mer",
+      "front": "Quel navire relie Dakar à Ziguinchor ?",
+      "back": "L’Aline Sitoé Diatta, en une quinzaine d’heures."
+    },
+    {
+      "tag": "But",
+      "front": "Que veut dire désenclaver ?",
+      "back": "Améliorer les liaisons pour rendre la région accessible."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on une durée ?",
+      "back": "Distance divisée par vitesse : $t = d / v$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : La Casamance",
+  "resume_court": "Décrire l’organisation de l’espace en Casamance : les villes (Ziguinchor, Sédhiou, Kolda, Bignona, Vélingara, Oussouye) et leurs fonctions, les villages, puis les liaisons avec Dakar par la route et le pont de Farafenni, par la mer avec le navire Aline Sitoé Diatta et par avion, et les efforts de désenclavement.",
+  "schemas": [
+    {
+      "id": "6g-31-liaisons",
+      "titre": "Les liaisons entre Dakar et Ziguinchor",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des liaisons entre Dakar et Ziguinchor : par la route directe qui traverse la Gambie avec le pont de Farafenni, par la route de contournement via Kaolack, Tambacounda et Kolda, par la mer avec le navire Aline Sitoé Diatta et par avion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Relier Dakar et la Casamance</text>\n  <rect x=\"20\" y=\"130\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dakar</text><text x=\"75\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capitale</text>\n  <rect x=\"590\" y=\"130\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"645\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ziguinchor</text><text x=\"645\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ville du sud</text>\n  <rect x=\"190\" y=\"36\" width=\"340\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Route par la Gambie, pont de Farafenni</text><text x=\"360\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 450 km, 7 à 9 heures</text>\n  <rect x=\"190\" y=\"106\" width=\"340\" height=\"46\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mer : navire Aline Sitoé Diatta</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 15 heures, de nuit</text>\n  <rect x=\"190\" y=\"172\" width=\"340\" height=\"46\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Avion : Dakar – Ziguinchor, environ 1 heure</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Cap Skirring pour le tourisme</text>\n  <rect x=\"190\" y=\"238\" width=\"340\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Route de contournement : Kaolack, Tambacounda, Kolda</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de 1 000 km, évite la Gambie, desserte de l’intérieur</text>\n  <line x1=\"135\" y1=\"165\" x2=\"171\" y2=\"165\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"171,157 185,165 171,173\" fill=\"#0F172A\"/><line x1=\"535\" y1=\"165\" x2=\"571\" y2=\"165\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"571,157 585,165 571,173\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Plus les liaisons sont variées, moins la région est isolée</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La route par la Gambie et le pont de Farafenni est la plus courte, environ 450 km."
+        },
+        {
+          "num": 2,
+          "label": "Le navire et l’avion offrent d’autres moyens de rejoindre Ziguinchor."
+        },
+        {
+          "num": 3,
+          "label": "La route de contournement par Tambacounda dépasse 1 000 km mais dessert l’intérieur."
+        }
+      ]
+    }
+  ]
+}
