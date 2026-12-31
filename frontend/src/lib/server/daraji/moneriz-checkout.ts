@@ -190,6 +190,8 @@ export async function startMonerizCheckout(input: {
     const id = randomUUID();
     const success = new URL(input.returnUrl);
     success.searchParams.set('paiement', 'moneriz');
+    // La page de retour relit cette commande-là (et pas « le dernier paiement »).
+    success.searchParams.set('commande', id);
     const cancel = new URL(success);
     cancel.searchParams.set('annule', '1');
     const customer = customerOf(input.user);

@@ -19,6 +19,7 @@ import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
 import { renderDashboardView, bindDashboardView } from './views/dashboardView.js';
 import { renderPassView, bindPassView } from './views/passView.js';
+import { mountPaiementRetour } from './views/paiementRetourView.js';
 import { clearLandingHeroTimer } from './components/landing/HeroSection.js';
 import { renderClassView, bindClassView } from './views/classView.js';
 import { renderSubjectView, bindSubjectView } from './views/subjectView.js';
@@ -219,6 +220,12 @@ function renderApp() {
   currentLessonId = segments[0] === 'lecon' ? segments[1] : null;
   currentClassId = segments[0] === 'classe' ? segments[1] : null;
   currentSubjectId = segments[0] === 'classe' && segments.length >= 3 ? segments[2] : null;
+
+  // Retour de paiement : page autonome (sans barre latérale), tenue à jour par le serveur.
+  if (segments[0] === 'paiement' && segments[1] === 'retour') {
+    mountPaiementRetour(root, params.commande || '');
+    return;
+  }
 
   const isLandingRoute = segments.length === 0 && !params.ancre;
 
@@ -476,19 +483,30 @@ window.addEventListener('keydown', (e) => {
   }
 });
 /**
- * Retour de la page de paiement : Moneriz (/?paiement=moneriz&status=…, ou
- * &annule=1 si l'élève abandonne) ou Moneroo (/?paiement=moneroo&paymentStatus=…).
- * Nettoie l'URL et renvoie le statut annoncé, ou null si ce n'est pas un retour de paiement.
- * Ce statut n'est qu'indicatif : seul le webhook serveur active réellement le Pass.
+ * Retour de la page de paiement : Moneriz (/?paiement=moneriz&commande=…, ou
+ * &annule=1 si l'élève abandonne) ou Moneroo (/?paiement=moneroo&commande=…).
+ * Avec `commande`, on ouvre la page de retour (#/paiement/retour) et on renvoie null.
+ * Sinon (abandon, ancienne adresse) : nettoie l'URL et renvoie le statut annoncé, ou null
+ * si ce n'est pas un retour de paiement. Ce statut n'est qu'indicatif : seul le serveur
+ * (webhook signé) active réellement le Pass.
  */
 function consumePaymentReturn() {
   const params = new URLSearchParams(window.location.search);
   const provider = params.get('paiement');
   if (provider !== 'moneroo' && provider !== 'moneriz') return null;
-  const status = params.get('annule') === '1'
+  const cancelled = params.get('annule') === '1';
+  const commande = params.get('commande');
+  const status = cancelled
     ? 'cancelled'
     : String(params.get('paymentStatus') || params.get('status') || 'pending').toLowerCase();
-  window.history.replaceState(null, '', '/#/compte');
+  const abandoned = ['failed', 'cancelled', 'canceled', 'expired'].includes(status);
+  // Retour d'une commande identifiée : page dédiée, qui relit le serveur pour CETTE commande.
+  if (commande && !abandoned) {
+    window.history.replaceState(null, '', `/#/paiement/retour?commande=${encodeURIComponent(commande)}`);
+    return null;
+  }
+  // Abandon : retour sur les formules ; ancienne adresse sans commande : espace élève.
+  window.history.replaceState(null, '', commande || cancelled ? '/#/pass' : '/#/compte');
   return status;
 }
 

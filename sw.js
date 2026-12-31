@@ -58,6 +58,7 @@ const ASSETS = [
   './src/components/landing/CoursePreviewModal.js',
   './src/views/landingView.js',
   './src/views/passView.js',
+  './src/views/paiementRetourView.js',
   './src/components/pwaInstall.js',
   './src/components/announcementBanner.js',
   './src/lib/siteSettings.js',

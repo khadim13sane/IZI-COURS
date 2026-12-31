@@ -163,7 +163,7 @@ describe('POST /api/daraji/payments/checkout', () => {
       customer: { email: 'eleve@example.sn', firstName: 'Awa', lastName: 'Ndiaye' },
       metadata: { subscription_id: 'sub_1', plan: 'MONTHLY', user_id: 'u1' },
     });
-    expect(init.returnUrl).toBe('http://localhost:8090/?paiement=moneroo');
+    expect(init.returnUrl).toBe('http://localhost:8090/?paiement=moneroo&commande=sub_1');
     expect(prismaMock.subscription.update).toHaveBeenCalledWith({
       where: { id: 'sub_1' },
       data: { externalRef: 'py_1' },
@@ -173,12 +173,12 @@ describe('POST /api/daraji/payments/checkout', () => {
   it('keeps an allowed returnUrl but drops its #fragment', async () => {
     await post({ plan: 'ANNUAL', returnUrl: 'http://localhost:8090/#/compte' });
     expect(mockInit.mock.calls[0]![0]).toMatchObject({ amountFcfa: 15000 });
-    expect(mockInit.mock.calls[0]![0].returnUrl).toBe('http://localhost:8090/?paiement=moneroo');
+    expect(mockInit.mock.calls[0]![0].returnUrl).toBe('http://localhost:8090/?paiement=moneroo&commande=sub_1');
   });
 
   it('ignores a returnUrl on a foreign origin', async () => {
     await post({ plan: 'QUARTERLY', returnUrl: 'https://evil.example/' });
-    expect(mockInit.mock.calls[0]![0].returnUrl).toBe('http://localhost:8090/?paiement=moneroo');
+    expect(mockInit.mock.calls[0]![0].returnUrl).toBe('http://localhost:8090/?paiement=moneroo&commande=sub_1');
   });
 
   it('marks the subscription FAILED and returns 502 when Moneroo refuses', async () => {
