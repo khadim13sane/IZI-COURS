@@ -1,0 +1,514 @@
+{
+  "id": "3eme-maths-06-statistiques",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Statistiques",
+  "duree_heures": 14,
+  "objectifs_pedagogiques": [
+    "Regrouper des données en classes et calculer effectifs, fréquences et angles d’un diagramme circulaire.",
+    "Construire et lire les effectifs cumulés croissants et décroissants.",
+    "Calculer la moyenne d’une série en classes à l’aide des centres de classes.",
+    "Déterminer médiane, classe modale et étendue, puis interpréter ou comparer des séries."
+  ],
+  "prerequis": [
+    "Les fractions, les pourcentages et la proportionnalité.",
+    "Le calcul de moyennes simples.",
+    "La lecture d’un tableau et d’un graphique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la moyenne de $8$, $10$ et $12$ ?",
+      "options": [
+        "$10$",
+        "$8$",
+        "$12$",
+        "$30$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(8 + 10 + 12) \\div 3 = 10$."
+    },
+    {
+      "question": "Quel pourcentage représente $12$ élèves sur $40$ ?",
+      "options": [
+        "$30\\%$",
+        "$12\\%$",
+        "$40\\%$",
+        "$3\\%$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\dfrac{12}{40} = 0{,}3$."
+    },
+    {
+      "question": "Quel est le milieu de l'intervalle $[10\\,;\\,15[$ ?",
+      "options": [
+        "$12{,}5$",
+        "$10$",
+        "$15$",
+        "$25$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(10 + 15) \\div 2 = 12{,}5$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Vocabulaire, classes et effectifs cumulés",
+      "introduction": [
+        "La statistique permet de recueillir, d'organiser et d'analyser des données chiffrées : notes, âges, récoltes, pluies. Quand les valeurs sont nombreuses, on les regroupe en classes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Population, caractère, classes et centres",
+          "contenu": [
+            "La population est l'ensemble étudié, par exemple les $40$ élèves d'une classe de 3ème à Saint-Louis ; chaque élément est un individu. Le caractère est la grandeur observée : qualitatif (la couleur des yeux) ou quantitatif (la note). Un caractère quantitatif est discret s'il prend des valeurs isolées (nombre d'enfants) et continu si on le regroupe en classes.",
+            "Pour une classe $[a\\,;\\,b[$, l'amplitude vaut $b - a$ et le centre vaut $c = \\dfrac{a + b}{2}$. L'effectif total $N$ est la somme des effectifs $n_i$ de toutes les classes. La fréquence d'une classe est $f_i = \\dfrac{n_i}{N}$ ; la somme des fréquences vaut $1$, soit $100\\ \\%$.",
+            "Exemple : les notes sur $20$ de $40$ élèves sont regroupées en quatre classes d'amplitude $5$. La classe $[10\\,;\\,15[$ contient $16$ élèves, son centre est $12{,}5$ et sa fréquence est $\\dfrac{16}{40} = 40\\ \\%$."
+          ],
+          "formules": [
+            "c = \\dfrac{a + b}{2} \\qquad ; \\qquad f_i = \\dfrac{n_i}{N} \\qquad ; \\qquad \\sum f_i = 1"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Effectifs cumulés croissants et décroissants",
+          "contenu": [
+            "L'effectif cumulé croissant (ECC) d'une classe est la somme de son effectif et de ceux des classes précédentes : il compte les individus dont la valeur est strictement inférieure à la borne supérieure de la classe. L'effectif cumulé décroissant (ECD) compte ceux dont la valeur est supérieure ou égale à la borne inférieure.",
+            "Lecture : $\\text{ECC}([5\\,;\\,10[) = 16$ signifie que $16$ élèves ont moins de $10/20$ ; $\\text{ECD}([10\\,;\\,15[) = 24$ signifie que $24$ élèves ont au moins $10/20$. Le dernier ECC est toujours égal à $N$, et le premier ECD aussi.",
+            "On passe de l'un à l'autre par la relation $\\text{ECD} = N - \\text{ECC précédent}$ : pour $[10\\,;\\,15[$, $40 - 16 = 24$."
+          ],
+          "tableau": {
+            "titre": "Notes de 40 élèves de Saint-Louis",
+            "headers": [
+              "Notes sur 20",
+              "$[0\\,;\\,5[$",
+              "$[5\\,;\\,10[$",
+              "$[10\\,;\\,15[$",
+              "$[15\\,;\\,20[$"
+            ],
+            "rows": [
+              [
+                "Effectif $n_i$",
+                "$4$",
+                "$12$",
+                "$16$",
+                "$8$"
+              ],
+              [
+                "Centre $c_i$",
+                "$2{,}5$",
+                "$7{,}5$",
+                "$12{,}5$",
+                "$17{,}5$"
+              ],
+              [
+                "ECC",
+                "$4$",
+                "$16$",
+                "$32$",
+                "$40$"
+              ],
+              [
+                "ECD",
+                "$40$",
+                "$36$",
+                "$24$",
+                "$8$"
+              ],
+              [
+                "Fréquence $f_i$",
+                "$10\\ \\%$",
+                "$30\\ \\%$",
+                "$40\\ \\%$",
+                "$20\\ \\%$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Représentations graphiques",
+      "introduction": [
+        "Un graphique bien construit permet de lire d'un coup d'œil la répartition d'une série."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Diagramme circulaire, bâtons, histogramme",
+          "contenu": [
+            "Dans un diagramme circulaire, l'angle de chaque secteur est proportionnel à l'effectif : $\\theta_i = \\dfrac{n_i}{N} \\times 360^\\circ$. Pour le tableau précédent, on trouve $36^\\circ$, $108^\\circ$, $144^\\circ$ et $72^\\circ$, dont la somme vaut bien $360^\\circ$.",
+            "Le diagramme en bâtons convient à un caractère discret (nombre d'enfants par famille). L'histogramme convient à une série en classes : ses rectangles sont accolés, et leurs hauteurs sont proportionnelles aux effectifs lorsque les classes ont la même amplitude.",
+            "Le polygone des ECC place les points (borne supérieure ; ECC) en partant de (borne inférieure de la première classe ; $0$), puis les relie par des segments. Il sert à lire la médiane : on part de l'ordonnée $\\dfrac{N}{2}$ et on lit l'abscisse correspondante."
+          ],
+          "attention": "Méthode et pièges fréquents : un histogramme dont les classes n'ont pas la même amplitude se construit avec des aires proportionnelles aux effectifs. Dans un diagramme circulaire, vérifie que la somme des angles est $360^\\circ$.",
+          "formules": [
+            "\\theta_i = \\dfrac{n_i}{N} \\times 360^\\circ"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Moyenne, médiane, mode et étendue",
+      "introduction": [
+        "Ces paramètres résument une série en quelques nombres : trois mesurent la position, un mesure la dispersion."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Moyenne d’une série en classes",
+          "contenu": [
+            "Pour une série en classes, on remplace chaque classe par son centre $c_i$ et on calcule la moyenne pondérée par les effectifs : $\\bar{x} = \\dfrac{\\sum n_i c_i}{N}$.",
+            "Pour la classe de Saint-Louis : $\\bar{x} = \\dfrac{4 \\times 2{,}5 + 12 \\times 7{,}5 + 16 \\times 12{,}5 + 8 \\times 17{,}5}{40} = \\dfrac{10 + 90 + 200 + 140}{40} = \\dfrac{440}{40} = 11$. La note moyenne de la classe est $11/20$.",
+            "Cette moyenne est une estimation, puisqu'on a remplacé chaque note par le centre de sa classe. On divise par l'effectif total $N = 40$, jamais par le nombre de classes $4$."
+          ],
+          "formules": [
+            "\\bar{x} = \\dfrac{n_1 c_1 + n_2 c_2 + \\cdots + n_k c_k}{N}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Médiane, classe modale et étendue",
+          "contenu": [
+            "La médiane $M_e$ partage la série ordonnée en deux groupes de même effectif. Pour une série discrète de $N$ valeurs rangées dans l'ordre croissant, si $N$ est impair, $M_e$ est la valeur de rang $\\dfrac{N + 1}{2}$ ; si $N$ est pair, c'est la demi-somme des valeurs de rangs $\\dfrac{N}{2}$ et $\\dfrac{N}{2} + 1$.",
+            "Exemple : un commerçant de Kaolack note le nombre de sacs d'arachide vendus pendant $10$ jours : $4,\\ 6,\\ 7,\\ 9,\\ 10,\\ 12,\\ 12,\\ 14,\\ 15,\\ 16$. Les valeurs sont déjà rangées. La médiane est la demi-somme des $5^{\\text{e}}$ et $6^{\\text{e}}$ valeurs : $\\dfrac{10 + 12}{2} = 11$. Le mode est $12$ (valeur la plus fréquente), l'étendue vaut $16 - 4 = 12$ et la moyenne vaut $\\dfrac{105}{10} = 10{,}5$.",
+            "Pour une série en classes, la classe médiane est la première classe dont l'ECC atteint ou dépasse $\\dfrac{N}{2}$. Ici $\\dfrac{N}{2} = 20$ et $\\text{ECC}([10\\,;\\,15[) = 32 \\geqslant 20$ : la classe médiane est $[10\\,;\\,15[$. Par interpolation linéaire, $M_e = 10 + \\dfrac{20 - 16}{16} \\times 5 = 11{,}25$. La classe modale, celle d'effectif maximal ($16$), est aussi $[10\\,;\\,15[$."
+          ],
+          "attention": "Méthode et pièges fréquents : range les valeurs avant de chercher la médiane. La classe modale est un intervalle, pas l'effectif $16$. L'étendue se calcule avec les valeurs extrêmes : $x_{\\max} - x_{\\min}$.",
+          "formules": [
+            "M_e = a + \\dfrac{\\frac{N}{2} - \\text{ECC précédent}}{n_{\\text{médiane}}} \\times (b - a)"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "3e-maths-06-histogramme"
+      ]
+    },
+    {
+      "titre": "Interpréter et comparer des séries",
+      "introduction": [
+        "La dernière question d'un exercice demande souvent d'interpréter un pourcentage ou de comparer deux groupes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Lire un pourcentage et comparer deux classes",
+          "contenu": [
+            "Pour le pourcentage d'individus ayant moins de $x$, on lit l'ECC à la borne $x$, on divise par $N$ et on multiplie par $100$. Pour le pourcentage ayant au moins $x$, on lit l'ECD ou on calcule $N - \\text{ECC}$. Dans la classe de Saint-Louis, $\\dfrac{24}{40} = 60\\ \\%$ des élèves ont au moins $10/20$.",
+            "La moyenne résume le niveau global mais elle est sensible aux valeurs extrêmes. La médiane ne l'est pas : elle indique le seuil qui partage l'effectif en deux moitiés. Plus l'étendue est petite, plus la série est homogène.",
+            "Exemple de comparaison : une seconde classe de $40$ élèves de Dakar a $2$, $8$, $26$ et $4$ élèves dans les mêmes classes. Sa moyenne est $\\dfrac{2 \\times 2{,}5 + 8 \\times 7{,}5 + 26 \\times 12{,}5 + 4 \\times 17{,}5}{40} = \\dfrac{460}{40} = 11{,}5$, et $\\dfrac{30}{40} = 75\\ \\%$ des élèves ont au moins $10/20$. Elle a donc un niveau global un peu meilleur que la classe de Saint-Louis ($11$ et $60\\ \\%$)."
+          ],
+          "methode": {
+            "titre": "Interpréter une série",
+            "etapes": [
+              "Lire l'ECC ou l'ECD à la borne demandée.",
+              "Convertir en pourcentage en divisant par l’effectif total.",
+              "Comparer d’abord les moyennes, puis les médianes et les étendues.",
+              "Conclure par une phrase qui cite les nombres."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Tableau complet",
+      "enonce": "Dans un collège de Louga, les tailles (en cm) de $50$ élèves sont regroupées : $[140\\,;\\,150[$ : $10$ ; $[150\\,;\\,160[$ : $20$ ; $[160\\,;\\,170[$ : $15$ ; $[170\\,;\\,180[$ : $5$. Compléter avec centres, fréquences et ECC.",
+      "corrige_etapes": [
+        "Centres : $145$, $155$, $165$, $175$.",
+        "Fréquences : $\\dfrac{10}{50} = 20\\ \\%$, $\\dfrac{20}{50} = 40\\ \\%$, $\\dfrac{15}{50} = 30\\ \\%$, $\\dfrac{5}{50} = 10\\ \\%$ ; la somme vaut $100\\ \\%$.",
+        "ECC : $10$, $30$, $45$, $50$. Le dernier ECC est égal à $N = 50$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Moyenne en classes",
+      "enonce": "Calculer la taille moyenne de la série de l'exercice précédent.",
+      "corrige_etapes": [
+        "$\\bar{x} = \\dfrac{10 \\times 145 + 20 \\times 155 + 15 \\times 165 + 5 \\times 175}{50}$.",
+        "Numérateur : $1\\,450 + 3\\,100 + 2\\,475 + 875 = 7\\,900$.",
+        "$\\bar{x} = \\dfrac{7\\,900}{50} = 158$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Série discrète",
+      "enonce": "Les notes de $9$ élèves sont $5,\\ 7,\\ 7,\\ 9,\\ 10,\\ 12,\\ 13,\\ 15,\\ 17$. Déterminer médiane, mode, étendue et moyenne.",
+      "corrige_etapes": [
+        "$N = 9$ est impair : la médiane est la $5^{\\text{e}}$ valeur, soit $10$.",
+        "Le mode est $7$ (apparaît deux fois). L'étendue vaut $17 - 5 = 12$.",
+        "Somme : $5 + 7 + 7 + 9 + 10 + 12 + 13 + 15 + 17 = 95$, donc $\\bar{x} = \\dfrac{95}{9} \\approx 10{,}56$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Médiane par interpolation",
+      "enonce": "Pour la série des tailles de l'exercice 1, déterminer la classe médiane puis la médiane.",
+      "corrige_etapes": [
+        "$\\dfrac{N}{2} = 25$. Les ECC sont $10$, $30$, $45$, $50$ : la première valeur $\\geqslant 25$ est $30$, donc la classe médiane est $[150\\,;\\,160[$.",
+        "$M_e = 150 + \\dfrac{25 - 10}{20} \\times 10 = 150 + 7{,}5 = 157{,}5$ cm.",
+        "La moitié des élèves mesure moins de $157{,}5$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Note manquante",
+      "enonce": "Un élève a obtenu $12$, $9$ et $14$ aux trois premiers devoirs. Quelle note doit-il avoir au quatrième pour une moyenne de $12$ ?",
+      "corrige_etapes": [
+        "La somme nécessaire est $4 \\times 12 = 48$.",
+        "Les trois premières notes font $12 + 9 + 14 = 35$.",
+        "La quatrième note doit être $48 - 35 = 13$. Vérification : $\\dfrac{35 + 13}{4} = 12$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Âges d’un club sportif de Ziguinchor",
+      "enonce": "Les âges des $30$ membres d'un club de Ziguinchor (valeurs choisies pour l'exemple) sont regroupés : $[10\\,;\\,14[$ : $6$ ; $[14\\,;\\,18[$ : $12$ ; $[18\\,;\\,22[$ : $9$ ; $[22\\,;\\,26[$ : $3$. 1) Calculer ECC et fréquences. 2) Calculer l'âge moyen. 3) Déterminer la classe modale et la classe médiane. 4) Quel pourcentage de membres a moins de $18$ ans ? 5) Calculer les angles d'un diagramme circulaire.",
+      "corrige_etapes": [
+        "1) ECC : $6$, $18$, $27$, $30$. Fréquences : $20\\ \\%$, $40\\ \\%$, $30\\ \\%$, $10\\ \\%$.",
+        "2) Centres : $12$, $16$, $20$, $24$. $\\bar{x} = \\dfrac{6 \\times 12 + 12 \\times 16 + 9 \\times 20 + 3 \\times 24}{30} = \\dfrac{72 + 192 + 180 + 72}{30} = \\dfrac{516}{30} = 17{,}2$ ans.",
+        "3) La classe modale est $[14\\,;\\,18[$ (effectif $12$). Comme $\\dfrac{N}{2} = 15$ et que le premier ECC supérieur ou égal à $15$ est $18$, la classe médiane est $[14\\,;\\,18[$.",
+        "4) $\\text{ECC}([14\\,;\\,18[) = 18$ membres ont moins de $18$ ans, soit $\\dfrac{18}{30} = 60\\ \\%$.",
+        "5) Angles : $72^\\circ$, $144^\\circ$, $108^\\circ$, $36^\\circ$ ; leur somme vaut $360^\\circ$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La fréquence d'une classe d'effectif $n_i$ dans une série de $N$ individus est :",
+      "options": [
+        "$\\dfrac{n_i}{N}$",
+        "$\\dfrac{N}{n_i}$",
+        "$n_i \\times N$",
+        "$n_i - N$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fréquence est la part de l’effectif de la classe dans l’effectif total."
+    },
+    {
+      "question": "Le centre de la classe $[10\\,;\\,20[$ est :",
+      "options": [
+        "$15$",
+        "$10$",
+        "$20$",
+        "$30$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(10 + 20) \\div 2 = 15$."
+    },
+    {
+      "question": "L'amplitude de la classe $[5\\,;\\,10[$ est :",
+      "options": [
+        "$5$",
+        "$10$",
+        "$15$",
+        "$7{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 - 5 = 5$."
+    },
+    {
+      "question": "Le dernier effectif cumulé croissant est égal à :",
+      "options": [
+        "l’effectif total",
+        "zéro",
+        "la moyenne",
+        "la médiane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il compte tous les individus."
+    },
+    {
+      "question": "Dans un diagramme circulaire, l'angle d'un secteur de fréquence $0{,}25$ est :",
+      "options": [
+        "$90^\\circ$",
+        "$25^\\circ$",
+        "$45^\\circ$",
+        "$180^\\circ$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$0{,}25 \\times 360 = 90$."
+    },
+    {
+      "question": "Pour la moyenne d'une série en classes, on utilise :",
+      "options": [
+        "les centres de classes",
+        "les bornes inférieures",
+        "les bornes supérieures",
+        "les amplitudes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaque classe est remplacée par son centre."
+    },
+    {
+      "question": "La médiane d'une série de $9$ valeurs rangées est :",
+      "options": [
+        "la 5ème valeur",
+        "la 4ème valeur",
+        "la moyenne des valeurs",
+        "la plus grande valeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rang $\\dfrac{9 + 1}{2} = 5$."
+    },
+    {
+      "question": "L'étendue d'une série est :",
+      "options": [
+        "la différence entre la plus grande et la plus petite valeur",
+        "la somme des valeurs",
+        "la valeur la plus fréquente",
+        "la moyenne des extrêmes"
+      ],
+      "correctIndex": 0,
+      "explanation": "$x_{\\max} - x_{\\min}$."
+    },
+    {
+      "question": "La classe modale est :",
+      "options": [
+        "la classe d’effectif maximal",
+        "la classe du milieu",
+        "la dernière classe",
+        "la classe de plus grande amplitude"
+      ],
+      "correctIndex": 0,
+      "explanation": "À amplitudes égales, c’est la classe la plus peuplée."
+    },
+    {
+      "question": "Si $\\text{ECC} = 24$ pour $N = 40$ à la borne $10$, le pourcentage d'individus ayant moins de $10$ est :",
+      "options": [
+        "$60\\ \\%$",
+        "$24\\ \\%$",
+        "$40\\ \\%$",
+        "$16\\ \\%$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\dfrac{24}{40} = 0{,}6$."
+    },
+    {
+      "question": "La médiane est peu sensible :",
+      "options": [
+        "aux valeurs extrêmes",
+        "à l’ordre des valeurs",
+        "au nombre de valeurs",
+        "à toutes les valeurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un très grand ou très petit relevé ne la déplace presque pas."
+    }
+  ],
+  "fiche_memo": [
+    "$f_i = \\dfrac{n_i}{N}$ ; la somme des fréquences vaut $1$ ou $100\\ \\%$.",
+    "Centre d'une classe $[a\\,;\\,b[$ : $\\dfrac{a + b}{2}$.",
+    "ECC : cumul des effectifs jusqu'à la classe ; ECD $= N - \\text{ECC précédent}$.",
+    "Angle d'un secteur : $\\theta_i = f_i \\times 360^\\circ$.",
+    "Moyenne en classes : $\\bar{x} = \\dfrac{\\sum n_i c_i}{N}$, avec $N$ l'effectif total.",
+    "Médiane : valeur centrale de la série rangée ; en classes, interpolation dans la classe médiane."
+  ],
+  "lexique": [
+    {
+      "terme": "Population",
+      "definition": "Ensemble des individus étudiés."
+    },
+    {
+      "terme": "Effectif",
+      "definition": "Nombre d’individus qui ont une valeur ou sont dans une classe."
+    },
+    {
+      "terme": "Fréquence",
+      "definition": "Effectif d’une classe divisé par l’effectif total."
+    },
+    {
+      "terme": "Effectif cumulé croissant",
+      "definition": "Somme des effectifs jusqu’à la classe considérée."
+    },
+    {
+      "terme": "Médiane",
+      "definition": "Valeur qui partage la série ordonnée en deux groupes égaux."
+    },
+    {
+      "terme": "Étendue",
+      "definition": "Différence entre la plus grande et la plus petite valeur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Fréquence",
+      "front": "Comment calcule-t-on une fréquence ?",
+      "back": "En divisant l’effectif par l’effectif total."
+    },
+    {
+      "tag": "Centre",
+      "front": "Comment trouve-t-on le centre d’une classe ?",
+      "back": "On fait la demi-somme de ses bornes."
+    },
+    {
+      "tag": "Moyenne",
+      "front": "Par quoi divise-t-on dans la moyenne en classes ?",
+      "back": "Par l’effectif total, pas par le nombre de classes."
+    },
+    {
+      "tag": "Médiane",
+      "front": "Quelle est la classe médiane ?",
+      "back": "La première classe dont l’ECC atteint N ÷ 2."
+    },
+    {
+      "tag": "Mode",
+      "front": "Qu’est-ce que la classe modale ?",
+      "back": "La classe d’effectif maximal."
+    },
+    {
+      "tag": "Étendue",
+      "front": "Comment la calcule-t-on ?",
+      "back": "Plus grande valeur moins plus petite valeur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Organisation et gestion de données",
+  "resume_court": "Organiser une série en classes, calculer effectifs et fréquences cumulés, construire les diagrammes, puis déterminer moyenne, médiane, classe modale et étendue.",
+  "schemas": [
+    {
+      "id": "3e-maths-06-histogramme",
+      "titre": "Histogramme, moyenne et médiane",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Histogramme des notes de quarante élèves avec classes de 0 à 5, 5 à 10, 10 à 15 et 15 à 20, effectifs 4, 12, 16 et 8, et formules de la moyenne et de la médiane\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une série en classes : histogramme, moyenne et médiane</text>\n  <rect x=\"20\" y=\"38\" width=\"270\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"210\" width=\"50\" height=\"40\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"130\" width=\"50\" height=\"120\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"90\" width=\"50\" height=\"160\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"170\" width=\"50\" height=\"80\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"40\" y1=\"250\" x2=\"270\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"162.5\" y1=\"82\" x2=\"162.5\" y2=\"250\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"5 3\"/>\n  <text x=\"50\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">0</text><text x=\"100\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">5</text><text x=\"150\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">10</text><text x=\"200\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">15</text><text x=\"250\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">20</text>\n  <text x=\"75\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">4</text><text x=\"125\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">12</text><text x=\"175\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">16</text><text x=\"225\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">8</text>\n  <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Me = 11,25</text>\n  <text x=\"155\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">classe modale [10 ; 15[</text>\n  <rect x=\"310\" y=\"44\" width=\"390\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"505\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Moyenne d’une série en classes</text>\n  <text x=\"505\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">x̄ = (Σ nᵢ cᵢ) ÷ N</text>\n  <text x=\"505\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cᵢ = centre de la classe, nᵢ = effectif</text>\n  <text x=\"505\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(4×2,5 + 12×7,5 + 16×12,5 + 8×17,5) ÷ 40 = 11</text>\n  <rect x=\"310\" y=\"164\" width=\"390\" height=\"116\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"505\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Médiane par interpolation</text>\n  <text x=\"505\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">classe médiane : première classe où ECC ≥ N ÷ 2</text>\n  <text x=\"505\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Me = a + (N÷2 − ECC précédent) ÷ n × (b − a)</text>\n  <text x=\"505\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">10 + (20 − 16) ÷ 16 × 5 = 11,25</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les hauteurs des rectangles sont proportionnelles aux effectifs, car les classes ont la même amplitude."
+        },
+        {
+          "num": 2,
+          "label": "La classe modale est $[10\\,;\\,15[$ (effectif $16$)."
+        },
+        {
+          "num": 3,
+          "label": "La médiane $11{,}25$ se calcule par interpolation dans la classe médiane."
+        }
+      ]
+    }
+  ]
+}

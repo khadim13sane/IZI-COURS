@@ -30421,6 +30421,492 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "3eme-maths-04-systemes-equations",
+    "niveau": "3eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Équations et systèmes d’équations à deux inconnues",
+    "duree_heures": 14,
+    "objectifs_pedagogiques": [
+      "Reconnaître qu'une équation $ax + by + c = 0$ a une infinité de couples solutions représentés par une droite.",
+      "Résoudre un système de deux équations par substitution puis par combinaison linéaire.",
+      "Interpréter graphiquement un système et prévoir son nombre de solutions grâce au déterminant $D = ab' - a'b$.",
+      "Mettre un problème en système, le résoudre, vérifier et rédiger une phrase-réponse avec les unités."
+    ],
+    "prerequis": [
+      "Les équations du premier degré à une inconnue.",
+      "Le repère orthonormé et la représentation d'une droite $y = mx + p$.",
+      "Le calcul littéral : développer, réduire et isoler une inconnue."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le couple $(1\\,;\\,2)$ est-il solution de $x + y = 3$ ?",
+        "options": [
+          "Oui",
+          "Non",
+          "Seulement pour $x$",
+          "On ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$1 + 2 = 3$ : l'égalité est vraie."
+      },
+      {
+        "question": "Isoler $y$ dans $2x + y = 7$.",
+        "options": [
+          "$y = 7 - 2x$",
+          "$y = 2x - 7$",
+          "$y = 7 + 2x$",
+          "$y = \\dfrac{7}{2x}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On soustrait $2x$ aux deux membres."
+      },
+      {
+        "question": "Une droite est tracée à partir de :",
+        "options": [
+          "deux points",
+          "un seul point",
+          "trois points exactement",
+          "aucun point"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux points distincts déterminent une droite."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Équation du premier degré à deux inconnues",
+        "introduction": [
+          "Une seule équation à deux inconnues $x$ et $y$ possède une infinité de couples solutions. Pour fixer un couple unique, il faut une seconde condition : c'est le rôle du système."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Couples solutions et droite représentative",
+            "contenu": [
+              "Une équation du premier degré à deux inconnues s'écrit $ax + by + c = 0$ avec $(a\\,;\\,b) \\neq (0\\,;\\,0)$. Un couple $(x_0\\,;\\,y_0)$ en est solution si l'égalité est vraie quand on remplace $x$ par $x_0$ et $y$ par $y_0$. L'ordre compte : $(2\\,;\\,3)$ peut être solution sans que $(3\\,;\\,2)$ le soit.",
+              "Dans un repère, les points $M(x\\,;\\,y)$ dont les coordonnées vérifient l'équation forment une droite. Si $b \\neq 0$, on isole $y$ pour obtenir $y = mx + p$ puis on choisit deux valeurs simples de $x$ pour tracer cette droite.",
+              "Exemple : pour $2x + y - 4 = 0$, on prend $x = 0$, ce qui donne $y = 4$, puis $y = 0$, ce qui donne $x = 2$. La droite passe par $A(0\\,;\\,4)$ et $B(2\\,;\\,0)$. Le couple $(1\\,;\\,2)$ est aussi solution, car $2 + 2 - 4 = 0$ ; le point $(1\\,;\\,2)$ est donc sur la droite."
+            ],
+            "formules": [
+              "ax + by + c = 0 \\qquad \\text{avec } (a\\,;\\,b) \\neq (0\\,;\\,0)"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Résoudre un système par substitution",
+        "introduction": [
+          "Un système de deux équations à deux inconnues s'écrit entre accolades. On cherche les couples $(x\\,;\\,y)$ qui vérifient les deux équations en même temps."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Principe et exemple de la substitution",
+            "contenu": [
+              "La substitution est la méthode idéale quand une inconnue a pour coefficient $1$ ou $-1$ dans l'une des équations : on évite alors les fractions. On isole cette inconnue, on la remplace dans l'autre équation, on résout l'équation à une inconnue obtenue, puis on revient chercher la seconde inconnue.",
+              "Exemple : résoudre $\\begin{cases} 2x - y = 1 \\quad (E_1) \\\\ 3x + 2y = 12 \\quad (E_2) \\end{cases}$. Dans $(E_1)$, $y = 2x - 1$. On remplace dans $(E_2)$ : $3x + 2(2x - 1) = 12$, soit $7x - 2 = 12$, donc $x = 2$. Alors $y = 2 \\times 2 - 1 = 3$. Vérification : $2 \\times 2 - 3 = 1$ et $3 \\times 2 + 2 \\times 3 = 12$. Donc $S = \\{(2\\,;\\,3)\\}$.",
+              "Le résultat s'écrit toujours sous forme de couple, avec $x$ en premier. Écrire seulement « $x = 2$ » ne répond pas à la question, car $y$ reste à donner."
+            ],
+            "methode": {
+              "titre": "Substitution en quatre étapes",
+              "etapes": [
+                "Isoler l'inconnue de coefficient $1$ ou $-1$ dans l'une des équations.",
+                "Remplacer cette expression, entre parenthèses, dans l’autre équation.",
+                "Résoudre l’équation à une inconnue, puis reporter la valeur trouvée pour obtenir l’autre inconnue.",
+                "Vérifier le couple dans les deux équations de départ et conclure par $S = \\{(x\\,;\\,y)\\}$."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Combinaison linéaire et lecture graphique",
+        "introduction": [
+          "Quand aucun coefficient ne vaut $1$ ou $-1$, la combinaison linéaire évite les fractions. Le graphique, lui, explique pourquoi un système a une, aucune ou une infinité de solutions."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La combinaison linéaire",
+            "contenu": [
+              "On multiplie chaque équation par un nombre non nul choisi pour que les coefficients d'une même inconnue deviennent opposés, puis on additionne les deux équations membre à membre : cette inconnue disparaît.",
+              "Exemple : $\\begin{cases} 2x + 3y = 13 \\quad (E_1) \\\\ 5x - 2y = 4 \\quad (E_2) \\end{cases}$. On multiplie $(E_1)$ par $2$ et $(E_2)$ par $3$ : $4x + 6y = 26$ et $15x - 6y = 12$. On additionne : $19x = 38$, donc $x = 2$. On reporte dans $(E_1)$ : $4 + 3y = 13$, donc $y = 3$. Vérification dans $(E_2)$ : $10 - 6 = 4$. Donc $S = \\{(2\\,;\\,3)\\}$.",
+              "Pour trouver la seconde inconnue, on peut recommencer une combinaison en éliminant $x$, ce qui sert de contrôle indépendant : ici, $5 \\times (E_1) - 2 \\times (E_2)$ donne $19y = 57$, donc $y = 3$."
+            ],
+            "attention": "Méthode et pièges fréquents : quand on multiplie une équation, on multiplie aussi son second membre. Après l'addition, vérifie que l'inconnue visée a bien disparu. Termine toujours par le couple $(x\\,;\\,y)$ dans cet ordre."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Interprétation graphique et déterminant",
+            "contenu": [
+              "Résoudre graphiquement revient à tracer les deux droites associées aux équations et à lire leurs points communs. Trois positions sont possibles : sécantes, strictement parallèles ou confondues.",
+              "Pour un système $\\begin{cases} ax + by = c \\\\ a'x + b'y = c' \\end{cases}$, le déterminant $D = ab' - a'b$ permet de le prévoir sans tracer. Si $D \\neq 0$, il y a une solution unique. Si $D = 0$, les droites sont parallèles : aucune solution, ou une infinité si les équations sont proportionnelles.",
+              "Exemple : $\\begin{cases} 2x - y = 3 \\\\ 4x - 2y = 10 \\end{cases}$ donne $D = 2 \\times (-2) - 4 \\times (-1) = 0$. En divisant la seconde équation par $2$, on obtient $2x - y = 5$, incompatible avec $2x - y = 3$ : les droites sont strictement parallèles et $S = \\varnothing$."
+            ],
+            "formules": [
+              "D = ab' - a'b \\neq 0 \\iff \\text{solution unique}"
+            ],
+            "tableau": {
+              "titre": "Nombre de solutions selon la position des droites",
+              "headers": [
+                "Position des droites",
+                "Condition",
+                "Solutions"
+              ],
+              "rows": [
+                [
+                  "Sécantes en un point $I$",
+                  "$D \\neq 0$",
+                  "un couple : $S = \\{(x_0\\,;\\,y_0)\\}$"
+                ],
+                [
+                  "Strictement parallèles",
+                  "$D = 0$, équations non proportionnelles",
+                  "aucune : $S = \\varnothing$"
+                ],
+                [
+                  "Confondues",
+                  "$D = 0$, équations proportionnelles",
+                  "une infinité"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "3e-maths-04-systemes-droites"
+        ]
+      },
+      {
+        "titre": "Mise en système de problèmes",
+        "introduction": [
+          "Au BFEM, l'exercice sur les systèmes porte presque toujours sur un problème concret : achats au marché, billets, périmètres ou âges."
+        ],
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Achats au marché et dimensions d’un champ",
+            "contenu": [
+              "On nomme d'abord les deux inconnues avec leurs unités, on écrit un système, on le résout, puis on vérifie que les valeurs sont vraisemblables (positives, entières si on compte des objets) avant de répondre par une phrase.",
+              "Exemple au marché Sandaga de Dakar : $3$ kg de mangues et $2$ kg de bananes coûtent $3\\,400$ FCFA ; $2$ kg de mangues et $5$ kg de bananes coûtent $4\\,100$ FCFA. Avec $m$ le prix du kilogramme de mangues et $b$ celui des bananes : $\\begin{cases} 3m + 2b = 3\\,400 \\\\ 2m + 5b = 4\\,100 \\end{cases}$. On multiplie la première par $5$ et la seconde par $2$ : $15m + 10b = 17\\,000$ et $4m + 10b = 8\\,200$. En soustrayant, $11m = 8\\,800$, donc $m = 800$, puis $b = 500$. Le kilogramme de mangues coûte $800$ FCFA et celui de bananes $500$ FCFA.",
+              "Exemple à Thiès : un champ rectangulaire a pour périmètre $140$ m et sa longueur dépasse sa largeur de $10$ m. Avec $L$ et $l$ : $\\begin{cases} 2(L + l) = 140 \\\\ L - l = 10 \\end{cases}$, soit $L + l = 70$ et $L - l = 10$. L'addition donne $2L = 80$, donc $L = 40$ et $l = 30$. L'aire vaut $40 \\times 30 = 1\\,200\\ \\text{m}^2$.",
+              "Un problème de têtes et de pattes se traite de la même façon : avec $p$ poules et $c$ chèvres, $p + c$ donne le nombre de têtes et $2p + 4c$ celui de pattes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélange pas les unités (mètres et centimètres, FCFA et milliers de FCFA). Vérifie que la solution est compatible avec l'énoncé : un nombre de poules ne peut être ni négatif ni décimal.",
+            "methode": {
+              "titre": "Résoudre un problème par un système",
+              "etapes": [
+                "Nommer les deux inconnues avec leurs unités.",
+                "Traduire chaque phrase de l’énoncé par une équation.",
+                "Résoudre le système, puis contrôler dans les deux équations.",
+                "Rédiger une phrase-réponse avec les unités."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Par substitution",
+        "enonce": "Résoudre par substitution : $\\begin{cases} x + y = 7 \\\\ 2x - y = 2 \\end{cases}$.",
+        "corrige_etapes": [
+          "De la première équation, $y = 7 - x$.",
+          "On remplace : $2x - (7 - x) = 2$, soit $3x - 7 = 2$, donc $x = 3$.",
+          "Alors $y = 7 - 3 = 4$. Vérification : $2 \\times 3 - 4 = 2$. Donc $S = \\{(3\\,;\\,4)\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Par combinaison linéaire",
+        "enonce": "Résoudre par combinaison : $\\begin{cases} 3x + 2y = 12 \\\\ 2x - 2y = 3 \\end{cases}$.",
+        "corrige_etapes": [
+          "Les coefficients de $y$ sont déjà opposés. On additionne : $5x = 15$, donc $x = 3$.",
+          "On reporte dans la première équation : $9 + 2y = 12$, donc $y = \\dfrac{3}{2}$.",
+          "Vérification dans la seconde : $6 - 3 = 3$. Donc $S = \\left\\{\\left(3\\,;\\,\\dfrac{3}{2}\\right)\\right\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Double multiplication",
+        "enonce": "Résoudre : $\\begin{cases} 4x + 3y = 18 \\\\ 3x - 2y = 5 \\end{cases}$.",
+        "corrige_etapes": [
+          "On multiplie la première équation par $2$ et la seconde par $3$ : $8x + 6y = 36$ et $9x - 6y = 15$.",
+          "On additionne : $17x = 51$, donc $x = 3$.",
+          "On reporte dans la première équation : $12 + 3y = 18$, donc $y = 2$. Vérification dans la seconde : $9 - 4 = 5$. Donc $S = \\{(3\\,;\\,2)\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Résolution graphique",
+        "enonce": "Dans un repère orthonormé, tracer les droites $(D_1) : x + y = 4$ et $(D_2) : x - y = 2$, puis lire la solution du système.",
+        "corrige_etapes": [
+          "$(D_1)$ passe par $(0\\,;\\,4)$ et $(4\\,;\\,0)$. $(D_2)$ passe par $(0\\,;\\,-2)$ et $(2\\,;\\,0)$.",
+          "Les deux droites se coupent en $I(3\\,;\\,1)$.",
+          "Vérification : $3 + 1 = 4$ et $3 - 1 = 2$. Donc $S = \\{(3\\,;\\,1)\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Combien de solutions ?",
+        "enonce": "Sans résoudre, calculer le déterminant de chaque système et conclure : a) $\\begin{cases} 2x + 3y = 5 \\\\ 4x + 6y = 7 \\end{cases}$ ; b) $\\begin{cases} x - 2y = 1 \\\\ 3x + y = 10 \\end{cases}$.",
+        "corrige_etapes": [
+          "a) $D = 2 \\times 6 - 4 \\times 3 = 0$. En divisant la seconde équation par $2$, on obtient $2x + 3y = 3{,}5$, incompatible avec $2x + 3y = 5$ : aucune solution.",
+          "b) $D = 1 \\times 1 - 3 \\times (-2) = 7 \\neq 0$ : une solution unique.",
+          "Pour la trouver : $x = 1 + 2y$, puis $3 + 6y + y = 10$, donc $y = 1$ et $x = 3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les billets d’un guichetier de Ziguinchor",
+        "enonce": "Un guichetier de Ziguinchor remet $16$ billets, de $5\\,000$ FCFA et de $10\\,000$ FCFA, pour un total de $110\\,000$ FCFA (valeurs choisies pour l'exemple). On note $x$ le nombre de billets de $5\\,000$ FCFA et $y$ celui de billets de $10\\,000$ FCFA. 1) Écrire un système. 2) Le résoudre. 3) Conclure. 4) Vérifier.",
+        "corrige_etapes": [
+          "1) Nombre de billets : $x + y = 16$. Somme : $5\\,000x + 10\\,000y = 110\\,000$, soit $x + 2y = 22$.",
+          "2) En soustrayant la première équation à la seconde : $y = 6$. Puis $x = 16 - 6 = 10$.",
+          "3) Il y a $10$ billets de $5\\,000$ FCFA et $6$ billets de $10\\,000$ FCFA.",
+          "4) $10 \\times 5\\,000 + 6 \\times 10\\,000 = 50\\,000 + 60\\,000 = 110\\,000$ FCFA et $10 + 6 = 16$ billets : le résultat est cohérent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une équation $ax + by + c = 0$ avec $(a\\,;\\,b) \\neq (0\\,;\\,0)$ a :",
+        "options": [
+          "une infinité de couples solutions",
+          "une seule solution",
+          "deux solutions",
+          "aucune solution"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est représentée par une droite, qui a une infinité de points."
+      },
+      {
+        "question": "Le couple $(2\\,;\\,1)$ est solution de $x + 2y = 4$ :",
+        "options": [
+          "oui",
+          "non",
+          "seulement si $x = 1$",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 + 2 \\times 1 = 4$."
+      },
+      {
+        "question": "Un système de deux équations est résolu quand on trouve :",
+        "options": [
+          "un couple $(x,;,y)$",
+          "seulement $x$",
+          "seulement $y$",
+          "une seule équation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les deux inconnues sont données sous forme de couple."
+      },
+      {
+        "question": "La substitution est la plus commode quand :",
+        "options": [
+          "une inconnue a pour coefficient 1 ou −1",
+          "tous les coefficients sont grands",
+          "les équations sont parallèles",
+          "il y a trois inconnues"
+        ],
+        "correctIndex": 0,
+        "explanation": "On isole alors cette inconnue sans fraction."
+      },
+      {
+        "question": "Dans $\\begin{cases} 2x - y = 1 \\\\ 3x + 2y = 12 \\end{cases}$, l'expression de $y$ tirée de la première équation est :",
+        "options": [
+          "$y = 2x - 1$",
+          "$y = 1 - 2x$",
+          "$y = x - 1$",
+          "$y = 2x + 1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$-y = 1 - 2x$ donc $y = 2x - 1$."
+      },
+      {
+        "question": "Dans une combinaison linéaire, on multiplie une équation par $3$ :",
+        "options": [
+          "les deux membres",
+          "seulement le premier membre",
+          "seulement le second membre",
+          "seulement $x$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le second membre doit être multiplié aussi."
+      },
+      {
+        "question": "Le système $\\begin{cases} x + y = 5 \\\\ x - y = 1 \\end{cases}$ a pour solution :",
+        "options": [
+          "$(3,;,2)$",
+          "$(2,;,3)$",
+          "$(4,;,1)$",
+          "$(1,;,4)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "En additionnant, $2x = 6$ donc $x = 3$ et $y = 2$."
+      },
+      {
+        "question": "Deux droites sécantes correspondent à :",
+        "options": [
+          "une solution unique",
+          "aucune solution",
+          "une infinité de solutions",
+          "deux solutions"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont un seul point commun."
+      },
+      {
+        "question": "Deux droites strictement parallèles correspondent à :",
+        "options": [
+          "aucune solution",
+          "une solution",
+          "une infinité de solutions",
+          "deux solutions"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles n’ont aucun point commun."
+      },
+      {
+        "question": "Pour $\\begin{cases} ax + by = c \\\\ a'x + b'y = c' \\end{cases}$, le déterminant est :",
+        "options": [
+          "$ab' - a'b$",
+          "$aa' - bb'$",
+          "$ab + a'b'$",
+          "$ac' - a'c$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On multiplie en croix les coefficients de x et de y."
+      },
+      {
+        "question": "Avec $p$ poules et $c$ chèvres, le nombre de pattes s'écrit :",
+        "options": [
+          "$2p + 4c$",
+          "$4p + 2c$",
+          "$p + c$",
+          "$6pc$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une poule a 2 pattes, une chèvre en a 4."
+      }
+    ],
+    "fiche_memo": [
+      "Une équation $ax + by + c = 0$ est représentée par une droite et a une infinité de solutions.",
+      "Substitution : isoler l'inconnue de coefficient $\\pm 1$, la remplacer dans l'autre équation.",
+      "Combinaison : rendre opposés les coefficients d'une inconnue, puis additionner.",
+      "Vérifier toujours le couple $(x\\,;\\,y)$ dans les deux équations de départ.",
+      "Déterminant $D = ab' - a'b$ : $D \\neq 0$ donne une solution unique.",
+      "Problème : nommer les inconnues, écrire le système, résoudre, conclure par une phrase avec les unités."
+    ],
+    "lexique": [
+      {
+        "terme": "Système",
+        "definition": "Ensemble de deux équations dont on cherche les solutions communes."
+      },
+      {
+        "terme": "Couple solution",
+        "definition": "Paire ordonnée (x ; y) qui vérifie les équations."
+      },
+      {
+        "terme": "Substitution",
+        "definition": "Méthode qui remplace une inconnue par son expression."
+      },
+      {
+        "terme": "Combinaison linéaire",
+        "definition": "Méthode qui additionne des équations multipliées pour éliminer une inconnue."
+      },
+      {
+        "terme": "Déterminant",
+        "definition": "Nombre ab′ − a′b qui indique si la solution est unique."
+      },
+      {
+        "terme": "Droites sécantes",
+        "definition": "Droites qui se coupent en un seul point."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Couple",
+        "front": "Pourquoi l’ordre du couple compte-t-il ?",
+        "back": "Parce que (2 ; 3) et (3 ; 2) sont deux points différents."
+      },
+      {
+        "tag": "Substitution",
+        "front": "Quand l’utiliser ?",
+        "back": "Quand une inconnue a pour coefficient 1 ou −1."
+      },
+      {
+        "tag": "Combinaison",
+        "front": "Que fait-on avant d’additionner ?",
+        "back": "On multiplie pour obtenir des coefficients opposés."
+      },
+      {
+        "tag": "Graphique",
+        "front": "Que représente la solution ?",
+        "back": "Le point d’intersection des deux droites."
+      },
+      {
+        "tag": "Déterminant",
+        "front": "Que signifie D = 0 ?",
+        "back": "Les droites sont parallèles : aucune ou une infinité de solutions."
+      },
+      {
+        "tag": "Vérification",
+        "front": "Où vérifie-t-on le couple ?",
+        "back": "Dans les deux équations de départ."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Représenter une équation du premier degré à deux inconnues par une droite, résoudre un système par substitution, par combinaison linéaire et graphiquement, et mettre un problème en système.",
+    "schemas": [
+      {
+        "id": "3e-maths-04-systemes-droites",
+        "titre": "Un système et ses deux droites",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère avec les droites 2x moins y égale 1 et 3x plus 2y égale 12 qui se coupent au point de coordonnées 2 et 3, et trois positions possibles de deux droites\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Résoudre un système, c’est chercher les points communs de deux droites</text>\n  <rect x=\"20\" y=\"38\" width=\"250\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"250\" x2=\"255\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"70\" y1=\"262\" x2=\"70\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"85\" y1=\"250\" x2=\"165\" y2=\"90\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <line x1=\"70\" y1=\"70\" x2=\"190\" y2=\"250\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <circle cx=\"130\" cy=\"160\" r=\"5\" fill=\"#0F172A\"/>\n  <line x1=\"130\" y1=\"160\" x2=\"130\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"130\" y1=\"160\" x2=\"70\" y2=\"160\" stroke=\"#0F172A\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n  <text x=\"130\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">2</text>\n  <text x=\"56\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">3</text>\n  <text x=\"160\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">I(2 ; 3)</text>\n  <text x=\"190\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">2x − y = 1</text>\n  <text x=\"212\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">3x + 2y = 12</text>\n  <rect x=\"290\" y=\"44\" width=\"410\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"495\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Droites sécantes : D = ab′ − a′b ≠ 0</text>\n  <text x=\"495\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">une seule solution, le point d’intersection</text>\n  <rect x=\"290\" y=\"124\" width=\"410\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"495\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Droites strictement parallèles : D = 0</text>\n  <text x=\"495\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">aucune solution, S = ∅</text>\n  <rect x=\"290\" y=\"204\" width=\"410\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"495\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Droites confondues : D = 0 et mêmes équations</text>\n  <text x=\"495\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">une infinité de solutions</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les deux droites se coupent en $I(2\\,;\\,3)$ : c'est la solution du système."
+          },
+          {
+            "num": 2,
+            "label": "Si $D = 0$, les droites sont parallèles."
+          },
+          {
+            "num": 3,
+            "label": "Des droites confondues donnent une infinité de couples solutions."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "3eme-maths-05-systemes-inequations",
     "niveau": "3eme",
     "serie": "Tronc commun (BFEM)",
@@ -31029,6 +31515,520 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "num": 2,
             "label": "Pour un test rapide, on utilise le point O(0 ; 0) dès qu’il n’appartient pas à la droite frontière."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3eme-maths-06-statistiques",
+    "niveau": "3eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Statistiques",
+    "duree_heures": 14,
+    "objectifs_pedagogiques": [
+      "Regrouper des données en classes et calculer effectifs, fréquences et angles d’un diagramme circulaire.",
+      "Construire et lire les effectifs cumulés croissants et décroissants.",
+      "Calculer la moyenne d’une série en classes à l’aide des centres de classes.",
+      "Déterminer médiane, classe modale et étendue, puis interpréter ou comparer des séries."
+    ],
+    "prerequis": [
+      "Les fractions, les pourcentages et la proportionnalité.",
+      "Le calcul de moyennes simples.",
+      "La lecture d’un tableau et d’un graphique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la moyenne de $8$, $10$ et $12$ ?",
+        "options": [
+          "$10$",
+          "$8$",
+          "$12$",
+          "$30$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(8 + 10 + 12) \\div 3 = 10$."
+      },
+      {
+        "question": "Quel pourcentage représente $12$ élèves sur $40$ ?",
+        "options": [
+          "$30\\%$",
+          "$12\\%$",
+          "$40\\%$",
+          "$3\\%$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\dfrac{12}{40} = 0{,}3$."
+      },
+      {
+        "question": "Quel est le milieu de l'intervalle $[10\\,;\\,15[$ ?",
+        "options": [
+          "$12{,}5$",
+          "$10$",
+          "$15$",
+          "$25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(10 + 15) \\div 2 = 12{,}5$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Vocabulaire, classes et effectifs cumulés",
+        "introduction": [
+          "La statistique permet de recueillir, d'organiser et d'analyser des données chiffrées : notes, âges, récoltes, pluies. Quand les valeurs sont nombreuses, on les regroupe en classes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Population, caractère, classes et centres",
+            "contenu": [
+              "La population est l'ensemble étudié, par exemple les $40$ élèves d'une classe de 3ème à Saint-Louis ; chaque élément est un individu. Le caractère est la grandeur observée : qualitatif (la couleur des yeux) ou quantitatif (la note). Un caractère quantitatif est discret s'il prend des valeurs isolées (nombre d'enfants) et continu si on le regroupe en classes.",
+              "Pour une classe $[a\\,;\\,b[$, l'amplitude vaut $b - a$ et le centre vaut $c = \\dfrac{a + b}{2}$. L'effectif total $N$ est la somme des effectifs $n_i$ de toutes les classes. La fréquence d'une classe est $f_i = \\dfrac{n_i}{N}$ ; la somme des fréquences vaut $1$, soit $100\\ \\%$.",
+              "Exemple : les notes sur $20$ de $40$ élèves sont regroupées en quatre classes d'amplitude $5$. La classe $[10\\,;\\,15[$ contient $16$ élèves, son centre est $12{,}5$ et sa fréquence est $\\dfrac{16}{40} = 40\\ \\%$."
+            ],
+            "formules": [
+              "c = \\dfrac{a + b}{2} \\qquad ; \\qquad f_i = \\dfrac{n_i}{N} \\qquad ; \\qquad \\sum f_i = 1"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Effectifs cumulés croissants et décroissants",
+            "contenu": [
+              "L'effectif cumulé croissant (ECC) d'une classe est la somme de son effectif et de ceux des classes précédentes : il compte les individus dont la valeur est strictement inférieure à la borne supérieure de la classe. L'effectif cumulé décroissant (ECD) compte ceux dont la valeur est supérieure ou égale à la borne inférieure.",
+              "Lecture : $\\text{ECC}([5\\,;\\,10[) = 16$ signifie que $16$ élèves ont moins de $10/20$ ; $\\text{ECD}([10\\,;\\,15[) = 24$ signifie que $24$ élèves ont au moins $10/20$. Le dernier ECC est toujours égal à $N$, et le premier ECD aussi.",
+              "On passe de l'un à l'autre par la relation $\\text{ECD} = N - \\text{ECC précédent}$ : pour $[10\\,;\\,15[$, $40 - 16 = 24$."
+            ],
+            "tableau": {
+              "titre": "Notes de 40 élèves de Saint-Louis",
+              "headers": [
+                "Notes sur 20",
+                "$[0\\,;\\,5[$",
+                "$[5\\,;\\,10[$",
+                "$[10\\,;\\,15[$",
+                "$[15\\,;\\,20[$"
+              ],
+              "rows": [
+                [
+                  "Effectif $n_i$",
+                  "$4$",
+                  "$12$",
+                  "$16$",
+                  "$8$"
+                ],
+                [
+                  "Centre $c_i$",
+                  "$2{,}5$",
+                  "$7{,}5$",
+                  "$12{,}5$",
+                  "$17{,}5$"
+                ],
+                [
+                  "ECC",
+                  "$4$",
+                  "$16$",
+                  "$32$",
+                  "$40$"
+                ],
+                [
+                  "ECD",
+                  "$40$",
+                  "$36$",
+                  "$24$",
+                  "$8$"
+                ],
+                [
+                  "Fréquence $f_i$",
+                  "$10\\ \\%$",
+                  "$30\\ \\%$",
+                  "$40\\ \\%$",
+                  "$20\\ \\%$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Représentations graphiques",
+        "introduction": [
+          "Un graphique bien construit permet de lire d'un coup d'œil la répartition d'une série."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Diagramme circulaire, bâtons, histogramme",
+            "contenu": [
+              "Dans un diagramme circulaire, l'angle de chaque secteur est proportionnel à l'effectif : $\\theta_i = \\dfrac{n_i}{N} \\times 360^\\circ$. Pour le tableau précédent, on trouve $36^\\circ$, $108^\\circ$, $144^\\circ$ et $72^\\circ$, dont la somme vaut bien $360^\\circ$.",
+              "Le diagramme en bâtons convient à un caractère discret (nombre d'enfants par famille). L'histogramme convient à une série en classes : ses rectangles sont accolés, et leurs hauteurs sont proportionnelles aux effectifs lorsque les classes ont la même amplitude.",
+              "Le polygone des ECC place les points (borne supérieure ; ECC) en partant de (borne inférieure de la première classe ; $0$), puis les relie par des segments. Il sert à lire la médiane : on part de l'ordonnée $\\dfrac{N}{2}$ et on lit l'abscisse correspondante."
+            ],
+            "attention": "Méthode et pièges fréquents : un histogramme dont les classes n'ont pas la même amplitude se construit avec des aires proportionnelles aux effectifs. Dans un diagramme circulaire, vérifie que la somme des angles est $360^\\circ$.",
+            "formules": [
+              "\\theta_i = \\dfrac{n_i}{N} \\times 360^\\circ"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Moyenne, médiane, mode et étendue",
+        "introduction": [
+          "Ces paramètres résument une série en quelques nombres : trois mesurent la position, un mesure la dispersion."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Moyenne d’une série en classes",
+            "contenu": [
+              "Pour une série en classes, on remplace chaque classe par son centre $c_i$ et on calcule la moyenne pondérée par les effectifs : $\\bar{x} = \\dfrac{\\sum n_i c_i}{N}$.",
+              "Pour la classe de Saint-Louis : $\\bar{x} = \\dfrac{4 \\times 2{,}5 + 12 \\times 7{,}5 + 16 \\times 12{,}5 + 8 \\times 17{,}5}{40} = \\dfrac{10 + 90 + 200 + 140}{40} = \\dfrac{440}{40} = 11$. La note moyenne de la classe est $11/20$.",
+              "Cette moyenne est une estimation, puisqu'on a remplacé chaque note par le centre de sa classe. On divise par l'effectif total $N = 40$, jamais par le nombre de classes $4$."
+            ],
+            "formules": [
+              "\\bar{x} = \\dfrac{n_1 c_1 + n_2 c_2 + \\cdots + n_k c_k}{N}"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Médiane, classe modale et étendue",
+            "contenu": [
+              "La médiane $M_e$ partage la série ordonnée en deux groupes de même effectif. Pour une série discrète de $N$ valeurs rangées dans l'ordre croissant, si $N$ est impair, $M_e$ est la valeur de rang $\\dfrac{N + 1}{2}$ ; si $N$ est pair, c'est la demi-somme des valeurs de rangs $\\dfrac{N}{2}$ et $\\dfrac{N}{2} + 1$.",
+              "Exemple : un commerçant de Kaolack note le nombre de sacs d'arachide vendus pendant $10$ jours : $4,\\ 6,\\ 7,\\ 9,\\ 10,\\ 12,\\ 12,\\ 14,\\ 15,\\ 16$. Les valeurs sont déjà rangées. La médiane est la demi-somme des $5^{\\text{e}}$ et $6^{\\text{e}}$ valeurs : $\\dfrac{10 + 12}{2} = 11$. Le mode est $12$ (valeur la plus fréquente), l'étendue vaut $16 - 4 = 12$ et la moyenne vaut $\\dfrac{105}{10} = 10{,}5$.",
+              "Pour une série en classes, la classe médiane est la première classe dont l'ECC atteint ou dépasse $\\dfrac{N}{2}$. Ici $\\dfrac{N}{2} = 20$ et $\\text{ECC}([10\\,;\\,15[) = 32 \\geqslant 20$ : la classe médiane est $[10\\,;\\,15[$. Par interpolation linéaire, $M_e = 10 + \\dfrac{20 - 16}{16} \\times 5 = 11{,}25$. La classe modale, celle d'effectif maximal ($16$), est aussi $[10\\,;\\,15[$."
+            ],
+            "attention": "Méthode et pièges fréquents : range les valeurs avant de chercher la médiane. La classe modale est un intervalle, pas l'effectif $16$. L'étendue se calcule avec les valeurs extrêmes : $x_{\\max} - x_{\\min}$.",
+            "formules": [
+              "M_e = a + \\dfrac{\\frac{N}{2} - \\text{ECC précédent}}{n_{\\text{médiane}}} \\times (b - a)"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "3e-maths-06-histogramme"
+        ]
+      },
+      {
+        "titre": "Interpréter et comparer des séries",
+        "introduction": [
+          "La dernière question d'un exercice demande souvent d'interpréter un pourcentage ou de comparer deux groupes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Lire un pourcentage et comparer deux classes",
+            "contenu": [
+              "Pour le pourcentage d'individus ayant moins de $x$, on lit l'ECC à la borne $x$, on divise par $N$ et on multiplie par $100$. Pour le pourcentage ayant au moins $x$, on lit l'ECD ou on calcule $N - \\text{ECC}$. Dans la classe de Saint-Louis, $\\dfrac{24}{40} = 60\\ \\%$ des élèves ont au moins $10/20$.",
+              "La moyenne résume le niveau global mais elle est sensible aux valeurs extrêmes. La médiane ne l'est pas : elle indique le seuil qui partage l'effectif en deux moitiés. Plus l'étendue est petite, plus la série est homogène.",
+              "Exemple de comparaison : une seconde classe de $40$ élèves de Dakar a $2$, $8$, $26$ et $4$ élèves dans les mêmes classes. Sa moyenne est $\\dfrac{2 \\times 2{,}5 + 8 \\times 7{,}5 + 26 \\times 12{,}5 + 4 \\times 17{,}5}{40} = \\dfrac{460}{40} = 11{,}5$, et $\\dfrac{30}{40} = 75\\ \\%$ des élèves ont au moins $10/20$. Elle a donc un niveau global un peu meilleur que la classe de Saint-Louis ($11$ et $60\\ \\%$)."
+            ],
+            "methode": {
+              "titre": "Interpréter une série",
+              "etapes": [
+                "Lire l'ECC ou l'ECD à la borne demandée.",
+                "Convertir en pourcentage en divisant par l’effectif total.",
+                "Comparer d’abord les moyennes, puis les médianes et les étendues.",
+                "Conclure par une phrase qui cite les nombres."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Tableau complet",
+        "enonce": "Dans un collège de Louga, les tailles (en cm) de $50$ élèves sont regroupées : $[140\\,;\\,150[$ : $10$ ; $[150\\,;\\,160[$ : $20$ ; $[160\\,;\\,170[$ : $15$ ; $[170\\,;\\,180[$ : $5$. Compléter avec centres, fréquences et ECC.",
+        "corrige_etapes": [
+          "Centres : $145$, $155$, $165$, $175$.",
+          "Fréquences : $\\dfrac{10}{50} = 20\\ \\%$, $\\dfrac{20}{50} = 40\\ \\%$, $\\dfrac{15}{50} = 30\\ \\%$, $\\dfrac{5}{50} = 10\\ \\%$ ; la somme vaut $100\\ \\%$.",
+          "ECC : $10$, $30$, $45$, $50$. Le dernier ECC est égal à $N = 50$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Moyenne en classes",
+        "enonce": "Calculer la taille moyenne de la série de l'exercice précédent.",
+        "corrige_etapes": [
+          "$\\bar{x} = \\dfrac{10 \\times 145 + 20 \\times 155 + 15 \\times 165 + 5 \\times 175}{50}$.",
+          "Numérateur : $1\\,450 + 3\\,100 + 2\\,475 + 875 = 7\\,900$.",
+          "$\\bar{x} = \\dfrac{7\\,900}{50} = 158$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Série discrète",
+        "enonce": "Les notes de $9$ élèves sont $5,\\ 7,\\ 7,\\ 9,\\ 10,\\ 12,\\ 13,\\ 15,\\ 17$. Déterminer médiane, mode, étendue et moyenne.",
+        "corrige_etapes": [
+          "$N = 9$ est impair : la médiane est la $5^{\\text{e}}$ valeur, soit $10$.",
+          "Le mode est $7$ (apparaît deux fois). L'étendue vaut $17 - 5 = 12$.",
+          "Somme : $5 + 7 + 7 + 9 + 10 + 12 + 13 + 15 + 17 = 95$, donc $\\bar{x} = \\dfrac{95}{9} \\approx 10{,}56$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Médiane par interpolation",
+        "enonce": "Pour la série des tailles de l'exercice 1, déterminer la classe médiane puis la médiane.",
+        "corrige_etapes": [
+          "$\\dfrac{N}{2} = 25$. Les ECC sont $10$, $30$, $45$, $50$ : la première valeur $\\geqslant 25$ est $30$, donc la classe médiane est $[150\\,;\\,160[$.",
+          "$M_e = 150 + \\dfrac{25 - 10}{20} \\times 10 = 150 + 7{,}5 = 157{,}5$ cm.",
+          "La moitié des élèves mesure moins de $157{,}5$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Note manquante",
+        "enonce": "Un élève a obtenu $12$, $9$ et $14$ aux trois premiers devoirs. Quelle note doit-il avoir au quatrième pour une moyenne de $12$ ?",
+        "corrige_etapes": [
+          "La somme nécessaire est $4 \\times 12 = 48$.",
+          "Les trois premières notes font $12 + 9 + 14 = 35$.",
+          "La quatrième note doit être $48 - 35 = 13$. Vérification : $\\dfrac{35 + 13}{4} = 12$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Âges d’un club sportif de Ziguinchor",
+        "enonce": "Les âges des $30$ membres d'un club de Ziguinchor (valeurs choisies pour l'exemple) sont regroupés : $[10\\,;\\,14[$ : $6$ ; $[14\\,;\\,18[$ : $12$ ; $[18\\,;\\,22[$ : $9$ ; $[22\\,;\\,26[$ : $3$. 1) Calculer ECC et fréquences. 2) Calculer l'âge moyen. 3) Déterminer la classe modale et la classe médiane. 4) Quel pourcentage de membres a moins de $18$ ans ? 5) Calculer les angles d'un diagramme circulaire.",
+        "corrige_etapes": [
+          "1) ECC : $6$, $18$, $27$, $30$. Fréquences : $20\\ \\%$, $40\\ \\%$, $30\\ \\%$, $10\\ \\%$.",
+          "2) Centres : $12$, $16$, $20$, $24$. $\\bar{x} = \\dfrac{6 \\times 12 + 12 \\times 16 + 9 \\times 20 + 3 \\times 24}{30} = \\dfrac{72 + 192 + 180 + 72}{30} = \\dfrac{516}{30} = 17{,}2$ ans.",
+          "3) La classe modale est $[14\\,;\\,18[$ (effectif $12$). Comme $\\dfrac{N}{2} = 15$ et que le premier ECC supérieur ou égal à $15$ est $18$, la classe médiane est $[14\\,;\\,18[$.",
+          "4) $\\text{ECC}([14\\,;\\,18[) = 18$ membres ont moins de $18$ ans, soit $\\dfrac{18}{30} = 60\\ \\%$.",
+          "5) Angles : $72^\\circ$, $144^\\circ$, $108^\\circ$, $36^\\circ$ ; leur somme vaut $360^\\circ$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La fréquence d'une classe d'effectif $n_i$ dans une série de $N$ individus est :",
+        "options": [
+          "$\\dfrac{n_i}{N}$",
+          "$\\dfrac{N}{n_i}$",
+          "$n_i \\times N$",
+          "$n_i - N$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fréquence est la part de l’effectif de la classe dans l’effectif total."
+      },
+      {
+        "question": "Le centre de la classe $[10\\,;\\,20[$ est :",
+        "options": [
+          "$15$",
+          "$10$",
+          "$20$",
+          "$30$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(10 + 20) \\div 2 = 15$."
+      },
+      {
+        "question": "L'amplitude de la classe $[5\\,;\\,10[$ est :",
+        "options": [
+          "$5$",
+          "$10$",
+          "$15$",
+          "$7{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 - 5 = 5$."
+      },
+      {
+        "question": "Le dernier effectif cumulé croissant est égal à :",
+        "options": [
+          "l’effectif total",
+          "zéro",
+          "la moyenne",
+          "la médiane"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il compte tous les individus."
+      },
+      {
+        "question": "Dans un diagramme circulaire, l'angle d'un secteur de fréquence $0{,}25$ est :",
+        "options": [
+          "$90^\\circ$",
+          "$25^\\circ$",
+          "$45^\\circ$",
+          "$180^\\circ$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$0{,}25 \\times 360 = 90$."
+      },
+      {
+        "question": "Pour la moyenne d'une série en classes, on utilise :",
+        "options": [
+          "les centres de classes",
+          "les bornes inférieures",
+          "les bornes supérieures",
+          "les amplitudes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaque classe est remplacée par son centre."
+      },
+      {
+        "question": "La médiane d'une série de $9$ valeurs rangées est :",
+        "options": [
+          "la 5ème valeur",
+          "la 4ème valeur",
+          "la moyenne des valeurs",
+          "la plus grande valeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rang $\\dfrac{9 + 1}{2} = 5$."
+      },
+      {
+        "question": "L'étendue d'une série est :",
+        "options": [
+          "la différence entre la plus grande et la plus petite valeur",
+          "la somme des valeurs",
+          "la valeur la plus fréquente",
+          "la moyenne des extrêmes"
+        ],
+        "correctIndex": 0,
+        "explanation": "$x_{\\max} - x_{\\min}$."
+      },
+      {
+        "question": "La classe modale est :",
+        "options": [
+          "la classe d’effectif maximal",
+          "la classe du milieu",
+          "la dernière classe",
+          "la classe de plus grande amplitude"
+        ],
+        "correctIndex": 0,
+        "explanation": "À amplitudes égales, c’est la classe la plus peuplée."
+      },
+      {
+        "question": "Si $\\text{ECC} = 24$ pour $N = 40$ à la borne $10$, le pourcentage d'individus ayant moins de $10$ est :",
+        "options": [
+          "$60\\ \\%$",
+          "$24\\ \\%$",
+          "$40\\ \\%$",
+          "$16\\ \\%$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\dfrac{24}{40} = 0{,}6$."
+      },
+      {
+        "question": "La médiane est peu sensible :",
+        "options": [
+          "aux valeurs extrêmes",
+          "à l’ordre des valeurs",
+          "au nombre de valeurs",
+          "à toutes les valeurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un très grand ou très petit relevé ne la déplace presque pas."
+      }
+    ],
+    "fiche_memo": [
+      "$f_i = \\dfrac{n_i}{N}$ ; la somme des fréquences vaut $1$ ou $100\\ \\%$.",
+      "Centre d'une classe $[a\\,;\\,b[$ : $\\dfrac{a + b}{2}$.",
+      "ECC : cumul des effectifs jusqu'à la classe ; ECD $= N - \\text{ECC précédent}$.",
+      "Angle d'un secteur : $\\theta_i = f_i \\times 360^\\circ$.",
+      "Moyenne en classes : $\\bar{x} = \\dfrac{\\sum n_i c_i}{N}$, avec $N$ l'effectif total.",
+      "Médiane : valeur centrale de la série rangée ; en classes, interpolation dans la classe médiane."
+    ],
+    "lexique": [
+      {
+        "terme": "Population",
+        "definition": "Ensemble des individus étudiés."
+      },
+      {
+        "terme": "Effectif",
+        "definition": "Nombre d’individus qui ont une valeur ou sont dans une classe."
+      },
+      {
+        "terme": "Fréquence",
+        "definition": "Effectif d’une classe divisé par l’effectif total."
+      },
+      {
+        "terme": "Effectif cumulé croissant",
+        "definition": "Somme des effectifs jusqu’à la classe considérée."
+      },
+      {
+        "terme": "Médiane",
+        "definition": "Valeur qui partage la série ordonnée en deux groupes égaux."
+      },
+      {
+        "terme": "Étendue",
+        "definition": "Différence entre la plus grande et la plus petite valeur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Fréquence",
+        "front": "Comment calcule-t-on une fréquence ?",
+        "back": "En divisant l’effectif par l’effectif total."
+      },
+      {
+        "tag": "Centre",
+        "front": "Comment trouve-t-on le centre d’une classe ?",
+        "back": "On fait la demi-somme de ses bornes."
+      },
+      {
+        "tag": "Moyenne",
+        "front": "Par quoi divise-t-on dans la moyenne en classes ?",
+        "back": "Par l’effectif total, pas par le nombre de classes."
+      },
+      {
+        "tag": "Médiane",
+        "front": "Quelle est la classe médiane ?",
+        "back": "La première classe dont l’ECC atteint N ÷ 2."
+      },
+      {
+        "tag": "Mode",
+        "front": "Qu’est-ce que la classe modale ?",
+        "back": "La classe d’effectif maximal."
+      },
+      {
+        "tag": "Étendue",
+        "front": "Comment la calcule-t-on ?",
+        "back": "Plus grande valeur moins plus petite valeur."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Organisation et gestion de données",
+    "resume_court": "Organiser une série en classes, calculer effectifs et fréquences cumulés, construire les diagrammes, puis déterminer moyenne, médiane, classe modale et étendue.",
+    "schemas": [
+      {
+        "id": "3e-maths-06-histogramme",
+        "titre": "Histogramme, moyenne et médiane",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Histogramme des notes de quarante élèves avec classes de 0 à 5, 5 à 10, 10 à 15 et 15 à 20, effectifs 4, 12, 16 et 8, et formules de la moyenne et de la médiane\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une série en classes : histogramme, moyenne et médiane</text>\n  <rect x=\"20\" y=\"38\" width=\"270\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"210\" width=\"50\" height=\"40\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"130\" width=\"50\" height=\"120\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"90\" width=\"50\" height=\"160\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"170\" width=\"50\" height=\"80\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"40\" y1=\"250\" x2=\"270\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"162.5\" y1=\"82\" x2=\"162.5\" y2=\"250\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"5 3\"/>\n  <text x=\"50\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">0</text><text x=\"100\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">5</text><text x=\"150\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">10</text><text x=\"200\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">15</text><text x=\"250\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">20</text>\n  <text x=\"75\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">4</text><text x=\"125\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">12</text><text x=\"175\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">16</text><text x=\"225\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">8</text>\n  <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Me = 11,25</text>\n  <text x=\"155\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">classe modale [10 ; 15[</text>\n  <rect x=\"310\" y=\"44\" width=\"390\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"505\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Moyenne d’une série en classes</text>\n  <text x=\"505\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">x̄ = (Σ nᵢ cᵢ) ÷ N</text>\n  <text x=\"505\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cᵢ = centre de la classe, nᵢ = effectif</text>\n  <text x=\"505\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(4×2,5 + 12×7,5 + 16×12,5 + 8×17,5) ÷ 40 = 11</text>\n  <rect x=\"310\" y=\"164\" width=\"390\" height=\"116\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"505\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Médiane par interpolation</text>\n  <text x=\"505\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">classe médiane : première classe où ECC ≥ N ÷ 2</text>\n  <text x=\"505\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Me = a + (N÷2 − ECC précédent) ÷ n × (b − a)</text>\n  <text x=\"505\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">10 + (20 − 16) ÷ 16 × 5 = 11,25</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les hauteurs des rectangles sont proportionnelles aux effectifs, car les classes ont la même amplitude."
+          },
+          {
+            "num": 2,
+            "label": "La classe modale est $[10\\,;\\,15[$ (effectif $16$)."
+          },
+          {
+            "num": 3,
+            "label": "La médiane $11{,}25$ se calcule par interpolation dans la classe médiane."
           }
         ]
       }
