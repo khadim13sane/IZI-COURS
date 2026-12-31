@@ -59424,6 +59424,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Au marché Sandaga : un ballon pour le tournoi navétane",
+        "enonce": "Mamadou veut acheter un ballon pour le tournoi navétane de son quartier. Au marché Sandaga, à Dakar, il parle avec un vendeur.\nLe vendeur dit : « Ce ballon coûte quatre mille francs parce qu'il vient d'être importé. »\nMamadou répond : « Je n'ai que trois mille francs aujourd'hui. Pouvez-vous me le vendre à ce prix ? »\nLe vendeur ajoute : « Reviens demain avec le reste, afin que je te le garde ! »\n1) Relevez les deux subordonnées circonstancielles du dialogue. Donnez la nuance (cause, but, conséquence…) de chacune.\n2) Quel mode suit « afin que » ? Justifiez en remplaçant « garde » par un verbe du troisième groupe, par exemple « mettre ».\n3) Transposez le dialogue au discours indirect en commençant par « Au marché Sandaga, le vendeur annonça à Mamadou que… », avec des verbes introducteurs au passé. Précisez les changements de temps, de pronoms et d'indicateurs de temps.\n4) Reliez les deux phrases par une conjonction de conséquence, « si bien que » : « Mamadou n'a que trois mille francs. Il ne peut pas acheter le ballon. »",
+        "corrige_etapes": [
+          "1) « parce qu'il vient d'être importé » exprime la cause (de la hausse du prix). « afin que je te le garde » exprime le but.",
+          "2) « afin que » est suivi du subjonctif. Pour le vérifier, on remplace « garder » par un verbe du troisième groupe, « mettre » : « afin que je te le mette de côté » (et non « mets » ni « mettrai »). Pour le verbe « garder », le subjonctif présent a la même forme que l'indicatif présent.",
+          "3) Proposition : « Au marché Sandaga, le vendeur annonça à Mamadou que ce ballon coûtait quatre mille francs parce qu'il venait d'être importé. Mamadou répondit qu'il n'avait que trois mille francs ce jour-là et demanda au vendeur s'il pouvait le lui vendre à ce prix. Le vendeur lui dit de revenir le lendemain avec le reste afin qu'il le lui garde. »",
+          "Contrôle : le présent devient imparfait (coûte $\\to$ coûtait, vient d'être $\\to$ venait d'être, ai $\\to$ avais) ; « aujourd'hui » devient « ce jour-là » ; « demain » devient « le lendemain » ; « je » devient « il » ; « vous » devient « il » (le vendeur) ; « me » devient « lui » ; la question totale « Pouvez-vous… ? » devient « s'il pouvait… » ; l'impératif « Reviens » devient « de revenir » ; le subjonctif « afin que je te le garde » devient « afin qu'il le lui garde ».",
+          "4) « Mamadou n'a que trois mille francs, si bien qu'il ne peut pas acheter le ballon. » (« si bien que » exprime la conséquence et se construit avec l'indicatif.)",
+          "Conclusion : au discours indirect, on change les temps, les pronoms et les indicateurs de temps, et les subordonnées circonstancielles gardent leur nuance."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
