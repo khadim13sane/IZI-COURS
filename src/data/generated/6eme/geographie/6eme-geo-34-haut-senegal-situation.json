@@ -1,0 +1,500 @@
+{
+  "id": "6eme-geo-34-haut-senegal-situation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 34,
+  "titre_chapitre": "Étude de situation : localisation et carte",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Localiser le Haut-Sénégal et nommer ses deux régions.",
+    "Citer les régions et les pays voisins.",
+    "Repérer les principales villes et les grands axes.",
+    "Utiliser l’échelle pour calculer une distance."
+  ],
+  "prerequis": [
+    "Connaître les points cardinaux.",
+    "Savoir lire une échelle de carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le Haut-Sénégal se trouve :",
+      "options": [
+        "au sud-est du pays",
+        "au nord-ouest du pays",
+        "sur la Petite Côte",
+        "dans les Niayes"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le Sénégal oriental."
+    },
+    {
+      "question": "Quel pays borde le Haut-Sénégal à l’est ?",
+      "options": [
+        "le Mali",
+        "la Mauritanie",
+        "le Maroc",
+        "le Ghana"
+      ],
+      "correctIndex": 0,
+      "explanation": "La frontière passe près de Kidira."
+    },
+    {
+      "question": "Le chef-lieu de la grande région de l’est est :",
+      "options": [
+        "Tambacounda",
+        "Louga",
+        "Thiès",
+        "Fatick"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un carrefour routier et ferroviaire."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Où se trouve le Haut-Sénégal ?",
+      "introduction": [
+        "Le Haut-Sénégal, que l’on appelle aussi **Sénégal oriental**, est la partie du pays la plus éloignée de l’océan Atlantique. On y arrive de Dakar après une longue route vers l’est, à travers le bassin arachidier puis la savane."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Deux régions, un grand territoire",
+          "contenu": [
+            "Le Haut-Sénégal correspond à deux régions administratives : **Tambacounda**, la plus vaste du pays, et **Kédougou**, créée en 2008 en détachant le sud-est de Tambacounda. Ensemble, elles couvrent près de 59 000 km², soit environ 30 % de la superficie du Sénégal, mais elles comptent beaucoup moins d’habitants que la région de Dakar, qui tient sur à peine 550 km².",
+            "La région de Tambacounda comprend les départements de Tambacounda, Bakel, Goudiry et Koumpentoum. Celle de Kédougou compte les départements de Kédougou, Salémata et Saraya. Chaque département est lui-même divisé en arrondissements et en communes. Les distances sont grandes : il faut environ 470 km de route pour aller de Dakar à Tambacounda, et plus de 230 km encore pour atteindre Kédougou."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Pourquoi « Haut » et pourquoi « oriental » ?",
+          "contenu": [
+            "Le mot « oriental » veut dire « de l’est » : la région est à l’est du pays. Le mot « haut » rappelle que l’on remonte vers l’**amont** des fleuves, c’est-à-dire vers leurs sources, et vers des terres plus élevées proches du massif du Fouta-Djalon, en Guinée. Le fleuve Gambie et la Falémé naissent dans ces hauteurs et descendent vers le Sénégal.",
+            "La région a toujours été un lieu de passage. Des caravanes et des commerçants l’ont traversée pour échanger l’or, le sel, le bétail et les céréales entre le Soudan et la côte. Plus tard, la voie ferrée Dakar–Niger, achevée dans les années 1920, a renforcé le rôle de Tambacounda. Aujourd’hui encore, les camions chargés de marchandises venues du port de Dakar y passent avant de partir vers le Mali."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les voisins du Haut-Sénégal",
+          "contenu": [
+            "Au nord, le fleuve Sénégal sépare la région de Tambacounda de la Mauritanie sur un petit tronçon, près de Bakel, et la région de Matam commence plus à l’ouest. À l’ouest se trouvent Kaffrine et le bassin arachidier, et au sud-ouest la région de Kolda, en Casamance. Les frontières internationales sont longues : le **Mali** à l’est, la **Guinée** au sud, et la Gambie à l’extrémité ouest de la région.",
+            "Cette position fait du Haut-Sénégal une **porte d’entrée** : les marchandises et les voyageurs venus du Mali et de la Guinée passent par ses routes. À l’inverse, les produits du port de Dakar partent vers Bamako par Tambacounda et Kidira. Le Sénégal oriental relie donc la côte et l’intérieur de l’Afrique de l’Ouest. Pour un élève de Dakar, voyager vers l’est, c’est découvrir un autre visage du pays : de grands espaces, des collines, des forêts, des villages dispersés et des paysages très verts pendant l’hivernage."
+          ],
+          "tableau": {
+            "titre": "Les limites du Haut-Sénégal",
+            "headers": [
+              "Direction",
+              "Voisin",
+              "Repère"
+            ],
+            "rows": [
+              [
+                "Nord",
+                "région de Matam, Mauritanie (petit tronçon)",
+                "fleuve Sénégal, Bakel"
+              ],
+              [
+                "Ouest",
+                "Kaffrine et la Gambie",
+                "bassin arachidier, route de Dakar"
+              ],
+              [
+                "Sud-ouest",
+                "région de Kolda",
+                "Vélingara, Casamance"
+              ],
+              [
+                "Est",
+                "Mali",
+                "Kidira, rivière Falémé"
+              ],
+              [
+                "Sud",
+                "Guinée",
+                "Kédougou, Fouta-Djalon"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6g-34-situation"
+      ]
+    },
+    {
+      "titre": "Lire la carte du Haut-Sénégal",
+      "introduction": [
+        "Pour décrire un territoire, on lit sa carte avec méthode : on trouve le titre, la légende, l’orientation et l’échelle, puis on repère les villes, les routes et les cours d’eau."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Villes, routes et fleuves",
+          "contenu": [
+            "**Tambacounda** est la ville principale. Elle se trouve au carrefour de la route nationale qui vient de Dakar par Kaolack, de la voie ferrée Dakar–Bamako et des routes vers Kédougou et vers la Casamance. **Kidira**, sur la Falémé, est le poste-frontière avec le Mali. **Bakel**, sur le fleuve Sénégal, est un ancien comptoir. **Kédougou**, au sud-est, est entourée de collines.",
+            "Les cours d’eau se repèrent sur la carte par des traits bleus : le **fleuve Gambie** traverse la région en venant de Guinée, la **Falémé** marque la frontière avec le Mali avant de rejoindre le fleuve Sénégal. Le parc national du Niokolo-Koba occupe une grande zone verte entre Tambacounda et Kédougou. Aucune mer ne borde la région : c’est un espace entièrement continental."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance avec l’échelle",
+              "enonce": "Sur une carte à l’échelle 1/2 000 000 (1 cm pour 20 km), la distance entre Tambacounda et Kédougou mesure 11,5 cm. Quelle est la distance réelle ?",
+              "etapes": [
+                "1 cm sur la carte représente 20 km sur le terrain.",
+                "Distance réelle : $11{,}5 \\times 20 = 230$ km."
+              ],
+              "conclusion": "Tambacounda et Kédougou sont séparées d’environ 230 km."
+            },
+            {
+              "titre": "Calculer une part de superficie",
+              "enonce": "Le Sénégal couvre environ 196 700 km² et le Haut-Sénégal 59 000 km². Quelle est la part du Haut-Sénégal, en pourcentage ?",
+              "etapes": [
+                "Part : $\\dfrac{59\\,000}{196\\,700} \\approx 0{,}30$.",
+                "Cela fait environ 30 %."
+              ],
+              "conclusion": "Le Haut-Sénégal représente près de 30 % du territoire national."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Se repérer : distances et directions",
+          "contenu": [
+            "Pour décrire une position, on donne la direction et la distance. Kédougou est au **sud-est** de Tambacounda, Kidira à l’**est**, Vélingara au **sud-ouest**, Kaolack à l’**ouest**. Plus on avance vers l’est, plus la savane devient arborée et plus le relief se creuse près de la Guinée.",
+            "Le Haut-Sénégal est un grand espace où les villes sont éloignées les unes des autres. Un trajet Dakar–Kédougou dépasse 700 km. Cet éloignement explique des coûts de transport élevés et des difficultés pour apporter des services dans les villages isolés. Il explique aussi l’importance des carrefours comme Tambacounda.",
+            "Pour décrire un trajet, on peut aussi utiliser plusieurs repères à la suite : on part de Dakar, on passe par Thiès et Kaolack, on arrive à Tambacounda, puis on continue vers Kidira à l’est ou vers Kédougou au sud-est. Cette suite de villes forme l’axe principal du Sénégal oriental, que l’on dessine sur la carte par un trait épais appelé route nationale."
+          ],
+          "attention": "Méthode et pièges fréquents : pour localiser un lieu, donne d’abord la région, puis la direction par rapport à un repère connu, enfin la distance. Ne confonds pas Tambacounda (région la plus vaste) et Matam (région du fleuve, au nord), ni Kédougou (région et ville) et Kolda (Casamance). Pour une échelle, multiplie la mesure en centimètres par le nombre de kilomètres par centimètre.",
+          "tableau": {
+            "titre": "Quelques repères en distance (route, valeurs arrondies)",
+            "headers": [
+              "Trajet",
+              "Distance approximative",
+              "Direction"
+            ],
+            "rows": [
+              [
+                "Dakar – Tambacounda",
+                "environ 470 km",
+                "est"
+              ],
+              [
+                "Tambacounda – Kédougou",
+                "environ 230 km",
+                "sud-est"
+              ],
+              [
+                "Tambacounda – Kidira",
+                "environ 190 km",
+                "est"
+              ],
+              [
+                "Dakar – Kédougou",
+                "plus de 700 km",
+                "sud-est"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les deux régions",
+      "enonce": "Nomme les deux régions du Haut-Sénégal et leurs chefs-lieux. Dans quelle direction Kédougou se trouve-t-elle par rapport à Tambacounda ?",
+      "corrige_etapes": [
+        "Les deux régions sont Tambacounda (chef-lieu Tambacounda) et Kédougou (chef-lieu Kédougou).",
+        "Kédougou se trouve au sud-est de Tambacounda, vers la frontière avec la Guinée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pays voisins",
+      "enonce": "Quels pays et quelles régions du Sénégal bordent le Haut-Sénégal à l’est, au sud, à l’ouest et au sud-ouest ?",
+      "corrige_etapes": [
+        "À l’est, le Mali ; au sud, la Guinée.",
+        "À l’ouest, la région de Kaffrine et le bassin arachidier ; au sud-ouest, la région de Kolda, en Casamance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le Haut-Sénégal borde l’océan Atlantique. b) Tambacounda est la plus vaste région du Sénégal. c) Kidira est un poste-frontière avec le Mali.",
+      "corrige_etapes": [
+        "a) Faux : la région est entièrement continentale, éloignée de la mer.",
+        "b) Vrai : Tambacounda est la plus vaste région du pays.",
+        "c) Vrai : Kidira est un poste-frontière sur la Falémé, vers le Mali."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Distance sur la carte",
+      "enonce": "Sur une carte à l’échelle 1/2 000 000, Tambacounda et Kidira sont distantes de 9,5 cm. 1) Quelle distance réelle cela représente-t-il ? 2) À 60 km/h de moyenne, quelle durée de trajet prévoir ?",
+      "corrige_etapes": [
+        "1) 1 cm représente 20 km : $9{,}5 \\times 20 = 190$ km.",
+        "2) Durée : $\\dfrac{190}{60} \\approx 3{,}2$ h, soit environ 3 h 10 min."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Taille et peuplement",
+      "enonce": "Le Haut-Sénégal couvre 59 000 km² et compte environ 1,1 million d’habitants ; la région de Dakar couvre 550 km² et compte environ 4 millions d’habitants. Calcule la densité de chaque région et compare.",
+      "corrige_etapes": [
+        "Haut-Sénégal : $\\dfrac{1\\,100\\,000}{59\\,000} \\approx 19$ habitants par km².",
+        "Dakar : $\\dfrac{4\\,000\\,000}{550} \\approx 7\\,300$ habitants par km².",
+        "Dakar est près de 400 fois plus dense : le Haut-Sénégal est immense mais très peu peuplé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : situer le Haut-Sénégal",
+      "enonce": "Sujet : a) Où se trouve le Haut-Sénégal et quelles régions comprend-il ? b) Cite deux pays voisins et une région voisine. c) Pourquoi Tambacounda est-elle un carrefour ? d) Donne une conséquence de l’éloignement de Dakar.",
+      "corrige_etapes": [
+        "a) Il se trouve au sud-est du Sénégal et comprend les régions de Tambacounda et de Kédougou.",
+        "b) Le Mali à l’est et la Guinée au sud ; la région de Kolda au sud-ouest.",
+        "c) Parce que s’y croisent la route de Dakar, le rail Dakar–Bamako et les routes vers Kédougou et la Casamance.",
+        "d) Les transports sont longs et chers, et les services (santé, école) atteignent plus difficilement les villages."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le Haut-Sénégal comprend les régions de :",
+      "options": [
+        "Tambacounda et Kédougou",
+        "Dakar et Thiès",
+        "Louga et Matam",
+        "Kolda et Sédhiou"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le Sénégal oriental."
+    },
+    {
+      "question": "Il se trouve :",
+      "options": [
+        "au sud-est du pays",
+        "au nord-ouest",
+        "sur la côte",
+        "au centre-ouest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loin de l’Atlantique."
+    },
+    {
+      "question": "À l’est, le Haut-Sénégal touche :",
+      "options": [
+        "le Mali",
+        "la Mauritanie seulement",
+        "le Maroc",
+        "la Côte d’Ivoire"
+      ],
+      "correctIndex": 0,
+      "explanation": "La frontière passe vers Kidira."
+    },
+    {
+      "question": "Au sud, il touche :",
+      "options": [
+        "la Guinée",
+        "le Ghana",
+        "le Niger",
+        "l’Algérie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Kédougou."
+    },
+    {
+      "question": "La région de Kédougou a été créée en :",
+      "options": [
+        "2008",
+        "1960",
+        "1900",
+        "2020"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a été détachée de Tambacounda."
+    },
+    {
+      "question": "Le Haut-Sénégal couvre environ :",
+      "options": [
+        "30 % du pays",
+        "3 % du pays",
+        "90 % du pays",
+        "1 % du pays"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de 59 000 km²."
+    },
+    {
+      "question": "Le chef-lieu de la région la plus vaste est :",
+      "options": [
+        "Tambacounda",
+        "Kolda",
+        "Dakar",
+        "Rufisque"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un grand carrefour de l’est."
+    },
+    {
+      "question": "Kidira est :",
+      "options": [
+        "un poste-frontière vers le Mali",
+        "un port",
+        "une île",
+        "un lac"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur la Falémé."
+    },
+    {
+      "question": "Dakar–Tambacounda par la route fait environ :",
+      "options": [
+        "470 km",
+        "47 km",
+        "4 700 km",
+        "4 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un long trajet vers l’est."
+    },
+    {
+      "question": "Avec 1 cm pour 20 km, 6 cm représentent :",
+      "options": [
+        "120 km",
+        "26 km",
+        "12 km",
+        "60 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$6 \\times 20 = 120$."
+    },
+    {
+      "question": "Le Haut-Sénégal a-t-il une côte ?",
+      "options": [
+        "Non, il est continental",
+        "Oui, sur l’Atlantique",
+        "Oui, sur la Méditerranée",
+        "Oui, sur le Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aucune mer ne le borde."
+    }
+  ],
+  "fiche_memo": [
+    "Haut-Sénégal = Sénégal oriental = régions de Tambacounda et de Kédougou.",
+    "Superficie : environ 59 000 km², près de 30 % du Sénégal.",
+    "Voisins : Mali (est), Guinée (sud), Kolda (sud-ouest), Kaffrine (ouest), Matam (nord).",
+    "Villes : Tambacounda, Kédougou, Kidira, Bakel, Goudiry, Koumpentoum.",
+    "Tambacounda : carrefour de la route de Dakar, du rail vers Bamako et des routes du sud.",
+    "Distance réelle = longueur sur la carte multipliée par l’échelle (km par cm)."
+  ],
+  "lexique": [
+    {
+      "terme": "Sénégal oriental",
+      "definition": "Autre nom du Haut-Sénégal, à l’est du pays."
+    },
+    {
+      "terme": "Chef-lieu",
+      "definition": "Ville principale d’une région ou d’un département."
+    },
+    {
+      "terme": "Carrefour",
+      "definition": "Lieu où se croisent plusieurs routes ou voies ferrées."
+    },
+    {
+      "terme": "Poste-frontière",
+      "definition": "Lieu de contrôle à la limite de deux pays."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une distance sur la carte et la distance réelle."
+    },
+    {
+      "terme": "Densité",
+      "definition": "Nombre d’habitants par kilomètre carré."
+    },
+    {
+      "terme": "Continental",
+      "definition": "Éloigné de la mer, sans côte."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Situation",
+      "front": "Où se trouve le Haut-Sénégal ?",
+      "back": "Au sud-est du Sénégal, dans les régions de Tambacounda et de Kédougou."
+    },
+    {
+      "tag": "Voisins",
+      "front": "Quels pays touche-t-il ?",
+      "back": "Le Mali à l’est et la Guinée au sud."
+    },
+    {
+      "tag": "Taille",
+      "front": "Quelle part du Sénégal occupe-t-il ?",
+      "back": "Près de 30 %, environ 59 000 km²."
+    },
+    {
+      "tag": "Ville",
+      "front": "Quel est son grand carrefour ?",
+      "back": "Tambacounda."
+    },
+    {
+      "tag": "Frontière",
+      "front": "Quel poste-frontière mène au Mali ?",
+      "back": "Kidira, sur la Falémé."
+    },
+    {
+      "tag": "Carte",
+      "front": "Comment calculer une distance ?",
+      "back": "En multipliant la mesure sur la carte par l’échelle."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : Le Haut-Sénégal",
+  "resume_court": "Situer le Haut-Sénégal (Sénégal oriental, régions de Tambacounda et de Kédougou) dans le pays et en Afrique de l’Ouest, nommer ses voisins, ses villes et ses axes, et lire une carte à l’aide de l’échelle et des points cardinaux.",
+  "schemas": [
+    {
+      "id": "6g-34-situation",
+      "titre": "Situation du Haut-Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la situation du Haut-Sénégal : au centre Tambacounda et Kédougou ; au nord la région de Matam, à l’ouest Kaffrine, au sud-ouest Kolda, à l’est le Mali et au sud la Guinée\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Haut-Sénégal et ses voisins (schéma)</text>\n  <rect x=\"250\" y=\"38\" width=\"220\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nord : région de Matam</text><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fleuve Sénégal, Bakel</text>\n  <rect x=\"20\" y=\"120\" width=\"170\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"105\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ouest : Kaffrine</text><text x=\"105\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bassin arachidier</text><text x=\"105\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">route vers Dakar</text>\n  <rect x=\"250\" y=\"100\" width=\"220\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">HAUT-SÉNÉGAL</text><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tambacounda (chef-lieu)</text><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kédougou (sud-est)</text><text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kidira, Goudiry, Bakel</text><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">près de 30 % du pays</text>\n  <rect x=\"530\" y=\"120\" width=\"170\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Est : Mali</text><text x=\"615\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">frontière à Kidira</text><text x=\"615\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rail vers Bamako</text>\n  <rect x=\"20\" y=\"240\" width=\"190\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud-ouest : Kolda</text><text x=\"115\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Casamance, via Vélingara</text>\n  <rect x=\"500\" y=\"240\" width=\"200\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud : Guinée</text><text x=\"600\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouta-Djalon, via Kédougou</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tambacounda est le grand carrefour : ouest, est et sud</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Haut-Sénégal regroupe Tambacounda et Kédougou, au sud-est du pays."
+        },
+        {
+          "num": 2,
+          "label": "Il touche le Mali à l’est, la Guinée au sud, Kolda au sud-ouest et Kaffrine à l’ouest."
+        },
+        {
+          "num": 3,
+          "label": "Tambacounda est le carrefour des routes vers l’ouest, l’est et le sud."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "id": "6eme-geo-37-haut-senegal-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 37,
+  "titre_chapitre": "L’organisation de l’espace",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer le rôle de carrefour de Tambacounda.",
+    "Décrire les axes de transport et les villes relais.",
+    "Distinguer les grands types d’espaces de la région.",
+    "Calculer un temps ou une distance de trajet."
+  ],
+  "prerequis": [
+    "Connaître la situation du Haut-Sénégal.",
+    "Savoir calculer une durée à partir d’une vitesse."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Tambacounda est :",
+      "options": [
+        "un grand carrefour",
+        "un port",
+        "une île",
+        "un désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle relie l’ouest, l’est et le sud."
+    },
+    {
+      "question": "Le chemin de fer relie Dakar à :",
+      "options": [
+        "Bamako",
+        "Alger",
+        "Le Caire",
+        "Abidjan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il passe par Tambacounda et Kidira."
+    },
+    {
+      "question": "Kédougou est surtout connue pour :",
+      "options": [
+        "les mines et le tourisme",
+        "la saliculture",
+        "les ports",
+        "les salines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Or, collines et cascades."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un espace organisé autour de quelques axes",
+      "introduction": [
+        "Dans un territoire immense et peu peuplé, les villes sont rares et reliées par quelques grands axes. Comprendre l’organisation de l’espace, c’est savoir où passent les routes et comment sont répartis les villages, les champs, les parcs et les mines."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Tambacounda, le carrefour",
+          "contenu": [
+            "**Tambacounda** est la ville centrale du Sénégal oriental. Elle rassemble la préfecture, un hôpital régional, une université, un grand marché, une gare routière et une gare ferroviaire. Située à environ 470 km de Dakar, elle commande les routes vers l’ouest, vers Kidira et le Mali à l’est, vers Kédougou et la Guinée au sud-est, et vers Vélingara et la Casamance au sud-ouest.",
+            "Chaque jour, des camions, des cars et des taxis y font étape. Les transporteurs s’y arrêtent pour se reposer, faire le plein, charger ou décharger. Cette fonction de **ville-étape** donne du travail aux garagistes, aux restaurateurs, aux commerçants et aux hôteliers. Tambacounda abrite aussi un aéroport et plusieurs services de l’État. Quand un car tombe en panne ou qu’un camion attend un papier à la douane, la ville profite de ces arrêts : on y vend de l’eau, des repas, des pièces détachées et du carburant."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les axes routiers et le chemin de fer",
+          "contenu": [
+            "L’axe principal est la route nationale qui part de Dakar, passe par Kaolack et atteint Tambacounda, puis continue jusqu’à Kidira, à la frontière du Mali. Une autre route goudronnée descend de Tambacounda vers Kédougou en traversant le parc du Niokolo-Koba. Vers le sud-ouest, une route rejoint Vélingara et la Casamance. En hivernage, de nombreuses pistes rurales deviennent difficiles.",
+            "Le **chemin de fer Dakar–Bamako**, construit au début du XXe siècle, passe par Tambacounda, Goudiry et Kidira avant de rejoindre le Mali. Il a longtemps transporté voyageurs et marchandises, mais il s’est dégradé et sa remise en état est un enjeu pour le pays. Plus un axe est en bon état, plus il est rapide et peu coûteux de déplacer les personnes et les produits."
+          ],
+          "tableau": {
+            "titre": "Les grands axes du Haut-Sénégal",
+            "headers": [
+              "Axe",
+              "Villes reliées",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Route de l’ouest",
+                "Dakar, Kaolack, Tambacounda",
+                "lien avec la capitale et le port"
+              ],
+              [
+                "Route et rail vers l’est",
+                "Tambacounda, Goudiry, Kidira, Mali",
+                "commerce avec Bamako"
+              ],
+              [
+                "Route du sud-est",
+                "Tambacounda, Niokolo-Koba, Kédougou",
+                "mines, tourisme, frontière guinéenne"
+              ],
+              [
+                "Route du sud-ouest",
+                "Tambacounda, Vélingara, Kolda",
+                "lien avec la Casamance"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un temps de trajet",
+              "enonce": "Un camion part de Tambacounda et roule vers Kédougou, à 230 km, à la vitesse moyenne de 46 km/h. Combien de temps dure le trajet ?",
+              "etapes": [
+                "Durée = distance divisée par vitesse.",
+                "$\\dfrac{230}{46} = 5$ heures."
+              ],
+              "conclusion": "Le trajet dure 5 heures, sans compter les arrêts."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Écoles, soins et eau : des services inégaux",
+          "contenu": [
+            "Les services publics sont concentrés dans les villes. Tambacounda et Kédougou possèdent un hôpital, des lycées et des administrations. Dans les villages, on trouve souvent une école primaire et un poste de santé, mais le collège ou le lycée est parfois à plusieurs kilomètres. Les enfants doivent marcher longtemps ou loger chez un parent en ville, ce qui pèse sur les familles, surtout pour les filles.",
+            "L’eau potable et l’électricité arrivent progressivement. Des forages équipés de pompes, des châteaux d’eau et des panneaux solaires ont été installés dans de nombreux villages, mais beaucoup d’habitants vivent encore loin d’un point d’eau fiable. Mieux répartir les services sur le territoire est un grand objectif de l’aménagement. Quand une route est goudronnée, une ambulance arrive plus vite, les élèves rejoignent plus facilement leur lycée et les paysans vendent mieux leurs récoltes : l’espace est mieux organisé."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-37-carrefour"
+      ]
+    },
+    {
+      "titre": "Les villes relais et les types d’espaces",
+      "introduction": [
+        "Autour de Tambacounda, d’autres villes assurent des fonctions précises et les paysages se partagent en grands types d’espaces."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Kédougou, Kidira, Bakel et les autres villes",
+          "contenu": [
+            "**Kédougou**, capitale de la région du même nom, est un pôle minier et touristique, tourné vers la Guinée. Elle est entourée de collines et sert de base pour visiter les cascades de Dindéfélo et le pays bassari. **Kidira** est la ville frontière avec le Mali, où se font les contrôles et le passage des marchandises. **Bakel**, sur le fleuve Sénégal, est un ancien comptoir et un centre soninké. **Goudiry** et **Koumpentoum** sont des étapes agricoles et commerciales.",
+            "Dans cette hiérarchie, chaque ville a un rôle : la capitale régionale, les villes-frontière, les marchés ruraux et les villages. Les gros bourgs organisent un **marché hebdomadaire**, appelé loumo, où les paysans viennent vendre leur production et acheter du sel, du tissu et des outils."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les grands types d’espaces",
+          "contenu": [
+            "On distingue plusieurs espaces. Les **espaces protégés** : le parc national du Niokolo-Koba et des réserves où la chasse et le défrichement sont interdits. Les **espaces agricoles** : champs de maïs, de sorgho, de mil et de coton autour des villages et le long des routes. Les **zones de pâturage**, où les Peuls conduisent leurs troupeaux selon les saisons. Les **zones minières**, autour de Sabodala et le long de la Falémé, où l’on exploite l’or.",
+            "Ces espaces ne se mélangent pas toujours bien. Une mine peut occuper des terres cultivées, un troupeau peut entrer dans un champ, un feu peut gagner une réserve. Les habitants, les autorités et les sociétés minières doivent se parler pour éviter ces conflits. L’**aménagement du territoire** consiste à répartir ces usages, à prévoir des routes, des points d’eau et des couloirs de passage pour que chacun trouve sa place."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire l’organisation d’un espace, nomme le centre (Tambacounda), les axes (routes, rail), les villes relais puis les types d’espaces. Ne confonds pas un axe (la route ou le rail) avec un carrefour (là où les axes se croisent). Pour une durée, divise la distance par la vitesse et vérifie l’unité (heures).",
+          "tableau": {
+            "titre": "Les espaces du Haut-Sénégal",
+            "headers": [
+              "Espace",
+              "Où ?",
+              "Usage"
+            ],
+            "rows": [
+              [
+                "Aire protégée",
+                "Niokolo-Koba",
+                "faune, forêt, tourisme"
+              ],
+              [
+                "Zone agricole",
+                "autour des villages et des routes",
+                "maïs, sorgho, coton, arachide"
+              ],
+              [
+                "Pâturage",
+                "savane, saison des pluies",
+                "élevage des Peuls"
+              ],
+              [
+                "Zone minière",
+                "Sabodala, Falémé",
+                "or, emplois, risques pour le milieu"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le rôle de Tambacounda",
+      "enonce": "Explique en deux phrases pourquoi Tambacounda est appelée le carrefour du Sénégal oriental.",
+      "corrige_etapes": [
+        "Parce que s’y croisent la route de Dakar, la voie ferrée vers le Mali et les routes qui mènent à Kédougou et à la Casamance.",
+        "Tous les voyageurs et les marchandises de l’est y passent, ce qui y concentre commerces, services et emplois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Villes et fonctions",
+      "enonce": "Associe chaque ville à sa fonction : a) Kidira ; b) Kédougou ; c) Bakel. Fonctions : 1) pôle minier et touristique ; 2) ancien comptoir sur le fleuve Sénégal ; 3) ville frontière avec le Mali.",
+      "corrige_etapes": [
+        "a) Kidira : fonction 3, la ville frontière avec le Mali.",
+        "b) Kédougou : fonction 1, le pôle minier et touristique.",
+        "c) Bakel : fonction 2, l’ancien comptoir sur le fleuve Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le chemin de fer Dakar–Bamako passe par Tambacounda. b) Les routes sont toujours praticables en hivernage. c) Le Niokolo-Koba est un espace protégé.",
+      "corrige_etapes": [
+        "a) Vrai : il passe par Tambacounda, Goudiry et Kidira.",
+        "b) Faux : en hivernage, de nombreuses pistes sont difficiles ou coupées.",
+        "c) Vrai : la chasse et le défrichement y sont interdits."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Temps de trajet",
+      "enonce": "Un car relie Dakar à Tambacounda (470 km) à 60 km/h de moyenne, avec 1 heure d’arrêt au total. 1) Quelle est la durée de conduite ? 2) Quelle est la durée totale ? 3) S’il part à 6 h, à quelle heure arrive-t-il ?",
+      "corrige_etapes": [
+        "1) $\\dfrac{470}{60} \\approx 7{,}8$ h, soit environ 7 h 50 min.",
+        "2) Avec 1 h d’arrêt : environ 8 h 50 min.",
+        "3) Parti à 6 h, il arrive vers 14 h 50, soit environ 15 h."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Camion et chemin de fer",
+      "enonce": "Un camion transporte 30 tonnes de marchandises, un train de marchandises en transporte 1 200. 1) Combien de camions faut-il pour remplacer un train ? 2) Pourquoi le rail est-il intéressant pour le Haut-Sénégal ?",
+      "corrige_etapes": [
+        "1) $\\dfrac{1\\,200}{30} = 40$ camions pour remplacer un train.",
+        "2) Un seul train remplace beaucoup de camions : il coûte moins cher par tonne, use moins les routes et pollue moins ; c’est utile sur de longues distances comme Dakar–Bamako."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : organiser l’espace du Haut-Sénégal",
+      "enonce": "Sujet : a) Quels sont les grands axes du Haut-Sénégal ? b) Quel est le rôle de Tambacounda ? c) Cite trois types d’espaces. d) Quel problème peut poser le mélange de ces espaces ?",
+      "corrige_etapes": [
+        "a) La route de Dakar à l’ouest, la route et le rail vers Kidira et le Mali, la route de Kédougou et celle de Vélingara.",
+        "b) Tambacounda est le carrefour et la ville-étape : services, commerces et gare s’y trouvent.",
+        "c) Les espaces protégés, les espaces agricoles, les pâturages et les zones minières.",
+        "d) Les usages peuvent entrer en conflit : mine sur des champs, troupeaux dans les cultures, feux dans les réserves."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Tambacounda est :",
+      "options": [
+        "un grand carrefour",
+        "un port",
+        "un désert",
+        "une île"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes et rail s’y croisent."
+    },
+    {
+      "question": "Le rail Dakar–Bamako traverse :",
+      "options": [
+        "Tambacounda et Kidira",
+        "Saint-Louis",
+        "Ziguinchor",
+        "Joal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il rejoint le Mali."
+    },
+    {
+      "question": "Kidira est une ville :",
+      "options": [
+        "frontière avec le Mali",
+        "portuaire",
+        "minière uniquement",
+        "insulaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur la Falémé."
+    },
+    {
+      "question": "Kédougou est un pôle :",
+      "options": [
+        "minier et touristique",
+        "saunier",
+        "portuaire",
+        "industriel lourd"
+      ],
+      "correctIndex": 0,
+      "explanation": "Or et cascades."
+    },
+    {
+      "question": "Bakel se trouve :",
+      "options": [
+        "sur le fleuve Sénégal",
+        "sur la mer",
+        "sur la Casamance",
+        "sur le lac de Guiers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ancien comptoir."
+    },
+    {
+      "question": "Un loumo est :",
+      "options": [
+        "un marché hebdomadaire rural",
+        "un fleuve",
+        "un port",
+        "un train"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les paysans y vendent leurs produits."
+    },
+    {
+      "question": "Un espace protégé est :",
+      "options": [
+        "le Niokolo-Koba",
+        "une mine",
+        "un champ",
+        "un garage"
+      ],
+      "correctIndex": 0,
+      "explanation": "La chasse y est interdite."
+    },
+    {
+      "question": "Les zones minières sont autour de :",
+      "options": [
+        "Sabodala et la Falémé",
+        "Saint-Louis",
+        "Joal",
+        "Rufisque"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y exploite l’or."
+    },
+    {
+      "question": "En hivernage, beaucoup de pistes :",
+      "options": [
+        "deviennent difficiles",
+        "sont plus rapides",
+        "disparaissent",
+        "sont goudronnées"
+      ],
+      "correctIndex": 0,
+      "explanation": "À cause des pluies."
+    },
+    {
+      "question": "Un trajet de 120 km à 60 km/h dure :",
+      "options": [
+        "2 heures",
+        "20 minutes",
+        "5 heures",
+        "12 heures"
+      ],
+      "correctIndex": 0,
+      "explanation": "$120 \\div 60 = 2$."
+    },
+    {
+      "question": "L’aménagement du territoire consiste à :",
+      "options": [
+        "organiser les usages de l’espace",
+        "fermer les routes",
+        "supprimer les villes",
+        "arrêter les cultures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes, points d’eau, zones."
+    }
+  ],
+  "fiche_memo": [
+    "Tambacounda : carrefour, ville-étape, services régionaux.",
+    "Axes : route de Dakar, route et rail vers Kidira et le Mali, route de Kédougou, route de Vélingara.",
+    "Villes relais : Kédougou (mines, tourisme), Kidira (frontière), Bakel (fleuve), Goudiry, Koumpentoum.",
+    "Espaces : protégés, agricoles, pâturages, miniers.",
+    "Les loumos sont des marchés hebdomadaires ruraux.",
+    "Durée = distance divisée par vitesse."
+  ],
+  "lexique": [
+    {
+      "terme": "Carrefour",
+      "definition": "Lieu où plusieurs axes de transport se croisent."
+    },
+    {
+      "terme": "Axe",
+      "definition": "Grande route ou voie ferrée qui relie plusieurs villes."
+    },
+    {
+      "terme": "Ville-étape",
+      "definition": "Ville où l’on s’arrête pendant un long voyage."
+    },
+    {
+      "terme": "Poste-frontière",
+      "definition": "Lieu de contrôle à la limite de deux pays."
+    },
+    {
+      "terme": "Loumo",
+      "definition": "Marché hebdomadaire de village."
+    },
+    {
+      "terme": "Aire protégée",
+      "definition": "Espace où la nature est protégée par la loi."
+    },
+    {
+      "terme": "Aménagement du territoire",
+      "definition": "Organisation des routes, des villes et des usages de l’espace."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Centre",
+      "front": "Quelle ville organise l’espace ?",
+      "back": "Tambacounda, le grand carrefour."
+    },
+    {
+      "tag": "Rail",
+      "front": "Quel chemin de fer traverse la région ?",
+      "back": "La ligne Dakar–Bamako."
+    },
+    {
+      "tag": "Frontière",
+      "front": "Quelle ville touche le Mali ?",
+      "back": "Kidira."
+    },
+    {
+      "tag": "Sud-est",
+      "front": "Quelle ville est un pôle minier ?",
+      "back": "Kédougou."
+    },
+    {
+      "tag": "Espaces",
+      "front": "Quels types d’espaces existent ?",
+      "back": "Protégés, agricoles, pâturages et miniers."
+    },
+    {
+      "tag": "Marché",
+      "front": "Qu’est-ce qu’un loumo ?",
+      "back": "Un marché hebdomadaire rural."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : Le Haut-Sénégal",
+  "resume_court": "Comprendre l’organisation de l’espace du Haut-Sénégal : le carrefour de Tambacounda, les axes de transport (route et chemin de fer Dakar–Bamako), les pôles de Kédougou, Kidira et Bakel, et la répartition entre zones protégées, agricoles, minières et d’élevage.",
+  "schemas": [
+    {
+      "id": "6g-37-carrefour",
+      "titre": "Tambacounda et ses axes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des axes autour de Tambacounda : la route de Dakar et Kaolack à l’ouest, le rail et la route vers Kidira et le Mali à l’est, la route vers Kédougou et la Guinée au sud-est, la route vers Vélingara et la Casamance au sud-ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Tambacounda, carrefour du Sénégal oriental (schéma)</text>\n  <line x1=\"70\" y1=\"130\" x2=\"330\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"4\" /><line x1=\"330\" y1=\"130\" x2=\"640\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"4\" /><line x1=\"330\" y1=\"130\" x2=\"560\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"4\" /><line x1=\"330\" y1=\"130\" x2=\"190\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/>\n  <circle cx=\"70\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"70\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Dakar</text><circle cx=\"190\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"190\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Kaolack</text><circle cx=\"330\" cy=\"130\" r=\"13\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"330\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tambacounda</text><circle cx=\"480\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"480\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Goudiry</text><circle cx=\"640\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"640\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Kidira (Mali)</text><circle cx=\"560\" cy=\"250\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"560\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Kédougou (Guinée)</text><circle cx=\"190\" cy=\"250\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"190\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Vélingara (Casamance)</text>\n  <rect x=\"20\" y=\"60\" width=\"200\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"120\" y=\"79\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ouest : route de Dakar</text>\n  <rect x=\"480\" y=\"60\" width=\"220\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"79\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">est : route et rail vers Bamako</text>\n  <rect x=\"420\" y=\"290\" width=\"280\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"560\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sud-est : route des mines et du tourisme</text>\n  <rect x=\"20\" y=\"290\" width=\"380\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"210\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">trait plein : axe principal ; pointillé : route vers le sud-ouest</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Tambacounda est le point où se croisent les grands axes."
+        },
+        {
+          "num": 2,
+          "label": "La route et le rail vont vers Kidira et le Mali à l’est."
+        },
+        {
+          "num": 3,
+          "label": "Les routes du sud mènent à Kédougou et à la Casamance."
+        }
+      ]
+    }
+  ]
+}

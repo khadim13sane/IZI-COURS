@@ -1,0 +1,461 @@
+{
+  "id": "6eme-geo-36-haut-senegal-population",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 36,
+  "titre_chapitre": "La population",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer la faible densité du Haut-Sénégal.",
+    "Citer les principaux peuples et leurs activités.",
+    "Décrire l’habitat et les traditions.",
+    "Expliquer les migrations vers les mines et les villes."
+  ],
+  "prerequis": [
+    "Savoir calculer une densité de population.",
+    "Connaître la situation du Haut-Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La densité du Haut-Sénégal est :",
+      "options": [
+        "très faible",
+        "la plus forte du pays",
+        "égale à celle de Dakar",
+        "nulle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup d’espace, peu d’habitants."
+    },
+    {
+      "question": "Les Bassaris et les Bédiks vivent :",
+      "options": [
+        "dans les collines du sud-est",
+        "à Dakar",
+        "sur les îles du Saloum",
+        "à Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Kédougou."
+    },
+    {
+      "question": "Les mines d’or attirent :",
+      "options": [
+        "des travailleurs",
+        "des touristes uniquement",
+        "personne",
+        "des bateaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout dans la région de Kédougou."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un territoire peu peuplé",
+      "introduction": [
+        "Le Haut-Sénégal est le plus vaste territoire du pays, mais il reste peu peuplé. Les habitants sont répartis dans de nombreux villages, souvent éloignés les uns des autres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une densité très faible",
+          "contenu": [
+            "Les deux régions de Tambacounda et de Kédougou rassemblent un peu plus d’un million d’habitants sur près de 59 000 km². La **densité** est d’environ 20 habitants par km², contre une moyenne nationale proche de 90 et plus de 7 000 à Dakar. Dans certaines zones de Kédougou, elle est encore plus faible. On peut marcher longtemps avant de rencontrer un village.",
+            "Plusieurs raisons expliquent cette situation : l’éloignement de la côte et de Dakar, le manque de routes pendant longtemps, l’irrégularité des pluies, la présence de grandes réserves comme le Niokolo-Koba où l’on ne peut pas s’installer, et l’histoire du peuplement. Beaucoup de jeunes partent aussi vers Dakar ou vers l’étranger pour chercher du travail ou poursuivre leurs études. Les familles gardent souvent des liens forts avec le village : les migrants envoient de l’argent, appelé transfert, qui sert à construire des maisons, à payer l’école ou à soigner un parent."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "La région de Kédougou couvre environ 16 800 km² et compte environ 200 000 habitants. Quelle est sa densité ? Comparée à Dakar (environ 7 300 hab./km²), combien de fois est-elle plus faible ?",
+              "etapes": [
+                "Densité : $\\dfrac{200\\,000}{16\\,800} \\approx 12$ habitants par km².",
+                "Comparaison : $\\dfrac{7\\,300}{12} \\approx 600$."
+              ],
+              "conclusion": "Kédougou compte environ 12 habitants par km², soit environ 600 fois moins que Dakar."
+            }
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Villages, habitat et villes",
+          "contenu": [
+            "La plupart des habitants vivent dans des **villages** de quelques centaines de personnes. Les cases sont rondes ou rectangulaires, en banco (briques de terre) avec un toit de chaume ou de tôle. Dans le pays bassari et bédik, des villages sont bâtis sur les collines et les pentes, avec des greniers surélevés pour protéger les récoltes des animaux et de l’humidité.",
+            "Les villes grandissent, mais restent de taille modeste. **Tambacounda**, la plus grande, dépasse largement les autres. Kédougou, Bakel, Goudiry, Koumpentoum et Kidira jouent le rôle de petits centres où l’on trouve un marché, une école secondaire, un poste de santé et une gare routière. Beaucoup d’habitants ont deux activités : l’agriculture en hivernage et un petit commerce en saison sèche."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-36-population"
+      ]
+    },
+    {
+      "titre": "Des peuples, des cultures et des mouvements",
+      "introduction": [
+        "Le peu d’habitants n’empêche pas une grande diversité. Plusieurs peuples y vivent côte à côte depuis longtemps, avec leurs langues, leurs métiers et leurs fêtes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une mosaïque de peuples",
+          "contenu": [
+            "Les **Peuls** sont de grands éleveurs de bovins, de moutons et de chèvres, qui conduisent leurs troupeaux dans la savane. Les **Malinkés**, ou Mandingues, cultivent surtout les céréales et l’arachide. Les **Soninkés**, nombreux autour de Bakel et de Goudiry, sont connus pour le commerce et pour leurs migrations vers Dakar, l’Afrique centrale et l’Europe. Les **Wolofs** sont présents dans les villes et dans le commerce.",
+            "Dans les collines du sud-est vivent les **Bassaris**, les **Bédiks**, les **Coniaguis** et d’autres petits peuples. Ils pratiquent l’agriculture sur les pentes, la récolte de produits de la forêt et des rites d’initiation qui transmettent les traditions d’une génération à l’autre. Le **pays bassari**, avec ses paysages et ses cultures, a été inscrit au patrimoine mondial de l’UNESCO en 2012."
+          ],
+          "tableau": {
+            "titre": "Quelques peuples du Haut-Sénégal",
+            "headers": [
+              "Peuple",
+              "Où ?",
+              "Activités principales"
+            ],
+            "rows": [
+              [
+                "Peuls",
+                "savane, partout",
+                "élevage, un peu d’agriculture"
+              ],
+              [
+                "Malinkés (Mandingues)",
+                "sud et centre",
+                "agriculture, vie villageoise"
+              ],
+              [
+                "Soninkés",
+                "Bakel, Goudiry",
+                "commerce, migration"
+              ],
+              [
+                "Bassaris et Bédiks",
+                "collines de Kédougou",
+                "agriculture de pente, traditions"
+              ],
+              [
+                "Wolofs",
+                "villes",
+                "commerce, services"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Langues, fêtes et vie quotidienne",
+          "contenu": [
+            "On parle dans la région le pulaar des Peuls, le malinké, le soninké, le wolof, les langues des collines comme le bassari et le bédik, et le français à l’école et dans l’administration. Beaucoup d’habitants parlent plusieurs langues, ce qui facilite les échanges au marché. Les religions principales sont l’islam et le christianisme, mêlés à des croyances traditionnelles surtout dans les collines.",
+            "Les fêtes rythment l’année : cérémonies d’initiation, fêtes de récolte, mariages et grands rassemblements religieux. Les femmes pilent le mil, vont chercher l’eau et cultivent les jardins, tandis que les hommes s’occupent des champs et des troupeaux. Dans les villages isolés, l’accès à l’école et aux soins reste plus difficile qu’en ville, et les enfants parcourent parfois plusieurs kilomètres à pied pour aller en classe."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les mines d’or, les migrations et le vivre-ensemble",
+          "contenu": [
+            "Depuis quelques années, les **mines d’or** de la région de Kédougou attirent beaucoup de monde. Des sociétés exploitent de grands sites industriels, et de nombreux jeunes pratiquent l’**orpaillage artisanal**, qui consiste à chercher de l’or dans la terre et les rivières avec des outils simples. Des travailleurs viennent du reste du Sénégal, du Mali, de la Guinée et d’autres pays voisins. Des villes champignons apparaissent autour des sites, avec des marchés et des logements improvisés.",
+            "Cet afflux crée des emplois et de l’argent, mais pose aussi des problèmes : manque d’eau et de logements, risques sanitaires, travail des enfants, tensions sur les terres. Les habitants ont toujours su vivre ensemble malgré leurs différences, grâce aux alliances entre familles et aux échanges de services. Le **cousinage à plaisanterie**, qui permet à des familles de peuples différents de se taquiner sans se fâcher, en est un exemple."
+          ],
+          "attention": "Méthode et pièges fréquents : une densité se calcule en divisant le nombre d’habitants par la superficie en km². Une faible densité ne veut pas dire que la région est vide ou sans richesse : elle est vaste. Ne confonds pas les peuples du sud-est (Bassaris, Bédiks) avec ceux de la savane (Peuls, Malinkés). Évite de décrire un peuple par un seul trait : chacun a des activités variées."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Expliquer la faible densité",
+      "enonce": "Donne deux raisons pour lesquelles le Haut-Sénégal est peu peuplé alors qu’il est très vaste.",
+      "corrige_etapes": [
+        "Il est éloigné de Dakar et de la côte, et les routes y sont restées longtemps insuffisantes.",
+        "Une grande partie de l’espace est occupée par le parc du Niokolo-Koba et par la brousse, et beaucoup de jeunes partent chercher du travail ailleurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les peuples",
+      "enonce": "Associe chaque peuple à une activité : a) Peuls ; b) Soninkés ; c) Bassaris. Activités : 1) commerce et migration ; 2) agriculture de pente dans les collines ; 3) élevage.",
+      "corrige_etapes": [
+        "a) Peuls : activité 3, l’élevage dans la savane.",
+        "b) Soninkés : activité 1, le commerce et la migration.",
+        "c) Bassaris : activité 2, l’agriculture de pente dans les collines de Kédougou."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le pays bassari est inscrit à l’UNESCO. b) L’orpaillage artisanal se fait avec de grosses machines. c) Les mines d’or attirent des travailleurs.",
+      "corrige_etapes": [
+        "a) Vrai : il est inscrit depuis 2012.",
+        "b) Faux : l’orpaillage artisanal se fait avec des outils simples (pioches, pelles, batées).",
+        "c) Vrai : de nombreux travailleurs viennent des autres régions et des pays voisins."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer et comparer des densités",
+      "enonce": "La région de Tambacounda couvre 42 000 km² pour environ 900 000 habitants. Celle de Thiès couvre 6 600 km² pour environ 2 200 000 habitants. 1) Calcule les deux densités. 2) Compare-les.",
+      "corrige_etapes": [
+        "1) Tambacounda : $\\dfrac{900\\,000}{42\\,000} \\approx 21$ hab./km². Thiès : $\\dfrac{2\\,200\\,000}{6\\,600} \\approx 333$ hab./km².",
+        "2) Thiès est environ seize fois plus dense que Tambacounda, alors que Tambacounda est six fois plus vaste."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les mines et la population",
+      "enonce": "Un site minier voit arriver 6 000 travailleurs dans un village de 1 500 habitants. 1) Par combien la population est-elle multipliée ? 2) Cite deux problèmes que cela peut poser et une mesure à prendre.",
+      "corrige_etapes": [
+        "1) Population totale : $1\\,500 + 6\\,000 = 7\\,500$, soit $\\dfrac{7\\,500}{1\\,500} = 5$ fois plus.",
+        "2) Manque d’eau potable et de logements, risques sanitaires et pression sur les terres.",
+        "3) Mesures possibles : construire des points d’eau et un poste de santé, encadrer le site et scolariser les enfants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la population du Haut-Sénégal",
+      "enonce": "Sujet : a) Pourquoi la densité est-elle faible ? b) Cite trois peuples et une activité de chacun. c) Que sont les villages bassaris et bédiks ? d) Explique pourquoi les mines d’or attirent des gens.",
+      "corrige_etapes": [
+        "a) À cause de l’éloignement, de la grande taille du territoire, du parc du Niokolo-Koba et des départs de jeunes.",
+        "b) Les Peuls pratiquent l’élevage, les Soninkés le commerce, les Bassaris l’agriculture de pente.",
+        "c) Ce sont des villages de collines aux greniers surélevés, au patrimoine culturel classé à l’UNESCO.",
+        "d) Parce que l’or offre des emplois et des revenus rapides, aux sociétés comme aux orpailleurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La densité du Haut-Sénégal est :",
+      "options": [
+        "très faible",
+        "très forte",
+        "égale à Dakar",
+        "nulle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 20 hab./km²."
+    },
+    {
+      "question": "Les Peuls pratiquent surtout :",
+      "options": [
+        "l’élevage",
+        "la pêche en mer",
+        "la saliculture",
+        "l’industrie lourde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Troupeaux dans la savane."
+    },
+    {
+      "question": "Les Soninkés sont connus pour :",
+      "options": [
+        "le commerce et la migration",
+        "la pêche",
+        "la mine de sel",
+        "le tourisme balnéaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout autour de Bakel."
+    },
+    {
+      "question": "Les Bassaris vivent :",
+      "options": [
+        "dans les collines de Kédougou",
+        "sur les îles du Saloum",
+        "à Dakar",
+        "à Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le pays bassari."
+    },
+    {
+      "question": "Le pays bassari est classé à l’UNESCO depuis :",
+      "options": [
+        "2012",
+        "1900",
+        "2050",
+        "1500"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paysages culturels."
+    },
+    {
+      "question": "Une forte arrivée de travailleurs vient :",
+      "options": [
+        "des mines d’or",
+        "du désert",
+        "de la mer",
+        "de la neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Kédougou."
+    },
+    {
+      "question": "La densité se calcule :",
+      "options": [
+        "habitants divisés par superficie",
+        "superficie divisée par habitants",
+        "habitants plus superficie",
+        "habitants moins superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "En hab./km²."
+    },
+    {
+      "question": "Un village bédik se reconnaît à :",
+      "options": [
+        "ses cases et greniers de pente",
+        "ses gratte-ciel",
+        "ses ports",
+        "ses tours"
+      ],
+      "correctIndex": 0,
+      "explanation": "Habitat adapté aux collines."
+    },
+    {
+      "question": "L’orpaillage artisanal utilise :",
+      "options": [
+        "des outils simples",
+        "uniquement des robots",
+        "des avions",
+        "des sous-marins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pioches, pelles, batées."
+    },
+    {
+      "question": "Pourquoi des jeunes quittent le Haut-Sénégal ?",
+      "options": [
+        "pour trouver un emploi ou étudier",
+        "pour se reposer",
+        "à cause de la neige",
+        "pour chasser"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exode vers Dakar ou l’étranger."
+    },
+    {
+      "question": "Une région de 100 km² et 1 000 habitants a pour densité :",
+      "options": [
+        "10 hab./km²",
+        "100 hab./km²",
+        "1 hab./km²",
+        "0,1 hab./km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$1\\,000 \\div 100 = 10$."
+    }
+  ],
+  "fiche_memo": [
+    "Densité très faible (environ 20 hab./km²), villages dispersés.",
+    "Peuples : Peuls, Malinkés, Soninkés, Wolofs, Bassaris, Bédiks, Coniaguis.",
+    "Pays bassari : paysages culturels classés à l’UNESCO en 2012.",
+    "Habitat : villages de banco, greniers surélevés dans les collines.",
+    "Mines d’or de Kédougou : travailleurs venus d’autres régions et pays.",
+    "Exode de jeunes vers Dakar et l’étranger ; cousinage à plaisanterie."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre d’habitants par kilomètre carré."
+    },
+    {
+      "terme": "Mosaïque",
+      "definition": "Ensemble varié de peuples et de cultures."
+    },
+    {
+      "terme": "Banco",
+      "definition": "Brique de terre crue qui sert à bâtir."
+    },
+    {
+      "terme": "Orpaillage",
+      "definition": "Recherche de l’or dans la terre ou les rivières."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement de personnes vers un autre lieu pour y vivre ou travailler."
+    },
+    {
+      "terme": "Initiation",
+      "definition": "Cérémonie qui marque le passage à l’âge adulte."
+    },
+    {
+      "terme": "Cousinage à plaisanterie",
+      "definition": "Lien qui permet à des familles de se taquiner sans offense."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Densité",
+      "front": "Pourquoi est-elle faible ?",
+      "back": "À cause de l’éloignement, de l’immensité de l’espace et des départs."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Qui sont les grands éleveurs ?",
+      "back": "Les Peuls."
+    },
+    {
+      "tag": "Collines",
+      "front": "Qui vit dans le pays bassari ?",
+      "back": "Les Bassaris, les Bédiks et les Coniaguis."
+    },
+    {
+      "tag": "UNESCO",
+      "front": "Quand le pays bassari a-t-il été classé ?",
+      "back": "En 2012."
+    },
+    {
+      "tag": "Or",
+      "front": "Qui attirent les mines d’or ?",
+      "back": "Des travailleurs du Sénégal et des pays voisins."
+    },
+    {
+      "tag": "Social",
+      "front": "Qu’est-ce que le cousinage à plaisanterie ?",
+      "back": "Un lien de taquinerie entre familles qui évite les conflits."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : Le Haut-Sénégal",
+  "resume_court": "Décrire la population du Haut-Sénégal : faible densité, diversité des peuples (Peuls, Malinkés, Soninkés, Bassaris, Bédiks, Wolofs), habitat, traditions et migrations liées aux mines d’or et aux villes.",
+  "schemas": [
+    {
+      "id": "6g-36-population",
+      "titre": "La population du Haut-Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population du Haut-Sénégal : à gauche une faible densité et des villages dispersés, au centre une mosaïque de peuples (Peuls, Malinkés, Soninkés, Bassaris, Bédiks, Wolofs), à droite les migrations vers les mines d’or de Kédougou et les villes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une population peu nombreuse mais très diverse</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Peu d’habitants</text><text x=\"125\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 20 hab. par km²</text><text x=\"125\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(Dakar : plus de 7 000)</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villages petits et dispersés</text><text x=\"125\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grandes distances</text><text x=\"125\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de routes goudronnées</text><text x=\"125\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">espace à peine occupé</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des peuples variés</text><text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls : élevage, savane</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Malinkés : agriculture</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soninkés : commerce, migration</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bassaris et Bédiks : collines</text><text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs : villes et commerce</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chaque peuple a sa langue</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des mouvements</text><text x=\"595\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mines d’or de Kédougou</text><text x=\"595\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arrivée de travailleurs</text><text x=\"595\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">départs vers Dakar et l’étranger</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">croissance des villes</text><text x=\"595\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">populations qui bougent</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Peuplement faible, culture riche : le pays bassari est classé à l’UNESCO (2012)</text><text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la diversité est une force pour le Haut-Sénégal</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La densité est très faible, avec des villages dispersés."
+        },
+        {
+          "num": 2,
+          "label": "Peuls, Malinkés, Soninkés, Bassaris, Bédiks et Wolofs forment une mosaïque de peuples."
+        },
+        {
+          "num": 3,
+          "label": "Les mines d’or et les villes attirent des travailleurs, tandis que des jeunes partent vers Dakar."
+        }
+      ]
+    }
+  ]
+}

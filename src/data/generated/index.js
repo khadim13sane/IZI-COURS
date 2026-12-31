@@ -176780,6 +176780,2993 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-geo-34-haut-senegal-situation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 34,
+    "titre_chapitre": "Étude de situation : localisation et carte",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Localiser le Haut-Sénégal et nommer ses deux régions.",
+      "Citer les régions et les pays voisins.",
+      "Repérer les principales villes et les grands axes.",
+      "Utiliser l’échelle pour calculer une distance."
+    ],
+    "prerequis": [
+      "Connaître les points cardinaux.",
+      "Savoir lire une échelle de carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le Haut-Sénégal se trouve :",
+        "options": [
+          "au sud-est du pays",
+          "au nord-ouest du pays",
+          "sur la Petite Côte",
+          "dans les Niayes"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le Sénégal oriental."
+      },
+      {
+        "question": "Quel pays borde le Haut-Sénégal à l’est ?",
+        "options": [
+          "le Mali",
+          "la Mauritanie",
+          "le Maroc",
+          "le Ghana"
+        ],
+        "correctIndex": 0,
+        "explanation": "La frontière passe près de Kidira."
+      },
+      {
+        "question": "Le chef-lieu de la grande région de l’est est :",
+        "options": [
+          "Tambacounda",
+          "Louga",
+          "Thiès",
+          "Fatick"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un carrefour routier et ferroviaire."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Où se trouve le Haut-Sénégal ?",
+        "introduction": [
+          "Le Haut-Sénégal, que l’on appelle aussi **Sénégal oriental**, est la partie du pays la plus éloignée de l’océan Atlantique. On y arrive de Dakar après une longue route vers l’est, à travers le bassin arachidier puis la savane."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Deux régions, un grand territoire",
+            "contenu": [
+              "Le Haut-Sénégal correspond à deux régions administratives : **Tambacounda**, la plus vaste du pays, et **Kédougou**, créée en 2008 en détachant le sud-est de Tambacounda. Ensemble, elles couvrent près de 59 000 km², soit environ 30 % de la superficie du Sénégal, mais elles comptent beaucoup moins d’habitants que la région de Dakar, qui tient sur à peine 550 km².",
+              "La région de Tambacounda comprend les départements de Tambacounda, Bakel, Goudiry et Koumpentoum. Celle de Kédougou compte les départements de Kédougou, Salémata et Saraya. Chaque département est lui-même divisé en arrondissements et en communes. Les distances sont grandes : il faut environ 470 km de route pour aller de Dakar à Tambacounda, et plus de 230 km encore pour atteindre Kédougou."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Pourquoi « Haut » et pourquoi « oriental » ?",
+            "contenu": [
+              "Le mot « oriental » veut dire « de l’est » : la région est à l’est du pays. Le mot « haut » rappelle que l’on remonte vers l’**amont** des fleuves, c’est-à-dire vers leurs sources, et vers des terres plus élevées proches du massif du Fouta-Djalon, en Guinée. Le fleuve Gambie et la Falémé naissent dans ces hauteurs et descendent vers le Sénégal.",
+              "La région a toujours été un lieu de passage. Des caravanes et des commerçants l’ont traversée pour échanger l’or, le sel, le bétail et les céréales entre le Soudan et la côte. Plus tard, la voie ferrée Dakar–Niger, achevée dans les années 1920, a renforcé le rôle de Tambacounda. Aujourd’hui encore, les camions chargés de marchandises venues du port de Dakar y passent avant de partir vers le Mali."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les voisins du Haut-Sénégal",
+            "contenu": [
+              "Au nord, le fleuve Sénégal sépare la région de Tambacounda de la Mauritanie sur un petit tronçon, près de Bakel, et la région de Matam commence plus à l’ouest. À l’ouest se trouvent Kaffrine et le bassin arachidier, et au sud-ouest la région de Kolda, en Casamance. Les frontières internationales sont longues : le **Mali** à l’est, la **Guinée** au sud, et la Gambie à l’extrémité ouest de la région.",
+              "Cette position fait du Haut-Sénégal une **porte d’entrée** : les marchandises et les voyageurs venus du Mali et de la Guinée passent par ses routes. À l’inverse, les produits du port de Dakar partent vers Bamako par Tambacounda et Kidira. Le Sénégal oriental relie donc la côte et l’intérieur de l’Afrique de l’Ouest. Pour un élève de Dakar, voyager vers l’est, c’est découvrir un autre visage du pays : de grands espaces, des collines, des forêts, des villages dispersés et des paysages très verts pendant l’hivernage."
+            ],
+            "tableau": {
+              "titre": "Les limites du Haut-Sénégal",
+              "headers": [
+                "Direction",
+                "Voisin",
+                "Repère"
+              ],
+              "rows": [
+                [
+                  "Nord",
+                  "région de Matam, Mauritanie (petit tronçon)",
+                  "fleuve Sénégal, Bakel"
+                ],
+                [
+                  "Ouest",
+                  "Kaffrine et la Gambie",
+                  "bassin arachidier, route de Dakar"
+                ],
+                [
+                  "Sud-ouest",
+                  "région de Kolda",
+                  "Vélingara, Casamance"
+                ],
+                [
+                  "Est",
+                  "Mali",
+                  "Kidira, rivière Falémé"
+                ],
+                [
+                  "Sud",
+                  "Guinée",
+                  "Kédougou, Fouta-Djalon"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6g-34-situation"
+        ]
+      },
+      {
+        "titre": "Lire la carte du Haut-Sénégal",
+        "introduction": [
+          "Pour décrire un territoire, on lit sa carte avec méthode : on trouve le titre, la légende, l’orientation et l’échelle, puis on repère les villes, les routes et les cours d’eau."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Villes, routes et fleuves",
+            "contenu": [
+              "**Tambacounda** est la ville principale. Elle se trouve au carrefour de la route nationale qui vient de Dakar par Kaolack, de la voie ferrée Dakar–Bamako et des routes vers Kédougou et vers la Casamance. **Kidira**, sur la Falémé, est le poste-frontière avec le Mali. **Bakel**, sur le fleuve Sénégal, est un ancien comptoir. **Kédougou**, au sud-est, est entourée de collines.",
+              "Les cours d’eau se repèrent sur la carte par des traits bleus : le **fleuve Gambie** traverse la région en venant de Guinée, la **Falémé** marque la frontière avec le Mali avant de rejoindre le fleuve Sénégal. Le parc national du Niokolo-Koba occupe une grande zone verte entre Tambacounda et Kédougou. Aucune mer ne borde la région : c’est un espace entièrement continental."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une distance avec l’échelle",
+                "enonce": "Sur une carte à l’échelle 1/2 000 000 (1 cm pour 20 km), la distance entre Tambacounda et Kédougou mesure 11,5 cm. Quelle est la distance réelle ?",
+                "etapes": [
+                  "1 cm sur la carte représente 20 km sur le terrain.",
+                  "Distance réelle : $11{,}5 \\times 20 = 230$ km."
+                ],
+                "conclusion": "Tambacounda et Kédougou sont séparées d’environ 230 km."
+              },
+              {
+                "titre": "Calculer une part de superficie",
+                "enonce": "Le Sénégal couvre environ 196 700 km² et le Haut-Sénégal 59 000 km². Quelle est la part du Haut-Sénégal, en pourcentage ?",
+                "etapes": [
+                  "Part : $\\dfrac{59\\,000}{196\\,700} \\approx 0{,}30$.",
+                  "Cela fait environ 30 %."
+                ],
+                "conclusion": "Le Haut-Sénégal représente près de 30 % du territoire national."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Se repérer : distances et directions",
+            "contenu": [
+              "Pour décrire une position, on donne la direction et la distance. Kédougou est au **sud-est** de Tambacounda, Kidira à l’**est**, Vélingara au **sud-ouest**, Kaolack à l’**ouest**. Plus on avance vers l’est, plus la savane devient arborée et plus le relief se creuse près de la Guinée.",
+              "Le Haut-Sénégal est un grand espace où les villes sont éloignées les unes des autres. Un trajet Dakar–Kédougou dépasse 700 km. Cet éloignement explique des coûts de transport élevés et des difficultés pour apporter des services dans les villages isolés. Il explique aussi l’importance des carrefours comme Tambacounda.",
+              "Pour décrire un trajet, on peut aussi utiliser plusieurs repères à la suite : on part de Dakar, on passe par Thiès et Kaolack, on arrive à Tambacounda, puis on continue vers Kidira à l’est ou vers Kédougou au sud-est. Cette suite de villes forme l’axe principal du Sénégal oriental, que l’on dessine sur la carte par un trait épais appelé route nationale."
+            ],
+            "attention": "Méthode et pièges fréquents : pour localiser un lieu, donne d’abord la région, puis la direction par rapport à un repère connu, enfin la distance. Ne confonds pas Tambacounda (région la plus vaste) et Matam (région du fleuve, au nord), ni Kédougou (région et ville) et Kolda (Casamance). Pour une échelle, multiplie la mesure en centimètres par le nombre de kilomètres par centimètre.",
+            "tableau": {
+              "titre": "Quelques repères en distance (route, valeurs arrondies)",
+              "headers": [
+                "Trajet",
+                "Distance approximative",
+                "Direction"
+              ],
+              "rows": [
+                [
+                  "Dakar – Tambacounda",
+                  "environ 470 km",
+                  "est"
+                ],
+                [
+                  "Tambacounda – Kédougou",
+                  "environ 230 km",
+                  "sud-est"
+                ],
+                [
+                  "Tambacounda – Kidira",
+                  "environ 190 km",
+                  "est"
+                ],
+                [
+                  "Dakar – Kédougou",
+                  "plus de 700 km",
+                  "sud-est"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les deux régions",
+        "enonce": "Nomme les deux régions du Haut-Sénégal et leurs chefs-lieux. Dans quelle direction Kédougou se trouve-t-elle par rapport à Tambacounda ?",
+        "corrige_etapes": [
+          "Les deux régions sont Tambacounda (chef-lieu Tambacounda) et Kédougou (chef-lieu Kédougou).",
+          "Kédougou se trouve au sud-est de Tambacounda, vers la frontière avec la Guinée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pays voisins",
+        "enonce": "Quels pays et quelles régions du Sénégal bordent le Haut-Sénégal à l’est, au sud, à l’ouest et au sud-ouest ?",
+        "corrige_etapes": [
+          "À l’est, le Mali ; au sud, la Guinée.",
+          "À l’ouest, la région de Kaffrine et le bassin arachidier ; au sud-ouest, la région de Kolda, en Casamance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le Haut-Sénégal borde l’océan Atlantique. b) Tambacounda est la plus vaste région du Sénégal. c) Kidira est un poste-frontière avec le Mali.",
+        "corrige_etapes": [
+          "a) Faux : la région est entièrement continentale, éloignée de la mer.",
+          "b) Vrai : Tambacounda est la plus vaste région du pays.",
+          "c) Vrai : Kidira est un poste-frontière sur la Falémé, vers le Mali."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Distance sur la carte",
+        "enonce": "Sur une carte à l’échelle 1/2 000 000, Tambacounda et Kidira sont distantes de 9,5 cm. 1) Quelle distance réelle cela représente-t-il ? 2) À 60 km/h de moyenne, quelle durée de trajet prévoir ?",
+        "corrige_etapes": [
+          "1) 1 cm représente 20 km : $9{,}5 \\times 20 = 190$ km.",
+          "2) Durée : $\\dfrac{190}{60} \\approx 3{,}2$ h, soit environ 3 h 10 min."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Taille et peuplement",
+        "enonce": "Le Haut-Sénégal couvre 59 000 km² et compte environ 1,1 million d’habitants ; la région de Dakar couvre 550 km² et compte environ 4 millions d’habitants. Calcule la densité de chaque région et compare.",
+        "corrige_etapes": [
+          "Haut-Sénégal : $\\dfrac{1\\,100\\,000}{59\\,000} \\approx 19$ habitants par km².",
+          "Dakar : $\\dfrac{4\\,000\\,000}{550} \\approx 7\\,300$ habitants par km².",
+          "Dakar est près de 400 fois plus dense : le Haut-Sénégal est immense mais très peu peuplé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : situer le Haut-Sénégal",
+        "enonce": "Sujet : a) Où se trouve le Haut-Sénégal et quelles régions comprend-il ? b) Cite deux pays voisins et une région voisine. c) Pourquoi Tambacounda est-elle un carrefour ? d) Donne une conséquence de l’éloignement de Dakar.",
+        "corrige_etapes": [
+          "a) Il se trouve au sud-est du Sénégal et comprend les régions de Tambacounda et de Kédougou.",
+          "b) Le Mali à l’est et la Guinée au sud ; la région de Kolda au sud-ouest.",
+          "c) Parce que s’y croisent la route de Dakar, le rail Dakar–Bamako et les routes vers Kédougou et la Casamance.",
+          "d) Les transports sont longs et chers, et les services (santé, école) atteignent plus difficilement les villages."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le Haut-Sénégal comprend les régions de :",
+        "options": [
+          "Tambacounda et Kédougou",
+          "Dakar et Thiès",
+          "Louga et Matam",
+          "Kolda et Sédhiou"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le Sénégal oriental."
+      },
+      {
+        "question": "Il se trouve :",
+        "options": [
+          "au sud-est du pays",
+          "au nord-ouest",
+          "sur la côte",
+          "au centre-ouest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Loin de l’Atlantique."
+      },
+      {
+        "question": "À l’est, le Haut-Sénégal touche :",
+        "options": [
+          "le Mali",
+          "la Mauritanie seulement",
+          "le Maroc",
+          "la Côte d’Ivoire"
+        ],
+        "correctIndex": 0,
+        "explanation": "La frontière passe vers Kidira."
+      },
+      {
+        "question": "Au sud, il touche :",
+        "options": [
+          "la Guinée",
+          "le Ghana",
+          "le Niger",
+          "l’Algérie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Kédougou."
+      },
+      {
+        "question": "La région de Kédougou a été créée en :",
+        "options": [
+          "2008",
+          "1960",
+          "1900",
+          "2020"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a été détachée de Tambacounda."
+      },
+      {
+        "question": "Le Haut-Sénégal couvre environ :",
+        "options": [
+          "30 % du pays",
+          "3 % du pays",
+          "90 % du pays",
+          "1 % du pays"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de 59 000 km²."
+      },
+      {
+        "question": "Le chef-lieu de la région la plus vaste est :",
+        "options": [
+          "Tambacounda",
+          "Kolda",
+          "Dakar",
+          "Rufisque"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un grand carrefour de l’est."
+      },
+      {
+        "question": "Kidira est :",
+        "options": [
+          "un poste-frontière vers le Mali",
+          "un port",
+          "une île",
+          "un lac"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur la Falémé."
+      },
+      {
+        "question": "Dakar–Tambacounda par la route fait environ :",
+        "options": [
+          "470 km",
+          "47 km",
+          "4 700 km",
+          "4 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un long trajet vers l’est."
+      },
+      {
+        "question": "Avec 1 cm pour 20 km, 6 cm représentent :",
+        "options": [
+          "120 km",
+          "26 km",
+          "12 km",
+          "60 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$6 \\times 20 = 120$."
+      },
+      {
+        "question": "Le Haut-Sénégal a-t-il une côte ?",
+        "options": [
+          "Non, il est continental",
+          "Oui, sur l’Atlantique",
+          "Oui, sur la Méditerranée",
+          "Oui, sur le Niger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aucune mer ne le borde."
+      }
+    ],
+    "fiche_memo": [
+      "Haut-Sénégal = Sénégal oriental = régions de Tambacounda et de Kédougou.",
+      "Superficie : environ 59 000 km², près de 30 % du Sénégal.",
+      "Voisins : Mali (est), Guinée (sud), Kolda (sud-ouest), Kaffrine (ouest), Matam (nord).",
+      "Villes : Tambacounda, Kédougou, Kidira, Bakel, Goudiry, Koumpentoum.",
+      "Tambacounda : carrefour de la route de Dakar, du rail vers Bamako et des routes du sud.",
+      "Distance réelle = longueur sur la carte multipliée par l’échelle (km par cm)."
+    ],
+    "lexique": [
+      {
+        "terme": "Sénégal oriental",
+        "definition": "Autre nom du Haut-Sénégal, à l’est du pays."
+      },
+      {
+        "terme": "Chef-lieu",
+        "definition": "Ville principale d’une région ou d’un département."
+      },
+      {
+        "terme": "Carrefour",
+        "definition": "Lieu où se croisent plusieurs routes ou voies ferrées."
+      },
+      {
+        "terme": "Poste-frontière",
+        "definition": "Lieu de contrôle à la limite de deux pays."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une distance sur la carte et la distance réelle."
+      },
+      {
+        "terme": "Densité",
+        "definition": "Nombre d’habitants par kilomètre carré."
+      },
+      {
+        "terme": "Continental",
+        "definition": "Éloigné de la mer, sans côte."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Situation",
+        "front": "Où se trouve le Haut-Sénégal ?",
+        "back": "Au sud-est du Sénégal, dans les régions de Tambacounda et de Kédougou."
+      },
+      {
+        "tag": "Voisins",
+        "front": "Quels pays touche-t-il ?",
+        "back": "Le Mali à l’est et la Guinée au sud."
+      },
+      {
+        "tag": "Taille",
+        "front": "Quelle part du Sénégal occupe-t-il ?",
+        "back": "Près de 30 %, environ 59 000 km²."
+      },
+      {
+        "tag": "Ville",
+        "front": "Quel est son grand carrefour ?",
+        "back": "Tambacounda."
+      },
+      {
+        "tag": "Frontière",
+        "front": "Quel poste-frontière mène au Mali ?",
+        "back": "Kidira, sur la Falémé."
+      },
+      {
+        "tag": "Carte",
+        "front": "Comment calculer une distance ?",
+        "back": "En multipliant la mesure sur la carte par l’échelle."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : Le Haut-Sénégal",
+    "resume_court": "Situer le Haut-Sénégal (Sénégal oriental, régions de Tambacounda et de Kédougou) dans le pays et en Afrique de l’Ouest, nommer ses voisins, ses villes et ses axes, et lire une carte à l’aide de l’échelle et des points cardinaux.",
+    "schemas": [
+      {
+        "id": "6g-34-situation",
+        "titre": "Situation du Haut-Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la situation du Haut-Sénégal : au centre Tambacounda et Kédougou ; au nord la région de Matam, à l’ouest Kaffrine, au sud-ouest Kolda, à l’est le Mali et au sud la Guinée\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Haut-Sénégal et ses voisins (schéma)</text>\n  <rect x=\"250\" y=\"38\" width=\"220\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nord : région de Matam</text><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fleuve Sénégal, Bakel</text>\n  <rect x=\"20\" y=\"120\" width=\"170\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"105\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ouest : Kaffrine</text><text x=\"105\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bassin arachidier</text><text x=\"105\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">route vers Dakar</text>\n  <rect x=\"250\" y=\"100\" width=\"220\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">HAUT-SÉNÉGAL</text><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tambacounda (chef-lieu)</text><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kédougou (sud-est)</text><text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kidira, Goudiry, Bakel</text><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">près de 30 % du pays</text>\n  <rect x=\"530\" y=\"120\" width=\"170\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Est : Mali</text><text x=\"615\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">frontière à Kidira</text><text x=\"615\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rail vers Bamako</text>\n  <rect x=\"20\" y=\"240\" width=\"190\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud-ouest : Kolda</text><text x=\"115\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Casamance, via Vélingara</text>\n  <rect x=\"500\" y=\"240\" width=\"200\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud : Guinée</text><text x=\"600\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouta-Djalon, via Kédougou</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tambacounda est le grand carrefour : ouest, est et sud</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Haut-Sénégal regroupe Tambacounda et Kédougou, au sud-est du pays."
+          },
+          {
+            "num": 2,
+            "label": "Il touche le Mali à l’est, la Guinée au sud, Kolda au sud-ouest et Kaffrine à l’ouest."
+          },
+          {
+            "num": 3,
+            "label": "Tambacounda est le carrefour des routes vers l’ouest, l’est et le sud."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-35-haut-senegal-physique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 35,
+    "titre_chapitre": "Les conditions physiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire le relief du Haut-Sénégal.",
+      "Nommer les principaux cours d’eau.",
+      "Caractériser le climat et la végétation.",
+      "Présenter le parc national du Niokolo-Koba."
+    ],
+    "prerequis": [
+      "Savoir lire une carte du Sénégal.",
+      "Connaître la différence entre saison sèche et hivernage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les plus hautes collines du Sénégal se trouvent :",
+        "options": [
+          "près de Kédougou",
+          "à Dakar",
+          "à Saint-Louis",
+          "sur la Petite Côte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles prolongent le Fouta-Djalon."
+      },
+      {
+        "question": "La Falémé est un affluent :",
+        "options": [
+          "du fleuve Sénégal",
+          "du fleuve Niger",
+          "du Saloum",
+          "de la Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle sépare le Sénégal du Mali."
+      },
+      {
+        "question": "Le Niokolo-Koba est :",
+        "options": [
+          "un parc national",
+          "un port",
+          "un lac salé",
+          "une île"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il protège la faune de la savane."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le relief et les cours d’eau",
+        "introduction": [
+          "Contrairement au reste du pays, presque entièrement plat, le Haut-Sénégal possède les reliefs les plus élevés du Sénégal. On y trouve aussi de grands cours d’eau qui naissent en Guinée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Plaines, plateaux et collines",
+            "contenu": [
+              "Autour de Tambacounda, le relief est celui d’une **plaine** ou d’un plateau très peu élevé, à une cinquantaine de mètres d’altitude. Le paysage est large et ouvert. En allant vers le sud-est, le sol se soulève : près de Kédougou apparaissent des **collines**, des plateaux et des falaises, qui sont les derniers contreforts du massif du Fouta-Djalon, en Guinée.",
+              "Le point le plus haut du pays se trouve dans ces collines, près de Nepen Diakha, à environ 600 m d’altitude selon les sources. C’est peu comparé aux grandes montagnes du monde, mais énorme pour le Sénégal. Le relief explique les **cascades**, comme celles de Dindéfélo, et les villages perchés des peuples bassari et bédik, qui profitent des pentes pour se protéger."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les sols et l’eau du sous-sol",
+            "contenu": [
+              "Les sols du Haut-Sénégal sont variés. Sur les plateaux et les collines, on trouve des sols **ferrugineux**, rouges ou bruns, riches en fer, parfois recouverts d’une croûte dure appelée cuirasse. Dans les bas-fonds et le long des cours d’eau, les sols sont plus sombres, plus riches en argile et plus fertiles. Ils permettent de cultiver le maïs, le sorgho et le riz de bas-fond.",
+              "Quand la pluie tombe fort sur les pentes, l’eau ruisselle et emporte la terre : c’est l’**érosion**. Elle creuse des ravines et appauvrit les champs. L’eau du sous-sol est aussi précieuse : les villages creusent des puits et des forages pour boire pendant la saison sèche, quand les marigots sont à sec. Dans les zones de collines, des sources alimentent parfois de petits ruisseaux toute l’année."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le fleuve Gambie et la Falémé",
+            "contenu": [
+              "Le **fleuve Gambie** naît en Guinée, dans le Fouta-Djalon, traverse le sud-est du Sénégal, notamment le parc du Niokolo-Koba, puis entre en Gambie, qu’il traverse sur toute sa longueur avant de se jeter dans l’Atlantique. Il mesure plus de 1 000 km. Il apporte l’eau aux plaines inondables, aux animaux du parc et aux villages.",
+              "La **Falémé** vient aussi des hauteurs de Guinée. Elle sert de frontière avec le Mali, puis rejoint le fleuve Sénégal près de Bakel. Son débit varie selon les saisons : fort en hivernage, faible en saison sèche. Beaucoup de petits marigots, ou mares temporaires, se remplissent pendant les pluies et permettent à l’élevage et à la faune de boire."
+            ],
+            "tableau": {
+              "titre": "Relief et cours d’eau du Haut-Sénégal",
+              "headers": [
+                "Élément",
+                "Où ?",
+                "Intérêt"
+              ],
+              "rows": [
+                [
+                  "Plaine et plateau bas",
+                  "autour de Tambacounda",
+                  "cultures, élevage, routes"
+                ],
+                [
+                  "Collines et falaises",
+                  "Kédougou, pays bassari",
+                  "cascades, tourisme, sites protégés"
+                ],
+                [
+                  "Fleuve Gambie",
+                  "Niokolo-Koba, puis Gambie",
+                  "eau pour les animaux et les villages"
+                ],
+                [
+                  "Falémé",
+                  "frontière avec le Mali",
+                  "eau, pêche, frontière naturelle"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6g-35-coupe"
+        ]
+      },
+      {
+        "titre": "Le climat, la végétation et le Niokolo-Koba",
+        "introduction": [
+          "Plus on va vers le sud-est, plus le climat devient humide. Cette pluie donne une végétation plus fournie que dans le nord du pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un climat soudanien",
+            "contenu": [
+              "Le climat est de type **soudanien**. La saison des pluies, ou hivernage, dure de mai ou juin jusqu’en octobre. Il tombe de 800 à 1 200 mm de pluie par an, plus dans le sud que dans le nord. La saison sèche dure plusieurs mois, avec l’harmattan, un vent sec et chaud qui souffle du Sahara. Les températures sont élevées : Tambacounda connaît souvent plus de 40 °C en avril et en mai, parmi les plus chaudes du pays.",
+              "Les pluies sont plus abondantes qu’à Louga ou à Matam, mais elles restent irrégulières. Une année avec peu de pluie réduit les récoltes et assèche les mares. Au contraire, de fortes pluies peuvent gonfler la Falémé et la Gambie et inonder des villages."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une pluviométrie totale",
+                "enonce": "À Kédougou, il tombe 220 mm en juillet, 320 mm en août, 250 mm en septembre et 100 mm en octobre. Quelle est la pluie totale de ces quatre mois ? Si l’année totalise 1 200 mm, quelle part cela représente-t-il ?",
+                "etapes": [
+                  "Total : $220 + 320 + 250 + 100 = 890$ mm.",
+                  "Part : $\\dfrac{890}{1\\,200} \\approx 0{,}74$, soit environ 74 %."
+                ],
+                "conclusion": "Ces quatre mois donnent 890 mm, soit environ 74 % de la pluie de l’année."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les saisons et les paysages",
+            "contenu": [
+              "Le paysage change beaucoup d’une saison à l’autre. En hivernage, les herbes poussent vite, les marigots se remplissent, les champs sont verts et les routes de terre deviennent parfois impraticables. En saison sèche, la brousse jaunit, la poussière envahit l’air et les animaux se rassemblent autour des points d’eau. Les éleveurs et les agriculteurs organisent leur année selon ce rythme.",
+              "Les habitants connaissent bien ces changements. Ils sèment au début des pluies, récoltent à la fin de l’hivernage et profitent de la saison sèche pour construire des cases, réparer les clôtures et préparer les champs. Une pluie qui arrive trop tôt ou trop tard dérange tout le calendrier, d’où l’importance de suivre la météo."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "La savane boisée et le parc du Niokolo-Koba",
+            "contenu": [
+              "La végétation est une **savane arborée** puis boisée : de grandes herbes, des arbres comme le caïlcédrat, le néré, le baobab et le rônier, des galeries forestières le long des cours d’eau. Pendant l’hivernage, le paysage est très vert. En saison sèche, les herbes jaunissent, certaines sont brûlées, et beaucoup d’arbres perdent leurs feuilles.",
+              "Le **parc national du Niokolo-Koba**, créé en 1954 et classé au patrimoine mondial de l’UNESCO en 1981, est l’un des plus grands parcs d’Afrique de l’Ouest, avec plus de 900 000 hectares. Il protège des éléphants, des lions, des hippopotames, des antilopes comme l’élan de Derby et des chimpanzés. Il est menacé par le braconnage, les feux et l’orpaillage clandestin, mais il attire aussi des visiteurs et crée des emplois de guides et de gardes."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire un milieu physique, parle du relief, de l’eau, du climat puis de la végétation, avec un exemple pour chaque. Ne confonds pas la Gambie (fleuve qui traverse le parc du Niokolo-Koba) avec la Gambie (pays voisin), ni la Falémé (affluent du fleuve Sénégal) avec la Gambie. Un chiffre d’altitude est une valeur approximative : écris « environ ».",
+            "tableau": {
+              "titre": "Climat et végétation du Haut-Sénégal",
+              "headers": [
+                "Caractère",
+                "Valeur",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Hivernage",
+                  "mai ou juin à octobre",
+                  "cultures pluviales, paysage vert"
+                ],
+                [
+                  "Pluie annuelle",
+                  "environ 800 à 1 200 mm",
+                  "plus humide que le nord du pays"
+                ],
+                [
+                  "Températures",
+                  "jusqu’à plus de 40 °C en avril et mai",
+                  "saison sèche très chaude"
+                ],
+                [
+                  "Végétation",
+                  "savane arborée et boisée",
+                  "forêts, pâturages, faune sauvage"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Décrire le relief",
+        "enonce": "Décris en deux phrases le relief du Haut-Sénégal, de Tambacounda à Kédougou.",
+        "corrige_etapes": [
+          "Autour de Tambacounda, le relief est une plaine ou un plateau bas, d’environ cinquante mètres d’altitude.",
+          "Vers Kédougou, le sol monte : on trouve des collines, des falaises et des cascades, derniers contreforts du Fouta-Djalon."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les cours d’eau",
+        "enonce": "Nomme deux cours d’eau du Haut-Sénégal. Dis où ils naissent et où ils vont.",
+        "corrige_etapes": [
+          "Le fleuve Gambie naît en Guinée, traverse le Niokolo-Koba puis entre en Gambie et rejoint l’Atlantique.",
+          "La Falémé naît aussi en Guinée, forme la frontière avec le Mali et rejoint le fleuve Sénégal près de Bakel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le climat est soudanien. b) Les plus hautes collines du pays sont à Dakar. c) Le Niokolo-Koba protège des éléphants.",
+        "corrige_etapes": [
+          "a) Vrai : il y a un hivernage de mai ou juin à octobre et une longue saison sèche.",
+          "b) Faux : elles sont près de Kédougou, dans le sud-est.",
+          "c) Vrai : le parc protège éléphants, lions, hippopotames et chimpanzés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calcul de pluie",
+        "enonce": "À Tambacounda, les mois de juin à octobre ont donné 90, 160, 240, 230 et 80 mm de pluie. 1) Calcule le total. 2) Quelle est la moyenne par mois de pluie ? 3) Un mois est considéré très sec s’il y tombe moins de 10 mm : le mois de novembre, avec 4 mm, l’est-il ?",
+        "corrige_etapes": [
+          "1) $90 + 160 + 240 + 230 + 80 = 800$ mm.",
+          "2) $\\dfrac{800}{5} = 160$ mm par mois de pluie.",
+          "3) Oui : 4 mm est inférieur à 10 mm, novembre est donc un mois très sec."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi protéger le parc ?",
+        "enonce": "Explique en quelques lignes pourquoi le parc du Niokolo-Koba est important et cite deux menaces qui pèsent sur lui.",
+        "corrige_etapes": [
+          "Le parc protège une grande partie de la faune sauvage du pays (éléphants, lions, hippopotames, chimpanzés) et des forêts le long du fleuve Gambie ; il est classé à l’UNESCO.",
+          "Il attire des visiteurs et donne du travail aux guides et aux gardes.",
+          "Les menaces sont le braconnage, les feux de brousse et l’orpaillage clandestin."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le milieu physique du Haut-Sénégal",
+        "enonce": "Sujet : a) Décris le relief du Haut-Sénégal. b) Nomme deux cours d’eau. c) Quel est le climat et comment varient les saisons ? d) Cite une espèce protégée au Niokolo-Koba et une menace.",
+        "corrige_etapes": [
+          "a) Plaine basse autour de Tambacounda, puis collines, falaises et cascades vers Kédougou, prolongement du Fouta-Djalon.",
+          "b) Le fleuve Gambie et la Falémé, qui viennent de Guinée.",
+          "c) Climat soudanien : hivernage de mai ou juin à octobre avec 800 à 1 200 mm de pluie, puis longue saison sèche chaude.",
+          "d) L’éléphant (ou le lion, l’hippopotame, le chimpanzé) ; une menace est le braconnage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le climat du Haut-Sénégal est :",
+        "options": [
+          "soudanien",
+          "polaire",
+          "désertique",
+          "océanique froid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hivernage puis longue saison sèche."
+      },
+      {
+        "question": "Les collines de Kédougou prolongent :",
+        "options": [
+          "le Fouta-Djalon",
+          "les Alpes",
+          "l’Atlas",
+          "l’Himalaya"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le massif se trouve en Guinée."
+      },
+      {
+        "question": "Le fleuve Gambie naît :",
+        "options": [
+          "en Guinée",
+          "à Dakar",
+          "au Maroc",
+          "en Mauritanie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Fouta-Djalon."
+      },
+      {
+        "question": "La Falémé forme la frontière avec :",
+        "options": [
+          "le Mali",
+          "le Maroc",
+          "la Gambie",
+          "le Cap-Vert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle rejoint le fleuve Sénégal."
+      },
+      {
+        "question": "L’hivernage correspond à :",
+        "options": [
+          "la saison des pluies",
+          "la saison froide",
+          "la saison des neiges",
+          "une fête"
+        ],
+        "correctIndex": 0,
+        "explanation": "De mai ou juin à octobre."
+      },
+      {
+        "question": "La végétation dominante est :",
+        "options": [
+          "la savane arborée et boisée",
+          "le désert de sable",
+          "la mangrove",
+          "la toundra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Herbes hautes et arbres."
+      },
+      {
+        "question": "Le Niokolo-Koba est classé à l’UNESCO depuis :",
+        "options": [
+          "1981",
+          "1900",
+          "2050",
+          "1500"
+        ],
+        "correctIndex": 0,
+        "explanation": "Patrimoine mondial naturel."
+      },
+      {
+        "question": "Un animal du Niokolo-Koba est :",
+        "options": [
+          "l’éléphant",
+          "le pingouin",
+          "le panda",
+          "l’ours polaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec le lion et l’hippopotame."
+      },
+      {
+        "question": "L’harmattan est un vent :",
+        "options": [
+          "sec et chaud",
+          "froid et humide",
+          "de neige",
+          "de mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient du Sahara."
+      },
+      {
+        "question": "Dindéfélo est connue pour :",
+        "options": [
+          "sa cascade",
+          "son port",
+          "son désert",
+          "son canal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Kédougou."
+      },
+      {
+        "question": "90 + 160 + 240 vaut :",
+        "options": [
+          "490",
+          "390",
+          "590",
+          "280"
+        ],
+        "correctIndex": 0,
+        "explanation": "Addition simple."
+      }
+    ],
+    "fiche_memo": [
+      "Relief : plaine basse autour de Tambacounda, collines et cascades vers Kédougou.",
+      "Le point le plus haut du pays (environ 600 m) est dans les collines du sud-est.",
+      "Cours d’eau : fleuve Gambie et Falémé, qui viennent de Guinée.",
+      "Climat soudanien : hivernage de mai ou juin à octobre, 800 à 1 200 mm de pluie.",
+      "Végétation : savane arborée et boisée, forêts le long des cours d’eau.",
+      "Parc du Niokolo-Koba : créé en 1954, classé UNESCO en 1981."
+    ],
+    "lexique": [
+      {
+        "terme": "Contrefort",
+        "definition": "Pente qui prolonge et soutient un massif montagneux."
+      },
+      {
+        "terme": "Cascade",
+        "definition": "Chute d’eau sur un relief en escalier."
+      },
+      {
+        "terme": "Affluent",
+        "definition": "Cours d’eau qui se jette dans un autre."
+      },
+      {
+        "terme": "Climat soudanien",
+        "definition": "Climat tropical avec une saison des pluies et une saison sèche."
+      },
+      {
+        "terme": "Harmattan",
+        "definition": "Vent sec et chaud venu du Sahara."
+      },
+      {
+        "terme": "Savane",
+        "definition": "Végétation de hautes herbes avec des arbres."
+      },
+      {
+        "terme": "Marigot",
+        "definition": "Mare ou bras d’eau qui se remplit à la saison des pluies."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Relief",
+        "front": "Où se trouvent les collines du Sénégal ?",
+        "back": "Près de Kédougou, prolongement du Fouta-Djalon."
+      },
+      {
+        "tag": "Eau",
+        "front": "Quel fleuve traverse le Niokolo-Koba ?",
+        "back": "Le fleuve Gambie, qui naît en Guinée."
+      },
+      {
+        "tag": "Frontière",
+        "front": "Quel cours d’eau limite le Mali ?",
+        "back": "La Falémé."
+      },
+      {
+        "tag": "Climat",
+        "front": "Quel est le climat ?",
+        "back": "Soudanien, avec un hivernage de mai ou juin à octobre."
+      },
+      {
+        "tag": "Plantes",
+        "front": "Quelle est la végétation ?",
+        "back": "Une savane arborée et boisée."
+      },
+      {
+        "tag": "Parc",
+        "front": "Qu’est-ce que le Niokolo-Koba ?",
+        "back": "Un grand parc national classé à l’UNESCO."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : Le Haut-Sénégal",
+    "resume_court": "Décrire le relief du Haut-Sénégal (plaines, plateaux, collines proches du Fouta-Djalon), son réseau de cours d’eau (Gambie, Falémé), son climat soudanien et sa végétation de savane boisée, avec le parc national du Niokolo-Koba.",
+    "schemas": [
+      {
+        "id": "6g-35-coupe",
+        "titre": "Coupe du relief du Haut-Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique du Haut-Sénégal du nord-ouest vers le sud-est : plaine et savane autour de Tambacounda (altitude faible), vallée du fleuve Gambie et parc du Niokolo-Koba, puis collines et plateaux du pays bassari vers Kédougou et la Guinée, point le plus haut du pays\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du plateau bas aux collines : coupe schématique nord-ouest, sud-est</text>\n  <polygon points=\"20,250 20,215 120,208 220,212 300,226 380,205 470,170 560,120 640,85 700,95 700,250\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <path d=\"M300 226 Q330 236 360 222\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"4\"/>\n  <text x=\"110\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tambacounda</text><text x=\"110\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plaine, 50 m environ</text>\n  <text x=\"330\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#1D4ED8\">fleuve Gambie</text><text x=\"330\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Niokolo-Koba (savane boisée)</text>\n  <text x=\"430\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">collines et cascades</text><text x=\"620\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Kédougou, pays bassari</text><text x=\"620\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jusqu’à environ 600 m</text>\n  <rect x=\"20\" y=\"290\" width=\"680\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">L’altitude augmente vers la Guinée, d’où partent la Gambie et la Falémé</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Autour de Tambacounda, le relief est une plaine basse."
+          },
+          {
+            "num": 2,
+            "label": "Le fleuve Gambie traverse la savane boisée du Niokolo-Koba."
+          },
+          {
+            "num": 3,
+            "label": "Vers Kédougou, les collines et cascades annoncent le Fouta-Djalon."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-36-haut-senegal-population",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 36,
+    "titre_chapitre": "La population",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer la faible densité du Haut-Sénégal.",
+      "Citer les principaux peuples et leurs activités.",
+      "Décrire l’habitat et les traditions.",
+      "Expliquer les migrations vers les mines et les villes."
+    ],
+    "prerequis": [
+      "Savoir calculer une densité de population.",
+      "Connaître la situation du Haut-Sénégal."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La densité du Haut-Sénégal est :",
+        "options": [
+          "très faible",
+          "la plus forte du pays",
+          "égale à celle de Dakar",
+          "nulle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup d’espace, peu d’habitants."
+      },
+      {
+        "question": "Les Bassaris et les Bédiks vivent :",
+        "options": [
+          "dans les collines du sud-est",
+          "à Dakar",
+          "sur les îles du Saloum",
+          "à Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Kédougou."
+      },
+      {
+        "question": "Les mines d’or attirent :",
+        "options": [
+          "des travailleurs",
+          "des touristes uniquement",
+          "personne",
+          "des bateaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout dans la région de Kédougou."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un territoire peu peuplé",
+        "introduction": [
+          "Le Haut-Sénégal est le plus vaste territoire du pays, mais il reste peu peuplé. Les habitants sont répartis dans de nombreux villages, souvent éloignés les uns des autres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une densité très faible",
+            "contenu": [
+              "Les deux régions de Tambacounda et de Kédougou rassemblent un peu plus d’un million d’habitants sur près de 59 000 km². La **densité** est d’environ 20 habitants par km², contre une moyenne nationale proche de 90 et plus de 7 000 à Dakar. Dans certaines zones de Kédougou, elle est encore plus faible. On peut marcher longtemps avant de rencontrer un village.",
+              "Plusieurs raisons expliquent cette situation : l’éloignement de la côte et de Dakar, le manque de routes pendant longtemps, l’irrégularité des pluies, la présence de grandes réserves comme le Niokolo-Koba où l’on ne peut pas s’installer, et l’histoire du peuplement. Beaucoup de jeunes partent aussi vers Dakar ou vers l’étranger pour chercher du travail ou poursuivre leurs études. Les familles gardent souvent des liens forts avec le village : les migrants envoient de l’argent, appelé transfert, qui sert à construire des maisons, à payer l’école ou à soigner un parent."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité",
+                "enonce": "La région de Kédougou couvre environ 16 800 km² et compte environ 200 000 habitants. Quelle est sa densité ? Comparée à Dakar (environ 7 300 hab./km²), combien de fois est-elle plus faible ?",
+                "etapes": [
+                  "Densité : $\\dfrac{200\\,000}{16\\,800} \\approx 12$ habitants par km².",
+                  "Comparaison : $\\dfrac{7\\,300}{12} \\approx 600$."
+                ],
+                "conclusion": "Kédougou compte environ 12 habitants par km², soit environ 600 fois moins que Dakar."
+              }
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Villages, habitat et villes",
+            "contenu": [
+              "La plupart des habitants vivent dans des **villages** de quelques centaines de personnes. Les cases sont rondes ou rectangulaires, en banco (briques de terre) avec un toit de chaume ou de tôle. Dans le pays bassari et bédik, des villages sont bâtis sur les collines et les pentes, avec des greniers surélevés pour protéger les récoltes des animaux et de l’humidité.",
+              "Les villes grandissent, mais restent de taille modeste. **Tambacounda**, la plus grande, dépasse largement les autres. Kédougou, Bakel, Goudiry, Koumpentoum et Kidira jouent le rôle de petits centres où l’on trouve un marché, une école secondaire, un poste de santé et une gare routière. Beaucoup d’habitants ont deux activités : l’agriculture en hivernage et un petit commerce en saison sèche."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-36-population"
+        ]
+      },
+      {
+        "titre": "Des peuples, des cultures et des mouvements",
+        "introduction": [
+          "Le peu d’habitants n’empêche pas une grande diversité. Plusieurs peuples y vivent côte à côte depuis longtemps, avec leurs langues, leurs métiers et leurs fêtes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une mosaïque de peuples",
+            "contenu": [
+              "Les **Peuls** sont de grands éleveurs de bovins, de moutons et de chèvres, qui conduisent leurs troupeaux dans la savane. Les **Malinkés**, ou Mandingues, cultivent surtout les céréales et l’arachide. Les **Soninkés**, nombreux autour de Bakel et de Goudiry, sont connus pour le commerce et pour leurs migrations vers Dakar, l’Afrique centrale et l’Europe. Les **Wolofs** sont présents dans les villes et dans le commerce.",
+              "Dans les collines du sud-est vivent les **Bassaris**, les **Bédiks**, les **Coniaguis** et d’autres petits peuples. Ils pratiquent l’agriculture sur les pentes, la récolte de produits de la forêt et des rites d’initiation qui transmettent les traditions d’une génération à l’autre. Le **pays bassari**, avec ses paysages et ses cultures, a été inscrit au patrimoine mondial de l’UNESCO en 2012."
+            ],
+            "tableau": {
+              "titre": "Quelques peuples du Haut-Sénégal",
+              "headers": [
+                "Peuple",
+                "Où ?",
+                "Activités principales"
+              ],
+              "rows": [
+                [
+                  "Peuls",
+                  "savane, partout",
+                  "élevage, un peu d’agriculture"
+                ],
+                [
+                  "Malinkés (Mandingues)",
+                  "sud et centre",
+                  "agriculture, vie villageoise"
+                ],
+                [
+                  "Soninkés",
+                  "Bakel, Goudiry",
+                  "commerce, migration"
+                ],
+                [
+                  "Bassaris et Bédiks",
+                  "collines de Kédougou",
+                  "agriculture de pente, traditions"
+                ],
+                [
+                  "Wolofs",
+                  "villes",
+                  "commerce, services"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Langues, fêtes et vie quotidienne",
+            "contenu": [
+              "On parle dans la région le pulaar des Peuls, le malinké, le soninké, le wolof, les langues des collines comme le bassari et le bédik, et le français à l’école et dans l’administration. Beaucoup d’habitants parlent plusieurs langues, ce qui facilite les échanges au marché. Les religions principales sont l’islam et le christianisme, mêlés à des croyances traditionnelles surtout dans les collines.",
+              "Les fêtes rythment l’année : cérémonies d’initiation, fêtes de récolte, mariages et grands rassemblements religieux. Les femmes pilent le mil, vont chercher l’eau et cultivent les jardins, tandis que les hommes s’occupent des champs et des troupeaux. Dans les villages isolés, l’accès à l’école et aux soins reste plus difficile qu’en ville, et les enfants parcourent parfois plusieurs kilomètres à pied pour aller en classe."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les mines d’or, les migrations et le vivre-ensemble",
+            "contenu": [
+              "Depuis quelques années, les **mines d’or** de la région de Kédougou attirent beaucoup de monde. Des sociétés exploitent de grands sites industriels, et de nombreux jeunes pratiquent l’**orpaillage artisanal**, qui consiste à chercher de l’or dans la terre et les rivières avec des outils simples. Des travailleurs viennent du reste du Sénégal, du Mali, de la Guinée et d’autres pays voisins. Des villes champignons apparaissent autour des sites, avec des marchés et des logements improvisés.",
+              "Cet afflux crée des emplois et de l’argent, mais pose aussi des problèmes : manque d’eau et de logements, risques sanitaires, travail des enfants, tensions sur les terres. Les habitants ont toujours su vivre ensemble malgré leurs différences, grâce aux alliances entre familles et aux échanges de services. Le **cousinage à plaisanterie**, qui permet à des familles de peuples différents de se taquiner sans se fâcher, en est un exemple."
+            ],
+            "attention": "Méthode et pièges fréquents : une densité se calcule en divisant le nombre d’habitants par la superficie en km². Une faible densité ne veut pas dire que la région est vide ou sans richesse : elle est vaste. Ne confonds pas les peuples du sud-est (Bassaris, Bédiks) avec ceux de la savane (Peuls, Malinkés). Évite de décrire un peuple par un seul trait : chacun a des activités variées."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Expliquer la faible densité",
+        "enonce": "Donne deux raisons pour lesquelles le Haut-Sénégal est peu peuplé alors qu’il est très vaste.",
+        "corrige_etapes": [
+          "Il est éloigné de Dakar et de la côte, et les routes y sont restées longtemps insuffisantes.",
+          "Une grande partie de l’espace est occupée par le parc du Niokolo-Koba et par la brousse, et beaucoup de jeunes partent chercher du travail ailleurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les peuples",
+        "enonce": "Associe chaque peuple à une activité : a) Peuls ; b) Soninkés ; c) Bassaris. Activités : 1) commerce et migration ; 2) agriculture de pente dans les collines ; 3) élevage.",
+        "corrige_etapes": [
+          "a) Peuls : activité 3, l’élevage dans la savane.",
+          "b) Soninkés : activité 1, le commerce et la migration.",
+          "c) Bassaris : activité 2, l’agriculture de pente dans les collines de Kédougou."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le pays bassari est inscrit à l’UNESCO. b) L’orpaillage artisanal se fait avec de grosses machines. c) Les mines d’or attirent des travailleurs.",
+        "corrige_etapes": [
+          "a) Vrai : il est inscrit depuis 2012.",
+          "b) Faux : l’orpaillage artisanal se fait avec des outils simples (pioches, pelles, batées).",
+          "c) Vrai : de nombreux travailleurs viennent des autres régions et des pays voisins."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer et comparer des densités",
+        "enonce": "La région de Tambacounda couvre 42 000 km² pour environ 900 000 habitants. Celle de Thiès couvre 6 600 km² pour environ 2 200 000 habitants. 1) Calcule les deux densités. 2) Compare-les.",
+        "corrige_etapes": [
+          "1) Tambacounda : $\\dfrac{900\\,000}{42\\,000} \\approx 21$ hab./km². Thiès : $\\dfrac{2\\,200\\,000}{6\\,600} \\approx 333$ hab./km².",
+          "2) Thiès est environ seize fois plus dense que Tambacounda, alors que Tambacounda est six fois plus vaste."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les mines et la population",
+        "enonce": "Un site minier voit arriver 6 000 travailleurs dans un village de 1 500 habitants. 1) Par combien la population est-elle multipliée ? 2) Cite deux problèmes que cela peut poser et une mesure à prendre.",
+        "corrige_etapes": [
+          "1) Population totale : $1\\,500 + 6\\,000 = 7\\,500$, soit $\\dfrac{7\\,500}{1\\,500} = 5$ fois plus.",
+          "2) Manque d’eau potable et de logements, risques sanitaires et pression sur les terres.",
+          "3) Mesures possibles : construire des points d’eau et un poste de santé, encadrer le site et scolariser les enfants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la population du Haut-Sénégal",
+        "enonce": "Sujet : a) Pourquoi la densité est-elle faible ? b) Cite trois peuples et une activité de chacun. c) Que sont les villages bassaris et bédiks ? d) Explique pourquoi les mines d’or attirent des gens.",
+        "corrige_etapes": [
+          "a) À cause de l’éloignement, de la grande taille du territoire, du parc du Niokolo-Koba et des départs de jeunes.",
+          "b) Les Peuls pratiquent l’élevage, les Soninkés le commerce, les Bassaris l’agriculture de pente.",
+          "c) Ce sont des villages de collines aux greniers surélevés, au patrimoine culturel classé à l’UNESCO.",
+          "d) Parce que l’or offre des emplois et des revenus rapides, aux sociétés comme aux orpailleurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La densité du Haut-Sénégal est :",
+        "options": [
+          "très faible",
+          "très forte",
+          "égale à Dakar",
+          "nulle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 20 hab./km²."
+      },
+      {
+        "question": "Les Peuls pratiquent surtout :",
+        "options": [
+          "l’élevage",
+          "la pêche en mer",
+          "la saliculture",
+          "l’industrie lourde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Troupeaux dans la savane."
+      },
+      {
+        "question": "Les Soninkés sont connus pour :",
+        "options": [
+          "le commerce et la migration",
+          "la pêche",
+          "la mine de sel",
+          "le tourisme balnéaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout autour de Bakel."
+      },
+      {
+        "question": "Les Bassaris vivent :",
+        "options": [
+          "dans les collines de Kédougou",
+          "sur les îles du Saloum",
+          "à Dakar",
+          "à Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le pays bassari."
+      },
+      {
+        "question": "Le pays bassari est classé à l’UNESCO depuis :",
+        "options": [
+          "2012",
+          "1900",
+          "2050",
+          "1500"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paysages culturels."
+      },
+      {
+        "question": "Une forte arrivée de travailleurs vient :",
+        "options": [
+          "des mines d’or",
+          "du désert",
+          "de la mer",
+          "de la neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Kédougou."
+      },
+      {
+        "question": "La densité se calcule :",
+        "options": [
+          "habitants divisés par superficie",
+          "superficie divisée par habitants",
+          "habitants plus superficie",
+          "habitants moins superficie"
+        ],
+        "correctIndex": 0,
+        "explanation": "En hab./km²."
+      },
+      {
+        "question": "Un village bédik se reconnaît à :",
+        "options": [
+          "ses cases et greniers de pente",
+          "ses gratte-ciel",
+          "ses ports",
+          "ses tours"
+        ],
+        "correctIndex": 0,
+        "explanation": "Habitat adapté aux collines."
+      },
+      {
+        "question": "L’orpaillage artisanal utilise :",
+        "options": [
+          "des outils simples",
+          "uniquement des robots",
+          "des avions",
+          "des sous-marins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pioches, pelles, batées."
+      },
+      {
+        "question": "Pourquoi des jeunes quittent le Haut-Sénégal ?",
+        "options": [
+          "pour trouver un emploi ou étudier",
+          "pour se reposer",
+          "à cause de la neige",
+          "pour chasser"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exode vers Dakar ou l’étranger."
+      },
+      {
+        "question": "Une région de 100 km² et 1 000 habitants a pour densité :",
+        "options": [
+          "10 hab./km²",
+          "100 hab./km²",
+          "1 hab./km²",
+          "0,1 hab./km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$1\\,000 \\div 100 = 10$."
+      }
+    ],
+    "fiche_memo": [
+      "Densité très faible (environ 20 hab./km²), villages dispersés.",
+      "Peuples : Peuls, Malinkés, Soninkés, Wolofs, Bassaris, Bédiks, Coniaguis.",
+      "Pays bassari : paysages culturels classés à l’UNESCO en 2012.",
+      "Habitat : villages de banco, greniers surélevés dans les collines.",
+      "Mines d’or de Kédougou : travailleurs venus d’autres régions et pays.",
+      "Exode de jeunes vers Dakar et l’étranger ; cousinage à plaisanterie."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité",
+        "definition": "Nombre d’habitants par kilomètre carré."
+      },
+      {
+        "terme": "Mosaïque",
+        "definition": "Ensemble varié de peuples et de cultures."
+      },
+      {
+        "terme": "Banco",
+        "definition": "Brique de terre crue qui sert à bâtir."
+      },
+      {
+        "terme": "Orpaillage",
+        "definition": "Recherche de l’or dans la terre ou les rivières."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement de personnes vers un autre lieu pour y vivre ou travailler."
+      },
+      {
+        "terme": "Initiation",
+        "definition": "Cérémonie qui marque le passage à l’âge adulte."
+      },
+      {
+        "terme": "Cousinage à plaisanterie",
+        "definition": "Lien qui permet à des familles de se taquiner sans offense."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Densité",
+        "front": "Pourquoi est-elle faible ?",
+        "back": "À cause de l’éloignement, de l’immensité de l’espace et des départs."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Qui sont les grands éleveurs ?",
+        "back": "Les Peuls."
+      },
+      {
+        "tag": "Collines",
+        "front": "Qui vit dans le pays bassari ?",
+        "back": "Les Bassaris, les Bédiks et les Coniaguis."
+      },
+      {
+        "tag": "UNESCO",
+        "front": "Quand le pays bassari a-t-il été classé ?",
+        "back": "En 2012."
+      },
+      {
+        "tag": "Or",
+        "front": "Qui attirent les mines d’or ?",
+        "back": "Des travailleurs du Sénégal et des pays voisins."
+      },
+      {
+        "tag": "Social",
+        "front": "Qu’est-ce que le cousinage à plaisanterie ?",
+        "back": "Un lien de taquinerie entre familles qui évite les conflits."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : Le Haut-Sénégal",
+    "resume_court": "Décrire la population du Haut-Sénégal : faible densité, diversité des peuples (Peuls, Malinkés, Soninkés, Bassaris, Bédiks, Wolofs), habitat, traditions et migrations liées aux mines d’or et aux villes.",
+    "schemas": [
+      {
+        "id": "6g-36-population",
+        "titre": "La population du Haut-Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population du Haut-Sénégal : à gauche une faible densité et des villages dispersés, au centre une mosaïque de peuples (Peuls, Malinkés, Soninkés, Bassaris, Bédiks, Wolofs), à droite les migrations vers les mines d’or de Kédougou et les villes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une population peu nombreuse mais très diverse</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Peu d’habitants</text><text x=\"125\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 20 hab. par km²</text><text x=\"125\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(Dakar : plus de 7 000)</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villages petits et dispersés</text><text x=\"125\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grandes distances</text><text x=\"125\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de routes goudronnées</text><text x=\"125\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">espace à peine occupé</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des peuples variés</text><text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls : élevage, savane</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Malinkés : agriculture</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soninkés : commerce, migration</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bassaris et Bédiks : collines</text><text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs : villes et commerce</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chaque peuple a sa langue</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des mouvements</text><text x=\"595\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mines d’or de Kédougou</text><text x=\"595\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arrivée de travailleurs</text><text x=\"595\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">départs vers Dakar et l’étranger</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">croissance des villes</text><text x=\"595\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">populations qui bougent</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Peuplement faible, culture riche : le pays bassari est classé à l’UNESCO (2012)</text><text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la diversité est une force pour le Haut-Sénégal</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La densité est très faible, avec des villages dispersés."
+          },
+          {
+            "num": 2,
+            "label": "Peuls, Malinkés, Soninkés, Bassaris, Bédiks et Wolofs forment une mosaïque de peuples."
+          },
+          {
+            "num": 3,
+            "label": "Les mines d’or et les villes attirent des travailleurs, tandis que des jeunes partent vers Dakar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-37-haut-senegal-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 37,
+    "titre_chapitre": "L’organisation de l’espace",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer le rôle de carrefour de Tambacounda.",
+      "Décrire les axes de transport et les villes relais.",
+      "Distinguer les grands types d’espaces de la région.",
+      "Calculer un temps ou une distance de trajet."
+    ],
+    "prerequis": [
+      "Connaître la situation du Haut-Sénégal.",
+      "Savoir calculer une durée à partir d’une vitesse."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Tambacounda est :",
+        "options": [
+          "un grand carrefour",
+          "un port",
+          "une île",
+          "un désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle relie l’ouest, l’est et le sud."
+      },
+      {
+        "question": "Le chemin de fer relie Dakar à :",
+        "options": [
+          "Bamako",
+          "Alger",
+          "Le Caire",
+          "Abidjan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il passe par Tambacounda et Kidira."
+      },
+      {
+        "question": "Kédougou est surtout connue pour :",
+        "options": [
+          "les mines et le tourisme",
+          "la saliculture",
+          "les ports",
+          "les salines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Or, collines et cascades."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un espace organisé autour de quelques axes",
+        "introduction": [
+          "Dans un territoire immense et peu peuplé, les villes sont rares et reliées par quelques grands axes. Comprendre l’organisation de l’espace, c’est savoir où passent les routes et comment sont répartis les villages, les champs, les parcs et les mines."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Tambacounda, le carrefour",
+            "contenu": [
+              "**Tambacounda** est la ville centrale du Sénégal oriental. Elle rassemble la préfecture, un hôpital régional, une université, un grand marché, une gare routière et une gare ferroviaire. Située à environ 470 km de Dakar, elle commande les routes vers l’ouest, vers Kidira et le Mali à l’est, vers Kédougou et la Guinée au sud-est, et vers Vélingara et la Casamance au sud-ouest.",
+              "Chaque jour, des camions, des cars et des taxis y font étape. Les transporteurs s’y arrêtent pour se reposer, faire le plein, charger ou décharger. Cette fonction de **ville-étape** donne du travail aux garagistes, aux restaurateurs, aux commerçants et aux hôteliers. Tambacounda abrite aussi un aéroport et plusieurs services de l’État. Quand un car tombe en panne ou qu’un camion attend un papier à la douane, la ville profite de ces arrêts : on y vend de l’eau, des repas, des pièces détachées et du carburant."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les axes routiers et le chemin de fer",
+            "contenu": [
+              "L’axe principal est la route nationale qui part de Dakar, passe par Kaolack et atteint Tambacounda, puis continue jusqu’à Kidira, à la frontière du Mali. Une autre route goudronnée descend de Tambacounda vers Kédougou en traversant le parc du Niokolo-Koba. Vers le sud-ouest, une route rejoint Vélingara et la Casamance. En hivernage, de nombreuses pistes rurales deviennent difficiles.",
+              "Le **chemin de fer Dakar–Bamako**, construit au début du XXe siècle, passe par Tambacounda, Goudiry et Kidira avant de rejoindre le Mali. Il a longtemps transporté voyageurs et marchandises, mais il s’est dégradé et sa remise en état est un enjeu pour le pays. Plus un axe est en bon état, plus il est rapide et peu coûteux de déplacer les personnes et les produits."
+            ],
+            "tableau": {
+              "titre": "Les grands axes du Haut-Sénégal",
+              "headers": [
+                "Axe",
+                "Villes reliées",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Route de l’ouest",
+                  "Dakar, Kaolack, Tambacounda",
+                  "lien avec la capitale et le port"
+                ],
+                [
+                  "Route et rail vers l’est",
+                  "Tambacounda, Goudiry, Kidira, Mali",
+                  "commerce avec Bamako"
+                ],
+                [
+                  "Route du sud-est",
+                  "Tambacounda, Niokolo-Koba, Kédougou",
+                  "mines, tourisme, frontière guinéenne"
+                ],
+                [
+                  "Route du sud-ouest",
+                  "Tambacounda, Vélingara, Kolda",
+                  "lien avec la Casamance"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un temps de trajet",
+                "enonce": "Un camion part de Tambacounda et roule vers Kédougou, à 230 km, à la vitesse moyenne de 46 km/h. Combien de temps dure le trajet ?",
+                "etapes": [
+                  "Durée = distance divisée par vitesse.",
+                  "$\\dfrac{230}{46} = 5$ heures."
+                ],
+                "conclusion": "Le trajet dure 5 heures, sans compter les arrêts."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Écoles, soins et eau : des services inégaux",
+            "contenu": [
+              "Les services publics sont concentrés dans les villes. Tambacounda et Kédougou possèdent un hôpital, des lycées et des administrations. Dans les villages, on trouve souvent une école primaire et un poste de santé, mais le collège ou le lycée est parfois à plusieurs kilomètres. Les enfants doivent marcher longtemps ou loger chez un parent en ville, ce qui pèse sur les familles, surtout pour les filles.",
+              "L’eau potable et l’électricité arrivent progressivement. Des forages équipés de pompes, des châteaux d’eau et des panneaux solaires ont été installés dans de nombreux villages, mais beaucoup d’habitants vivent encore loin d’un point d’eau fiable. Mieux répartir les services sur le territoire est un grand objectif de l’aménagement. Quand une route est goudronnée, une ambulance arrive plus vite, les élèves rejoignent plus facilement leur lycée et les paysans vendent mieux leurs récoltes : l’espace est mieux organisé."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-37-carrefour"
+        ]
+      },
+      {
+        "titre": "Les villes relais et les types d’espaces",
+        "introduction": [
+          "Autour de Tambacounda, d’autres villes assurent des fonctions précises et les paysages se partagent en grands types d’espaces."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Kédougou, Kidira, Bakel et les autres villes",
+            "contenu": [
+              "**Kédougou**, capitale de la région du même nom, est un pôle minier et touristique, tourné vers la Guinée. Elle est entourée de collines et sert de base pour visiter les cascades de Dindéfélo et le pays bassari. **Kidira** est la ville frontière avec le Mali, où se font les contrôles et le passage des marchandises. **Bakel**, sur le fleuve Sénégal, est un ancien comptoir et un centre soninké. **Goudiry** et **Koumpentoum** sont des étapes agricoles et commerciales.",
+              "Dans cette hiérarchie, chaque ville a un rôle : la capitale régionale, les villes-frontière, les marchés ruraux et les villages. Les gros bourgs organisent un **marché hebdomadaire**, appelé loumo, où les paysans viennent vendre leur production et acheter du sel, du tissu et des outils."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les grands types d’espaces",
+            "contenu": [
+              "On distingue plusieurs espaces. Les **espaces protégés** : le parc national du Niokolo-Koba et des réserves où la chasse et le défrichement sont interdits. Les **espaces agricoles** : champs de maïs, de sorgho, de mil et de coton autour des villages et le long des routes. Les **zones de pâturage**, où les Peuls conduisent leurs troupeaux selon les saisons. Les **zones minières**, autour de Sabodala et le long de la Falémé, où l’on exploite l’or.",
+              "Ces espaces ne se mélangent pas toujours bien. Une mine peut occuper des terres cultivées, un troupeau peut entrer dans un champ, un feu peut gagner une réserve. Les habitants, les autorités et les sociétés minières doivent se parler pour éviter ces conflits. L’**aménagement du territoire** consiste à répartir ces usages, à prévoir des routes, des points d’eau et des couloirs de passage pour que chacun trouve sa place."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire l’organisation d’un espace, nomme le centre (Tambacounda), les axes (routes, rail), les villes relais puis les types d’espaces. Ne confonds pas un axe (la route ou le rail) avec un carrefour (là où les axes se croisent). Pour une durée, divise la distance par la vitesse et vérifie l’unité (heures).",
+            "tableau": {
+              "titre": "Les espaces du Haut-Sénégal",
+              "headers": [
+                "Espace",
+                "Où ?",
+                "Usage"
+              ],
+              "rows": [
+                [
+                  "Aire protégée",
+                  "Niokolo-Koba",
+                  "faune, forêt, tourisme"
+                ],
+                [
+                  "Zone agricole",
+                  "autour des villages et des routes",
+                  "maïs, sorgho, coton, arachide"
+                ],
+                [
+                  "Pâturage",
+                  "savane, saison des pluies",
+                  "élevage des Peuls"
+                ],
+                [
+                  "Zone minière",
+                  "Sabodala, Falémé",
+                  "or, emplois, risques pour le milieu"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Le rôle de Tambacounda",
+        "enonce": "Explique en deux phrases pourquoi Tambacounda est appelée le carrefour du Sénégal oriental.",
+        "corrige_etapes": [
+          "Parce que s’y croisent la route de Dakar, la voie ferrée vers le Mali et les routes qui mènent à Kédougou et à la Casamance.",
+          "Tous les voyageurs et les marchandises de l’est y passent, ce qui y concentre commerces, services et emplois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Villes et fonctions",
+        "enonce": "Associe chaque ville à sa fonction : a) Kidira ; b) Kédougou ; c) Bakel. Fonctions : 1) pôle minier et touristique ; 2) ancien comptoir sur le fleuve Sénégal ; 3) ville frontière avec le Mali.",
+        "corrige_etapes": [
+          "a) Kidira : fonction 3, la ville frontière avec le Mali.",
+          "b) Kédougou : fonction 1, le pôle minier et touristique.",
+          "c) Bakel : fonction 2, l’ancien comptoir sur le fleuve Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le chemin de fer Dakar–Bamako passe par Tambacounda. b) Les routes sont toujours praticables en hivernage. c) Le Niokolo-Koba est un espace protégé.",
+        "corrige_etapes": [
+          "a) Vrai : il passe par Tambacounda, Goudiry et Kidira.",
+          "b) Faux : en hivernage, de nombreuses pistes sont difficiles ou coupées.",
+          "c) Vrai : la chasse et le défrichement y sont interdits."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Temps de trajet",
+        "enonce": "Un car relie Dakar à Tambacounda (470 km) à 60 km/h de moyenne, avec 1 heure d’arrêt au total. 1) Quelle est la durée de conduite ? 2) Quelle est la durée totale ? 3) S’il part à 6 h, à quelle heure arrive-t-il ?",
+        "corrige_etapes": [
+          "1) $\\dfrac{470}{60} \\approx 7{,}8$ h, soit environ 7 h 50 min.",
+          "2) Avec 1 h d’arrêt : environ 8 h 50 min.",
+          "3) Parti à 6 h, il arrive vers 14 h 50, soit environ 15 h."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Camion et chemin de fer",
+        "enonce": "Un camion transporte 30 tonnes de marchandises, un train de marchandises en transporte 1 200. 1) Combien de camions faut-il pour remplacer un train ? 2) Pourquoi le rail est-il intéressant pour le Haut-Sénégal ?",
+        "corrige_etapes": [
+          "1) $\\dfrac{1\\,200}{30} = 40$ camions pour remplacer un train.",
+          "2) Un seul train remplace beaucoup de camions : il coûte moins cher par tonne, use moins les routes et pollue moins ; c’est utile sur de longues distances comme Dakar–Bamako."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : organiser l’espace du Haut-Sénégal",
+        "enonce": "Sujet : a) Quels sont les grands axes du Haut-Sénégal ? b) Quel est le rôle de Tambacounda ? c) Cite trois types d’espaces. d) Quel problème peut poser le mélange de ces espaces ?",
+        "corrige_etapes": [
+          "a) La route de Dakar à l’ouest, la route et le rail vers Kidira et le Mali, la route de Kédougou et celle de Vélingara.",
+          "b) Tambacounda est le carrefour et la ville-étape : services, commerces et gare s’y trouvent.",
+          "c) Les espaces protégés, les espaces agricoles, les pâturages et les zones minières.",
+          "d) Les usages peuvent entrer en conflit : mine sur des champs, troupeaux dans les cultures, feux dans les réserves."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Tambacounda est :",
+        "options": [
+          "un grand carrefour",
+          "un port",
+          "un désert",
+          "une île"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes et rail s’y croisent."
+      },
+      {
+        "question": "Le rail Dakar–Bamako traverse :",
+        "options": [
+          "Tambacounda et Kidira",
+          "Saint-Louis",
+          "Ziguinchor",
+          "Joal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il rejoint le Mali."
+      },
+      {
+        "question": "Kidira est une ville :",
+        "options": [
+          "frontière avec le Mali",
+          "portuaire",
+          "minière uniquement",
+          "insulaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur la Falémé."
+      },
+      {
+        "question": "Kédougou est un pôle :",
+        "options": [
+          "minier et touristique",
+          "saunier",
+          "portuaire",
+          "industriel lourd"
+        ],
+        "correctIndex": 0,
+        "explanation": "Or et cascades."
+      },
+      {
+        "question": "Bakel se trouve :",
+        "options": [
+          "sur le fleuve Sénégal",
+          "sur la mer",
+          "sur la Casamance",
+          "sur le lac de Guiers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancien comptoir."
+      },
+      {
+        "question": "Un loumo est :",
+        "options": [
+          "un marché hebdomadaire rural",
+          "un fleuve",
+          "un port",
+          "un train"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les paysans y vendent leurs produits."
+      },
+      {
+        "question": "Un espace protégé est :",
+        "options": [
+          "le Niokolo-Koba",
+          "une mine",
+          "un champ",
+          "un garage"
+        ],
+        "correctIndex": 0,
+        "explanation": "La chasse y est interdite."
+      },
+      {
+        "question": "Les zones minières sont autour de :",
+        "options": [
+          "Sabodala et la Falémé",
+          "Saint-Louis",
+          "Joal",
+          "Rufisque"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y exploite l’or."
+      },
+      {
+        "question": "En hivernage, beaucoup de pistes :",
+        "options": [
+          "deviennent difficiles",
+          "sont plus rapides",
+          "disparaissent",
+          "sont goudronnées"
+        ],
+        "correctIndex": 0,
+        "explanation": "À cause des pluies."
+      },
+      {
+        "question": "Un trajet de 120 km à 60 km/h dure :",
+        "options": [
+          "2 heures",
+          "20 minutes",
+          "5 heures",
+          "12 heures"
+        ],
+        "correctIndex": 0,
+        "explanation": "$120 \\div 60 = 2$."
+      },
+      {
+        "question": "L’aménagement du territoire consiste à :",
+        "options": [
+          "organiser les usages de l’espace",
+          "fermer les routes",
+          "supprimer les villes",
+          "arrêter les cultures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes, points d’eau, zones."
+      }
+    ],
+    "fiche_memo": [
+      "Tambacounda : carrefour, ville-étape, services régionaux.",
+      "Axes : route de Dakar, route et rail vers Kidira et le Mali, route de Kédougou, route de Vélingara.",
+      "Villes relais : Kédougou (mines, tourisme), Kidira (frontière), Bakel (fleuve), Goudiry, Koumpentoum.",
+      "Espaces : protégés, agricoles, pâturages, miniers.",
+      "Les loumos sont des marchés hebdomadaires ruraux.",
+      "Durée = distance divisée par vitesse."
+    ],
+    "lexique": [
+      {
+        "terme": "Carrefour",
+        "definition": "Lieu où plusieurs axes de transport se croisent."
+      },
+      {
+        "terme": "Axe",
+        "definition": "Grande route ou voie ferrée qui relie plusieurs villes."
+      },
+      {
+        "terme": "Ville-étape",
+        "definition": "Ville où l’on s’arrête pendant un long voyage."
+      },
+      {
+        "terme": "Poste-frontière",
+        "definition": "Lieu de contrôle à la limite de deux pays."
+      },
+      {
+        "terme": "Loumo",
+        "definition": "Marché hebdomadaire de village."
+      },
+      {
+        "terme": "Aire protégée",
+        "definition": "Espace où la nature est protégée par la loi."
+      },
+      {
+        "terme": "Aménagement du territoire",
+        "definition": "Organisation des routes, des villes et des usages de l’espace."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Centre",
+        "front": "Quelle ville organise l’espace ?",
+        "back": "Tambacounda, le grand carrefour."
+      },
+      {
+        "tag": "Rail",
+        "front": "Quel chemin de fer traverse la région ?",
+        "back": "La ligne Dakar–Bamako."
+      },
+      {
+        "tag": "Frontière",
+        "front": "Quelle ville touche le Mali ?",
+        "back": "Kidira."
+      },
+      {
+        "tag": "Sud-est",
+        "front": "Quelle ville est un pôle minier ?",
+        "back": "Kédougou."
+      },
+      {
+        "tag": "Espaces",
+        "front": "Quels types d’espaces existent ?",
+        "back": "Protégés, agricoles, pâturages et miniers."
+      },
+      {
+        "tag": "Marché",
+        "front": "Qu’est-ce qu’un loumo ?",
+        "back": "Un marché hebdomadaire rural."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : Le Haut-Sénégal",
+    "resume_court": "Comprendre l’organisation de l’espace du Haut-Sénégal : le carrefour de Tambacounda, les axes de transport (route et chemin de fer Dakar–Bamako), les pôles de Kédougou, Kidira et Bakel, et la répartition entre zones protégées, agricoles, minières et d’élevage.",
+    "schemas": [
+      {
+        "id": "6g-37-carrefour",
+        "titre": "Tambacounda et ses axes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des axes autour de Tambacounda : la route de Dakar et Kaolack à l’ouest, le rail et la route vers Kidira et le Mali à l’est, la route vers Kédougou et la Guinée au sud-est, la route vers Vélingara et la Casamance au sud-ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Tambacounda, carrefour du Sénégal oriental (schéma)</text>\n  <line x1=\"70\" y1=\"130\" x2=\"330\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"4\" /><line x1=\"330\" y1=\"130\" x2=\"640\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"4\" /><line x1=\"330\" y1=\"130\" x2=\"560\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"4\" /><line x1=\"330\" y1=\"130\" x2=\"190\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/>\n  <circle cx=\"70\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"70\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Dakar</text><circle cx=\"190\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"190\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Kaolack</text><circle cx=\"330\" cy=\"130\" r=\"13\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"330\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tambacounda</text><circle cx=\"480\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"480\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Goudiry</text><circle cx=\"640\" cy=\"130\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"640\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Kidira (Mali)</text><circle cx=\"560\" cy=\"250\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"560\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Kédougou (Guinée)</text><circle cx=\"190\" cy=\"250\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><text x=\"190\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"400\">Vélingara (Casamance)</text>\n  <rect x=\"20\" y=\"60\" width=\"200\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"120\" y=\"79\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ouest : route de Dakar</text>\n  <rect x=\"480\" y=\"60\" width=\"220\" height=\"28\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"79\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">est : route et rail vers Bamako</text>\n  <rect x=\"420\" y=\"290\" width=\"280\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"560\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sud-est : route des mines et du tourisme</text>\n  <rect x=\"20\" y=\"290\" width=\"380\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"210\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">trait plein : axe principal ; pointillé : route vers le sud-ouest</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Tambacounda est le point où se croisent les grands axes."
+          },
+          {
+            "num": 2,
+            "label": "La route et le rail vont vers Kidira et le Mali à l’est."
+          },
+          {
+            "num": 3,
+            "label": "Les routes du sud mènent à Kédougou et à la Casamance."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-38-haut-senegal-activites",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 38,
+    "titre_chapitre": "Les activités",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les cultures et les élevages de la région.",
+      "Présenter les ressources minières et leur exploitation.",
+      "Décrire l’écotourisme et ses sites.",
+      "Calculer un revenu ou une production."
+    ],
+    "prerequis": [
+      "Connaître le climat soudanien.",
+      "Savoir faire une multiplication et un pourcentage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La culture industrielle de la région est :",
+        "options": [
+          "le coton",
+          "la canne à sucre",
+          "le cacao",
+          "le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Encadrée par la SODEFITEX."
+      },
+      {
+        "question": "Le pôle de l’or se trouve :",
+        "options": [
+          "près de Kédougou",
+          "à Dakar",
+          "à Saint-Louis",
+          "à Joal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Sabodala."
+      },
+      {
+        "question": "La transhumance est :",
+        "options": [
+          "le déplacement saisonnier des troupeaux",
+          "une danse",
+          "un type de sol",
+          "une mine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Peuls cherchent l’herbe et l’eau."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les activités agricoles et pastorales",
+        "introduction": [
+          "Comme dans la plupart des régions du Sénégal, la majorité des habitants du Haut-Sénégal vivent de l’agriculture et de l’élevage. La pluie plus abondante qu’au nord permet des cultures variées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Cultures vivrières et coton",
+            "contenu": [
+              "Les paysans cultivent d’abord pour se nourrir : **maïs**, **sorgho**, **mil**, **fonio** et riz dans les bas-fonds humides. Ils cultivent aussi l’**arachide**, qui rapporte un peu d’argent. Chaque famille cultive plusieurs parcelles : le champ de case près des habitations, où l’on met le mil et le sorgho, et les champs plus éloignés pour le maïs, l’arachide et le coton. Le travail se fait surtout en hivernage, avec la daba (houe), la charrue tirée par des bœufs ou des ânes, et parfois un petit tracteur.",
+              "Le **coton** est la grande culture de rente de la région. Il est encadré par la société **SODEFITEX**, qui fournit les semences, les engrais et achète la récolte pour la transformer dans des usines d’égrenage, dont celle de Tambacounda. Le coton apporte un revenu monétaire aux familles, mais il demande beaucoup de travail et des produits de traitement. Les agriculteurs font aussi du maraîchage et plantent des arbres fruitiers, comme les manguiers."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le revenu du coton",
+                "enonce": "Un agriculteur cultive 3 hectares de coton et récolte 1 100 kg de coton-graine par hectare. La SODEFITEX l’achète 300 FCFA le kilo. Quel est son revenu ?",
+                "etapes": [
+                  "Production : $3 \\times 1\\,100 = 3\\,300$ kg.",
+                  "Revenu : $3\\,300 \\times 300 = 990\\,000$ FCFA."
+                ],
+                "conclusion": "L’agriculteur gagne 990 000 FCFA avant de payer les engrais et la main-d’œuvre."
+              }
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’élevage et la transhumance",
+            "contenu": [
+              "L’élevage est très présent, surtout chez les Peuls : bovins, moutons, chèvres, ânes et volailles. Pendant l’hivernage, les troupeaux paissent près des villages. En saison sèche, quand l’herbe manque, les éleveurs pratiquent la **transhumance** : ils déplacent le bétail vers les mares, les bas-fonds et les réserves de pâturage, parfois jusqu’en Guinée ou au Mali.",
+              "Le bétail fournit du lait, de la viande, du cuir et du fumier pour les champs. Il sert aussi d’épargne et de dot : un éleveur vend un animal quand il doit payer l’école, un mariage ou des soins. La vente d’animaux se fait aux marchés hebdomadaires, appelés loumos. Les conflits entre éleveurs et agriculteurs, quand un troupeau entre dans un champ, sont fréquents, d’où l’importance des couloirs de passage balisés."
+            ],
+            "tableau": {
+              "titre": "Cultures et élevages du Haut-Sénégal",
+              "headers": [
+                "Activité",
+                "Produits",
+                "Période ou lieu"
+              ],
+              "rows": [
+                [
+                  "Cultures vivrières",
+                  "maïs, sorgho, mil, fonio, riz",
+                  "hivernage, champs et bas-fonds"
+                ],
+                [
+                  "Coton",
+                  "coton-graine, fibre",
+                  "zone cotonnière, SODEFITEX"
+                ],
+                [
+                  "Arachide",
+                  "graines, huile",
+                  "hivernage"
+                ],
+                [
+                  "Élevage",
+                  "lait, viande, cuirs",
+                  "savane, transhumance en saison sèche"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les difficultés des paysans",
+            "contenu": [
+              "Malgré la pluie, les paysans rencontrent des obstacles. Les outils sont souvent simples, les semences de qualité coûtent cher et les engrais arrivent parfois tard. Les pistes rurales se dégradent en hivernage et rendent difficile le transport des récoltes vers les marchés. Beaucoup de produits sont vendus sur place, à bas prix, faute de moyens de stockage.",
+              "Pour progresser, les villages se regroupent en **coopératives** et en groupements de producteurs. Ils achètent ensemble des intrants, partagent du matériel, stockent les récoltes dans des magasins et négocient de meilleurs prix. Les prix varient selon les années et les marchés, ce qui rend les revenus incertains. Les femmes, très présentes dans les jardins maraîchers, forment des groupements pour transformer et vendre le beurre de karité, le miel et les fruits séchés."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-38-activites"
+        ]
+      },
+      {
+        "titre": "Les mines, le tourisme et les autres revenus",
+        "introduction": [
+          "Depuis une vingtaine d’années, le sous-sol et la nature ont donné au Haut-Sénégal de nouvelles sources de revenus, à côté de l’agriculture."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les ressources minières",
+            "contenu": [
+              "La région de Kédougou est devenue le principal pôle de production d’**or** du pays. Les grands sites industriels, comme celui de **Sabodala**, extraient et traitent le minerai, avec des machines modernes, et exportent l’or. Autour d’eux se développe l’**orpaillage artisanal** : des milliers de personnes creusent des puits et lavent la terre à la main pour trouver de petites quantités d’or.",
+              "Le sous-sol contient aussi du **fer** dans la vallée de la Falémé, dont l’exploitation reste un projet de grande ampleur, du marbre près de Bandafassi et d’autres minerais. Les mines créent des emplois, paient des impôts à l’État et financent parfois des écoles ou des puits. Mais elles consomment beaucoup d’eau, abîment les paysages et exposent les habitants à la pollution. Un minerai n’est pas renouvelable : une fois extrait, il ne repousse pas."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la production d’une mine",
+                "enonce": "Un site produit 12 kilogrammes d’or par mois. Combien produit-il en une année ? Si le kilogramme vaut 40 millions de FCFA, quelle est la valeur annuelle ?",
+                "etapes": [
+                  "Production annuelle : $12 \\times 12 = 144$ kg.",
+                  "Valeur : $144 \\times 40\\,000\\,000 = 5\\,760\\,000\\,000$ FCFA."
+                ],
+                "conclusion": "Le site produit 144 kg par an, soit environ 5,76 milliards de FCFA."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’écotourisme et l’artisanat",
+            "contenu": [
+              "Le **Niokolo-Koba** attire les amateurs de safari, qui y observent les éléphants, les hippopotames et les antilopes. Les cascades de **Dindéfélo**, la réserve des chimpanzés, les villages bassaris et bédiks, avec leurs fêtes et leur artisanat, attirent aussi des visiteurs. L’**écotourisme** vise à faire visiter la nature en la respectant : campements villageois, guides locaux, hébergement simple.",
+              "Les habitants vivent aussi de la cueillette (miel, fruits sauvages, gomme), de la poterie, de la vannerie et du tissage, et du petit commerce sur les marchés. Les revenus restent modestes et irréguliers, mais ils s’ajoutent aux autres activités. La diversité des sources de revenus protège les familles : si la récolte est mauvaise, l’élevage, le commerce ou le tourisme compensent."
+            ],
+            "attention": "Méthode et pièges fréquents : pour présenter une activité, donne le produit, le lieu, la saison et un problème. Ne confonds pas culture vivrière (pour se nourrir) et culture de rente (pour vendre), ni orpaillage artisanal (à la main) et exploitation industrielle (avec des machines). Pour un revenu, multiplie la quantité par le prix, sans oublier l’unité.",
+            "tableau": {
+              "titre": "Mines et tourisme",
+              "headers": [
+                "Ressource",
+                "Lieu",
+                "Intérêt",
+                "Limite"
+              ],
+              "rows": [
+                [
+                  "Or",
+                  "Sabodala, Kédougou",
+                  "exportations, emplois",
+                  "pollution, ressource non renouvelable"
+                ],
+                [
+                  "Fer",
+                  "vallée de la Falémé",
+                  "grand gisement",
+                  "projet de grande ampleur"
+                ],
+                [
+                  "Marbre",
+                  "Bandafassi",
+                  "matériau de construction",
+                  "carrières à encadrer"
+                ],
+                [
+                  "Tourisme",
+                  "Niokolo-Koba, Dindéfélo",
+                  "devises, guides",
+                  "saison, accès difficile"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Cultures vivrières et cultures de rente",
+        "enonce": "Classe ces cultures : maïs, coton, mil, arachide. Dis laquelle est la grande culture de rente de la région et qui l’encadre.",
+        "corrige_etapes": [
+          "Cultures vivrières : le maïs et le mil, qui servent d’abord à nourrir les familles.",
+          "Cultures de rente : le coton et l’arachide, que l’on vend.",
+          "Le coton est la grande culture de rente de la région, encadrée par la SODEFITEX."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "La transhumance",
+        "enonce": "Définis la transhumance et dis pourquoi les éleveurs la pratiquent en saison sèche.",
+        "corrige_etapes": [
+          "La transhumance est le déplacement saisonnier des troupeaux d’un lieu à un autre.",
+          "En saison sèche, l’herbe manque près des villages : les éleveurs conduisent les bêtes vers les mares, les bas-fonds et les pâturages plus verts, avant de revenir aux premières pluies."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Sabodala est un site d’or. b) L’orpaillage artisanal se fait avec de grosses machines. c) Le tourisme fait partie des revenus de la région.",
+        "corrige_etapes": [
+          "a) Vrai : c’est un grand site d’or dans la région de Kédougou.",
+          "b) Faux : il se fait avec des outils simples, à la main.",
+          "c) Vrai : le Niokolo-Koba, Dindéfélo et le pays bassari attirent des visiteurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un budget de culture",
+        "enonce": "Un paysan vend 4 tonnes de maïs à 180 FCFA le kilo. Ses dépenses (semences, engrais, main-d’œuvre) coûtent 250 000 FCFA. 1) Quel est son chiffre d’affaires ? 2) Quel est son bénéfice ?",
+        "corrige_etapes": [
+          "1) 4 tonnes = 4 000 kg : $4\\,000 \\times 180 = 720\\,000$ FCFA.",
+          "2) Bénéfice : $720\\,000 - 250\\,000 = 470\\,000$ FCFA, soit environ 65 % du chiffre d’affaires, qui rémunère le travail de la famille."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Mines : atouts et limites",
+        "enonce": "Une mine emploie 800 personnes et verse 2 milliards de FCFA d’impôts par an. Donne deux avantages et deux risques de ce type d’activité pour la région.",
+        "corrige_etapes": [
+          "Avantages : des emplois et des revenus pour les familles ; des impôts qui financent des routes, des écoles ou des puits.",
+          "Risques : la pollution de l’eau et des sols, et la ressource non renouvelable, qui s’épuise.",
+          "Il faut donc encadrer la mine, protéger l’environnement et préparer l’après-mine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les activités du Haut-Sénégal",
+        "enonce": "Sujet : a) Cite deux cultures vivrières et une culture de rente. b) Décris l’élevage et la transhumance. c) Quelles sont les ressources minières ? d) Pourquoi l’écotourisme est-il une chance pour la région ?",
+        "corrige_etapes": [
+          "a) Le maïs et le sorgho (vivrières) ; le coton (rente).",
+          "b) Les Peuls élèvent des bovins, des moutons et des chèvres ; en saison sèche, ils pratiquent la transhumance vers les mares et les pâturages.",
+          "c) L’or (Sabodala), le fer (Falémé) et le marbre (Bandafassi).",
+          "d) Il apporte des revenus aux villages, crée des emplois de guides et donne envie de protéger la nature."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La grande culture de rente est :",
+        "options": [
+          "le coton",
+          "le thé",
+          "le cacao",
+          "la vigne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Encadrée par la SODEFITEX."
+      },
+      {
+        "question": "Une culture vivrière sert :",
+        "options": [
+          "à nourrir la famille",
+          "uniquement à l’export",
+          "à fabriquer du ciment",
+          "à faire de l’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Maïs, sorgho, mil."
+      },
+      {
+        "question": "La transhumance a lieu surtout :",
+        "options": [
+          "en saison sèche",
+          "en hivernage",
+          "à la mer",
+          "dans la neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quand l’herbe manque."
+      },
+      {
+        "question": "Sabodala est connu pour :",
+        "options": [
+          "l’or",
+          "le sel",
+          "la pêche",
+          "le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la région de Kédougou."
+      },
+      {
+        "question": "L’orpaillage artisanal se fait :",
+        "options": [
+          "avec des outils simples",
+          "avec des fusées",
+          "sous la mer",
+          "sans eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pioches, pelles et batées."
+      },
+      {
+        "question": "Le fer se trouve dans :",
+        "options": [
+          "la vallée de la Falémé",
+          "les Niayes",
+          "le Saloum",
+          "le lac Rose"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un grand gisement."
+      },
+      {
+        "question": "Dindéfélo est connue pour :",
+        "options": [
+          "sa cascade et ses chimpanzés",
+          "ses salines",
+          "son port",
+          "ses gratte-ciel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un site d’écotourisme."
+      },
+      {
+        "question": "Le Niokolo-Koba attire :",
+        "options": [
+          "des touristes de safari",
+          "des navires",
+          "des skieurs",
+          "des pêcheurs de thon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éléphants, hippopotames, antilopes."
+      },
+      {
+        "question": "Un minerai est :",
+        "options": [
+          "une ressource non renouvelable",
+          "toujours renouvelable",
+          "un animal",
+          "une pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une fois extrait, il ne repousse pas."
+      },
+      {
+        "question": "Un loumo est :",
+        "options": [
+          "un marché hebdomadaire",
+          "une mine",
+          "un parc",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y vend les animaux et les récoltes."
+      },
+      {
+        "question": "3 hectares à 1 100 kg par hectare donnent :",
+        "options": [
+          "3 300 kg",
+          "330 kg",
+          "33 000 kg",
+          "1 103 kg"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 \\times 1\\,100 = 3\\,300$."
+      }
+    ],
+    "fiche_memo": [
+      "Agriculture : maïs, sorgho, mil, fonio, riz, arachide ; coton encadré par la SODEFITEX.",
+      "Élevage : bovins, ovins, caprins ; transhumance des Peuls en saison sèche.",
+      "Mines : or de Sabodala, orpaillage artisanal, fer de la Falémé, marbre de Bandafassi.",
+      "Écotourisme : Niokolo-Koba, Dindéfélo, pays bassari.",
+      "Autres revenus : miel, artisanat, commerce, loumos.",
+      "Un minerai est une ressource non renouvelable."
+    ],
+    "lexique": [
+      {
+        "terme": "Culture vivrière",
+        "definition": "Culture destinée surtout à nourrir la famille."
+      },
+      {
+        "terme": "Culture de rente",
+        "definition": "Culture destinée à être vendue."
+      },
+      {
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux."
+      },
+      {
+        "terme": "Orpaillage",
+        "definition": "Recherche artisanale de l’or."
+      },
+      {
+        "terme": "Minerai",
+        "definition": "Roche qui contient un métal que l’on peut extraire."
+      },
+      {
+        "terme": "Écotourisme",
+        "definition": "Tourisme qui respecte la nature et les habitants."
+      },
+      {
+        "terme": "SODEFITEX",
+        "definition": "Société qui encadre la culture du coton au Sénégal."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Rente",
+        "front": "Quelle est la grande culture de rente ?",
+        "back": "Le coton, encadré par la SODEFITEX."
+      },
+      {
+        "tag": "Vivrière",
+        "front": "Quelles cultures nourrissent les familles ?",
+        "back": "Le maïs, le sorgho, le mil, le fonio et le riz."
+      },
+      {
+        "tag": "Élevage",
+        "front": "Qu’est-ce que la transhumance ?",
+        "back": "Le déplacement saisonnier des troupeaux vers l’eau et l’herbe."
+      },
+      {
+        "tag": "Or",
+        "front": "Où se trouve le pôle de l’or ?",
+        "back": "Autour de Kédougou, à Sabodala."
+      },
+      {
+        "tag": "Fer",
+        "front": "Où est le gisement de fer ?",
+        "back": "Dans la vallée de la Falémé."
+      },
+      {
+        "tag": "Tourisme",
+        "front": "Quels sites attirent les visiteurs ?",
+        "back": "Le Niokolo-Koba, Dindéfélo et le pays bassari."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : Le Haut-Sénégal",
+    "resume_court": "Présenter les activités du Haut-Sénégal : agriculture vivrière et coton, élevage transhumant, mines d’or, de fer et de marbre, écotourisme autour du Niokolo-Koba, de Dindéfélo et du pays bassari, avec leurs atouts et leurs limites.",
+    "schemas": [
+      {
+        "id": "6g-38-activites",
+        "titre": "Les activités du Haut-Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des activités du Haut-Sénégal : agriculture (maïs, sorgho, mil, coton), élevage transhumant, mines (or, fer, marbre) et écotourisme (Niokolo-Koba, cascades, pays bassari)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les quatre moteurs de l’économie du Haut-Sénégal</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"190\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Agriculture</text><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maïs, sorgho, mil</text><text x=\"100\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz de bas-fond</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachide</text><text x=\"100\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coton (SODEFITEX)</text><text x=\"100\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">cultures pluviales</text><text x=\"100\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">en hivernage</text>\n  <rect x=\"195\" y=\"40\" width=\"160\" height=\"190\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage</text><text x=\"275\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bovins, ovins, caprins</text><text x=\"275\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transhumance</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls éleveurs</text><text x=\"275\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">lait, viande, cuirs</text>\n  <rect x=\"370\" y=\"40\" width=\"160\" height=\"190\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"450\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mines</text><text x=\"450\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">or de Sabodala</text><text x=\"450\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">orpaillage artisanal</text><text x=\"450\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer de la Falémé</text><text x=\"450\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marbre de Bandafassi</text><text x=\"450\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">exportations et emplois</text>\n  <rect x=\"545\" y=\"40\" width=\"155\" height=\"190\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Écotourisme</text><text x=\"622\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Niokolo-Koba</text><text x=\"622\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cascade de Dindéfélo</text><text x=\"622\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pays bassari</text><text x=\"622\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chimpanzés</text><text x=\"622\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">guides, campements</text>\n  <rect x=\"20\" y=\"252\" width=\"680\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les activités sont complémentaires : il faut les développer sans abîmer le milieu</text><text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison des pluies : champs et troupeaux ; saison sèche : mines, commerce et tourisme</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Agriculture : maïs, sorgho, mil, arachide et coton."
+          },
+          {
+            "num": 2,
+            "label": "Élevage transhumant des Peuls, surtout en saison sèche."
+          },
+          {
+            "num": 3,
+            "label": "Mines d’or, de fer et de marbre, puis écotourisme et artisanat."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-39-haut-senegal-problemes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 39,
+    "titre_chapitre": "Problèmes et perspectives de développement",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les problèmes du Haut-Sénégal et leurs causes.",
+      "Expliquer leurs conséquences sur le milieu et les habitants.",
+      "Présenter des solutions concrètes.",
+      "Faire le bilan des six régions étudiées."
+    ],
+    "prerequis": [
+      "Connaître le milieu et les activités du Haut-Sénégal.",
+      "Savoir calculer un pourcentage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "L’orpaillage non encadré provoque :",
+        "options": [
+          "pollution et déforestation",
+          "plus de pluie",
+          "plus de neige",
+          "des inondations de mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il utilise parfois du mercure."
+      },
+      {
+        "question": "Pour désenclaver la région, on :",
+        "options": [
+          "améliore routes et rail",
+          "ferme les routes",
+          "arrête les trains",
+          "supprime les villes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les liaisons sont essentielles."
+      },
+      {
+        "question": "Le braconnage menace :",
+        "options": [
+          "la faune du parc",
+          "les routes",
+          "les ponts",
+          "les marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chasse illégale d’animaux protégés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes du Haut-Sénégal",
+        "introduction": [
+          "Le Haut-Sénégal dispose de grands atouts, mais il doit relever plusieurs défis. Certains viennent de la géographie, d’autres de l’exploitation récente des richesses du sous-sol."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Éloignement, routes et services",
+            "contenu": [
+              "La région est loin de Dakar et ses villages sont dispersés. Beaucoup de routes rurales sont impraticables en hivernage, ce qui isole des villages pendant des semaines. Les produits agricoles se vendent mal et les malades arrivent tard à l’hôpital. Le chemin de fer, longtemps dégradé, ne remplit pas pleinement son rôle.",
+              "Les **écoles**, les **postes de santé** et les forages manquent encore dans certains villages. Des enfants parcourent plusieurs kilomètres pour aller en classe, des femmes marchent longtemps pour trouver de l’eau, et les infirmiers et enseignants hésitent à s’installer dans des villages isolés. L’électricité et le réseau téléphonique couvrent inégalement le territoire."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les risques de l’orpaillage et des mines",
+            "contenu": [
+              "L’orpaillage artisanal, non encadré, entraîne des dégâts. Les chercheurs d’or creusent des puits profonds qui peuvent s’effondrer, détournent les cours d’eau et coupent des arbres. Certains utilisent du **mercure**, un métal très toxique, pour séparer l’or : il pollue les rivières, les poissons et la santé des habitants. Les rivières deviennent boueuses et l’eau n’est plus potable.",
+              "Le travail des enfants et l’abandon scolaire inquiètent : des jeunes quittent l’école pour travailler sur les sites. Les grands sites industriels doivent aussi respecter la loi, protéger l’eau et remettre en état les terrains après l’exploitation. Quand les mines ferment, il faut avoir préparé d’autres activités pour les habitants."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "La nature menacée",
+            "contenu": [
+              "Le **braconnage**, c’est-à-dire la chasse illégale d’animaux protégés, met en danger les éléphants, les lions et les antilopes du Niokolo-Koba. Les feux de brousse, le défrichement des forêts et l’élevage non contrôlé dans le parc réduisent l’espace des animaux. Les chimpanzés de la région de Kédougou perdent aussi leur habitat quand la forêt est coupée.",
+              "Le climat accentue ces difficultés : chaleur intense, pluies irrégulières et sécheresses peuvent réduire les récoltes et assécher les mares. La fonte des ressources de la nature touche d’abord les plus pauvres, qui dépendent des champs, des troupeaux et de la cueillette."
+            ],
+            "tableau": {
+              "titre": "Problème, cause, conséquence",
+              "headers": [
+                "Problème",
+                "Cause principale",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Enclavement",
+                  "éloignement, pistes dégradées",
+                  "transports longs et coûteux"
+                ],
+                [
+                  "Pollution minière",
+                  "orpaillage sans contrôle, mercure",
+                  "eau polluée, santé menacée"
+                ],
+                [
+                  "Braconnage",
+                  "chasse illégale, pauvreté",
+                  "faune en danger"
+                ],
+                [
+                  "Services insuffisants",
+                  "villages dispersés, peu de moyens",
+                  "enfants et malades éloignés"
+                ],
+                [
+                  "Abandon scolaire",
+                  "attrait de l’or, besoin d’argent",
+                  "avenir des jeunes compromis"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6g-39-defis"
+        ]
+      },
+      {
+        "titre": "Les solutions et le bilan des six régions",
+        "introduction": [
+          "Pour que le Haut-Sénégal profite de ses richesses sans les épuiser, plusieurs actions sont nécessaires, menées par l’État, les collectivités, les entreprises, les associations et les habitants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Désenclaver et mieux organiser les mines",
+            "contenu": [
+              "Pour désenclaver la région, on **goudronne** les routes, on entretient les pistes rurales, on rénove le chemin de fer Dakar–Bamako et on améliore les aéroports. Mieux relier les villages permet de vendre les récoltes, de soigner plus vite et d’attirer des investisseurs. L’énergie solaire éclaire des villages, pompe l’eau des forages et alimente des postes de santé.",
+              "Pour les mines, l’État donne des autorisations, contrôle les sites et exige la protection de l’environnement. On encourage les orpailleurs à travailler dans des **zones organisées**, sans mercure, avec du matériel sûr. Une partie des revenus doit revenir aux villages, sous forme d’écoles, de puits et de centres de santé."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un reboisement et une protection",
+                "enonce": "Une commune replante 5 000 arbres sur un terrain dégradé par un site d’orpaillage ; 80 % survivent. Combien d’arbres vivants ? Si le terrain mesure 4 hectares, combien par hectare ?",
+                "etapes": [
+                  "Arbres vivants : $5\\,000 \\times 0{,}8 = 4\\,000$.",
+                  "Par hectare : $\\dfrac{4\\,000}{4} = 1\\,000$ arbres."
+                ],
+                "conclusion": "On obtient 4 000 arbres vivants, soit 1 000 par hectare."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Protéger la nature, former les jeunes",
+            "contenu": [
+              "Pour protéger le **Niokolo-Koba**, des gardes patrouillent, des comités villageois surveillent les feux et la chasse, et des projets associent les villages aux revenus du tourisme. Replanter des arbres et créer des corridors pour la faune aident les animaux à vivre en sécurité. Un animal protégé et un village bénéficiaire valent plus qu’un animal tué.",
+              "L’**éducation** est la meilleure réponse à long terme : construire des collèges et des lycées proches, offrir des bourses, former aux métiers de la mine, de l’agriculture, du tourisme et du numérique. Des jeunes formés peuvent trouver un emploi sans quitter leur région. Les villages qui gèrent bien leurs ressources donnent l’exemple."
+            ],
+            "tableau": {
+              "titre": "Problème et solution",
+              "headers": [
+                "Problème",
+                "Solution",
+                "Qui agit ?"
+              ],
+              "rows": [
+                [
+                  "Enclavement",
+                  "routes, rail, énergie solaire",
+                  "État, partenaires"
+                ],
+                [
+                  "Pollution minière",
+                  "zones encadrées, sans mercure",
+                  "État, entreprises, orpailleurs"
+                ],
+                [
+                  "Braconnage",
+                  "patrouilles, comités villageois",
+                  "gardes, villages"
+                ],
+                [
+                  "Services insuffisants",
+                  "écoles, postes de santé, forages",
+                  "État, collectivités"
+                ],
+                [
+                  "Abandon scolaire",
+                  "bourses, formations proches",
+                  "État, familles"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Bilan : les six grandes régions du Sénégal",
+            "contenu": [
+              "Ce chapitre termine l’étude des six grandes régions : le **bassin arachidier**, **Dakar et le littoral central**, le **Ferlo**, la **vallée du fleuve Sénégal**, la **Casamance** et le **Haut-Sénégal**. Chacune a son milieu, ses habitants et ses activités : l’arachide et le mil au centre, le port et l’industrie à Dakar, l’élevage au Ferlo, le riz et la canne à sucre dans la vallée, les rizières et la mangrove en Casamance, l’or, le coton et les parcs à l’est.",
+              "Ces régions sont complémentaires : elles échangent des produits, des idées et des personnes grâce aux routes, au rail et aux marchés. Aucune ne peut se développer seule. Étudier la géographie du Sénégal, c’est comprendre que chaque région a des richesses et des défis, et que l’avenir du pays se construit en les valorisant ensemble."
+            ],
+            "attention": "Méthode et pièges fréquents : pour chaque problème, donne la cause, la conséquence et une solution, dans cet ordre. Ne confonds pas orpaillage artisanal (à la main, parfois polluant) et mine industrielle (machines, encadrée par l’État), ni braconnage (chasse illégale) et chasse autorisée. Pour un pourcentage, multiplie par le taux écrit en nombre décimal (80 % = 0,8).",
+            "tableau": {
+              "titre": "Bilan des six régions",
+              "headers": [
+                "Région",
+                "Atout principal",
+                "Défi principal"
+              ],
+              "rows": [
+                [
+                  "Bassin arachidier",
+                  "arachide, mil, grande population rurale",
+                  "sols fatigués"
+                ],
+                [
+                  "Dakar et littoral",
+                  "port, industrie, services",
+                  "surpopulation, circulation"
+                ],
+                [
+                  "Ferlo",
+                  "élevage pastoral",
+                  "manque d’eau"
+                ],
+                [
+                  "Vallée du fleuve",
+                  "riz, canne à sucre, irrigation",
+                  "maintenance des aménagements"
+                ],
+                [
+                  "Casamance",
+                  "forêts, riz, fruits, tourisme",
+                  "enclavement, salinisation"
+                ],
+                [
+                  "Haut-Sénégal",
+                  "or, coton, parcs, collines",
+                  "éloignement, orpaillage polluant"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Problème, cause, solution",
+        "enonce": "Associe chaque problème à une solution : a) pollution des rivières par le mercure ; b) braconnage ; c) villages isolés. Solutions : 1) routes et énergie solaire ; 2) zones d’orpaillage encadrées sans mercure ; 3) patrouilles et comités villageois.",
+        "corrige_etapes": [
+          "a) Pollution par le mercure : solution 2, des zones d’orpaillage encadrées et sans mercure.",
+          "b) Braconnage : solution 3, les patrouilles de gardes et les comités villageois.",
+          "c) Villages isolés : solution 1, les routes goudronnées et l’énergie solaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pourquoi protéger le parc ?",
+        "enonce": "Donne deux raisons de protéger le parc du Niokolo-Koba.",
+        "corrige_etapes": [
+          "Il abrite des espèces rares et menacées comme l’éléphant, le lion et le chimpanzé, que l’on ne retrouve nulle part ailleurs au Sénégal.",
+          "Il attire des visiteurs et donne des emplois et des revenus aux villages voisins ; il est classé à l’UNESCO."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) Le mercure est un produit sans danger. b) Mieux relier les villages aide à vendre les récoltes. c) Un minerai se renouvelle chaque année.",
+        "corrige_etapes": [
+          "a) Faux : le mercure est très toxique pour les rivières, les poissons et les personnes.",
+          "b) Vrai : de bonnes routes réduisent le coût et la durée du transport.",
+          "c) Faux : un minerai est une ressource non renouvelable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer un reboisement",
+        "enonce": "Un projet plante 8 000 arbres autour d’un site minier ; 75 % survivent. 1) Combien d’arbres vivants ? 2) Le terrain mesure 5 hectares : combien d’arbres par hectare ? 3) Combien d’arbres ont été perdus ?",
+        "corrige_etapes": [
+          "1) $8\\,000 \\times 0{,}75 = 6\\,000$ arbres vivants.",
+          "2) $\\dfrac{6\\,000}{5} = 1\\,200$ arbres par hectare.",
+          "3) $8\\,000 - 6\\,000 = 2\\,000$ arbres perdus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les écoles et la distance",
+        "enonce": "Un enfant marche 6 km à l’aller et 6 km au retour pour aller à l’école, 5 jours par semaine, pendant 30 semaines. 1) Quelle distance parcourt-il dans l’année ? 2) Pourquoi construire une école plus proche est-il utile ?",
+        "corrige_etapes": [
+          "1) Par jour : $6 + 6 = 12$ km ; par an : $12 \\times 5 \\times 30 = 1\\,800$ km.",
+          "2) Une école proche réduit la fatigue, évite les retards et les abandons, surtout pour les filles, et laisse du temps pour étudier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : développer le Haut-Sénégal",
+        "enonce": "Sujet : a) Cite trois problèmes du Haut-Sénégal. b) Explique un problème avec sa cause et sa conséquence. c) Propose deux solutions. d) Cite les six grandes régions du Sénégal étudiées en 6ème.",
+        "corrige_etapes": [
+          "a) L’éloignement et les routes difficiles, l’orpaillage polluant et le braconnage (ou le manque de services).",
+          "b) L’orpaillage au mercure : des chercheurs d’or l’utilisent sans contrôle, il pollue les rivières et rend l’eau dangereuse.",
+          "c) Encadrer les mines et améliorer les routes et le rail ; protéger le parc avec des gardes et des comités.",
+          "d) Bassin arachidier, Dakar et littoral, Ferlo, vallée du fleuve Sénégal, Casamance et Haut-Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le mercure utilisé dans l’orpaillage :",
+        "options": [
+          "pollue les rivières",
+          "purifie l’eau",
+          "fait pousser le riz",
+          "nourrit les poissons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est très toxique."
+      },
+      {
+        "question": "Le braconnage est :",
+        "options": [
+          "la chasse illégale",
+          "une danse",
+          "un marché",
+          "une culture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il menace la faune."
+      },
+      {
+        "question": "Pour désenclaver, on :",
+        "options": [
+          "améliore routes et rail",
+          "ferme les routes",
+          "détruit les ponts",
+          "supprime les gares"
+        ],
+        "correctIndex": 0,
+        "explanation": "Meilleures liaisons."
+      },
+      {
+        "question": "Une mine industrielle est :",
+        "options": [
+          "encadrée par l’État et les lois",
+          "sans aucun contrôle",
+          "une pêcherie",
+          "un parc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec machines et règles."
+      },
+      {
+        "question": "L’énergie solaire permet :",
+        "options": [
+          "d’éclairer et de pomper l’eau",
+          "de produire de la neige",
+          "de faire de l’or",
+          "de fabriquer du sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Utile dans les villages isolés."
+      },
+      {
+        "question": "Pourquoi des jeunes quittent l’école ?",
+        "options": [
+          "attirés par l’or et le besoin d’argent",
+          "à cause de la neige",
+          "pour aller à la mer",
+          "parce que l’école est gratuite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un problème à combattre."
+      },
+      {
+        "question": "Le parc du Niokolo-Koba est classé :",
+        "options": [
+          "à l’UNESCO",
+          "à la FIFA",
+          "à l’OMS",
+          "au FMI"
+        ],
+        "correctIndex": 0,
+        "explanation": "Depuis 1981."
+      },
+      {
+        "question": "Un minerai est :",
+        "options": [
+          "non renouvelable",
+          "renouvelable chaque année",
+          "un animal",
+          "un vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il ne repousse pas."
+      },
+      {
+        "question": "Les six régions étudiées incluent :",
+        "options": [
+          "le Ferlo et la Casamance",
+          "les Alpes",
+          "la Sibérie",
+          "la Bretagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec le Haut-Sénégal."
+      },
+      {
+        "question": "Un bon développement est :",
+        "options": [
+          "durable, qui protège la nature",
+          "rapide sans règles",
+          "sans école",
+          "sans routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il pense à l’avenir."
+      },
+      {
+        "question": "80 % de 5 000 arbres font :",
+        "options": [
+          "4 000",
+          "400",
+          "8 000",
+          "500"
+        ],
+        "correctIndex": 0,
+        "explanation": "$5\\,000 \\times 0{,}8 = 4\\,000$."
+      }
+    ],
+    "fiche_memo": [
+      "Problèmes : éloignement, routes difficiles, services insuffisants, orpaillage polluant, braconnage.",
+      "Causes : distances, pistes dégradées, mercure, pauvreté, manque de contrôle.",
+      "Solutions : routes et rail, énergie solaire, mines encadrées, patrouilles, écoles proches.",
+      "Valoriser : or, coton, élevage, écotourisme, artisanat.",
+      "Un minerai est une ressource non renouvelable : il faut préparer l’après-mine.",
+      "Six régions : bassin arachidier, Dakar et littoral, Ferlo, vallée du fleuve, Casamance, Haut-Sénégal."
+    ],
+    "lexique": [
+      {
+        "terme": "Braconnage",
+        "definition": "Chasse illégale d’animaux protégés."
+      },
+      {
+        "terme": "Mercure",
+        "definition": "Métal toxique parfois utilisé pour séparer l’or."
+      },
+      {
+        "terme": "Désenclavement",
+        "definition": "Action de mieux relier une région isolée."
+      },
+      {
+        "terme": "Non renouvelable",
+        "definition": "Qui ne se reforme pas à l’échelle humaine."
+      },
+      {
+        "terme": "Développement durable",
+        "definition": "Développement qui protège la nature pour les générations futures."
+      },
+      {
+        "terme": "Reboisement",
+        "definition": "Plantation d’arbres pour refaire une forêt."
+      },
+      {
+        "terme": "Corridor",
+        "definition": "Passage protégé qui relie deux espaces pour la faune."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Eau",
+        "front": "Quel danger vient du mercure ?",
+        "back": "Il pollue les rivières et rend l’eau dangereuse."
+      },
+      {
+        "tag": "Faune",
+        "front": "Qu’est-ce que le braconnage ?",
+        "back": "La chasse illégale d’animaux protégés."
+      },
+      {
+        "tag": "Routes",
+        "front": "Comment désenclaver la région ?",
+        "back": "En rénovant routes et rail et en apportant l’énergie."
+      },
+      {
+        "tag": "Mines",
+        "front": "Comment mieux gérer l’orpaillage ?",
+        "back": "En le plaçant dans des zones encadrées, sans mercure."
+      },
+      {
+        "tag": "École",
+        "front": "Pourquoi des écoles proches ?",
+        "back": "Pour éviter les longs trajets et l’abandon scolaire."
+      },
+      {
+        "tag": "Bilan",
+        "front": "Combien de régions as-tu étudiées ?",
+        "back": "Six : arachidier, Dakar, Ferlo, vallée, Casamance, Haut-Sénégal."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : Le Haut-Sénégal",
+    "resume_court": "Identifier les problèmes du Haut-Sénégal (éloignement, orpaillage polluant, braconnage, services insuffisants), comprendre leurs causes et leurs conséquences, présenter les solutions et dresser le bilan des six grandes régions étudiées en 6ème.",
+    "schemas": [
+      {
+        "id": "6g-39-defis",
+        "titre": "Les problèmes du Haut-Sénégal et leurs solutions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes du Haut-Sénégal (éloignement, routes difficiles, orpaillage polluant, braconnage, services insuffisants) et des solutions (routes et rail, mines encadrées, protection du parc, écoles et santé, énergie)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les défis du Haut-Sénégal et les réponses</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">éloignement et routes difficiles</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">orpaillage : mercure, déforestation</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">braconnage et feux dans le parc</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles et soins trop éloignés</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jeunes qui quittent l’école</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur et pluies irrégulières</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">risques pour l’eau, la faune et la santé</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">routes et rail rénovés</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mines encadrées, sans mercure</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gardes, patrouilles, reboisement</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles, postes de santé, eau</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">énergie solaire dans les villages</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tourisme et transformation locale</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">un développement durable</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objectif : valoriser l’or, la savane et les cultures sans détruire la nature</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la population, l’État et les entreprises doivent agir ensemble</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Éloignement, orpaillage polluant, braconnage et manque de services freinent le développement."
+          },
+          {
+            "num": 2,
+            "label": "Routes, rail, mines encadrées, protection du parc et écoles apportent des réponses."
+          },
+          {
+            "num": 3,
+            "label": "L’objectif est un développement durable qui protège la nature."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-hist-01-intro-histoire",
     "niveau": "6eme",
     "serie": "Tronc Commun",

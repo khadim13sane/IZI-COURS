@@ -1,0 +1,494 @@
+{
+  "id": "6eme-geo-35-haut-senegal-physique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 35,
+  "titre_chapitre": "Les conditions physiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire le relief du Haut-Sénégal.",
+    "Nommer les principaux cours d’eau.",
+    "Caractériser le climat et la végétation.",
+    "Présenter le parc national du Niokolo-Koba."
+  ],
+  "prerequis": [
+    "Savoir lire une carte du Sénégal.",
+    "Connaître la différence entre saison sèche et hivernage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les plus hautes collines du Sénégal se trouvent :",
+      "options": [
+        "près de Kédougou",
+        "à Dakar",
+        "à Saint-Louis",
+        "sur la Petite Côte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles prolongent le Fouta-Djalon."
+    },
+    {
+      "question": "La Falémé est un affluent :",
+      "options": [
+        "du fleuve Sénégal",
+        "du fleuve Niger",
+        "du Saloum",
+        "de la Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle sépare le Sénégal du Mali."
+    },
+    {
+      "question": "Le Niokolo-Koba est :",
+      "options": [
+        "un parc national",
+        "un port",
+        "un lac salé",
+        "une île"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il protège la faune de la savane."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le relief et les cours d’eau",
+      "introduction": [
+        "Contrairement au reste du pays, presque entièrement plat, le Haut-Sénégal possède les reliefs les plus élevés du Sénégal. On y trouve aussi de grands cours d’eau qui naissent en Guinée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Plaines, plateaux et collines",
+          "contenu": [
+            "Autour de Tambacounda, le relief est celui d’une **plaine** ou d’un plateau très peu élevé, à une cinquantaine de mètres d’altitude. Le paysage est large et ouvert. En allant vers le sud-est, le sol se soulève : près de Kédougou apparaissent des **collines**, des plateaux et des falaises, qui sont les derniers contreforts du massif du Fouta-Djalon, en Guinée.",
+            "Le point le plus haut du pays se trouve dans ces collines, près de Nepen Diakha, à environ 600 m d’altitude selon les sources. C’est peu comparé aux grandes montagnes du monde, mais énorme pour le Sénégal. Le relief explique les **cascades**, comme celles de Dindéfélo, et les villages perchés des peuples bassari et bédik, qui profitent des pentes pour se protéger."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les sols et l’eau du sous-sol",
+          "contenu": [
+            "Les sols du Haut-Sénégal sont variés. Sur les plateaux et les collines, on trouve des sols **ferrugineux**, rouges ou bruns, riches en fer, parfois recouverts d’une croûte dure appelée cuirasse. Dans les bas-fonds et le long des cours d’eau, les sols sont plus sombres, plus riches en argile et plus fertiles. Ils permettent de cultiver le maïs, le sorgho et le riz de bas-fond.",
+            "Quand la pluie tombe fort sur les pentes, l’eau ruisselle et emporte la terre : c’est l’**érosion**. Elle creuse des ravines et appauvrit les champs. L’eau du sous-sol est aussi précieuse : les villages creusent des puits et des forages pour boire pendant la saison sèche, quand les marigots sont à sec. Dans les zones de collines, des sources alimentent parfois de petits ruisseaux toute l’année."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le fleuve Gambie et la Falémé",
+          "contenu": [
+            "Le **fleuve Gambie** naît en Guinée, dans le Fouta-Djalon, traverse le sud-est du Sénégal, notamment le parc du Niokolo-Koba, puis entre en Gambie, qu’il traverse sur toute sa longueur avant de se jeter dans l’Atlantique. Il mesure plus de 1 000 km. Il apporte l’eau aux plaines inondables, aux animaux du parc et aux villages.",
+            "La **Falémé** vient aussi des hauteurs de Guinée. Elle sert de frontière avec le Mali, puis rejoint le fleuve Sénégal près de Bakel. Son débit varie selon les saisons : fort en hivernage, faible en saison sèche. Beaucoup de petits marigots, ou mares temporaires, se remplissent pendant les pluies et permettent à l’élevage et à la faune de boire."
+          ],
+          "tableau": {
+            "titre": "Relief et cours d’eau du Haut-Sénégal",
+            "headers": [
+              "Élément",
+              "Où ?",
+              "Intérêt"
+            ],
+            "rows": [
+              [
+                "Plaine et plateau bas",
+                "autour de Tambacounda",
+                "cultures, élevage, routes"
+              ],
+              [
+                "Collines et falaises",
+                "Kédougou, pays bassari",
+                "cascades, tourisme, sites protégés"
+              ],
+              [
+                "Fleuve Gambie",
+                "Niokolo-Koba, puis Gambie",
+                "eau pour les animaux et les villages"
+              ],
+              [
+                "Falémé",
+                "frontière avec le Mali",
+                "eau, pêche, frontière naturelle"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6g-35-coupe"
+      ]
+    },
+    {
+      "titre": "Le climat, la végétation et le Niokolo-Koba",
+      "introduction": [
+        "Plus on va vers le sud-est, plus le climat devient humide. Cette pluie donne une végétation plus fournie que dans le nord du pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un climat soudanien",
+          "contenu": [
+            "Le climat est de type **soudanien**. La saison des pluies, ou hivernage, dure de mai ou juin jusqu’en octobre. Il tombe de 800 à 1 200 mm de pluie par an, plus dans le sud que dans le nord. La saison sèche dure plusieurs mois, avec l’harmattan, un vent sec et chaud qui souffle du Sahara. Les températures sont élevées : Tambacounda connaît souvent plus de 40 °C en avril et en mai, parmi les plus chaudes du pays.",
+            "Les pluies sont plus abondantes qu’à Louga ou à Matam, mais elles restent irrégulières. Une année avec peu de pluie réduit les récoltes et assèche les mares. Au contraire, de fortes pluies peuvent gonfler la Falémé et la Gambie et inonder des villages."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une pluviométrie totale",
+              "enonce": "À Kédougou, il tombe 220 mm en juillet, 320 mm en août, 250 mm en septembre et 100 mm en octobre. Quelle est la pluie totale de ces quatre mois ? Si l’année totalise 1 200 mm, quelle part cela représente-t-il ?",
+              "etapes": [
+                "Total : $220 + 320 + 250 + 100 = 890$ mm.",
+                "Part : $\\dfrac{890}{1\\,200} \\approx 0{,}74$, soit environ 74 %."
+              ],
+              "conclusion": "Ces quatre mois donnent 890 mm, soit environ 74 % de la pluie de l’année."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les saisons et les paysages",
+          "contenu": [
+            "Le paysage change beaucoup d’une saison à l’autre. En hivernage, les herbes poussent vite, les marigots se remplissent, les champs sont verts et les routes de terre deviennent parfois impraticables. En saison sèche, la brousse jaunit, la poussière envahit l’air et les animaux se rassemblent autour des points d’eau. Les éleveurs et les agriculteurs organisent leur année selon ce rythme.",
+            "Les habitants connaissent bien ces changements. Ils sèment au début des pluies, récoltent à la fin de l’hivernage et profitent de la saison sèche pour construire des cases, réparer les clôtures et préparer les champs. Une pluie qui arrive trop tôt ou trop tard dérange tout le calendrier, d’où l’importance de suivre la météo."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "La savane boisée et le parc du Niokolo-Koba",
+          "contenu": [
+            "La végétation est une **savane arborée** puis boisée : de grandes herbes, des arbres comme le caïlcédrat, le néré, le baobab et le rônier, des galeries forestières le long des cours d’eau. Pendant l’hivernage, le paysage est très vert. En saison sèche, les herbes jaunissent, certaines sont brûlées, et beaucoup d’arbres perdent leurs feuilles.",
+            "Le **parc national du Niokolo-Koba**, créé en 1954 et classé au patrimoine mondial de l’UNESCO en 1981, est l’un des plus grands parcs d’Afrique de l’Ouest, avec plus de 900 000 hectares. Il protège des éléphants, des lions, des hippopotames, des antilopes comme l’élan de Derby et des chimpanzés. Il est menacé par le braconnage, les feux et l’orpaillage clandestin, mais il attire aussi des visiteurs et crée des emplois de guides et de gardes."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire un milieu physique, parle du relief, de l’eau, du climat puis de la végétation, avec un exemple pour chaque. Ne confonds pas la Gambie (fleuve qui traverse le parc du Niokolo-Koba) avec la Gambie (pays voisin), ni la Falémé (affluent du fleuve Sénégal) avec la Gambie. Un chiffre d’altitude est une valeur approximative : écris « environ ».",
+          "tableau": {
+            "titre": "Climat et végétation du Haut-Sénégal",
+            "headers": [
+              "Caractère",
+              "Valeur",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Hivernage",
+                "mai ou juin à octobre",
+                "cultures pluviales, paysage vert"
+              ],
+              [
+                "Pluie annuelle",
+                "environ 800 à 1 200 mm",
+                "plus humide que le nord du pays"
+              ],
+              [
+                "Températures",
+                "jusqu’à plus de 40 °C en avril et mai",
+                "saison sèche très chaude"
+              ],
+              [
+                "Végétation",
+                "savane arborée et boisée",
+                "forêts, pâturages, faune sauvage"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Décrire le relief",
+      "enonce": "Décris en deux phrases le relief du Haut-Sénégal, de Tambacounda à Kédougou.",
+      "corrige_etapes": [
+        "Autour de Tambacounda, le relief est une plaine ou un plateau bas, d’environ cinquante mètres d’altitude.",
+        "Vers Kédougou, le sol monte : on trouve des collines, des falaises et des cascades, derniers contreforts du Fouta-Djalon."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les cours d’eau",
+      "enonce": "Nomme deux cours d’eau du Haut-Sénégal. Dis où ils naissent et où ils vont.",
+      "corrige_etapes": [
+        "Le fleuve Gambie naît en Guinée, traverse le Niokolo-Koba puis entre en Gambie et rejoint l’Atlantique.",
+        "La Falémé naît aussi en Guinée, forme la frontière avec le Mali et rejoint le fleuve Sénégal près de Bakel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le climat est soudanien. b) Les plus hautes collines du pays sont à Dakar. c) Le Niokolo-Koba protège des éléphants.",
+      "corrige_etapes": [
+        "a) Vrai : il y a un hivernage de mai ou juin à octobre et une longue saison sèche.",
+        "b) Faux : elles sont près de Kédougou, dans le sud-est.",
+        "c) Vrai : le parc protège éléphants, lions, hippopotames et chimpanzés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calcul de pluie",
+      "enonce": "À Tambacounda, les mois de juin à octobre ont donné 90, 160, 240, 230 et 80 mm de pluie. 1) Calcule le total. 2) Quelle est la moyenne par mois de pluie ? 3) Un mois est considéré très sec s’il y tombe moins de 10 mm : le mois de novembre, avec 4 mm, l’est-il ?",
+      "corrige_etapes": [
+        "1) $90 + 160 + 240 + 230 + 80 = 800$ mm.",
+        "2) $\\dfrac{800}{5} = 160$ mm par mois de pluie.",
+        "3) Oui : 4 mm est inférieur à 10 mm, novembre est donc un mois très sec."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pourquoi protéger le parc ?",
+      "enonce": "Explique en quelques lignes pourquoi le parc du Niokolo-Koba est important et cite deux menaces qui pèsent sur lui.",
+      "corrige_etapes": [
+        "Le parc protège une grande partie de la faune sauvage du pays (éléphants, lions, hippopotames, chimpanzés) et des forêts le long du fleuve Gambie ; il est classé à l’UNESCO.",
+        "Il attire des visiteurs et donne du travail aux guides et aux gardes.",
+        "Les menaces sont le braconnage, les feux de brousse et l’orpaillage clandestin."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le milieu physique du Haut-Sénégal",
+      "enonce": "Sujet : a) Décris le relief du Haut-Sénégal. b) Nomme deux cours d’eau. c) Quel est le climat et comment varient les saisons ? d) Cite une espèce protégée au Niokolo-Koba et une menace.",
+      "corrige_etapes": [
+        "a) Plaine basse autour de Tambacounda, puis collines, falaises et cascades vers Kédougou, prolongement du Fouta-Djalon.",
+        "b) Le fleuve Gambie et la Falémé, qui viennent de Guinée.",
+        "c) Climat soudanien : hivernage de mai ou juin à octobre avec 800 à 1 200 mm de pluie, puis longue saison sèche chaude.",
+        "d) L’éléphant (ou le lion, l’hippopotame, le chimpanzé) ; une menace est le braconnage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le climat du Haut-Sénégal est :",
+      "options": [
+        "soudanien",
+        "polaire",
+        "désertique",
+        "océanique froid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hivernage puis longue saison sèche."
+    },
+    {
+      "question": "Les collines de Kédougou prolongent :",
+      "options": [
+        "le Fouta-Djalon",
+        "les Alpes",
+        "l’Atlas",
+        "l’Himalaya"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le massif se trouve en Guinée."
+    },
+    {
+      "question": "Le fleuve Gambie naît :",
+      "options": [
+        "en Guinée",
+        "à Dakar",
+        "au Maroc",
+        "en Mauritanie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Fouta-Djalon."
+    },
+    {
+      "question": "La Falémé forme la frontière avec :",
+      "options": [
+        "le Mali",
+        "le Maroc",
+        "la Gambie",
+        "le Cap-Vert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle rejoint le fleuve Sénégal."
+    },
+    {
+      "question": "L’hivernage correspond à :",
+      "options": [
+        "la saison des pluies",
+        "la saison froide",
+        "la saison des neiges",
+        "une fête"
+      ],
+      "correctIndex": 0,
+      "explanation": "De mai ou juin à octobre."
+    },
+    {
+      "question": "La végétation dominante est :",
+      "options": [
+        "la savane arborée et boisée",
+        "le désert de sable",
+        "la mangrove",
+        "la toundra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Herbes hautes et arbres."
+    },
+    {
+      "question": "Le Niokolo-Koba est classé à l’UNESCO depuis :",
+      "options": [
+        "1981",
+        "1900",
+        "2050",
+        "1500"
+      ],
+      "correctIndex": 0,
+      "explanation": "Patrimoine mondial naturel."
+    },
+    {
+      "question": "Un animal du Niokolo-Koba est :",
+      "options": [
+        "l’éléphant",
+        "le pingouin",
+        "le panda",
+        "l’ours polaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec le lion et l’hippopotame."
+    },
+    {
+      "question": "L’harmattan est un vent :",
+      "options": [
+        "sec et chaud",
+        "froid et humide",
+        "de neige",
+        "de mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il vient du Sahara."
+    },
+    {
+      "question": "Dindéfélo est connue pour :",
+      "options": [
+        "sa cascade",
+        "son port",
+        "son désert",
+        "son canal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Kédougou."
+    },
+    {
+      "question": "90 + 160 + 240 vaut :",
+      "options": [
+        "490",
+        "390",
+        "590",
+        "280"
+      ],
+      "correctIndex": 0,
+      "explanation": "Addition simple."
+    }
+  ],
+  "fiche_memo": [
+    "Relief : plaine basse autour de Tambacounda, collines et cascades vers Kédougou.",
+    "Le point le plus haut du pays (environ 600 m) est dans les collines du sud-est.",
+    "Cours d’eau : fleuve Gambie et Falémé, qui viennent de Guinée.",
+    "Climat soudanien : hivernage de mai ou juin à octobre, 800 à 1 200 mm de pluie.",
+    "Végétation : savane arborée et boisée, forêts le long des cours d’eau.",
+    "Parc du Niokolo-Koba : créé en 1954, classé UNESCO en 1981."
+  ],
+  "lexique": [
+    {
+      "terme": "Contrefort",
+      "definition": "Pente qui prolonge et soutient un massif montagneux."
+    },
+    {
+      "terme": "Cascade",
+      "definition": "Chute d’eau sur un relief en escalier."
+    },
+    {
+      "terme": "Affluent",
+      "definition": "Cours d’eau qui se jette dans un autre."
+    },
+    {
+      "terme": "Climat soudanien",
+      "definition": "Climat tropical avec une saison des pluies et une saison sèche."
+    },
+    {
+      "terme": "Harmattan",
+      "definition": "Vent sec et chaud venu du Sahara."
+    },
+    {
+      "terme": "Savane",
+      "definition": "Végétation de hautes herbes avec des arbres."
+    },
+    {
+      "terme": "Marigot",
+      "definition": "Mare ou bras d’eau qui se remplit à la saison des pluies."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Relief",
+      "front": "Où se trouvent les collines du Sénégal ?",
+      "back": "Près de Kédougou, prolongement du Fouta-Djalon."
+    },
+    {
+      "tag": "Eau",
+      "front": "Quel fleuve traverse le Niokolo-Koba ?",
+      "back": "Le fleuve Gambie, qui naît en Guinée."
+    },
+    {
+      "tag": "Frontière",
+      "front": "Quel cours d’eau limite le Mali ?",
+      "back": "La Falémé."
+    },
+    {
+      "tag": "Climat",
+      "front": "Quel est le climat ?",
+      "back": "Soudanien, avec un hivernage de mai ou juin à octobre."
+    },
+    {
+      "tag": "Plantes",
+      "front": "Quelle est la végétation ?",
+      "back": "Une savane arborée et boisée."
+    },
+    {
+      "tag": "Parc",
+      "front": "Qu’est-ce que le Niokolo-Koba ?",
+      "back": "Un grand parc national classé à l’UNESCO."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : Le Haut-Sénégal",
+  "resume_court": "Décrire le relief du Haut-Sénégal (plaines, plateaux, collines proches du Fouta-Djalon), son réseau de cours d’eau (Gambie, Falémé), son climat soudanien et sa végétation de savane boisée, avec le parc national du Niokolo-Koba.",
+  "schemas": [
+    {
+      "id": "6g-35-coupe",
+      "titre": "Coupe du relief du Haut-Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique du Haut-Sénégal du nord-ouest vers le sud-est : plaine et savane autour de Tambacounda (altitude faible), vallée du fleuve Gambie et parc du Niokolo-Koba, puis collines et plateaux du pays bassari vers Kédougou et la Guinée, point le plus haut du pays\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du plateau bas aux collines : coupe schématique nord-ouest, sud-est</text>\n  <polygon points=\"20,250 20,215 120,208 220,212 300,226 380,205 470,170 560,120 640,85 700,95 700,250\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <path d=\"M300 226 Q330 236 360 222\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"4\"/>\n  <text x=\"110\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tambacounda</text><text x=\"110\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plaine, 50 m environ</text>\n  <text x=\"330\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#1D4ED8\">fleuve Gambie</text><text x=\"330\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Niokolo-Koba (savane boisée)</text>\n  <text x=\"430\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">collines et cascades</text><text x=\"620\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Kédougou, pays bassari</text><text x=\"620\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jusqu’à environ 600 m</text>\n  <rect x=\"20\" y=\"290\" width=\"680\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">L’altitude augmente vers la Guinée, d’où partent la Gambie et la Falémé</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Autour de Tambacounda, le relief est une plaine basse."
+        },
+        {
+          "num": 2,
+          "label": "Le fleuve Gambie traverse la savane boisée du Niokolo-Koba."
+        },
+        {
+          "num": 3,
+          "label": "Vers Kédougou, les collines et cascades annoncent le Fouta-Djalon."
+        }
+      ]
+    }
+  ]
+}

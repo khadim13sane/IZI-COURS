@@ -1,0 +1,544 @@
+{
+  "id": "6eme-geo-39-haut-senegal-problemes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 39,
+  "titre_chapitre": "Problèmes et perspectives de développement",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les problèmes du Haut-Sénégal et leurs causes.",
+    "Expliquer leurs conséquences sur le milieu et les habitants.",
+    "Présenter des solutions concrètes.",
+    "Faire le bilan des six régions étudiées."
+  ],
+  "prerequis": [
+    "Connaître le milieu et les activités du Haut-Sénégal.",
+    "Savoir calculer un pourcentage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "L’orpaillage non encadré provoque :",
+      "options": [
+        "pollution et déforestation",
+        "plus de pluie",
+        "plus de neige",
+        "des inondations de mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il utilise parfois du mercure."
+    },
+    {
+      "question": "Pour désenclaver la région, on :",
+      "options": [
+        "améliore routes et rail",
+        "ferme les routes",
+        "arrête les trains",
+        "supprime les villes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les liaisons sont essentielles."
+    },
+    {
+      "question": "Le braconnage menace :",
+      "options": [
+        "la faune du parc",
+        "les routes",
+        "les ponts",
+        "les marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chasse illégale d’animaux protégés."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes du Haut-Sénégal",
+      "introduction": [
+        "Le Haut-Sénégal dispose de grands atouts, mais il doit relever plusieurs défis. Certains viennent de la géographie, d’autres de l’exploitation récente des richesses du sous-sol."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Éloignement, routes et services",
+          "contenu": [
+            "La région est loin de Dakar et ses villages sont dispersés. Beaucoup de routes rurales sont impraticables en hivernage, ce qui isole des villages pendant des semaines. Les produits agricoles se vendent mal et les malades arrivent tard à l’hôpital. Le chemin de fer, longtemps dégradé, ne remplit pas pleinement son rôle.",
+            "Les **écoles**, les **postes de santé** et les forages manquent encore dans certains villages. Des enfants parcourent plusieurs kilomètres pour aller en classe, des femmes marchent longtemps pour trouver de l’eau, et les infirmiers et enseignants hésitent à s’installer dans des villages isolés. L’électricité et le réseau téléphonique couvrent inégalement le territoire."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les risques de l’orpaillage et des mines",
+          "contenu": [
+            "L’orpaillage artisanal, non encadré, entraîne des dégâts. Les chercheurs d’or creusent des puits profonds qui peuvent s’effondrer, détournent les cours d’eau et coupent des arbres. Certains utilisent du **mercure**, un métal très toxique, pour séparer l’or : il pollue les rivières, les poissons et la santé des habitants. Les rivières deviennent boueuses et l’eau n’est plus potable.",
+            "Le travail des enfants et l’abandon scolaire inquiètent : des jeunes quittent l’école pour travailler sur les sites. Les grands sites industriels doivent aussi respecter la loi, protéger l’eau et remettre en état les terrains après l’exploitation. Quand les mines ferment, il faut avoir préparé d’autres activités pour les habitants."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "La nature menacée",
+          "contenu": [
+            "Le **braconnage**, c’est-à-dire la chasse illégale d’animaux protégés, met en danger les éléphants, les lions et les antilopes du Niokolo-Koba. Les feux de brousse, le défrichement des forêts et l’élevage non contrôlé dans le parc réduisent l’espace des animaux. Les chimpanzés de la région de Kédougou perdent aussi leur habitat quand la forêt est coupée.",
+            "Le climat accentue ces difficultés : chaleur intense, pluies irrégulières et sécheresses peuvent réduire les récoltes et assécher les mares. La fonte des ressources de la nature touche d’abord les plus pauvres, qui dépendent des champs, des troupeaux et de la cueillette."
+          ],
+          "tableau": {
+            "titre": "Problème, cause, conséquence",
+            "headers": [
+              "Problème",
+              "Cause principale",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Enclavement",
+                "éloignement, pistes dégradées",
+                "transports longs et coûteux"
+              ],
+              [
+                "Pollution minière",
+                "orpaillage sans contrôle, mercure",
+                "eau polluée, santé menacée"
+              ],
+              [
+                "Braconnage",
+                "chasse illégale, pauvreté",
+                "faune en danger"
+              ],
+              [
+                "Services insuffisants",
+                "villages dispersés, peu de moyens",
+                "enfants et malades éloignés"
+              ],
+              [
+                "Abandon scolaire",
+                "attrait de l’or, besoin d’argent",
+                "avenir des jeunes compromis"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6g-39-defis"
+      ]
+    },
+    {
+      "titre": "Les solutions et le bilan des six régions",
+      "introduction": [
+        "Pour que le Haut-Sénégal profite de ses richesses sans les épuiser, plusieurs actions sont nécessaires, menées par l’État, les collectivités, les entreprises, les associations et les habitants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Désenclaver et mieux organiser les mines",
+          "contenu": [
+            "Pour désenclaver la région, on **goudronne** les routes, on entretient les pistes rurales, on rénove le chemin de fer Dakar–Bamako et on améliore les aéroports. Mieux relier les villages permet de vendre les récoltes, de soigner plus vite et d’attirer des investisseurs. L’énergie solaire éclaire des villages, pompe l’eau des forages et alimente des postes de santé.",
+            "Pour les mines, l’État donne des autorisations, contrôle les sites et exige la protection de l’environnement. On encourage les orpailleurs à travailler dans des **zones organisées**, sans mercure, avec du matériel sûr. Une partie des revenus doit revenir aux villages, sous forme d’écoles, de puits et de centres de santé."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un reboisement et une protection",
+              "enonce": "Une commune replante 5 000 arbres sur un terrain dégradé par un site d’orpaillage ; 80 % survivent. Combien d’arbres vivants ? Si le terrain mesure 4 hectares, combien par hectare ?",
+              "etapes": [
+                "Arbres vivants : $5\\,000 \\times 0{,}8 = 4\\,000$.",
+                "Par hectare : $\\dfrac{4\\,000}{4} = 1\\,000$ arbres."
+              ],
+              "conclusion": "On obtient 4 000 arbres vivants, soit 1 000 par hectare."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Protéger la nature, former les jeunes",
+          "contenu": [
+            "Pour protéger le **Niokolo-Koba**, des gardes patrouillent, des comités villageois surveillent les feux et la chasse, et des projets associent les villages aux revenus du tourisme. Replanter des arbres et créer des corridors pour la faune aident les animaux à vivre en sécurité. Un animal protégé et un village bénéficiaire valent plus qu’un animal tué.",
+            "L’**éducation** est la meilleure réponse à long terme : construire des collèges et des lycées proches, offrir des bourses, former aux métiers de la mine, de l’agriculture, du tourisme et du numérique. Des jeunes formés peuvent trouver un emploi sans quitter leur région. Les villages qui gèrent bien leurs ressources donnent l’exemple."
+          ],
+          "tableau": {
+            "titre": "Problème et solution",
+            "headers": [
+              "Problème",
+              "Solution",
+              "Qui agit ?"
+            ],
+            "rows": [
+              [
+                "Enclavement",
+                "routes, rail, énergie solaire",
+                "État, partenaires"
+              ],
+              [
+                "Pollution minière",
+                "zones encadrées, sans mercure",
+                "État, entreprises, orpailleurs"
+              ],
+              [
+                "Braconnage",
+                "patrouilles, comités villageois",
+                "gardes, villages"
+              ],
+              [
+                "Services insuffisants",
+                "écoles, postes de santé, forages",
+                "État, collectivités"
+              ],
+              [
+                "Abandon scolaire",
+                "bourses, formations proches",
+                "État, familles"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Bilan : les six grandes régions du Sénégal",
+          "contenu": [
+            "Ce chapitre termine l’étude des six grandes régions : le **bassin arachidier**, **Dakar et le littoral central**, le **Ferlo**, la **vallée du fleuve Sénégal**, la **Casamance** et le **Haut-Sénégal**. Chacune a son milieu, ses habitants et ses activités : l’arachide et le mil au centre, le port et l’industrie à Dakar, l’élevage au Ferlo, le riz et la canne à sucre dans la vallée, les rizières et la mangrove en Casamance, l’or, le coton et les parcs à l’est.",
+            "Ces régions sont complémentaires : elles échangent des produits, des idées et des personnes grâce aux routes, au rail et aux marchés. Aucune ne peut se développer seule. Étudier la géographie du Sénégal, c’est comprendre que chaque région a des richesses et des défis, et que l’avenir du pays se construit en les valorisant ensemble."
+          ],
+          "attention": "Méthode et pièges fréquents : pour chaque problème, donne la cause, la conséquence et une solution, dans cet ordre. Ne confonds pas orpaillage artisanal (à la main, parfois polluant) et mine industrielle (machines, encadrée par l’État), ni braconnage (chasse illégale) et chasse autorisée. Pour un pourcentage, multiplie par le taux écrit en nombre décimal (80 % = 0,8).",
+          "tableau": {
+            "titre": "Bilan des six régions",
+            "headers": [
+              "Région",
+              "Atout principal",
+              "Défi principal"
+            ],
+            "rows": [
+              [
+                "Bassin arachidier",
+                "arachide, mil, grande population rurale",
+                "sols fatigués"
+              ],
+              [
+                "Dakar et littoral",
+                "port, industrie, services",
+                "surpopulation, circulation"
+              ],
+              [
+                "Ferlo",
+                "élevage pastoral",
+                "manque d’eau"
+              ],
+              [
+                "Vallée du fleuve",
+                "riz, canne à sucre, irrigation",
+                "maintenance des aménagements"
+              ],
+              [
+                "Casamance",
+                "forêts, riz, fruits, tourisme",
+                "enclavement, salinisation"
+              ],
+              [
+                "Haut-Sénégal",
+                "or, coton, parcs, collines",
+                "éloignement, orpaillage polluant"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Problème, cause, solution",
+      "enonce": "Associe chaque problème à une solution : a) pollution des rivières par le mercure ; b) braconnage ; c) villages isolés. Solutions : 1) routes et énergie solaire ; 2) zones d’orpaillage encadrées sans mercure ; 3) patrouilles et comités villageois.",
+      "corrige_etapes": [
+        "a) Pollution par le mercure : solution 2, des zones d’orpaillage encadrées et sans mercure.",
+        "b) Braconnage : solution 3, les patrouilles de gardes et les comités villageois.",
+        "c) Villages isolés : solution 1, les routes goudronnées et l’énergie solaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pourquoi protéger le parc ?",
+      "enonce": "Donne deux raisons de protéger le parc du Niokolo-Koba.",
+      "corrige_etapes": [
+        "Il abrite des espèces rares et menacées comme l’éléphant, le lion et le chimpanzé, que l’on ne retrouve nulle part ailleurs au Sénégal.",
+        "Il attire des visiteurs et donne des emplois et des revenus aux villages voisins ; il est classé à l’UNESCO."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) Le mercure est un produit sans danger. b) Mieux relier les villages aide à vendre les récoltes. c) Un minerai se renouvelle chaque année.",
+      "corrige_etapes": [
+        "a) Faux : le mercure est très toxique pour les rivières, les poissons et les personnes.",
+        "b) Vrai : de bonnes routes réduisent le coût et la durée du transport.",
+        "c) Faux : un minerai est une ressource non renouvelable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer un reboisement",
+      "enonce": "Un projet plante 8 000 arbres autour d’un site minier ; 75 % survivent. 1) Combien d’arbres vivants ? 2) Le terrain mesure 5 hectares : combien d’arbres par hectare ? 3) Combien d’arbres ont été perdus ?",
+      "corrige_etapes": [
+        "1) $8\\,000 \\times 0{,}75 = 6\\,000$ arbres vivants.",
+        "2) $\\dfrac{6\\,000}{5} = 1\\,200$ arbres par hectare.",
+        "3) $8\\,000 - 6\\,000 = 2\\,000$ arbres perdus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les écoles et la distance",
+      "enonce": "Un enfant marche 6 km à l’aller et 6 km au retour pour aller à l’école, 5 jours par semaine, pendant 30 semaines. 1) Quelle distance parcourt-il dans l’année ? 2) Pourquoi construire une école plus proche est-il utile ?",
+      "corrige_etapes": [
+        "1) Par jour : $6 + 6 = 12$ km ; par an : $12 \\times 5 \\times 30 = 1\\,800$ km.",
+        "2) Une école proche réduit la fatigue, évite les retards et les abandons, surtout pour les filles, et laisse du temps pour étudier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : développer le Haut-Sénégal",
+      "enonce": "Sujet : a) Cite trois problèmes du Haut-Sénégal. b) Explique un problème avec sa cause et sa conséquence. c) Propose deux solutions. d) Cite les six grandes régions du Sénégal étudiées en 6ème.",
+      "corrige_etapes": [
+        "a) L’éloignement et les routes difficiles, l’orpaillage polluant et le braconnage (ou le manque de services).",
+        "b) L’orpaillage au mercure : des chercheurs d’or l’utilisent sans contrôle, il pollue les rivières et rend l’eau dangereuse.",
+        "c) Encadrer les mines et améliorer les routes et le rail ; protéger le parc avec des gardes et des comités.",
+        "d) Bassin arachidier, Dakar et littoral, Ferlo, vallée du fleuve Sénégal, Casamance et Haut-Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le mercure utilisé dans l’orpaillage :",
+      "options": [
+        "pollue les rivières",
+        "purifie l’eau",
+        "fait pousser le riz",
+        "nourrit les poissons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est très toxique."
+    },
+    {
+      "question": "Le braconnage est :",
+      "options": [
+        "la chasse illégale",
+        "une danse",
+        "un marché",
+        "une culture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il menace la faune."
+    },
+    {
+      "question": "Pour désenclaver, on :",
+      "options": [
+        "améliore routes et rail",
+        "ferme les routes",
+        "détruit les ponts",
+        "supprime les gares"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meilleures liaisons."
+    },
+    {
+      "question": "Une mine industrielle est :",
+      "options": [
+        "encadrée par l’État et les lois",
+        "sans aucun contrôle",
+        "une pêcherie",
+        "un parc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec machines et règles."
+    },
+    {
+      "question": "L’énergie solaire permet :",
+      "options": [
+        "d’éclairer et de pomper l’eau",
+        "de produire de la neige",
+        "de faire de l’or",
+        "de fabriquer du sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Utile dans les villages isolés."
+    },
+    {
+      "question": "Pourquoi des jeunes quittent l’école ?",
+      "options": [
+        "attirés par l’or et le besoin d’argent",
+        "à cause de la neige",
+        "pour aller à la mer",
+        "parce que l’école est gratuite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un problème à combattre."
+    },
+    {
+      "question": "Le parc du Niokolo-Koba est classé :",
+      "options": [
+        "à l’UNESCO",
+        "à la FIFA",
+        "à l’OMS",
+        "au FMI"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depuis 1981."
+    },
+    {
+      "question": "Un minerai est :",
+      "options": [
+        "non renouvelable",
+        "renouvelable chaque année",
+        "un animal",
+        "un vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il ne repousse pas."
+    },
+    {
+      "question": "Les six régions étudiées incluent :",
+      "options": [
+        "le Ferlo et la Casamance",
+        "les Alpes",
+        "la Sibérie",
+        "la Bretagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec le Haut-Sénégal."
+    },
+    {
+      "question": "Un bon développement est :",
+      "options": [
+        "durable, qui protège la nature",
+        "rapide sans règles",
+        "sans école",
+        "sans routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il pense à l’avenir."
+    },
+    {
+      "question": "80 % de 5 000 arbres font :",
+      "options": [
+        "4 000",
+        "400",
+        "8 000",
+        "500"
+      ],
+      "correctIndex": 0,
+      "explanation": "$5\\,000 \\times 0{,}8 = 4\\,000$."
+    }
+  ],
+  "fiche_memo": [
+    "Problèmes : éloignement, routes difficiles, services insuffisants, orpaillage polluant, braconnage.",
+    "Causes : distances, pistes dégradées, mercure, pauvreté, manque de contrôle.",
+    "Solutions : routes et rail, énergie solaire, mines encadrées, patrouilles, écoles proches.",
+    "Valoriser : or, coton, élevage, écotourisme, artisanat.",
+    "Un minerai est une ressource non renouvelable : il faut préparer l’après-mine.",
+    "Six régions : bassin arachidier, Dakar et littoral, Ferlo, vallée du fleuve, Casamance, Haut-Sénégal."
+  ],
+  "lexique": [
+    {
+      "terme": "Braconnage",
+      "definition": "Chasse illégale d’animaux protégés."
+    },
+    {
+      "terme": "Mercure",
+      "definition": "Métal toxique parfois utilisé pour séparer l’or."
+    },
+    {
+      "terme": "Désenclavement",
+      "definition": "Action de mieux relier une région isolée."
+    },
+    {
+      "terme": "Non renouvelable",
+      "definition": "Qui ne se reforme pas à l’échelle humaine."
+    },
+    {
+      "terme": "Développement durable",
+      "definition": "Développement qui protège la nature pour les générations futures."
+    },
+    {
+      "terme": "Reboisement",
+      "definition": "Plantation d’arbres pour refaire une forêt."
+    },
+    {
+      "terme": "Corridor",
+      "definition": "Passage protégé qui relie deux espaces pour la faune."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Eau",
+      "front": "Quel danger vient du mercure ?",
+      "back": "Il pollue les rivières et rend l’eau dangereuse."
+    },
+    {
+      "tag": "Faune",
+      "front": "Qu’est-ce que le braconnage ?",
+      "back": "La chasse illégale d’animaux protégés."
+    },
+    {
+      "tag": "Routes",
+      "front": "Comment désenclaver la région ?",
+      "back": "En rénovant routes et rail et en apportant l’énergie."
+    },
+    {
+      "tag": "Mines",
+      "front": "Comment mieux gérer l’orpaillage ?",
+      "back": "En le plaçant dans des zones encadrées, sans mercure."
+    },
+    {
+      "tag": "École",
+      "front": "Pourquoi des écoles proches ?",
+      "back": "Pour éviter les longs trajets et l’abandon scolaire."
+    },
+    {
+      "tag": "Bilan",
+      "front": "Combien de régions as-tu étudiées ?",
+      "back": "Six : arachidier, Dakar, Ferlo, vallée, Casamance, Haut-Sénégal."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : Le Haut-Sénégal",
+  "resume_court": "Identifier les problèmes du Haut-Sénégal (éloignement, orpaillage polluant, braconnage, services insuffisants), comprendre leurs causes et leurs conséquences, présenter les solutions et dresser le bilan des six grandes régions étudiées en 6ème.",
+  "schemas": [
+    {
+      "id": "6g-39-defis",
+      "titre": "Les problèmes du Haut-Sénégal et leurs solutions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes du Haut-Sénégal (éloignement, routes difficiles, orpaillage polluant, braconnage, services insuffisants) et des solutions (routes et rail, mines encadrées, protection du parc, écoles et santé, énergie)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les défis du Haut-Sénégal et les réponses</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">éloignement et routes difficiles</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">orpaillage : mercure, déforestation</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">braconnage et feux dans le parc</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles et soins trop éloignés</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jeunes qui quittent l’école</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur et pluies irrégulières</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">risques pour l’eau, la faune et la santé</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">routes et rail rénovés</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mines encadrées, sans mercure</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gardes, patrouilles, reboisement</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles, postes de santé, eau</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">énergie solaire dans les villages</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tourisme et transformation locale</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">un développement durable</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objectif : valoriser l’or, la savane et les cultures sans détruire la nature</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la population, l’État et les entreprises doivent agir ensemble</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Éloignement, orpaillage polluant, braconnage et manque de services freinent le développement."
+        },
+        {
+          "num": 2,
+          "label": "Routes, rail, mines encadrées, protection du parc et écoles apportent des réponses."
+        },
+        {
+          "num": 3,
+          "label": "L’objectif est un développement durable qui protège la nature."
+        }
+      ]
+    }
+  ]
+}

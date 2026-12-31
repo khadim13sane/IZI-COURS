@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v387';
+const CACHE_NAME = 'daraji-cache-v388';
 const IZIKIT_PAGES = new Set(['/login', '/signup', '/verify-email', '/forgot-password', '/reset-password']);
 const ASSETS = [
   './',
