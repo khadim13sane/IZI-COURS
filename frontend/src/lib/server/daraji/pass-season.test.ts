@@ -1,6 +1,13 @@
 // Saison du Pass « Année scolaire » : fenêtre de vente et fin d'accès.
 import { describe, expect, it } from 'vitest';
-import { annualOffer, endOfDay, parseDay, salesClose, UpdateSeason } from './pass-season';
+import {
+  accessEndLongEnough,
+  annualOffer,
+  endOfDay,
+  parseDay,
+  salesClose,
+  UpdateSeason,
+} from './pass-season';
 
 describe('parseDay', () => {
   it('accepte une vraie date et refuse le reste', () => {
@@ -62,5 +69,29 @@ describe('UpdateSeason', () => {
     expect(
       UpdateSeason.safeParse({ seasonStart: '2026-10-01', accessEnd: '2027-10-31', x: 1 }).success,
     ).toBe(false);
+  });
+});
+
+describe('fin d’accès trop proche de la vente', () => {
+  it('ferme l’offre quand la fin d’accès suit de peu la rentrée', () => {
+    const o = annualOffer(
+      { seasonStart: '2027-10-12', accessEnd: '2027-10-31' },
+      new Date('2027-10-20T12:00:00Z'),
+    );
+    expect(o.open).toBe(false);
+    expect(o.accessEndsAt).toBeNull();
+  });
+  it('exige 60 jours après fin février', () => {
+    expect(accessEndLongEnough('2026-10-12', '2027-10-31')).toBe(true);
+    expect(accessEndLongEnough('2026-10-12', '2027-04-30')).toBe(true);
+    expect(accessEndLongEnough('2026-10-12', '2027-04-20')).toBe(false);
+  });
+  it('refuse l’enregistrement admin', () => {
+    expect(
+      UpdateSeason.safeParse({ seasonStart: '2027-10-12', accessEnd: '2027-10-31' }).success,
+    ).toBe(false);
+    expect(
+      UpdateSeason.safeParse({ seasonStart: '2026-10-12', accessEnd: '2027-10-31' }).success,
+    ).toBe(true);
   });
 });

@@ -44,6 +44,17 @@ export function salesClose(seasonStart: string): Date | null {
   return new Date(Date.UTC(year, 2, 1) - 1);
 }
 
+/** Durée minimale d'accès entre la fermeture des ventes (fin février) et la fin d'accès. */
+export const MIN_ACCESS_AFTER_SALES_DAYS = 60;
+
+/** Vrai si la fin d'accès laisse au moins 60 jours après la fermeture des ventes. */
+export function accessEndLongEnough(seasonStart: string, accessEnd: string): boolean {
+  const close = salesClose(seasonStart);
+  const end = endOfDay(accessEnd);
+  if (!close || !end) return false;
+  return end.getTime() >= close.getTime() + MIN_ACCESS_AFTER_SALES_DAYS * DAY_MS;
+}
+
 export interface AnnualOffer {
   open: boolean;
   /** Fin d'accès à figer sur le paiement (instant), quand l'offre est ouverte. */
@@ -56,7 +67,12 @@ export function annualOffer(season: PassSeason, now: Date = new Date()): AnnualO
   const end = season.accessEnd ? endOfDay(season.accessEnd) : null;
   const close = season.seasonStart ? salesClose(season.seasonStart) : null;
   if (!start || !end || !close) return { open: false, accessEndsAt: null };
-  const open = now >= start && now <= close && now < end;
+  // Garde-fou : un réglage incohérent (fin d'accès trop proche de la vente) ferme l'offre.
+  const open =
+    now >= start &&
+    now <= close &&
+    now < end &&
+    accessEndLongEnough(season.seasonStart as string, season.accessEnd as string);
   return { open, accessEndsAt: open ? end : null };
 }
 
@@ -85,5 +101,9 @@ export const UpdateSeason = z
   .strict()
   .refine((v) => v.accessEnd > v.seasonStart, {
     message: 'La fin d’accès doit être après la date de rentrée.',
+    path: ['accessEnd'],
+  })
+  .refine((v) => v.accessEnd <= v.seasonStart || accessEndLongEnough(v.seasonStart, v.accessEnd), {
+    message: `La fin d’accès doit tomber au moins ${MIN_ACCESS_AFTER_SALES_DAYS} jours après la fin des ventes (fin février).`,
     path: ['accessEnd'],
   });
