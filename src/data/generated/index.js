@@ -170327,6 +170327,3379 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-geo-21-vallee-situation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 21,
+    "titre_chapitre": "La situation de la vallée du fleuve Sénégal",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Situer la vallée du fleuve Sénégal par rapport à la Mauritanie et au reste du pays.",
+      "Nommer les trois secteurs de la vallée et leurs villes principales.",
+      "Raconter le trajet du fleuve depuis la Guinée jusqu’à l’océan Atlantique.",
+      "Calculer une distance réelle à partir d’une échelle de carte."
+    ],
+    "prerequis": [
+      "Savoir lire une carte du Sénégal.",
+      "Connaître le Ferlo et le Bassin arachidier."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le fleuve Sénégal sépare le Sénégal de :",
+        "options": [
+          "la Mauritanie",
+          "la Gambie",
+          "la Guinée-Bissau",
+          "le Cap-Vert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il forme la frontière nord du pays."
+      },
+      {
+        "question": "Le fleuve Sénégal se jette :",
+        "options": [
+          "dans l’océan Atlantique, à Saint-Louis",
+          "dans le lac Rose",
+          "dans le Sahara",
+          "dans le Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son embouchure est près de Saint-Louis."
+      },
+      {
+        "question": "Une ville de la haute vallée est :",
+        "options": [
+          "Bakel",
+          "Mbour",
+          "Ziguinchor",
+          "Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bakel est à l’est, près de la frontière du Mali."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Où se trouve la vallée du fleuve Sénégal ?",
+        "introduction": [
+          "Quand on regarde la carte du Sénégal, une longue bande bleue dessine la frontière nord du pays, puis tourne vers l’est. C’est le fleuve Sénégal. Autour de lui s’étend la vallée du fleuve, une région étroite et très habitée dans un pays où le climat est sec."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un fleuve qui sert de frontière",
+            "contenu": [
+              "Le **fleuve Sénégal** prend naissance dans le massif du **Fouta-Djalon**, en Guinée, où il pleut beaucoup. Il est formé par la rencontre de deux rivières, le **Bafing** et le **Bakoye**, qui se joignent au Mali. Ensuite il traverse l’ouest du Mali, reçoit la **Falémé** près de Bakel, puis il longe la **Mauritanie**. Au total, il mesure environ 1 700 km : c’est l’un des grands fleuves d’Afrique de l’Ouest.",
+              "Pour le Sénégal, le fleuve joue un rôle de **frontière naturelle**. La rive gauche est sénégalaise et la rive droite est mauritanienne. Le fleuve coule d’est en ouest, puis il se jette dans l’**océan Atlantique** près de Saint-Louis. Comme il vient d’une région très arrosée, il apporte de l’eau douce dans une zone sahélienne qui reçoit peu de pluie : c’est ce qui explique que la vallée soit comme un long ruban vert au milieu d’un pays sec."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Trois secteurs le long du fleuve",
+            "contenu": [
+              "Les géographes divisent la vallée en trois secteurs. La **haute vallée** va de Bakel à Matam : c’est la partie la plus à l’est, proche du Mali, où le fleuve est encaissé. La **moyenne vallée** va de Matam à Dagana : le fleuve y traverse de larges plaines inondables. Le **delta** va de Dagana à Saint-Louis : le terrain est très plat, le fleuve se divise en plusieurs bras et se rapproche de la mer.",
+              "Chaque secteur a ses villes. La haute vallée compte Bakel et Kidira. La moyenne vallée compte Matam (avec Ourossogui), Podor et Dagana. Dans le delta se trouvent Richard-Toll, Ross-Béthio et, à l’embouchure, **Saint-Louis**, l’ancienne capitale du Sénégal. Pour retenir l’ordre, rappelle-toi que l’on descend le fleuve d’est en ouest : Bakel, Matam, Podor, Dagana, Richard-Toll, Saint-Louis."
+            ],
+            "tableau": {
+              "titre": "Les trois secteurs de la vallée",
+              "headers": [
+                "Secteur",
+                "Limites",
+                "Villes principales"
+              ],
+              "rows": [
+                [
+                  "Haute vallée",
+                  "De Bakel à Matam",
+                  "Bakel, Kidira"
+                ],
+                [
+                  "Moyenne vallée",
+                  "De Matam à Dagana",
+                  "Matam, Ourossogui, Podor, Dagana"
+                ],
+                [
+                  "Delta",
+                  "De Dagana à Saint-Louis",
+                  "Richard-Toll, Ross-Béthio, Saint-Louis"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Lire une carte et calculer une distance",
+            "contenu": [
+              "Pour décrire la situation d’un lieu, on utilise les **points cardinaux** et l’**échelle** de la carte. La vallée est au **nord** et à l’**est** du Sénégal. Elle est au nord du Ferlo, qui s’étend au sud du fleuve,. Elle est bordée à l’ouest par l’océan Atlantique.",
+              "L’échelle permet de passer de la carte à la réalité. Si l’échelle indique 1 cm pour 25 km, chaque centimètre mesuré sur la carte vaut 25 km sur le terrain. Pour trouver une distance réelle, on mesure avec la règle la distance sur la carte, puis on la multiplie par la valeur d’un centimètre. Cette méthode te servira pour comparer la longueur des trois secteurs."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la distance entre deux villes à partir de la carte",
+                "enonce": "Sur une carte à l’échelle 1 cm pour 25 km, la distance entre Podor et Dagana mesure 4,4 cm. Quelle est la distance réelle à vol d’oiseau ?",
+                "etapes": [
+                  "On mesure la distance sur la carte : $4{,}4$ cm.",
+                  "Un centimètre représente 25 km, donc on multiplie : $4{,}4 \\times 25 = 110$ km."
+                ],
+                "conclusion": "La distance réelle à vol d’oiseau est de 110 km. La distance par la route est un peu plus longue, car la route suit les courbes du fleuve."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-21-vallee"
+        ]
+      },
+      {
+        "titre": "Une région au bord de l’eau et du désert",
+        "introduction": [
+          "La vallée du fleuve Sénégal est un espace d’opposition : d’un côté l’eau du fleuve, de l’autre les terres sèches du Sahel. Cette position explique son histoire et son rôle dans le pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un ruban vert dans le Sahel",
+            "contenu": [
+              "La vallée se trouve dans la zone **sahélienne**. Il y pleut peu, entre 200 et 500 mm par an selon les endroits, et la saison sèche est longue. Pourtant, la présence du fleuve rend possible l’agriculture, la pêche et l’élevage tout au long de ses rives. C’est pourquoi la population se concentre près de l’eau, alors que la steppe voisine, comme le Ferlo, reste presque vide.",
+              "Au sud de la vallée commence le Ferlo, une zone d’élevage où les familles viennent parfois chercher de l’eau et du fourrage en saison sèche. Au nord, la Mauritanie est un pays où le désert est très proche. Le fleuve est donc une **ligne de vie** : sans lui, la bande de terre fertile n’existerait pas.",
+              "Cette position a aussi des conséquences pour les habitants. Les villages sont alignés le long de la rive, reliés par une route principale qui suit le fleuve. Les familles vivent de l’eau : elles cultivent les terres inondables, pêchent dans le fleuve et ses marigots, et font boire leurs animaux sur les berges. Quand la crue est faible ou que la sécheresse s’installe, c’est toute la région qui souffre. La situation de la vallée est donc à la fois un avantage, grâce à l’eau, et une fragilité, à cause du climat."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un axe d’histoire et d’échanges",
+            "contenu": [
+              "Depuis longtemps, le fleuve est une voie de circulation. Les bateaux remontaient le fleuve en hivernage, quand l’eau était haute, pour transporter la gomme arabique, les céréales et les marchandises entre l’océan et l’intérieur. **Saint-Louis**, fondée par les Français au XVIIe siècle sur une île à l’embouchure, est devenue un grand comptoir, puis la capitale du Sénégal jusqu’en 1958.",
+              "Aujourd’hui, le fleuve est aussi un enjeu de coopération entre pays. Le Sénégal, le Mali, la Mauritanie et la Guinée gèrent ensemble ses eaux au sein de l’**OMVS**, l’Organisation pour la mise en valeur du fleuve Sénégal. Étudier la vallée, c’est donc comprendre comment un fleuve relie des pays, des peuples et des activités."
+            ],
+            "attention": "Méthode et pièges fréquents : pour situer un lieu, donne toujours un point cardinal, un repère (fleuve, ville, frontière) et un voisin. Ne confonds pas haute vallée (à l’est, en amont) et delta (à l’ouest, en aval), ni la rive gauche (Sénégal) et la rive droite (Mauritanie). Dans un calcul d’échelle, multiplie la distance mesurée sur la carte par la valeur d’un centimètre."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les trois secteurs",
+        "enonce": "Cite, d’est en ouest, les trois secteurs de la vallée du fleuve Sénégal et une ville de chacun.",
+        "corrige_etapes": [
+          "La haute vallée va de Bakel à Matam : ville de Bakel.",
+          "La moyenne vallée va de Matam à Dagana : villes de Matam ou de Podor.",
+          "Le delta va de Dagana à Saint-Louis : villes de Richard-Toll ou de Saint-Louis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si chaque phrase est vraie ou fausse : a) Le fleuve Sénégal forme la frontière sud du pays. b) Il se jette dans l’océan Atlantique. c) Il prend sa source dans le Fouta-Djalon.",
+        "corrige_etapes": [
+          "a) Faux : il forme la frontière nord, avec la Mauritanie.",
+          "b) Vrai : l’embouchure est près de Saint-Louis.",
+          "c) Vrai : il naît dans le massif du Fouta-Djalon, en Guinée, où il pleut beaucoup."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Situer la vallée",
+        "enonce": "Complète : la vallée du fleuve Sénégal est située au … et à l’ … du Sénégal. Elle est au nord du … et elle est bordée à l’ouest par l’….",
+        "corrige_etapes": [
+          "Elle est située au nord et à l’est du Sénégal.",
+          "Elle est au nord du Ferlo.",
+          "Elle est bordée à l’ouest par l’océan Atlantique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer avec l’échelle",
+        "enonce": "Sur une carte, 1 cm représente 25 km. La distance entre Matam et Podor mesure 8 cm sur la carte. 1) Calcule la distance réelle. 2) Un camion roule à 50 km/h : combien de temps met-il à vol d’oiseau ? 3) Pourquoi le trajet par la route est-il plus long ?",
+        "corrige_etapes": [
+          "1) $8 \\times 25 = 200$ km à vol d’oiseau.",
+          "2) $200 \\div 50 = 4$ heures.",
+          "3) La route suit les courbes du fleuve et contourne les zones inondables : le trajet réel est donc plus long que la ligne droite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le trajet du fleuve",
+        "enonce": "Décris en trois phrases le trajet du fleuve Sénégal, de sa source à son embouchure, en citant deux pays et deux villes.",
+        "corrige_etapes": [
+          "Le fleuve naît dans le Fouta-Djalon, en Guinée, puis traverse l’ouest du Mali.",
+          "Il longe ensuite la Mauritanie, qui est sur sa rive droite, et le Sénégal, sur sa rive gauche, en passant par Bakel, Matam, Podor et Dagana.",
+          "Il se jette dans l’océan Atlantique à Saint-Louis, après le delta de Richard-Toll."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la situation de la vallée",
+        "enonce": "Sujet : a) Situe la vallée du fleuve Sénégal par rapport au reste du pays. b) Nomme ses trois secteurs. c) Explique pourquoi la population se concentre le long du fleuve. d) Cite un rôle historique de Saint-Louis.",
+        "corrige_etapes": [
+          "a) La vallée se trouve au nord et à l’est du Sénégal, le long de la frontière avec la Mauritanie.",
+          "b) Les trois secteurs sont la haute vallée (Bakel–Matam), la moyenne vallée (Matam–Dagana) et le delta (Dagana–Saint-Louis).",
+          "c) Le fleuve apporte de l’eau douce dans une zone sèche : on peut y cultiver, pêcher et élever des animaux, donc les habitants s’y installent.",
+          "d) Saint-Louis, fondée sur une île à l’embouchure, a été un grand comptoir et la capitale du Sénégal jusqu’en 1958."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le fleuve Sénégal prend sa source :",
+        "options": [
+          "dans le Fouta-Djalon",
+          "dans le désert du Sahara",
+          "au Cap-Vert",
+          "en Gambie"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Guinée, où il pleut beaucoup."
+      },
+      {
+        "question": "Il forme la frontière du Sénégal avec :",
+        "options": [
+          "la Mauritanie",
+          "la Guinée-Bissau",
+          "le Mali au sud",
+          "la Gambie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Frontière nord."
+      },
+      {
+        "question": "Il se jette dans :",
+        "options": [
+          "l’océan Atlantique",
+          "la mer Rouge",
+          "le lac Rose",
+          "le Niger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Saint-Louis."
+      },
+      {
+        "question": "Sa longueur est d’environ :",
+        "options": [
+          "1 700 km",
+          "17 km",
+          "170 000 km",
+          "170 m"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un grand fleuve."
+      },
+      {
+        "question": "La haute vallée va de :",
+        "options": [
+          "Bakel à Matam",
+          "Dagana à Saint-Louis",
+          "Dakar à Thiès",
+          "Kolda à Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le secteur de l’est."
+      },
+      {
+        "question": "La moyenne vallée va de :",
+        "options": [
+          "Matam à Dagana",
+          "Bakel à Kidira",
+          "Saint-Louis à Louga",
+          "Podor à Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle comprend Podor."
+      },
+      {
+        "question": "Le delta se trouve :",
+        "options": [
+          "près de l’embouchure",
+          "près de la source",
+          "à Kédougou",
+          "au Mali"
+        ],
+        "correctIndex": 0,
+        "explanation": "De Dagana à Saint-Louis."
+      },
+      {
+        "question": "L’ancienne capitale du Sénégal est :",
+        "options": [
+          "Saint-Louis",
+          "Matam",
+          "Kaolack",
+          "Touba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Capitale jusqu’en 1958."
+      },
+      {
+        "question": "Sur une carte au 1 cm pour 25 km, 4 cm représentent :",
+        "options": [
+          "100 km",
+          "29 km",
+          "6 km",
+          "25 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 25 = 100$ km."
+      },
+      {
+        "question": "L’OMVS gère :",
+        "options": [
+          "les eaux du fleuve Sénégal",
+          "les transports aériens",
+          "le football",
+          "les marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sénégal, Mali, Mauritanie et Guinée."
+      },
+      {
+        "question": "Le fleuve coule :",
+        "options": [
+          "d’est en ouest",
+          "du nord au sud",
+          "de l’ouest vers l’est",
+          "en cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "De Bakel vers Saint-Louis."
+      }
+    ],
+    "fiche_memo": [
+      "Le fleuve Sénégal naît dans le Fouta-Djalon (Guinée) et mesure environ 1 700 km.",
+      "Il forme la frontière nord du Sénégal avec la Mauritanie.",
+      "Trois secteurs d’est en ouest : haute vallée, moyenne vallée, delta.",
+      "Villes : Bakel, Matam, Podor, Dagana, Richard-Toll, Saint-Louis.",
+      "Il se jette dans l’océan Atlantique à Saint-Louis.",
+      "Distance réelle = distance sur la carte × valeur d’un centimètre."
+    ],
+    "lexique": [
+      {
+        "terme": "Fleuve",
+        "definition": "Grand cours d’eau qui se jette dans la mer."
+      },
+      {
+        "terme": "Delta",
+        "definition": "Embouchure où le fleuve se divise en plusieurs bras."
+      },
+      {
+        "terme": "Embouchure",
+        "definition": "Endroit où un fleuve se jette dans la mer."
+      },
+      {
+        "terme": "Frontière",
+        "definition": "Ligne qui sépare deux pays."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une distance sur la carte et la distance réelle."
+      },
+      {
+        "terme": "Rive",
+        "definition": "Bord d’un fleuve ; on distingue rive gauche et rive droite."
+      },
+      {
+        "terme": "OMVS",
+        "definition": "Organisation pour la mise en valeur du fleuve Sénégal."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où naît le fleuve Sénégal ?",
+        "back": "Dans le Fouta-Djalon, en Guinée."
+      },
+      {
+        "tag": "Frontière",
+        "front": "Quel pays est de l’autre côté du fleuve ?",
+        "back": "La Mauritanie."
+      },
+      {
+        "tag": "Secteurs",
+        "front": "Quels sont les trois secteurs de la vallée ?",
+        "back": "Haute vallée, moyenne vallée, delta."
+      },
+      {
+        "tag": "Ville",
+        "front": "Où le fleuve se jette-t-il dans la mer ?",
+        "back": "À Saint-Louis, dans l’océan Atlantique."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment trouve-t-on une distance réelle ?",
+        "back": "Distance sur la carte × valeur d’un centimètre."
+      },
+      {
+        "tag": "Sigle",
+        "front": "Que veut dire OMVS ?",
+        "back": "Organisation pour la mise en valeur du fleuve Sénégal."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Localiser la vallée du fleuve Sénégal au nord et à l’est du pays, suivre le cours du fleuve de sa source au Fouta-Djalon jusqu’à Saint-Louis, distinguer la haute vallée, la moyenne vallée et le delta, et lire une carte avec une échelle.",
+    "schemas": [
+      {
+        "id": "6g-21-vallee",
+        "titre": "La situation de la vallée du fleuve Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la situation de la vallée du fleuve Sénégal : de la source dans le Fouta-Djalon à l’embouchure à Saint-Louis, avec la haute vallée (Bakel à Matam), la moyenne vallée (Matam à Dagana) et le delta (Dagana à Saint-Louis), frontière avec la Mauritanie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le fleuve Sénégal, du Fouta-Djalon à Saint-Louis</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rive droite : MAURITANIE (le fleuve est la frontière nord du Sénégal)</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rive gauche : SÉNÉGAL</text>\n  <rect x=\"20\" y=\"108\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Haute vallée</text><text x=\"127\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Bakel à Matam</text><text x=\"127\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">région de l’est</text><text x=\"127\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bakel, Kidira (Falémé)</text><text x=\"127\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pays soninké</text>\n  <rect x=\"253\" y=\"108\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Moyenne vallée</text><text x=\"360\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Matam à Dagana</text><text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouta-Toro</text><text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Matam, Podor, Dagana</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pays toucouleur</text>\n  <rect x=\"486\" y=\"108\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Delta</text><text x=\"593\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Dagana à Saint-Louis</text><text x=\"593\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Richard-Toll, Ross-Béthio</text><text x=\"593\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrage de Diama</text><text x=\"593\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">embouchure dans l’Atlantique</text>\n  <line x1=\"170\" y1=\"252\" x2=\"191\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"191,244 205,252 191,260\" fill=\"#0F172A\"/><line x1=\"515\" y1=\"252\" x2=\"536\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"536,244 550,252 536,260\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le fleuve coule de l’est vers l’ouest</text>\n  <rect x=\"20\" y=\"274\" width=\"680\" height=\"42\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Longueur : environ 1 700 km depuis le Fouta-Djalon (Guinée) ; il traverse la Guinée, le Mali, puis longe la Mauritanie</text><text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sources : Bafing et Bakoye, qui se rejoignent au Mali ; la Falémé arrive près de Bakel</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le fleuve forme la frontière avec la Mauritanie et coule d’est en ouest."
+          },
+          {
+            "num": 2,
+            "label": "Trois secteurs : haute vallée, moyenne vallée et delta."
+          },
+          {
+            "num": 3,
+            "label": "Il naît dans le Fouta-Djalon et se jette dans l’Atlantique à Saint-Louis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-22-vallee-physique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 22,
+    "titre_chapitre": "Les conditions physiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire le relief et le climat de la vallée.",
+      "Expliquer pourquoi le fleuve a une crue et une décrue.",
+      "Distinguer le walo et le diéri.",
+      "Présenter le rôle du lac de Guiers."
+    ],
+    "prerequis": [
+      "Connaître la situation de la vallée.",
+      "Savoir ce qu’est un climat sahélien."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le walo est :",
+        "options": [
+          "la terre basse inondée par la crue",
+          "une montagne",
+          "un barrage",
+          "une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il reçoit l’eau et le limon du fleuve."
+      },
+      {
+        "question": "Le diéri est :",
+        "options": [
+          "la terre haute que la crue n’atteint pas",
+          "un lac",
+          "un bateau",
+          "une maladie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y construit les villages."
+      },
+      {
+        "question": "La crue du fleuve a lieu :",
+        "options": [
+          "d’août à octobre",
+          "en mars",
+          "toute l’année",
+          "jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Après les grandes pluies tombées en Guinée."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un relief plat et un climat sec",
+        "introduction": [
+          "Dans la vallée du fleuve Sénégal, le paysage est presque plat et le climat est sahélien. C’est le fleuve, bien plus que la pluie, qui décide où l’on cultive, où l’on vit et quand on travaille."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une grande plaine alluviale",
+            "contenu": [
+              "La vallée est une **plaine** très plate, dont l’altitude dépasse rarement quelques dizaines de mètres. Le fleuve y coule lentement, en dessinant de nombreux **méandres**, c’est-à-dire des courbes. Pendant des milliers d’années, il a déposé dans sa plaine de la boue fine appelée **limon**, ce qui a formé des sols **alluviaux** riches. Ces sols conservent l’eau et sont parmi les plus fertiles du pays, alors qu’autour d’eux les sols sableux sont pauvres.",
+              "Comme la plaine est presque horizontale, une petite différence d’altitude change beaucoup de choses. Quelques dizaines de centimètres de plus ou de moins déterminent si une terre est inondée ou non pendant la crue. C’est pourquoi les habitants distinguent précisément les terres hautes et les terres basses, comme nous le verrons plus loin."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un climat sahélien très chaud",
+            "contenu": [
+              "Le climat de la vallée est **sahélien**. Il pleut peu : de 200 à 500 mm par an selon les endroits, avec un peu plus de pluie dans l’ouest, près de la mer, que dans l’est. L’hivernage dure à peine trois mois, de juillet à septembre. Le reste de l’année est sec : de novembre à juin, l’air est chaud et sec, et l’**harmattan**, un vent venu du désert, soulève la poussière.",
+              "Les températures sont élevées toute l’année. Elles dépassent souvent 40 °C en avril et en mai, avant les premières pluies. Près de l’océan, dans le delta, l’air est plus frais et plus humide, car les alizés marins adoucissent la chaleur. Dans un climat aussi sec, la vie dépend du fleuve : sans lui, la végétation serait une steppe d’épineux comme dans le Ferlo."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "La végétation et l’eau en dehors du fleuve",
+            "contenu": [
+              "Loin du fleuve, la végétation est une **steppe** d’acacias et d’arbustes épineux. Le long des berges et dans les zones inondables, on trouve au contraire des forêts claires d’acacias, des roseaux et des prairies. Le **gonakié**, un acacia qui supporte l’eau, formait autrefois de grandes forêts le long du fleuve ; il a beaucoup reculé avec la coupe du bois et les changements du régime des eaux.",
+              "Les pluies sont trop faibles et trop irrégulières pour permettre de cultiver sans arrosage toute l’année. En dehors de la crue et de l’irrigation, l’eau est rare : les habitants utilisent l’eau du fleuve, des puits et des forages. Dans le delta, certaines nappes sont salées, car la mer est proche. Cette rareté de l’eau douce explique l’importance des aménagements dont nous parlerons plus loin."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-22-physique"
+        ]
+      },
+      {
+        "titre": "Le régime du fleuve, le walo et le diéri",
+        "introduction": [
+          "Le régime d’un fleuve est la façon dont son niveau change au cours de l’année. Pour le fleuve Sénégal, ce régime organise tout : les cultures, l’habitat et même le calendrier des familles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La crue et la décrue",
+            "contenu": [
+              "Le fleuve Sénégal reçoit son eau des pluies qui tombent dans le Fouta-Djalon, en Guinée, pendant l’hivernage. Cette eau met plusieurs semaines à descendre le fleuve. Au Sénégal, la **crue** commence en août et atteint son maximum en septembre ou octobre : le fleuve déborde de son lit et inonde la plaine. Puis la **décrue** commence en novembre, quand l’eau se retire peu à peu.",
+              "En saison sèche, le niveau du fleuve devient très bas : c’est l’**étiage**. Avant la construction des barrages, de mars à juin, le fleuve pouvait presque s’arrêter de couler et l’eau salée de la mer remontait loin dans le delta. Ce régime très irrégulier rendait la vie difficile : certaines années, la crue était trop faible et les récoltes mauvaises."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le walo et le diéri",
+            "contenu": [
+              "Selon l’altitude, la plaine se divise en deux grands types de terres. Le **walo** est la zone basse, proche du fleuve : ses sols argileux sont recouverts d’eau pendant la crue et gardent l’humidité après la décrue. Le **diéri** est la zone haute, sableuse, que la crue n’atteint pas : il reçoit seulement la pluie. Les deux zones sont complémentaires et chaque famille cherche à posséder des champs dans les deux.",
+              "Cette organisation explique l’habitat. Les villages sont construits sur le diéri, à l’abri de l’eau, juste à côté des champs du walo. Pendant la décrue, les paysans descendent dans le walo pour semer ; pendant l’hivernage, ils cultivent le mil sur le diéri. Ainsi, au fil de l’année, les mêmes familles utilisent tour à tour les deux milieux."
+            ],
+            "tableau": {
+              "titre": "Walo et diéri",
+              "headers": [
+                "Caractère",
+                "Walo",
+                "Diéri"
+              ],
+              "rows": [
+                [
+                  "Position",
+                  "Terre basse près du fleuve",
+                  "Terre haute plus loin"
+                ],
+                [
+                  "Sol",
+                  "Argileux, riche en limon",
+                  "Sableux, plus pauvre"
+                ],
+                [
+                  "Eau",
+                  "Inondé pendant la crue",
+                  "Jamais inondé, pluie seulement"
+                ],
+                [
+                  "Cultures",
+                  "Sorgho, maïs, riz, patate douce",
+                  "Mil, niébé, arachide"
+                ],
+                [
+                  "Habitat",
+                  "Rares maisons, champs",
+                  "Villages et pâturages"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Le lac de Guiers et les autres réserves d’eau",
+            "contenu": [
+              "À l’ouest, près de Richard-Toll, le **lac de Guiers** est la plus grande réserve d’eau douce du Sénégal. Il est relié au fleuve par un canal, la Taouey, et se remplit pendant la crue. Il sert à l’irrigation, à l’élevage, à la pêche, et fournit une partie de l’eau potable de la ville de Dakar, par une longue conduite.",
+              "D’autres réserves d’eau existent dans la vallée : des marigots, des cuvettes et des mares qui se remplissent pendant la crue. Elles permettent d’abreuver le bétail et de pêcher. Pour les protéger, il faut éviter de les polluer et d’y couper les arbres des berges."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas walo (terre basse inondable) et diéri (terre haute sèche), ni crue (montée des eaux, août à octobre) et décrue (retrait des eaux, à partir de novembre). Rappelle-toi que la crue au Sénégal vient des pluies tombées en Guinée, pas des pluies locales. Pour décrire un climat, donne toujours la quantité de pluie, la durée de la saison sèche et la température.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée de la crue",
+                "enonce": "La crue commence au début du mois d’août et la décrue commence au début de novembre. Combien de mois dure la crue ? Si une famille peut semer dans le walo 2 mois après le début de la décrue, à quelle date sème-t-elle ?",
+                "etapes": [
+                  "D’août à novembre : $3$ mois (août, septembre, octobre).",
+                  "La décrue commence en novembre ; on ajoute $2$ mois : janvier."
+                ],
+                "conclusion": "La crue dure environ 3 mois et les semis de décrue se font vers janvier, sur une terre encore humide."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Walo ou diéri",
+        "enonce": "Pour chaque phrase, dis s’il s’agit du walo ou du diéri : a) terre haute sableuse ; b) terre inondée pendant la crue ; c) on y construit les villages ; d) on y sème le sorgho en décrue.",
+        "corrige_etapes": [
+          "a) Diéri : c’est la terre haute et sableuse.",
+          "b) Walo : il est inondé par la crue.",
+          "c) Diéri : les villages sont à l’abri de l’eau.",
+          "d) Walo : on sème après le retrait de l’eau sur la terre humide."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Le calendrier du fleuve",
+        "enonce": "Complète : la crue a lieu d’… à …, la décrue commence en …, et le niveau du fleuve est le plus bas en fin de saison …, c’est l’….",
+        "corrige_etapes": [
+          "La crue a lieu d’août à octobre.",
+          "La décrue commence en novembre.",
+          "Le niveau est le plus bas en fin de saison sèche : c’est l’étiage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pourquoi une crue ?",
+        "enonce": "Explique en deux phrases pourquoi le fleuve Sénégal a sa crue en août–octobre alors qu’il pleut peu dans la vallée.",
+        "corrige_etapes": [
+          "Le fleuve reçoit l’eau des fortes pluies tombées dans le Fouta-Djalon, en Guinée, pendant l’hivernage.",
+          "Cette eau met plusieurs semaines à descendre le fleuve : elle arrive au Sénégal en août et atteint son maximum en septembre ou octobre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le climat de la vallée",
+        "enonce": "Une station de la vallée reçoit 320 mm de pluie par an, répartis ainsi : juillet 60 mm, août 130 mm, septembre 100 mm, octobre 30 mm. 1) Calcule le total des quatre mois. 2) Quel pourcentage de la pluie annuelle tombe en août ? 3) Que conclus-tu sur la saison des pluies ?",
+        "corrige_etapes": [
+          "1) $60 + 130 + 100 + 30 = 320$ mm : toute la pluie tombe en quatre mois.",
+          "2) $\\dfrac{130}{320} \\approx 0{,}41$, soit environ 41 % de la pluie annuelle en août.",
+          "3) La saison des pluies est courte et concentrée : le reste de l’année est sec, ce qui rend le fleuve indispensable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le calendrier d’une famille",
+        "enonce": "Une famille de la vallée possède un champ dans le walo et un champ dans le diéri. Décris en quatre phrases ce qu’elle fait au cours de l’année dans chaque champ.",
+        "corrige_etapes": [
+          "De juillet à septembre, elle sème le mil et le niébé sur le diéri avec les pluies.",
+          "D’août à octobre, le walo est inondé : elle ne peut pas y cultiver.",
+          "En novembre, quand l’eau se retire, elle sème le sorgho et le maïs sur la terre encore humide du walo.",
+          "Elle récolte les cultures de décrue en fin de saison sèche, quand la chaleur monte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les conditions physiques",
+        "enonce": "Sujet : a) Décris le relief de la vallée. b) Donne les caractères de son climat. c) Explique ce que sont la crue et la décrue. d) Distingue le walo et le diéri.",
+        "corrige_etapes": [
+          "a) Le relief est une plaine très plate, formée de dépôts de limon, avec un fleuve aux nombreux méandres.",
+          "b) Le climat est sahélien : 200 à 500 mm de pluie par an, un hivernage de trois mois, une longue saison sèche, de fortes chaleurs et l’harmattan.",
+          "c) La crue est la montée des eaux du fleuve, d’août à octobre ; la décrue est leur retrait, à partir de novembre.",
+          "d) Le walo est la terre basse argileuse inondée par la crue ; le diéri est la terre haute sableuse que la crue n’atteint pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le relief de la vallée est :",
+        "options": [
+          "une plaine très plate",
+          "une haute montagne",
+          "un volcan",
+          "un glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Altitude de quelques dizaines de mètres."
+      },
+      {
+        "question": "Le climat est :",
+        "options": [
+          "sahélien",
+          "équatorial",
+          "polaire",
+          "méditerranéen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peu de pluie, longue saison sèche."
+      },
+      {
+        "question": "L’harmattan est :",
+        "options": [
+          "un vent chaud et sec",
+          "une pluie",
+          "un fleuve",
+          "un poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient du désert."
+      },
+      {
+        "question": "La crue a lieu :",
+        "options": [
+          "d’août à octobre",
+          "en mars",
+          "en avril",
+          "en décembre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Après les pluies de Guinée."
+      },
+      {
+        "question": "Le retrait des eaux s’appelle :",
+        "options": [
+          "la décrue",
+          "la crue",
+          "la mousson",
+          "l’érosion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle commence en novembre."
+      },
+      {
+        "question": "Le niveau le plus bas du fleuve s’appelle :",
+        "options": [
+          "l’étiage",
+          "la crue",
+          "le delta",
+          "la source"
+        ],
+        "correctIndex": 0,
+        "explanation": "En fin de saison sèche."
+      },
+      {
+        "question": "Le walo est :",
+        "options": [
+          "une terre basse argileuse inondable",
+          "une terre haute sableuse",
+          "un lac",
+          "une route"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y fait les cultures de décrue."
+      },
+      {
+        "question": "Le diéri est :",
+        "options": [
+          "une terre haute que la crue n’atteint pas",
+          "une terre inondée",
+          "un barrage",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y cultive le mil."
+      },
+      {
+        "question": "Les villages sont construits sur :",
+        "options": [
+          "le diéri",
+          "le fond du walo",
+          "le lit du fleuve",
+          "la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "À l’abri de la crue."
+      },
+      {
+        "question": "Le lac de Guiers est :",
+        "options": [
+          "une grande réserve d’eau douce",
+          "une mer",
+          "un désert",
+          "une montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fournit aussi de l’eau à Dakar."
+      },
+      {
+        "question": "Le limon est :",
+        "options": [
+          "une boue fine déposée par le fleuve",
+          "un arbre",
+          "un outil",
+          "un poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il rend le walo fertile."
+      }
+    ],
+    "fiche_memo": [
+      "Relief : grande plaine très plate, sols alluviaux riches en limon.",
+      "Climat sahélien : 200 à 500 mm de pluie, hivernage de trois mois, harmattan.",
+      "Régime du fleuve : crue d’août à octobre, décrue dès novembre, étiage en fin de saison sèche.",
+      "Walo : terre basse argileuse inondée ; diéri : terre haute sableuse non inondée.",
+      "Villages sur le diéri, cultures de décrue dans le walo.",
+      "Lac de Guiers : grande réserve d’eau douce reliée au fleuve, alimente aussi Dakar."
+    ],
+    "lexique": [
+      {
+        "terme": "Crue",
+        "definition": "Montée des eaux d’un fleuve."
+      },
+      {
+        "terme": "Décrue",
+        "definition": "Retrait des eaux après la crue."
+      },
+      {
+        "terme": "Étiage",
+        "definition": "Niveau le plus bas d’un fleuve."
+      },
+      {
+        "terme": "Walo",
+        "definition": "Terre basse argileuse inondée par la crue."
+      },
+      {
+        "terme": "Diéri",
+        "definition": "Terre haute sableuse jamais inondée."
+      },
+      {
+        "terme": "Limon",
+        "definition": "Boue fine et fertile déposée par un fleuve."
+      },
+      {
+        "terme": "Méandre",
+        "definition": "Courbe d’un fleuve dans une plaine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le walo ?",
+        "back": "La terre basse argileuse inondée par la crue."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le diéri ?",
+        "back": "La terre haute sableuse que la crue n’atteint pas."
+      },
+      {
+        "tag": "Calendrier",
+        "front": "Quand a lieu la crue ?",
+        "back": "D’août à octobre."
+      },
+      {
+        "tag": "Cause",
+        "front": "D’où vient l’eau de la crue ?",
+        "back": "Des pluies du Fouta-Djalon, en Guinée."
+      },
+      {
+        "tag": "Lac",
+        "front": "À quoi sert le lac de Guiers ?",
+        "back": "Réserve d’eau douce pour l’irrigation, l’élevage et l’eau potable de Dakar."
+      },
+      {
+        "tag": "Climat",
+        "front": "Quel est le climat de la vallée ?",
+        "back": "Sahélien : peu de pluie et longue saison sèche."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Décrire le relief très plat, le climat sahélien et le régime du fleuve (crue, décrue, étiage), distinguer le walo et le diéri, présenter le lac de Guiers, et comprendre comment la crue détermine les activités et l’habitat.",
+    "schemas": [
+      {
+        "id": "6g-22-physique",
+        "titre": "Le fleuve, le walo et le diéri",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conditions physiques de la vallée du Sénégal : crue d’août à octobre, décrue, opposition entre le walo (terres basses argileuses inondables) et le diéri (terres hautes sableuses), lac de Guiers et climat sahélien\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le fleuve, le walo et le diéri</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le diéri</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terres hautes sableuses</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jamais inondées</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mil, niébé, pâturages</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">villages à l’abri de la crue</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le walo</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terres basses argileuses</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">inondées par la crue</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz, sorgho, maïs</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols riches en limon</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le fleuve</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">crue : août à octobre</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">décrue : novembre</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">étiage : avril à juin</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">eau venue de Guinée</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le lac de Guiers</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grande réserve d’eau douce</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">alimente aussi Dakar en eau potable</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un climat sahélien</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de pluie : 200 à 500 mm</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur forte, harmattan</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le fleuve apporte l’eau de la crue ; le walo reçoit l’eau et le limon, le diéri reste au sec</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les villages sont sur le diéri, les champs de décrue dans le walo</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le diéri, terre haute et sableuse, porte les villages et les cultures sous pluie."
+          },
+          {
+            "num": 2,
+            "label": "Le walo, terre basse et argileuse, est inondé pendant la crue puis cultivé en décrue."
+          },
+          {
+            "num": 3,
+            "label": "Le fleuve a une crue d’août à octobre, une décrue en novembre et un étiage en fin de saison sèche."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-23-vallee-population",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 23,
+    "titre_chapitre": "La population",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi la population se concentre près du fleuve.",
+      "Citer les peuples de la vallée et leur zone.",
+      "Expliquer les causes de l’émigration et ses effets.",
+      "Calculer une densité de population."
+    ],
+    "prerequis": [
+      "Connaître les conditions physiques de la vallée.",
+      "Savoir faire des divisions."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La population de la vallée vit surtout :",
+        "options": [
+          "le long du fleuve",
+          "au milieu du désert",
+          "en mer",
+          "sur les montagnes"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau attire les habitants."
+      },
+      {
+        "question": "Les Soninkés vivent surtout près de :",
+        "options": [
+          "Bakel",
+          "Ziguinchor",
+          "Mbour",
+          "Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la haute vallée."
+      },
+      {
+        "question": "La diaspora est :",
+        "options": [
+          "l’ensemble des émigrés qui vivent à l’étranger",
+          "un fleuve",
+          "une fête",
+          "une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle aide les villages d’origine."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une population concentrée au bord du fleuve",
+        "introduction": [
+          "Dans un pays où le Nord est très sec, la vallée du fleuve Sénégal est une des régions les plus vivantes. Les habitants y sont nombreux, de plusieurs peuples, et beaucoup d’entre eux partent travailler loin de chez eux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un peuplement en ruban",
+            "contenu": [
+              "La population de la vallée est répartie en **ruban** : les villages s’alignent le long du fleuve, sur les terres hautes proches des champs du walo, et autour du lac de Guiers. Plus on s’éloigne du fleuve, moins il y a d’habitants, car l’eau devient rare. Cette organisation en bande étroite est l’inverse de celle du Ferlo, où la population est dispersée sur un très grand espace.",
+              "La **densité de population** est le nombre d’habitants par kilomètre carré. Dans la vallée, elle est plus forte que dans le Ferlo, mais elle reste bien plus faible que dans la région de Dakar. Certaines zones très proches du fleuve, comme les alentours de Saint-Louis, de Richard-Toll ou de Matam, sont beaucoup plus peuplées que les zones de steppe voisines."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité de population",
+                "enonce": "Un département de la vallée a 360 000 habitants pour une superficie de 4 000 km². Quelle est sa densité ?",
+                "etapes": [
+                  "La formule est : densité = nombre d’habitants $\\div$ superficie.",
+                  "On calcule : $360\\,000 \\div 4\\,000 = 90$."
+                ],
+                "conclusion": "La densité est de 90 habitants par km². C’est une valeur moyenne : le long du fleuve la densité est bien plus forte, et dans la steppe elle est plus faible."
+              }
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des peuples de la vallée",
+            "contenu": [
+              "Plusieurs peuples vivent dans la vallée. Les **Toucouleurs**, ou **Halpulaar** (ceux qui parlent le pulaar), forment la majorité dans la moyenne vallée, une région appelée **Fouta-Toro**. Les **Wolofs** vivent surtout dans le delta et dans l’ouest, l’ancien pays du Walo. Les **Soninkés** sont nombreux dans la haute vallée, autour de Bakel. On trouve aussi des **Peuls**, qui élèvent les troupeaux, et des **Maures**, présents dans le nord et dans les villes comme Saint-Louis.",
+              "Ces peuples partagent le même fleuve et se connaissent depuis très longtemps. Ils échangent des produits, se marient entre eux et se retrouvent aux grands marchés. Beaucoup de familles pratiquent à la fois plusieurs langues : le pulaar, le wolof, le soninké et le français. La religion principale est l’islam, installé très tôt dans le Fouta-Toro, ce qui a donné à la région une longue tradition d’écoles coraniques et de savants."
+            ],
+            "tableau": {
+              "titre": "Les peuples de la vallée",
+              "headers": [
+                "Peuple",
+                "Zone principale",
+                "Langue"
+              ],
+              "rows": [
+                [
+                  "Toucouleurs (Halpulaar)",
+                  "Moyenne vallée (Fouta-Toro)",
+                  "Pulaar"
+                ],
+                [
+                  "Wolofs",
+                  "Delta et ouest (Walo)",
+                  "Wolof"
+                ],
+                [
+                  "Soninkés",
+                  "Haute vallée (Bakel)",
+                  "Soninké"
+                ],
+                [
+                  "Peuls",
+                  "Toute la vallée et le Ferlo",
+                  "Pulaar"
+                ],
+                [
+                  "Maures",
+                  "Nord et grandes villes",
+                  "Hassaniya"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les modes de vie",
+            "contenu": [
+              "Les habitants vivent surtout de l’**agriculture**, de l’**élevage** et de la **pêche**, mais aussi du commerce et des métiers. Les maisons sont des concessions familiales construites en briques de terre (banco) ou, de plus en plus, en ciment. La famille est grande et solidaire : plusieurs générations vivent dans la même concession et se partagent les récoltes et les dépenses.",
+              "Dans les villages, les femmes jouent un rôle important : elles cultivent des potagers, vendent des produits au marché, transforment le poisson et fabriquent de l’artisanat. Les fêtes, les mariages et les cérémonies religieuses rassemblent tout le village et renforcent les liens entre les familles. Malgré le travail de la terre, beaucoup de jeunes cherchent un emploi ailleurs."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-23-population"
+        ]
+      },
+      {
+        "titre": "L’émigration, une longue histoire",
+        "introduction": [
+          "La vallée du fleuve Sénégal est l’une des régions les plus marquées par l’émigration en Afrique de l’Ouest. Partir pour travailler ailleurs fait partie de l’histoire de beaucoup de familles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Pourquoi partir ?",
+            "contenu": [
+              "La première cause est le **manque de revenus**. Les terres sont limitées, les crues et les pluies sont irrégulières, et une mauvaise année peut ruiner une famille. Après les sécheresses des années 1970 et 1980, de nombreux jeunes hommes sont partis vers Dakar, vers d’autres pays d’Afrique (Côte d’Ivoire, Gabon, Congo), puis vers l’Europe, surtout la France, et vers d’autres continents.",
+              "D’autres causes s’ajoutent : le désir de gagner de l’argent pour construire une maison, payer un mariage ou aider ses parents, la recherche d’études ou d’un emploi qualifié, et l’exemple des voisins déjà partis. Les départs concernent surtout des hommes jeunes, mais de plus en plus de femmes émigrent aussi."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le rôle de la diaspora",
+            "contenu": [
+              "Les **émigrés** envoient régulièrement de l’argent à leur famille, par mobile money ou par des services de transfert. Cet argent paie la nourriture, les médicaments, l’école des enfants et les fêtes. Il finance aussi des projets collectifs : les émigrés d’un même village se regroupent en **associations de ressortissants** et construisent ensemble une école, une mosquée, un poste de santé, un forage ou une route.",
+              "Grâce à ces envois, de nombreux villages de la vallée ont des équipements qu’ils n’auraient pas pu financer seuls. Des immeubles et des maisons modernes apparaissent à Matam, à Bakel ou à Ourossogui. Pour l’ensemble du Sénégal, l’argent de la diaspora représente une part importante des revenus venant de l’extérieur."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le montant d’un transfert annuel",
+                "enonce": "Un émigré envoie 75 000 FCFA par mois à sa famille restée à Matam. Combien envoie-t-il en un an ? Quelle part représente l’école de ses 3 enfants si elle coûte 270 000 FCFA par an ?",
+                "etapes": [
+                  "Montant annuel : $75\\,000 \\times 12 = 900\\,000$ FCFA.",
+                  "Part de l’école : $\\dfrac{270\\,000}{900\\,000} = 0{,}3$, soit 30 %."
+                ],
+                "conclusion": "Il envoie 900 000 FCFA par an, dont 30 % servent à payer l’école des enfants, le reste couvrant la nourriture et les soins."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Avantages et limites de l’émigration",
+            "contenu": [
+              "L’émigration apporte des **avantages** : des revenus, des équipements, de nouvelles idées et des contacts à l’étranger. Mais elle a aussi des **limites**. Les villages perdent leurs jeunes actifs, et les travaux des champs reposent sur les femmes et les anciens. Certaines familles deviennent dépendantes de l’argent envoyé et investissent peu dans l’agriculture. Les départs en pirogue ou par des routes dangereuses ont aussi causé de nombreux drames.",
+              "Pour que l’émigration profite durablement à la vallée, il faut offrir des emplois sur place : c’est l’un des buts des aménagements du fleuve, qui créent des emplois dans l’agriculture irriguée, dans les usines et dans les services. Une partie des émigrés revient d’ailleurs investir dans leur région d’origine."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas émigration (partir d’un lieu) et immigration (arriver dans un lieu), ni densité (habitants par km²) et effectif (nombre total d’habitants). Pour parler d’un peuple, donne toujours son nom, sa zone et sa langue. Dans un calcul de densité, écris l’unité : habitants par km²."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les peuples",
+        "enonce": "Associe chaque peuple à sa zone : a) Toucouleurs ; b) Soninkés ; c) Wolofs. Zones : 1) delta et ouest ; 2) moyenne vallée (Fouta-Toro) ; 3) haute vallée autour de Bakel.",
+        "corrige_etapes": [
+          "a) Toucouleurs : 2, la moyenne vallée ou Fouta-Toro.",
+          "b) Soninkés : 3, la haute vallée autour de Bakel.",
+          "c) Wolofs : 1, le delta et l’ouest, ancien pays du Walo."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pourquoi le long du fleuve ?",
+        "enonce": "Explique en deux phrases pourquoi la population de la vallée vit surtout le long du fleuve.",
+        "corrige_etapes": [
+          "Le fleuve apporte l’eau douce, ce qui permet de cultiver, de pêcher et d’élever des animaux.",
+          "Loin du fleuve, la steppe est sèche et les habitants sont beaucoup moins nombreux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Émigration ou immigration",
+        "enonce": "Dis s’il s’agit d’émigration ou d’immigration : a) un jeune de Bakel part travailler en France ; b) un travailleur arrive à Saint-Louis depuis la Mauritanie ; c) un Sénégalais quitte Matam pour Dakar.",
+        "corrige_etapes": [
+          "a) Émigration : il quitte son pays d’origine pour un autre.",
+          "b) Immigration : il arrive dans le pays.",
+          "c) Migration interne : il quitte la vallée pour une autre région du pays, ce qu’on appelle l’exode rural."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Densité de population",
+        "enonce": "Un département compte 240 000 habitants sur 6 000 km². Un autre compte 90 000 habitants sur 15 000 km². 1) Calcule la densité de chacun. 2) Lequel est le plus peuplé ? 3) Lequel est sans doute dans la steppe ?",
+        "corrige_etapes": [
+          "1) Premier département : $240\\,000 \\div 6\\,000 = 40$ hab./km². Second : $90\\,000 \\div 15\\,000 = 6$ hab./km².",
+          "2) Le premier est le plus peuplé : 40 contre 6 habitants par km².",
+          "3) Le second, de faible densité, est sans doute dans la steppe, loin du fleuve ; le premier est proche de l’eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les envois de la diaspora",
+        "enonce": "Une association de ressortissants collecte 150 000 FCFA par mois auprès de ses membres pour construire un poste de santé de 3 600 000 FCFA. 1) Combien de mois faut-il pour réunir la somme ? 2) Quels autres équipements ces associations peuvent-elles financer ?",
+        "corrige_etapes": [
+          "1) $3\\,600\\,000 \\div 150\\,000 = 24$ mois, soit 2 ans.",
+          "2) Elles financent aussi des écoles, des mosquées, des forages, des routes et des maternités."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la population de la vallée",
+        "enonce": "Sujet : a) Décris la répartition de la population dans la vallée. b) Cite trois peuples et leur zone. c) Explique deux causes de l’émigration. d) Montre un effet positif et une limite de l’émigration.",
+        "corrige_etapes": [
+          "a) La population est concentrée en ruban le long du fleuve et du lac de Guiers, car l’eau permet de vivre ; elle est rare dans la steppe.",
+          "b) Les Toucouleurs dans la moyenne vallée, les Wolofs dans le delta et l’ouest, les Soninkés autour de Bakel.",
+          "c) Le manque de revenus à cause des crues irrégulières et des sécheresses ; le désir de gagner de l’argent pour aider la famille et de trouver un emploi.",
+          "d) Effet positif : les envois d’argent financent écoles, mosquées et postes de santé. Limite : les villages perdent leurs jeunes actifs et dépendent de l’argent envoyé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La population de la vallée est surtout :",
+        "options": [
+          "alignée le long du fleuve",
+          "répartie sur la mer",
+          "concentrée au sommet des montagnes",
+          "absente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peuplement en ruban."
+      },
+      {
+        "question": "La densité se calcule :",
+        "options": [
+          "habitants ÷ superficie",
+          "superficie ÷ habitants",
+          "habitants × superficie",
+          "habitants − superficie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’exprime en hab./km²."
+      },
+      {
+        "question": "Les Toucouleurs sont aussi appelés :",
+        "options": [
+          "Halpulaar",
+          "Diolas",
+          "Sérères",
+          "Lébous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils parlent le pulaar."
+      },
+      {
+        "question": "Le Fouta-Toro est :",
+        "options": [
+          "la moyenne vallée",
+          "la Casamance",
+          "les Niayes",
+          "les îles du Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pays des Toucouleurs."
+      },
+      {
+        "question": "Les Soninkés vivent autour de :",
+        "options": [
+          "Bakel",
+          "Mbour",
+          "Fatick",
+          "Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Haute vallée."
+      },
+      {
+        "question": "Les Wolofs sont nombreux dans :",
+        "options": [
+          "le delta et l’ouest",
+          "la haute vallée",
+          "la Casamance",
+          "le Fouta-Djalon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancien pays du Walo."
+      },
+      {
+        "question": "La religion principale de la vallée est :",
+        "options": [
+          "l’islam",
+          "le bouddhisme",
+          "le shintoïsme",
+          "l’hindouisme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Installé très tôt dans le Fouta-Toro."
+      },
+      {
+        "question": "L’émigration est :",
+        "options": [
+          "le départ vers un autre pays",
+          "l’arrivée dans un pays",
+          "une récolte",
+          "une fête"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup de jeunes partent."
+      },
+      {
+        "question": "Une association de ressortissants :",
+        "options": [
+          "finance des équipements pour son village",
+          "ferme les écoles",
+          "construit des barrages en Chine",
+          "élève des chameaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "École, mosquée, poste de santé."
+      },
+      {
+        "question": "Les émigrés envoient :",
+        "options": [
+          "de l’argent à leur famille",
+          "du sable",
+          "de la neige",
+          "des poissons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souvent par mobile money."
+      },
+      {
+        "question": "L’exode rural est :",
+        "options": [
+          "le départ des campagnes vers les villes",
+          "l’arrivée de touristes",
+          "une danse",
+          "une pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par exemple de Matam vers Dakar."
+      }
+    ],
+    "fiche_memo": [
+      "Peuplement en ruban le long du fleuve et du lac de Guiers.",
+      "Peuples : Toucouleurs (Fouta-Toro), Wolofs (delta), Soninkés (Bakel), Peuls, Maures.",
+      "Densité = habitants ÷ superficie, en hab./km².",
+      "Activités : agriculture, élevage, pêche, commerce.",
+      "Émigration : manque de revenus, sécheresses, désir de réussir.",
+      "Diaspora : envois d’argent, associations qui financent écoles, mosquées, postes de santé."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité",
+        "definition": "Nombre d’habitants par kilomètre carré."
+      },
+      {
+        "terme": "Émigration",
+        "definition": "Départ d’un pays ou d’une région pour s’installer ailleurs."
+      },
+      {
+        "terme": "Diaspora",
+        "definition": "Ensemble des émigrés d’un pays vivant à l’étranger."
+      },
+      {
+        "terme": "Halpulaar",
+        "definition": "Ceux qui parlent le pulaar : Toucouleurs et Peuls."
+      },
+      {
+        "terme": "Fouta-Toro",
+        "definition": "Région de la moyenne vallée du fleuve Sénégal."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Ensemble de maisons où vit une grande famille."
+      },
+      {
+        "terme": "Transfert d’argent",
+        "definition": "Argent envoyé par un émigré à sa famille."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Peuple",
+        "front": "Qui vit dans le Fouta-Toro ?",
+        "back": "Les Toucouleurs ou Halpulaar."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Quel peuple vit près de Bakel ?",
+        "back": "Les Soninkés."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la densité ?",
+        "back": "Le nombre d’habitants par kilomètre carré."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la diaspora ?",
+        "back": "L’ensemble des émigrés qui vivent à l’étranger."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi les jeunes partent-ils ?",
+        "back": "Manque de revenus, sécheresses, désir de réussir."
+      },
+      {
+        "tag": "Effet",
+        "front": "À quoi servent les envois d’argent ?",
+        "back": "Nourriture, école, santé, et équipements du village."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Décrire le peuplement en ruban de la vallée, présenter les principaux peuples (Toucouleurs, Wolofs, Soninkés, Peuls, Maures), expliquer l’émigration ancienne et le rôle de la diaspora, et calculer une densité et un transfert d’argent.",
+    "schemas": [
+      {
+        "id": "6g-23-population",
+        "titre": "Le peuplement de la vallée et l’émigration",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population de la vallée du Sénégal : peuplement en ruban le long du fleuve, peuples (Halpulaar ou Toucouleurs, Wolofs, Soninkés, Maures, Peuls), activités et émigration vers Dakar et l’étranger avec retour d’argent de la diaspora\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population de la vallée</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un peuplement en ruban</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villages alignés le long</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du fleuve et du lac de Guiers</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">densité plus forte</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">que dans la steppe voisine</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des peuples variés</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Toucouleurs : Fouta-Toro</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs : delta, Walo</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soninkés : région de Bakel</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Peuls, Maures</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des activités du fleuve</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture et riziculture</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêche et élevage</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce, artisanat</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">travail dans les villes</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’émigration</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers Dakar, l’Afrique centrale, l’Europe</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surtout des hommes jeunes</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le retour de la diaspora</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">envois d’argent aux familles</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles, mosquées, postes de santé</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Taux d’émigration élevé : les villages de la vallée vivent aussi grâce à l’argent des émigrés</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">densité = nombre d’habitants ÷ superficie (en hab./km²)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La population est concentrée en ruban le long du fleuve et du lac de Guiers."
+          },
+          {
+            "num": 2,
+            "label": "Toucouleurs, Wolofs, Soninkés, Peuls et Maures vivent dans la vallée."
+          },
+          {
+            "num": 3,
+            "label": "Beaucoup de jeunes émigrent ; leur argent aide les familles et finance des équipements."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-24-vallee-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 24,
+    "titre_chapitre": "L’organisation de l’espace",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi les villages sont construits sur le diéri.",
+      "Citer les villes importantes de la vallée et leur rôle.",
+      "Présenter les axes de transport et la place du fleuve.",
+      "Décrire l’espace de la vallée à partir d’un schéma."
+    ],
+    "prerequis": [
+      "Connaître le walo, le diéri et la population de la vallée.",
+      "Savoir lire une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les villages anciens sont construits sur :",
+        "options": [
+          "le diéri",
+          "le fond du walo",
+          "la mer",
+          "le fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour éviter la crue."
+      },
+      {
+        "question": "L’ancienne capitale du Sénégal est :",
+        "options": [
+          "Saint-Louis",
+          "Matam",
+          "Podor",
+          "Bakel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est dans le delta."
+      },
+      {
+        "question": "La route qui longe la vallée est :",
+        "options": [
+          "la RN 2",
+          "l’autoroute Dakar–Mbour",
+          "la RN 6",
+          "la route de Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "De Saint-Louis vers l’est."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les villages et les terroirs",
+        "introduction": [
+          "Dans la vallée, l’espace est organisé par le fleuve et par ses crues. On ne construit pas n’importe où : chaque village, chaque champ et chaque route tient compte du niveau de l’eau."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des villages à l’abri de la crue",
+            "contenu": [
+              "Les villages traditionnels de la vallée sont construits sur le **diéri**, les terres hautes que la crue n’atteint jamais. Ils sont souvent situés au bord du walo, à quelques centaines de mètres des champs. Ils s’alignent le long du fleuve, séparés par des distances de quelques kilomètres. Quand une très forte crue menace, les habitants construisent des digues ou déplacent les maisons les plus exposées.",
+              "Le village est organisé autour de quelques lieux importants : la **mosquée**, la place où l’on se réunit, le puits ou le forage, l’école et le marché. Les concessions familiales sont entourées de murs de banco ou de ciment. Autour du village se trouvent les jardins, les champs du diéri et plus loin les champs du walo. Cet ensemble de terres exploitées par un village s’appelle son **terroir**."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les terroirs du walo et du diéri",
+            "contenu": [
+              "Chaque village possède un terroir divisé en plusieurs zones. Les **champs de case** sont près des maisons et reçoivent du fumier. Les **champs de diéri** sont cultivés en hivernage avec du mil. Les **champs de walo** sont cultivés après la crue. Les **berges** servent au jardinage et à la pêche, et la **steppe** plus loin sert de pâturage pour les troupeaux.",
+              "Aujourd’hui, avec les aménagements du fleuve, une partie des terres du walo est transformée en **périmètres irrigués**, de grandes parcelles planes entourées de canaux, où l’on cultive du riz. Ces périmètres changent le paysage : on voit des digues, des stations de pompage et des rizières à la place des champs de décrue."
+            ],
+            "tableau": {
+              "titre": "Les zones du terroir d’un village",
+              "headers": [
+                "Zone",
+                "Position",
+                "Utilisation"
+              ],
+              "rows": [
+                [
+                  "Village et concessions",
+                  "Diéri, terre haute",
+                  "Habitat, mosquée, école, marché"
+                ],
+                [
+                  "Champs de diéri",
+                  "Autour du village",
+                  "Mil, niébé, arachide (pluie)"
+                ],
+                [
+                  "Champs de walo",
+                  "Terre basse près du fleuve",
+                  "Cultures de décrue, riz"
+                ],
+                [
+                  "Berges et marigots",
+                  "Bord de l’eau",
+                  "Pêche, jardinage, abreuvement"
+                ],
+                [
+                  "Steppe",
+                  "Loin du fleuve",
+                  "Pâturage, bois"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Un habitat qui change",
+            "contenu": [
+              "Autrefois, les villages étaient serrés, avec des maisons en banco aux toits de paille. Aujourd’hui, les maisons en ciment se multiplient, souvent financées par l’argent des émigrés. Certains villages s’étendent vers le fleuve, ce qui augmente les risques d’inondation en cas de forte crue. D’autres se rapprochent de la route pour être près des transports et des marchés.",
+              "L’électricité, l’eau courante et les téléphones sont arrivés dans beaucoup de villages, mais pas dans tous. Les petits villages éloignés de la route restent mal équipés : l’école et le poste de santé sont parfois à plusieurs kilomètres. Réduire ces écarts est un des objectifs de l’aménagement du territoire."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-24-espace"
+        ]
+      },
+      {
+        "titre": "Les villes et les routes",
+        "introduction": [
+          "Les villes de la vallée ont toutes une histoire liée au fleuve. Elles se sont installées là où l’on pouvait commercer, traverser, ou cultiver de grandes surfaces."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Saint-Louis, ville historique",
+            "contenu": [
+              "**Saint-Louis**, l’ancienne capitale du Sénégal, est construite sur une île du fleuve, entre le fleuve et la Langue de Barbarie, une étroite bande de sable qui la sépare de l’océan. Elle est reliée à la terre ferme par le **pont Faidherbe**. Son architecture coloniale lui a valu d’être classée au **patrimoine mondial de l’UNESCO**. Le quartier de **Guet-Ndar**, sur la Langue de Barbarie, est l’un des plus grands foyers de pêche du pays.",
+              "Saint-Louis est aujourd’hui une ville de services : la préfecture, des écoles, des hôpitaux et l’**Université Gaston Berger** y sont installés. Elle accueille aussi des touristes attirés par son histoire, son festival de jazz et le Parc national de la Langue de Barbarie, tout proche. Sa position à l’embouchure en fait la porte de la vallée."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Richard-Toll et les villes de l’intérieur",
+            "contenu": [
+              "**Richard-Toll**, dans le delta, est une ville agro-industrielle : la Compagnie sucrière sénégalaise (CSS) y cultive la canne à sucre et fabrique du sucre, ce qui en fait un grand employeur. À proximité se trouvent le lac de Guiers et la route qui mène vers Dakar. **Dagana** et **Podor** sont de petites villes commerciales, anciennes escales du fleuve, avec des marchés actifs et des rizeries.",
+              "Plus à l’est, **Matam** et sa voisine **Ourossogui** forment un important carrefour de la moyenne vallée, avec un grand marché. **Bakel**, dans la haute vallée, est une ville de commerce proche de la frontière du Mali, et **Kidira** est un poste frontière majeur sur la route du Mali. Ces villes sont des relais pour échanger les produits agricoles contre des biens venus d’ailleurs."
+            ],
+            "tableau": {
+              "titre": "Les villes de la vallée et leur fonction",
+              "headers": [
+                "Ville",
+                "Secteur",
+                "Fonction principale"
+              ],
+              "rows": [
+                [
+                  "Saint-Louis",
+                  "Delta",
+                  "Services, université, pêche, tourisme"
+                ],
+                [
+                  "Richard-Toll",
+                  "Delta",
+                  "Industrie du sucre, riz, commerce"
+                ],
+                [
+                  "Dagana, Podor",
+                  "Moyenne vallée",
+                  "Commerce, riziculture, escales du fleuve"
+                ],
+                [
+                  "Matam, Ourossogui",
+                  "Moyenne vallée",
+                  "Marché, services, carrefour"
+                ],
+                [
+                  "Bakel, Kidira",
+                  "Haute vallée",
+                  "Commerce, frontière avec le Mali"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les axes de transport",
+            "contenu": [
+              "La **route nationale 2 (RN 2)** longe la vallée : elle part de Saint-Louis, passe par Richard-Toll, Dagana et Podor, puis rejoint Matam et Ourossogui et se prolonge vers Bakel et Kidira. Elle relie la vallée au reste du pays et à Dakar par la route de Louga. Elle est la colonne vertébrale de l’espace : les villages et les marchés se sont installés à sa proximité.",
+              "Le fleuve est aussi un axe de transport, plus léger : des pirogues et des bacs permettent de traverser vers la Mauritanie, comme à Rosso. Le transport par bateau, jadis très important, a beaucoup diminué à cause de la baisse du niveau en saison sèche, mais l’idée de relancer la navigation sur le fleuve revient régulièrement. Les routes sont aussi les premières victimes des crues : certaines sont coupées en septembre."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire un espace, cite toujours un lieu, sa position et sa fonction (par exemple Richard-Toll, delta, sucre). Ne confonds pas le terroir (terres exploitées par un village) avec le territoire d’une région, ni le site d’une ville (l’endroit où elle est construite) avec sa situation (sa position par rapport aux routes et aux villes voisines). Dans un calcul de temps, divise la distance par la vitesse.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un temps de trajet",
+                "enonce": "Un car roule de Saint-Louis à Richard-Toll à la vitesse moyenne de 70 km/h. La distance est de 105 km. Combien de temps dure le trajet ?",
+                "etapes": [
+                  "On utilise : temps = distance $\\div$ vitesse.",
+                  "$105 \\div 70 = 1{,}5$ heure, soit 1 h 30."
+                ],
+                "conclusion": "Le trajet dure 1 h 30 environ. Avec les arrêts et la circulation, il faut compter un peu plus."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Pourquoi sur le diéri ?",
+        "enonce": "Explique pourquoi les villages traditionnels de la vallée sont construits sur le diéri et pas dans le walo.",
+        "corrige_etapes": [
+          "Le walo est inondé pendant la crue, d’août à octobre : les maisons seraient noyées.",
+          "Le diéri est une terre haute que l’eau n’atteint pas : les habitants y vivent à l’abri, tout près des champs du walo."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Villes et fonctions",
+        "enonce": "Associe chaque ville à sa fonction : a) Saint-Louis ; b) Richard-Toll ; c) Bakel. Fonctions : 1) industrie du sucre ; 2) commerce près de la frontière du Mali ; 3) ancienne capitale, université et pêche.",
+        "corrige_etapes": [
+          "a) Saint-Louis : 3, ancienne capitale avec une université et un grand quartier de pêche (Guet-Ndar).",
+          "b) Richard-Toll : 1, la canne à sucre est transformée par la CSS.",
+          "c) Bakel : 2, ville de commerce dans la haute vallée, près du Mali."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "La RN 2",
+        "enonce": "Cite quatre villes traversées par la route nationale 2 en allant de Saint-Louis vers l’est.",
+        "corrige_etapes": [
+          "La RN 2 passe par Richard-Toll et Dagana.",
+          "Elle traverse ensuite Podor, puis la région de Matam et d’Ourossogui.",
+          "Elle se prolonge ensuite vers Bakel et Kidira."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Temps de trajet",
+        "enonce": "Un minibus part de Podor à 7 h et roule à 60 km/h jusqu’à Matam, distance de 240 km. 1) Quelle est la durée du trajet ? 2) À quelle heure arrive-t-il, sans arrêt ? 3) Pourquoi la durée réelle est-elle plus longue ?",
+        "corrige_etapes": [
+          "1) $240 \\div 60 = 4$ heures.",
+          "2) Il arrive à 11 h, puisque $7 + 4 = 11$.",
+          "3) Les arrêts, l’état de la route, les passages de villages et les coupures de crue rallongent le trajet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Décrire le terroir",
+        "enonce": "Fais la liste des cinq zones du terroir d’un village de la vallée, de la plus proche à la plus éloignée des maisons, et donne un usage pour chacune.",
+        "corrige_etapes": [
+          "Les concessions et jardins de case, près des maisons, pour l’habitat et les cultures fumées.",
+          "Les champs de diéri, autour du village, pour le mil et le niébé sous pluie.",
+          "Les champs de walo, près du fleuve, pour les cultures de décrue ou le riz.",
+          "Les berges et marigots, pour la pêche et l’abreuvement.",
+          "La steppe, plus loin, pour le pâturage des troupeaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’organisation de l’espace",
+        "enonce": "Sujet : a) Où construit-on les villages de la vallée et pourquoi ? b) Présente deux villes du fleuve et leur rôle. c) Cite un axe de transport et explique son importance. d) Donne un exemple de changement de l’espace.",
+        "corrige_etapes": [
+          "a) Sur le diéri, terre haute, pour être à l’abri de la crue, près des champs du walo.",
+          "b) Saint-Louis, ancienne capitale, ville de pêche, d’université et de tourisme ; Richard-Toll, ville de l’industrie du sucre et du riz.",
+          "c) La RN 2 longe la vallée et relie les villes et les villages à Saint-Louis et au reste du pays.",
+          "d) Les périmètres irrigués remplacent les champs de décrue du walo ; les maisons en ciment remplacent le banco."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les villages de la vallée sont construits sur :",
+        "options": [
+          "le diéri",
+          "le fond du fleuve",
+          "la mer",
+          "un glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "À l’abri de la crue."
+      },
+      {
+        "question": "Un terroir est :",
+        "options": [
+          "l’ensemble des terres exploitées par un village",
+          "une ville",
+          "une route",
+          "un pays"
+        ],
+        "correctIndex": 0,
+        "explanation": "Champs, berges et steppe."
+      },
+      {
+        "question": "Saint-Louis est reliée à la terre par :",
+        "options": [
+          "le pont Faidherbe",
+          "un téléphérique",
+          "un tunnel",
+          "un avion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est bâtie sur une île."
+      },
+      {
+        "question": "Guet-Ndar est un quartier de :",
+        "options": [
+          "pêcheurs de Saint-Louis",
+          "cultivateurs de Bakel",
+          "éleveurs de Podor",
+          "mineurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur la Langue de Barbarie."
+      },
+      {
+        "question": "L’université de Saint-Louis s’appelle :",
+        "options": [
+          "Gaston Berger",
+          "Cheikh Anta Diop",
+          "Assane Seck",
+          "Amadou Hampâté Bâ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Située à Saint-Louis."
+      },
+      {
+        "question": "La CSS à Richard-Toll fabrique :",
+        "options": [
+          "du sucre",
+          "du ciment",
+          "des voitures",
+          "du papier"
+        ],
+        "correctIndex": 0,
+        "explanation": "À partir de canne à sucre."
+      },
+      {
+        "question": "Matam est jumelée avec :",
+        "options": [
+          "Ourossogui",
+          "Mbour",
+          "Thiès",
+          "Joal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles forment un carrefour."
+      },
+      {
+        "question": "Kidira est :",
+        "options": [
+          "un poste frontière avec le Mali",
+          "une île",
+          "un barrage",
+          "un lac"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la haute vallée."
+      },
+      {
+        "question": "La RN 2 :",
+        "options": [
+          "longe la vallée du fleuve",
+          "traverse l’océan",
+          "va à Ziguinchor",
+          "est un chemin de fer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saint-Louis vers Bakel."
+      },
+      {
+        "question": "Une ville classée à l’UNESCO dans la vallée est :",
+        "options": [
+          "Saint-Louis",
+          "Podor",
+          "Dagana",
+          "Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Patrimoine mondial."
+      },
+      {
+        "question": "Une rizière irriguée remplace :",
+        "options": [
+          "des champs de décrue",
+          "la mer",
+          "une montagne",
+          "une dune de sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le walo aménagé."
+      }
+    ],
+    "fiche_memo": [
+      "Villages sur le diéri, champs du walo à proximité : un village double.",
+      "Terroir : concessions, champs de diéri, champs de walo, berges, steppe.",
+      "Saint-Louis : île, pont Faidherbe, UNESCO, université, pêche à Guet-Ndar.",
+      "Richard-Toll : canne à sucre (CSS), riz, proche du lac de Guiers.",
+      "Matam, Ourossogui, Bakel, Kidira : villes de l’est et du commerce.",
+      "RN 2 : axe qui relie les villes de la vallée."
+    ],
+    "lexique": [
+      {
+        "terme": "Terroir",
+        "definition": "Ensemble des terres exploitées par un village."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Groupe de maisons habité par une famille."
+      },
+      {
+        "terme": "Périmètre irrigué",
+        "definition": "Parcelle aménagée pour être arrosée par des canaux."
+      },
+      {
+        "terme": "Site",
+        "definition": "Emplacement exact où une ville est construite."
+      },
+      {
+        "terme": "Situation",
+        "definition": "Position d’une ville par rapport aux autres lieux."
+      },
+      {
+        "terme": "Carrefour",
+        "definition": "Lieu où plusieurs routes se croisent."
+      },
+      {
+        "terme": "Patrimoine mondial",
+        "definition": "Lieu protégé par l’UNESCO pour sa valeur historique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Habitat",
+        "front": "Où construit-on les villages ?",
+        "back": "Sur le diéri, à l’abri de la crue."
+      },
+      {
+        "tag": "Ville",
+        "front": "Quelle ville a un pont Faidherbe ?",
+        "back": "Saint-Louis."
+      },
+      {
+        "tag": "Ville",
+        "front": "Quelle ville produit du sucre ?",
+        "back": "Richard-Toll."
+      },
+      {
+        "tag": "Route",
+        "front": "Quelle route longe la vallée ?",
+        "back": "La RN 2."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un terroir ?",
+        "back": "Les terres exploitées par un village."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on un temps de trajet ?",
+        "back": "Distance ÷ vitesse."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Décrire l’habitat de la vallée (villages sur le diéri, champs dans le walo), présenter les villes du fleuve (Saint-Louis, Richard-Toll, Podor, Matam, Bakel), expliquer le rôle des routes et des ponts, et classer les villes selon leurs fonctions.",
+    "schemas": [
+      {
+        "id": "6g-24-espace",
+        "titre": "L’organisation de l’espace dans la vallée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace dans la vallée du Sénégal : villages sur le diéri près des champs du walo, villes le long du fleuve (Saint-Louis, Richard-Toll, Podor, Matam, Bakel), route nationale 2 et ponts\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Villages, villes et routes de la vallée</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le village de la vallée</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sur le diéri, à l’abri de la crue</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">champs du walo en contrebas</text><text x=\"185\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mosquée, école, marché, puits</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">souvent un village double : diéri + walo</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les villes du fleuve</text><text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint-Louis : histoire, université, pêche</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Richard-Toll : sucre (CSS)</text><text x=\"535\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Podor, Dagana : commerce et riz</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Matam, Ourossogui, Bakel : l’est</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">La route nationale 2 (RN 2)</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">longe la vallée de Saint-Louis vers l’est</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relie les villes entre elles</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un axe de transport</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">route, pirogues et bateaux</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">passages vers la Mauritanie (Rosso)</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le fleuve organise l’espace : on bâtit à l’abri de la crue, près des champs, des marchés et de la route</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les villes sont des carrefours entre le fleuve, la route et l’océan</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les villages sont sur le diéri, avec les champs du walo en contrebas."
+          },
+          {
+            "num": 2,
+            "label": "Les villes jalonnent le fleuve : Saint-Louis, Richard-Toll, Podor, Matam, Bakel."
+          },
+          {
+            "num": 3,
+            "label": "La RN 2 relie ces villes et suit la vallée."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-25-vallee-traditionnelles",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 25,
+    "titre_chapitre": "Les activités traditionnelles",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Distinguer cultures sous pluie et cultures de décrue.",
+      "Décrire le calendrier agricole de la vallée.",
+      "Présenter l’élevage et la pêche dans la vallée.",
+      "Calculer une production à partir d’un rendement."
+    ],
+    "prerequis": [
+      "Connaître le walo et le diéri.",
+      "Savoir faire des multiplications avec des décimaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les cultures de décrue se font :",
+        "options": [
+          "sur les terres du walo après le retrait des eaux",
+          "sur la mer",
+          "sur le toit des maisons",
+          "dans le désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "On profite de l’humidité et du limon."
+      },
+      {
+        "question": "Le mil se cultive surtout :",
+        "options": [
+          "sur le diéri en hivernage",
+          "dans la mer",
+          "dans un lac",
+          "en saison sèche seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il dépend de la pluie."
+      },
+      {
+        "question": "Guet-Ndar est connu pour :",
+        "options": [
+          "ses pêcheurs",
+          "ses mines",
+          "son aéroport",
+          "ses volcans"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur la Langue de Barbarie."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’agriculture traditionnelle",
+        "introduction": [
+          "Avant les grands barrages, les habitants de la vallée avaient mis au point un système agricole ingénieux, adapté aux caprices du fleuve. Il repose sur deux types de terres et deux saisons de culture."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les cultures sous pluie sur le diéri",
+            "contenu": [
+              "Sur le **diéri**, on cultive pendant l’hivernage, de juillet à octobre, avec l’eau de la pluie. Les principales cultures sont le **mil**, le **niébé** (un haricot), l’**arachide** et la pastèque. Les semis se font aux premières pluies et la récolte a lieu en octobre ou novembre. Les rendements sont faibles : le sol sableux retient mal l’eau et la pluie est irrégulière.",
+              "Ces cultures sont donc risquées. Quand les pluies sont tardives ou trop faibles, la récolte est mauvaise. Les paysans utilisent des semences adaptées, sèment en plusieurs fois et pratiquent l’association du mil et du niébé pour mieux profiter du sol. Le mil nourrit la famille, et les tiges servent à construire des clôtures et à nourrir les animaux."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les cultures de décrue dans le walo",
+            "contenu": [
+              "Quand la crue se retire, en novembre, la terre du **walo** reste imbibée d’eau et couverte de limon. Les paysans sèment alors directement sur cette terre humide, sans attendre la pluie : c’est la **culture de décrue**. On cultive surtout le **sorgho**, le **maïs**, la **patate douce**, le niébé et la pastèque. Les plantes poussent grâce à l’eau emmagasinée dans le sol. La récolte a lieu en mars ou avril, juste avant la grande chaleur.",
+              "Les cultures de décrue donnent de meilleurs rendements que celles du diéri, parce que le sol est riche et humide. Mais elles dépendent de la **crue** : si elle est faible, la surface inondée est petite et il y a peu de terre à cultiver ; si elle est trop forte, les semis sont retardés. Dans les années très sèches, la crue peut manquer presque complètement."
+            ],
+            "tableau": {
+              "titre": "Cultures sous pluie et cultures de décrue",
+              "headers": [
+                "Caractère",
+                "Sous pluie (diéri)",
+                "De décrue (walo)"
+              ],
+              "rows": [
+                [
+                  "Saison",
+                  "Juillet à octobre",
+                  "Novembre à avril"
+                ],
+                [
+                  "Eau",
+                  "Pluie d’hivernage",
+                  "Humidité laissée par la crue"
+                ],
+                [
+                  "Sol",
+                  "Sableux, pauvre",
+                  "Argileux, riche en limon"
+                ],
+                [
+                  "Cultures",
+                  "Mil, niébé, arachide",
+                  "Sorgho, maïs, patate douce"
+                ],
+                [
+                  "Risque",
+                  "Pluie en retard ou faible",
+                  "Crue trop faible ou trop forte"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les jardins et les petites cultures",
+            "contenu": [
+              "Près des villages et sur les berges, les femmes entretiennent des **jardins** où poussent l’oignon, le piment, la tomate, le chou et le gombo. Ils sont arrosés à la main ou avec de petites pompes à partir du fleuve ou d’un puits. Ces jardins fournissent des légumes pour la famille et un petit revenu : les produits sont vendus au marché du village ou de la ville voisine.",
+              "On trouve aussi des arbres utiles : le palmier dattier, le jujubier, le tamarinier, le manguier près des points d’eau. Ces cultures complètent l’alimentation et apportent de l’ombre. Dans une région où l’agriculture est risquée, diversifier les cultures est une façon de se protéger contre les mauvaises années."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une production à partir d’un rendement",
+                "enonce": "Un paysan cultive 2,5 hectares de sorgho de décrue. Le rendement est de 1,2 tonne par hectare. Quelle quantité récolte-t-il ?",
+                "etapes": [
+                  "Production = surface $\\times$ rendement.",
+                  "$2{,}5 \\times 1{,}2 = 3$ tonnes."
+                ],
+                "conclusion": "Le paysan récolte 3 tonnes de sorgho, soit 3 000 kg, qui nourrissent sa famille pendant une grande partie de l’année."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-25-traditionnelles"
+        ]
+      },
+      {
+        "titre": "L’élevage, la pêche et les autres activités",
+        "introduction": [
+          "L’agriculture n’est pas la seule ressource de la vallée. Les familles pratiquent aussi l’élevage, la pêche, l’artisanat et le commerce, selon les saisons."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’élevage",
+            "contenu": [
+              "Les Peuls et de nombreux paysans élèvent des **bovins**, des **moutons**, des **chèvres** et des ânes. En hivernage, les troupeaux paissent dans la steppe voisine, sur le diéri et dans le Ferlo, pour éviter d’abîmer les cultures. Après les récoltes, les animaux reviennent dans le **walo** : ils broutent l’herbe des plaines qui sortent de l’eau et les tiges de sorgho laissées dans les champs, tandis que leur fumier enrichit le sol.",
+              "L’élevage est complémentaire de l’agriculture : les animaux fournissent du lait, de la viande, la force de traction pour les charrettes, et ils représentent une épargne. Mais les conflits sont possibles quand un troupeau entre dans un champ non récolté. C’est pourquoi les villages fixent des règles et des couloirs de passage."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La pêche fluviale et maritime",
+            "contenu": [
+              "La pêche est très ancienne. Dans le fleuve, les marigots et le lac de Guiers, les pêcheurs utilisent des filets, des nasses et des pirogues pour capturer des silures, des tilapias et des capitaines. La pêche est la plus abondante pendant la crue, quand les poissons entrent dans les zones inondées pour se reproduire. Le poisson est vendu frais ou fumé et séché pour être conservé.",
+              "À Saint-Louis, le quartier de **Guet-Ndar** est célèbre pour ses pêcheurs de mer, qui partent en grandes pirogues colorées sur l’océan. Ils pêchent des sardinelles, des thiofs et des capitaines, et leurs expéditions peuvent les mener loin, jusque dans les eaux de la Mauritanie. Les femmes transforment et vendent le poisson : c’est une activité qui fait vivre des milliers de familles."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "L’artisanat, le commerce et les échanges",
+            "contenu": [
+              "Les artisans de la vallée fabriquent des objets en cuir, en bois, en fer, des bijoux en or et en argent, des tissus et des poteries. Le travail du **cuir** et du **tissage** est particulièrement réputé dans le Fouta. Ces produits sont vendus sur les marchés hebdomadaires, appelés **loumas**, où se retrouvent producteurs et commerçants.",
+              "Le commerce a toujours été important : autrefois, la gomme arabique, les céréales, le bétail et le sel circulaient sur le fleuve. Aujourd’hui, les produits agricoles sont transportés par camion vers Dakar et vers la Mauritanie, et les commerçants rapportent des produits de la ville : riz importé, huile, tissus, outils. Les marchés sont aussi des lieux de rencontre et d’information."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas culture sous pluie (diéri, hivernage) et culture de décrue (walo, saison sèche), ni crue (montée des eaux) et décrue (retrait). Dans un calcul de production, multiplie la surface (en hectares) par le rendement (en tonnes par hectare) et écris l’unité du résultat. Pour décrire une activité, donne toujours la saison, le lieu et le produit."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Sous pluie ou de décrue",
+        "enonce": "Classe ces cultures en cultures sous pluie (diéri) ou cultures de décrue (walo) : a) mil ; b) sorgho semé en novembre ; c) niébé semé aux premières pluies ; d) patate douce semée après la crue.",
+        "corrige_etapes": [
+          "a) Le mil est une culture sous pluie du diéri.",
+          "b) Le sorgho semé en novembre est une culture de décrue dans le walo.",
+          "c) Le niébé semé aux premières pluies est une culture sous pluie.",
+          "d) La patate douce semée après la crue est une culture de décrue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les risques",
+        "enonce": "Pour chaque type de culture, donne le principal risque : a) culture sous pluie sur le diéri ; b) culture de décrue dans le walo.",
+        "corrige_etapes": [
+          "a) Le risque est une pluie en retard ou trop faible, qui fait manquer la récolte.",
+          "b) Le risque est une crue trop faible, qui inonde peu de terre, ou trop forte, qui retarde les semis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les activités",
+        "enonce": "Cite trois activités des habitants de la vallée autres que l’agriculture et donne un produit pour chacune.",
+        "corrige_etapes": [
+          "L’élevage fournit du lait, de la viande et des cuirs.",
+          "La pêche fournit du poisson frais, fumé ou séché.",
+          "L’artisanat fournit des objets en cuir, des bijoux ou des tissus vendus sur les marchés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Production et revenu",
+        "enonce": "Un paysan sème 4 hectares de maïs de décrue avec un rendement de 1,5 tonne par hectare. 1) Calcule sa production. 2) Il vend la moitié à 120 000 FCFA la tonne : quel revenu obtient-il ? 3) Que fait-il de l’autre moitié ?",
+        "corrige_etapes": [
+          "1) $4 \\times 1{,}5 = 6$ tonnes.",
+          "2) La moitié est $3$ tonnes ; $3 \\times 120\\,000 = 360\\,000$ FCFA.",
+          "3) Il garde l’autre moitié pour nourrir sa famille et pour les semences de l’année suivante."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le calendrier d’une famille",
+        "enonce": "Une famille cultive du mil sur le diéri en hivernage et du sorgho dans le walo en décrue. Si le cycle du sorgho dure 4 mois et qu’il est semé début novembre, quand récolte-t-on ? Que fait la famille en attendant ?",
+        "corrige_etapes": [
+          "Novembre + 4 mois : la récolte a lieu début mars.",
+          "En attendant, la famille surveille les champs, entretient son jardin, pêche, fait paître les troupeaux dans le walo et pratique l’artisanat ou le commerce."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les activités traditionnelles",
+        "enonce": "Sujet : a) Définis la culture de décrue. b) Compare-la aux cultures sous pluie. c) Présente la pêche autour de Saint-Louis. d) Explique pourquoi les familles pratiquent plusieurs activités.",
+        "corrige_etapes": [
+          "a) La culture de décrue est la culture pratiquée dans le walo après le retrait de la crue, sur la terre humide couverte de limon.",
+          "b) Les cultures sous pluie se font sur le diéri pendant l’hivernage et dépendent de la pluie ; celles de décrue se font en saison sèche et dépendent de la crue, avec de meilleurs rendements.",
+          "c) La pêche fluviale se fait dans le fleuve et le lac de Guiers ; la pêche maritime se fait à Guet-Ndar, avec de grandes pirogues qui vont en mer.",
+          "d) Pour réduire les risques : si la pluie ou la crue manque, l’élevage, la pêche ou le commerce assurent un revenu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les cultures sous pluie sont faites sur :",
+        "options": [
+          "le diéri",
+          "le fleuve",
+          "la mer",
+          "les routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pendant l’hivernage."
+      },
+      {
+        "question": "Les cultures de décrue sont faites dans :",
+        "options": [
+          "le walo",
+          "le diéri",
+          "la mer",
+          "les dunes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Après la crue."
+      },
+      {
+        "question": "Une culture de décrue est :",
+        "options": [
+          "le sorgho",
+          "le cacao",
+          "le café",
+          "le blé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Semé en novembre."
+      },
+      {
+        "question": "Le mil est semé :",
+        "options": [
+          "aux premières pluies",
+          "en pleine crue",
+          "en mars",
+          "en mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "En hivernage."
+      },
+      {
+        "question": "Le limon est :",
+        "options": [
+          "la boue fertile laissée par le fleuve",
+          "un animal",
+          "un outil",
+          "une fête"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il enrichit le sol."
+      },
+      {
+        "question": "Après les récoltes, les troupeaux vont :",
+        "options": [
+          "dans le walo",
+          "sur la mer",
+          "sur le toit",
+          "à Dakar uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils mangent les tiges et l’herbe."
+      },
+      {
+        "question": "Guet-Ndar est un quartier de :",
+        "options": [
+          "pêcheurs de mer",
+          "mineurs",
+          "éleveurs de chameaux",
+          "forgerons"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Saint-Louis."
+      },
+      {
+        "question": "Le poisson est conservé par :",
+        "options": [
+          "fumage et séchage",
+          "congélation industrielle partout",
+          "cuisson au soleil de la banquise",
+          "aucune méthode"
+        ],
+        "correctIndex": 0,
+        "explanation": "Méthode traditionnelle."
+      },
+      {
+        "question": "Les loumas sont :",
+        "options": [
+          "des marchés hebdomadaires",
+          "des poissons",
+          "des bateaux",
+          "des maisons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lieu d’échange."
+      },
+      {
+        "question": "Production = :",
+        "options": [
+          "surface × rendement",
+          "surface + rendement",
+          "surface − rendement",
+          "surface ÷ rendement"
+        ],
+        "correctIndex": 0,
+        "explanation": "On écrit l’unité."
+      },
+      {
+        "question": "Pour réduire les risques, les familles :",
+        "options": [
+          "pratiquent plusieurs activités",
+          "abandonnent la terre",
+          "ne cultivent qu’une plante",
+          "ferment les marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Agriculture, élevage, pêche, commerce."
+      }
+    ],
+    "fiche_memo": [
+      "Diéri, hivernage : mil, niébé, arachide, cultures sous pluie.",
+      "Walo, décrue : sorgho, maïs, patate douce semés en novembre.",
+      "Production = surface × rendement.",
+      "Élevage : troupeaux dans le walo après les récoltes, fumure des champs.",
+      "Pêche : fluviale dans le fleuve et le lac de Guiers ; maritime à Guet-Ndar.",
+      "Artisanat et commerce : cuir, tissage, bijoux, loumas."
+    ],
+    "lexique": [
+      {
+        "terme": "Culture de décrue",
+        "definition": "Culture faite sur la terre humide laissée par la crue."
+      },
+      {
+        "terme": "Culture sous pluie",
+        "definition": "Culture qui dépend de l’eau de la pluie."
+      },
+      {
+        "terme": "Rendement",
+        "definition": "Quantité récoltée sur un hectare."
+      },
+      {
+        "terme": "Hectare",
+        "definition": "Unité de surface valant 10 000 m²."
+      },
+      {
+        "terme": "Louma",
+        "definition": "Marché hebdomadaire de la vallée."
+      },
+      {
+        "terme": "Nasse",
+        "definition": "Piège en forme de panier pour attraper les poissons."
+      },
+      {
+        "terme": "Maraîchage",
+        "definition": "Culture de légumes dans des jardins."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une culture de décrue ?",
+        "back": "Une culture semée dans le walo après le retrait de la crue."
+      },
+      {
+        "tag": "Cultures",
+        "front": "Que cultive-t-on sur le diéri ?",
+        "back": "Mil, niébé et arachide sous la pluie."
+      },
+      {
+        "tag": "Calendrier",
+        "front": "Quand sème-t-on dans le walo ?",
+        "back": "En novembre, après la décrue."
+      },
+      {
+        "tag": "Pêche",
+        "front": "Où trouve-t-on les pêcheurs de mer de Saint-Louis ?",
+        "back": "À Guet-Ndar."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on une production ?",
+        "back": "Surface × rendement."
+      },
+      {
+        "tag": "Élevage",
+        "front": "Où vont les troupeaux après les récoltes ?",
+        "back": "Dans le walo, pour manger l’herbe et les tiges."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Décrire les cultures sous pluie du diéri et les cultures de décrue du walo, le calendrier agricole, l’élevage, la pêche fluviale et maritime, le maraîchage et l’artisanat, et calculer des rendements et des durées de culture.",
+    "schemas": [
+      {
+        "id": "6g-25-traditionnelles",
+        "titre": "Le calendrier des activités de la vallée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du calendrier des activités traditionnelles de la vallée du Sénégal : cultures sous pluie sur le diéri en hivernage, cultures de décrue dans le walo après la crue, élevage, pêche fluviale et maritime (Guet-Ndar) et maraîchage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un calendrier rythmé par le fleuve</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Juillet à octobre</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">hivernage et crue</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mil et niébé sur le diéri</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le walo est sous l’eau</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pêche fluviale abondante</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Novembre à février</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">décrue : semis dans le walo</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sorgho, maïs, patate douce</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terre humide et limon</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">troupeaux dans le walo</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mars à juin</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récoltes de décrue</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison sèche et chaleur</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jardins, artisanat, commerce</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pêche en mer à Guet-Ndar</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cultures sous pluie : diéri</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dépendent de la pluie d’hivernage</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récolte incertaine si la pluie manque</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cultures de décrue : walo</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dépendent de la crue du fleuve</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récolte incertaine si la crue est faible</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les familles combinent plusieurs activités pour réduire les risques</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture, élevage, pêche, commerce : chaque saison a son travail</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Juillet à octobre : cultures sous pluie sur le diéri pendant que le walo est inondé."
+          },
+          {
+            "num": 2,
+            "label": "Novembre à février : semis de décrue dans le walo, sorgho, maïs, patate douce."
+          },
+          {
+            "num": 3,
+            "label": "Mars à juin : récoltes de décrue, jardins, artisanat, commerce et pêche en mer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-26-vallee-amenagements",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 26,
+    "titre_chapitre": "Les aménagements modernes",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi on a construit des barrages sur le fleuve.",
+      "Distinguer les rôles de Diama et de Manantali.",
+      "Décrire un périmètre irrigué et ses cultures.",
+      "Calculer une production et un revenu d’une culture irriguée."
+    ],
+    "prerequis": [
+      "Connaître les cultures traditionnelles de la vallée.",
+      "Savoir calculer un rendement."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le barrage de Diama est situé :",
+        "options": [
+          "près de Saint-Louis",
+          "à Kédougou",
+          "à Mbour",
+          "à Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le delta."
+      },
+      {
+        "question": "L’irrigation est :",
+        "options": [
+          "l’apport d’eau aux cultures par canaux et pompes",
+          "une fête",
+          "une maladie",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle permet de cultiver en saison sèche."
+      },
+      {
+        "question": "L’OMVS réunit :",
+        "options": [
+          "plusieurs pays riverains du fleuve",
+          "des clubs de football",
+          "des écoles",
+          "des marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle gère le fleuve ensemble."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les grands barrages et l’OMVS",
+        "introduction": [
+          "Le fleuve Sénégal est capricieux : crue trop forte ou trop faible, eau salée qui remonte, saison sèche sans eau. Pour mieux utiliser son eau, les États riverains ont décidé de le maîtriser grâce à des barrages, dans les années 1970 et 1980."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’OMVS, une organisation commune",
+            "contenu": [
+              "Le fleuve traverse plusieurs pays : aucun ne peut décider seul de son usage. En 1972, le Sénégal, le Mali et la Mauritanie ont créé l’**OMVS**, l’Organisation pour la mise en valeur du fleuve Sénégal, que la Guinée a rejointe plus tard. Elle construit et gère les grands ouvrages et partage l’eau et l’électricité entre les pays.",
+              "Ses objectifs sont multiples : irriguer les terres pour produire plus de nourriture, produire de l’électricité, rendre le fleuve navigable toute l’année et protéger le milieu. Pour les atteindre, l’OMVS a fait construire deux barrages principaux, qui se complètent : Manantali en amont et Diama en aval."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les barrages de Diama et de Manantali",
+            "contenu": [
+              "Le barrage de **Manantali**, achevé à la fin des années 1980, est situé au Mali, sur le Bafing, un des cours d’eau qui forment le fleuve. Il retient l’eau de la crue dans un grand lac, puis la relâche pendant la saison sèche. Ainsi le fleuve garde un débit régulier toute l’année. Une centrale **hydroélectrique** y produit de l’électricité qui est partagée entre les pays de l’OMVS.",
+              "Le barrage de **Diama** est situé dans le delta, près de Saint-Louis. Il a été achevé en 1986. Il empêche l’**eau salée** de la mer de remonter dans le fleuve en saison sèche, et il garde une réserve d’**eau douce** en amont. Cette eau est utilisée pour l’irrigation et alimente le lac de Guiers, source d’eau potable pour Dakar. Un pont-barrage permet aussi de traverser le fleuve."
+            ],
+            "tableau": {
+              "titre": "Comparer Diama et Manantali",
+              "headers": [
+                "Barrage",
+                "Localisation",
+                "Rôles principaux"
+              ],
+              "rows": [
+                [
+                  "Diama",
+                  "Delta, près de Saint-Louis",
+                  "Arrête l’eau salée, garde l’eau douce, alimente le lac de Guiers"
+                ],
+                [
+                  "Manantali",
+                  "Mali, sur le Bafing",
+                  "Stocke l’eau, régularise le débit, produit de l’électricité"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Ce que les barrages ont changé",
+            "contenu": [
+              "Avant les barrages, le fleuve avait un régime naturel : une grande crue en saison des pluies, un niveau très bas en saison sèche, et l’eau salée qui remontait loin dans le delta. Désormais, le débit est **régulé** : on lâche de l’eau en saison sèche et on garde l’eau douce dans le delta. L’eau est disponible presque toute l’année, ce qui est une révolution pour l’agriculture.",
+              "En revanche, la crue naturelle a diminué : le walo est moins inondé et les cultures de décrue ont reculé dans certaines zones. Les habitants ont dû s’adapter en passant à l’irrigation. On peut résumer la situation ainsi : les barrages ont donné plus d’eau et plus de régularité, mais ils ont transformé la façon de vivre et de cultiver."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-26-amenagements"
+        ]
+      },
+      {
+        "titre": "L’agriculture irriguée",
+        "introduction": [
+          "Grâce à l’eau maîtrisée, la vallée est devenue la première région de production de riz du Sénégal. Les terres sont aménagées en grandes parcelles arrosées par des canaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les périmètres irrigués et la riziculture",
+            "contenu": [
+              "Un **périmètre irrigué** est une parcelle plane, entourée de digues, où l’eau du fleuve arrive par un canal et est répartie dans les champs. L’eau est amenée par des **stations de pompage** fonctionnant au gasoil, à l’électricité ou, de plus en plus, à l’énergie solaire. La **SAED** (Société nationale d’aménagement et d’exploitation des terres du delta et de la vallée du fleuve Sénégal) aménage les terres, forme les paysans et les aide à vendre leur riz.",
+              "Le **riz** est la culture principale. Avec l’irrigation, on peut faire deux récoltes par an : l’une en hivernage, l’autre en saison sèche chaude. Les rendements sont élevés, de 5 à 7 tonnes par hectare. Une partie du riz est décortiquée dans des rizeries de la vallée et vendue dans tout le pays. Les paysans se regroupent en coopératives pour acheter les engrais et partager les machines."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la production annuelle d’un périmètre de riz",
+                "enonce": "Un groupement cultive 20 hectares de riz irrigué avec deux récoltes par an. Le rendement est de 6 tonnes par hectare et par récolte. Quelle est la production annuelle ?",
+                "etapes": [
+                  "Production d’une récolte : $20 \\times 6 = 120$ tonnes.",
+                  "Production annuelle : $120 \\times 2 = 240$ tonnes."
+                ],
+                "conclusion": "Le groupement produit 240 tonnes de riz paddy par an. Sans irrigation, avec une seule récolte de décrue plus faible, la production serait très inférieure."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Sucre, tomate et autres cultures",
+            "contenu": [
+              "Autour de Richard-Toll, la **Compagnie sucrière sénégalaise** (CSS) cultive de très grandes plantations de **canne à sucre**, irriguées avec l’eau du lac de Guiers. La canne est transformée dans une usine proche, qui fournit du sucre à tout le pays et donne du travail à des milliers de salariés. C’est la plus grande entreprise agro-industrielle de la vallée.",
+              "La vallée cultive aussi de la **tomate industrielle**, transformée en concentré, ainsi que de l’oignon, de la patate douce, du maïs et des fruits. Des fermes de légumes d’exportation, comme le haricot vert, se sont installées dans le delta. Ces productions créent des emplois et rapportent des devises, mais elles demandent de l’eau, de l’engrais et un bon accès aux marchés."
+            ],
+            "tableau": {
+              "titre": "Les productions irriguées de la vallée",
+              "headers": [
+                "Production",
+                "Où ?",
+                "Débouchés"
+              ],
+              "rows": [
+                [
+                  "Riz",
+                  "Delta, Podor, Matam",
+                  "Rizeries, marchés du pays"
+                ],
+                [
+                  "Canne à sucre",
+                  "Richard-Toll (CSS)",
+                  "Usine de sucre, vente nationale"
+                ],
+                [
+                  "Tomate industrielle",
+                  "Delta et moyenne vallée",
+                  "Usines de concentré"
+                ],
+                [
+                  "Légumes (oignon, haricot vert)",
+                  "Delta",
+                  "Marchés et exportation"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Gains et conditions de réussite",
+            "contenu": [
+              "Les aménagements ont augmenté la production, créé des emplois et amélioré les revenus de nombreuses familles. La vallée fournit une grande partie du riz produit au Sénégal et réduit un peu les importations. Elle a aussi permis à des jeunes de rester au village en travaillant dans les périmètres, les rizeries et les services.",
+              "Pour que cela dure, plusieurs conditions sont nécessaires : un entretien régulier des canaux et des pompes, un accès au crédit pour acheter les engrais, des moyens de stockage, des routes pour transporter les récoltes et des prix de vente équitables. L’État, la SAED, les coopératives et les paysans doivent travailler ensemble."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas Diama (delta, anti-sel, eau douce) et Manantali (Mali, électricité, régularisation). Rappelle-toi qu’un barrage régularise le fleuve mais ne supprime pas toute la crue. Dans un calcul de production irriguée, multiplie la surface par le rendement puis par le nombre de récoltes par an. Pour parler d’un aménagement, donne toujours son rôle, son lieu et un avantage."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Diama ou Manantali",
+        "enonce": "Pour chaque rôle, dis s’il s’agit de Diama ou de Manantali : a) arrêter l’eau salée ; b) produire de l’électricité ; c) alimenter le lac de Guiers ; d) régulariser le débit en saison sèche.",
+        "corrige_etapes": [
+          "a) Diama : il bloque la remontée de l’eau de mer.",
+          "b) Manantali : sa centrale hydroélectrique produit l’énergie.",
+          "c) Diama : il garde l’eau douce qui alimente le lac de Guiers.",
+          "d) Manantali : il relâche l’eau stockée pendant la crue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Qu’est-ce que l’OMVS ?",
+        "enonce": "Explique en deux phrases ce qu’est l’OMVS et pourquoi elle est utile.",
+        "corrige_etapes": [
+          "L’OMVS est l’Organisation pour la mise en valeur du fleuve Sénégal, créée par le Sénégal, le Mali et la Mauritanie, rejointe ensuite par la Guinée.",
+          "Elle gère ensemble les barrages et l’eau du fleuve, qui traverse plusieurs pays, pour irriguer, produire de l’électricité et partager les ressources."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les cultures irriguées",
+        "enonce": "Cite trois cultures irriguées de la vallée et une ville ou une zone pour chacune.",
+        "corrige_etapes": [
+          "Le riz, dans le delta, à Podor et à Matam.",
+          "La canne à sucre, à Richard-Toll avec la CSS.",
+          "La tomate industrielle, dans le delta et la moyenne vallée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Production irriguée",
+        "enonce": "Une coopérative cultive 35 hectares de riz irrigué, avec 2 récoltes par an et un rendement de 5,5 tonnes par hectare et par récolte. 1) Calcule la production d’une récolte. 2) Calcule la production annuelle. 3) Si le kilo se vend 220 FCFA, quel est le revenu annuel ?",
+        "corrige_etapes": [
+          "1) $35 \\times 5{,}5 = 192{,}5$ tonnes.",
+          "2) $192{,}5 \\times 2 = 385$ tonnes par an.",
+          "3) 385 tonnes valent $385\\,000$ kg ; $385\\,000 \\times 220 = 84\\,700\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Avant et après",
+        "enonce": "Compare la culture du riz avant et après les barrages en une phrase pour l’eau, une pour le nombre de récoltes et une pour le rendement.",
+        "corrige_etapes": [
+          "Avant, le paysan dépendait de la crue ; après, l’eau est disponible presque toute l’année grâce aux barrages et aux canaux.",
+          "Avant, il y avait une seule récolte au mieux ; après, on peut faire deux récoltes par an.",
+          "Avant, les rendements étaient faibles et incertains ; après, ils atteignent plusieurs tonnes par hectare."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les aménagements modernes",
+        "enonce": "Sujet : a) Qu’est-ce que l’OMVS ? b) Présente les rôles de Diama et de Manantali. c) Décris un périmètre irrigué. d) Cite deux avantages et une condition de réussite des aménagements.",
+        "corrige_etapes": [
+          "a) L’OMVS est l’organisation de gestion commune du fleuve par le Sénégal, le Mali, la Mauritanie et la Guinée.",
+          "b) Diama, près de Saint-Louis, arrête l’eau salée et garde l’eau douce ; Manantali, au Mali, régularise le débit et produit de l’électricité.",
+          "c) Un périmètre irrigué est une parcelle plane entourée de digues, arrosée par des canaux et des pompes, où l’on cultive surtout le riz.",
+          "d) Avantages : plus de récoltes et plus d’emplois. Condition : entretenir les canaux et les pompes, avoir du crédit et des routes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L’OMVS a été créée en :",
+        "options": [
+          "1972",
+          "1300",
+          "2300",
+          "1999"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par le Sénégal, le Mali et la Mauritanie."
+      },
+      {
+        "question": "Manantali se trouve :",
+        "options": [
+          "au Mali",
+          "à Saint-Louis",
+          "à Dakar",
+          "en Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur le Bafing."
+      },
+      {
+        "question": "Diama est un barrage :",
+        "options": [
+          "anti-sel",
+          "à pétrole",
+          "volcanique",
+          "souterrain"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il arrête l’eau de mer."
+      },
+      {
+        "question": "Manantali produit :",
+        "options": [
+          "de l’électricité",
+          "du sucre",
+          "du sel",
+          "du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hydroélectricité."
+      },
+      {
+        "question": "La SAED :",
+        "options": [
+          "aménage les terres irriguées",
+          "organise le football",
+          "construit des avions",
+          "gère des écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle encadre les paysans."
+      },
+      {
+        "question": "Un périmètre irrigué est :",
+        "options": [
+          "une parcelle arrosée par des canaux",
+          "un désert",
+          "une mer",
+          "un volcan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souvent entourée de digues."
+      },
+      {
+        "question": "Grâce à l’irrigation, on peut faire :",
+        "options": [
+          "deux récoltes de riz par an",
+          "zéro récolte",
+          "une récolte tous les 10 ans",
+          "aucune culture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hivernage et saison sèche chaude."
+      },
+      {
+        "question": "La CSS est installée à :",
+        "options": [
+          "Richard-Toll",
+          "Ziguinchor",
+          "Touba",
+          "Kolda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle fabrique du sucre."
+      },
+      {
+        "question": "La tomate industrielle est transformée en :",
+        "options": [
+          "concentré",
+          "béton",
+          "ciment",
+          "papier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans des usines."
+      },
+      {
+        "question": "Le lac de Guiers est alimenté par :",
+        "options": [
+          "le fleuve et le barrage de Diama",
+          "la mer directement",
+          "la neige",
+          "le Niger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Eau douce."
+      },
+      {
+        "question": "Rendement 6 t/ha sur 10 ha donne :",
+        "options": [
+          "60 tonnes",
+          "16 tonnes",
+          "0,6 tonne",
+          "600 tonnes"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 \\times 6 = 60$."
+      }
+    ],
+    "fiche_memo": [
+      "OMVS : Sénégal, Mali, Mauritanie, Guinée gèrent ensemble le fleuve.",
+      "Manantali (Mali) : stockage, débit régulier, électricité.",
+      "Diama (delta) : barrage anti-sel, réserve d’eau douce, lac de Guiers.",
+      "SAED : aménage les terres et encadre les paysans.",
+      "Riz : deux récoltes par an, 5 à 7 t/ha.",
+      "Autres cultures : canne à sucre (CSS Richard-Toll), tomate, légumes."
+    ],
+    "lexique": [
+      {
+        "terme": "OMVS",
+        "definition": "Organisation pour la mise en valeur du fleuve Sénégal."
+      },
+      {
+        "terme": "Barrage",
+        "definition": "Ouvrage qui retient l’eau d’un cours d’eau."
+      },
+      {
+        "terme": "Irrigation",
+        "definition": "Apport d’eau aux cultures par canaux ou pompes."
+      },
+      {
+        "terme": "Périmètre irrigué",
+        "definition": "Parcelle aménagée pour être arrosée."
+      },
+      {
+        "terme": "Hydroélectricité",
+        "definition": "Électricité produite par la force de l’eau."
+      },
+      {
+        "terme": "SAED",
+        "definition": "Société d’aménagement des terres du fleuve Sénégal."
+      },
+      {
+        "terme": "Agro-industrie",
+        "definition": "Industrie qui transforme des produits agricoles."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Sigle",
+        "front": "Que veut dire OMVS ?",
+        "back": "Organisation pour la mise en valeur du fleuve Sénégal."
+      },
+      {
+        "tag": "Barrage",
+        "front": "À quoi sert Diama ?",
+        "back": "À arrêter l’eau salée et à garder l’eau douce."
+      },
+      {
+        "tag": "Barrage",
+        "front": "À quoi sert Manantali ?",
+        "back": "À stocker l’eau, régulariser le débit et produire de l’électricité."
+      },
+      {
+        "tag": "Culture",
+        "front": "Quelle est la principale culture irriguée ?",
+        "back": "Le riz."
+      },
+      {
+        "tag": "Ville",
+        "front": "Où est produite la canne à sucre ?",
+        "back": "À Richard-Toll, par la CSS."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Production annuelle irriguée ?",
+        "back": "Surface × rendement × nombre de récoltes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Présenter l’OMVS et les barrages de Diama et de Manantali, expliquer l’irrigation et les périmètres aménagés (riz, tomate, canne à sucre), et calculer une production irriguée, un coût et des gains en eau et en récolte.",
+    "schemas": [
+      {
+        "id": "6g-26-amenagements",
+        "titre": "Les barrages et l’agriculture irriguée de la vallée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des aménagements modernes de la vallée du Sénégal : OMVS, barrage de Diama près de Saint-Louis (anti-sel, réserve d’eau douce), barrage de Manantali au Mali (régularisation et électricité), périmètres irrigués (riz, tomate, canne à sucre)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Maîtriser l’eau du fleuve</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Manantali (Mali)</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrage en amont</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">stocke l’eau de la crue</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">produit de l’électricité</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">régularise le débit</text>\n  <line x1=\"240\" y1=\"100\" x2=\"244\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,92 258,100 244,108\" fill=\"#0F172A\"/>\n  <rect x=\"262\" y=\"40\" width=\"200\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"362\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les cultures irriguées</text><text x=\"362\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz : deux récoltes par an</text><text x=\"362\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tomate industrielle</text><text x=\"362\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">canne à sucre (CSS)</text><text x=\"362\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">SAED : encadre les paysans</text>\n  <line x1=\"467\" y1=\"100\" x2=\"471\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"471,92 485,100 471,108\" fill=\"#0F172A\"/>\n  <rect x=\"489\" y=\"40\" width=\"211\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"594\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Diama (delta)</text><text x=\"594\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrage près de Saint-Louis</text><text x=\"594\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bloque l’eau salée de la mer</text><text x=\"594\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">garde l’eau douce en amont</text><text x=\"594\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">alimente le lac de Guiers</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’OMVS</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénégal, Mali, Mauritanie, Guinée</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gèrent ensemble l’eau et les barrages</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les gains</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de riz, de sucre, de légumes</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau douce toute l’année, emplois</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les barrages ont changé le régime du fleuve : la crue naturelle est remplacée par une eau régulée</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’irrigation permet de cultiver même en saison sèche</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Manantali, au Mali, stocke l’eau et produit de l’électricité."
+          },
+          {
+            "num": 2,
+            "label": "Les périmètres irrigués produisent du riz, de la tomate et de la canne à sucre."
+          },
+          {
+            "num": 3,
+            "label": "Diama, près de Saint-Louis, bloque l’eau salée et garde l’eau douce."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-27-vallee-problemes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 27,
+    "titre_chapitre": "Problèmes et perspectives de développement",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les problèmes de la vallée et leurs causes.",
+      "Expliquer les conséquences sur la santé, les sols et les revenus.",
+      "Présenter des solutions concrètes.",
+      "Calculer un coût, un gain et un taux de couverture."
+    ],
+    "prerequis": [
+      "Connaître les aménagements du fleuve.",
+      "Savoir calculer des pourcentages simples."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le typha est :",
+        "options": [
+          "une plante aquatique envahissante",
+          "un barrage",
+          "un animal",
+          "une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il bouche les canaux."
+      },
+      {
+        "question": "La bilharziose est une maladie :",
+        "options": [
+          "liée à l’eau",
+          "liée au froid",
+          "des dents",
+          "des yeux seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transmise dans l’eau stagnante."
+      },
+      {
+        "question": "L’autosuffisance en riz signifie :",
+        "options": [
+          "produire assez de riz pour le pays",
+          "importer tout le riz",
+          "ne plus manger de riz",
+          "vendre tout le riz"
+        ],
+        "correctIndex": 0,
+        "explanation": "Réduire les importations."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes de la vallée",
+        "introduction": [
+          "Les barrages et l’irrigation ont apporté beaucoup d’avantages à la vallée, mais ils ont aussi créé de nouveaux problèmes, qui s’ajoutent à des difficultés plus anciennes. Il faut les connaître pour pouvoir les corriger."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le typha et les maladies liées à l’eau",
+            "contenu": [
+              "Depuis la construction de Diama, l’eau du fleuve est douce et calme toute l’année. Cela a favorisé la prolifération de plantes aquatiques envahissantes, surtout le **typha**, un roseau qui forme des tapis épais. Il bouche les canaux d’irrigation, gêne la navigation et la pêche, et sert de refuge aux oiseaux qui mangent les récoltes. Son enlèvement coûte cher et doit être refait chaque année.",
+              "L’eau stagnante favorise aussi des maladies. Les moustiques se reproduisent dans les canaux et propagent le **paludisme**. Des petits escargots d’eau douce transmettent la **bilharziose**, une maladie qui s’attrape en se baignant ou en lavant le linge dans l’eau infestée. Les enfants sont les plus touchés. Sans soins, ces maladies fatiguent les familles et réduisent la capacité de travail."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les sols et le coût de l’irrigation",
+            "contenu": [
+              "Dans certaines zones, les sols irrigués sont mal drainés : l’eau d’arrosage s’évapore sous le soleil et laisse du sel à la surface. Cette **salinisation** rend la terre blanche et stérile. Chaque année, des parcelles sont abandonnées. L’usage excessif d’engrais et de produits chimiques peut aussi polluer l’eau du fleuve et des nappes.",
+              "L’irrigation coûte cher : il faut du carburant ou de l’électricité pour les pompes, des engrais, des semences, de l’entretien et des machines. Beaucoup de paysans s’endettent auprès des banques ou des commerçants. Si la récolte est mauvaise ou si le prix du riz est trop bas, ils ne peuvent pas rembourser. Le coût de l’énergie est l’un des premiers freins à la production."
+            ],
+            "tableau": {
+              "titre": "Problème, cause, conséquence",
+              "headers": [
+                "Problème",
+                "Cause principale",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Typha",
+                  "Eau douce et calme toute l’année",
+                  "Canaux bouchés, pêche gênée"
+                ],
+                [
+                  "Maladies",
+                  "Eau stagnante, moustiques, escargots",
+                  "Paludisme, bilharziose"
+                ],
+                [
+                  "Salinisation",
+                  "Mauvais drainage, évaporation",
+                  "Terres abandonnées"
+                ],
+                [
+                  "Coût élevé",
+                  "Pompage, engrais, entretien",
+                  "Dettes des paysans"
+                ],
+                [
+                  "Érosion côtière",
+                  "Brèche, vagues, montée des eaux",
+                  "Maisons menacées à Saint-Louis"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les menaces à Saint-Louis et les difficultés sociales",
+            "contenu": [
+              "À Saint-Louis, la **Langue de Barbarie**, bande de sable entre le fleuve et l’océan, est menacée. En 2003, pour protéger la ville d’une crue exceptionnelle, on a ouvert une brèche dans cette bande. Elle s’est élargie avec les vagues, a détruit des maisons du quartier de Guet-Ndar et menace aujourd’hui des familles de pêcheurs. La montée du niveau de la mer aggrave le danger.",
+              "Les difficultés sont aussi sociales. Les terres aménagées sont limitées et l’accès au foncier est source de conflits. Beaucoup de jeunes ne trouvent pas assez d’emplois et partent vers Dakar ou l’étranger. Les agriculteurs et les éleveurs se disputent parfois l’eau et les passages. Ces problèmes montrent que le développement doit être pensé pour tous les habitants."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-27-problemes"
+        ]
+      },
+      {
+        "titre": "Les solutions et les perspectives",
+        "introduction": [
+          "Pour rendre la vallée plus productive et plus durable, l’État, la SAED, l’OMVS, les communes et les paysans agissent ensemble. Les solutions touchent à l’eau, aux sols, à la santé et à l’économie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Mieux gérer l’eau, les sols et la santé",
+            "contenu": [
+              "Contre le typha, on pratique le **faucardage**, c’est-à-dire la coupe régulière de la plante, mécanique ou à la main. Le typha coupé n’est plus un déchet : on en fait du **charbon** vert, du compost, des matériaux de construction ou de l’aliment pour le bétail. Cela crée des emplois et protège les forêts, car on utilise moins de bois pour cuisiner.",
+              "Contre la salinisation, on construit des **drains** qui évacuent l’eau en excès et on lessive les sols avec de l’eau douce. Contre les maladies, on distribue des moustiquaires, on traite les canaux, on organise des campagnes de soins et on apprend aux habitants à ne pas se baigner dans l’eau infestée. L’eau potable et les latrines réduisent aussi les risques."
+            ],
+            "tableau": {
+              "titre": "Problème et solution",
+              "headers": [
+                "Problème",
+                "Solution",
+                "Qui agit ?"
+              ],
+              "rows": [
+                [
+                  "Typha",
+                  "Faucardage, charbon et compost",
+                  "SAED, communes, jeunes entrepreneurs"
+                ],
+                [
+                  "Salinisation",
+                  "Drainage, lessivage, gestion de l’eau",
+                  "SAED, coopératives"
+                ],
+                [
+                  "Maladies",
+                  "Moustiquaires, soins, eau potable",
+                  "Ministère de la santé, villages"
+                ],
+                [
+                  "Coût élevé",
+                  "Pompes solaires, achats groupés",
+                  "Coopératives, État"
+                ],
+                [
+                  "Érosion côtière",
+                  "Digues, protection des berges, déplacement",
+                  "État, communes"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Réduire les coûts et transformer sur place",
+            "contenu": [
+              "Pour réduire les coûts, on installe des **pompes solaires**, qui n’utilisent pas de carburant, on achète en groupe les engrais et les semences et on entretient les canaux. Les coopératives de paysans négocient de meilleurs prix et partagent les machines. Des formations apprennent aux producteurs à mieux gérer l’eau, à choisir des semences adaptées et à planifier leurs dépenses.",
+              "La **transformation locale** augmente la valeur des produits : les rizeries décortiquent et emballent le riz de la vallée, les usines fabriquent du concentré de tomate, et la CSS produit du sucre. Plus on transforme sur place, plus on crée d’emplois et plus les revenus restent dans la région. Le riz local doit aussi être vendu à un prix correct pour concurrencer le riz importé."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le taux de couverture en riz",
+                "enonce": "Un pays consomme 1 500 000 tonnes de riz par an et en produit localement 900 000 tonnes. Quelle part de la consommation est couverte par la production locale ? Quelle quantité faut-il importer ?",
+                "etapes": [
+                  "Part couverte : $\\dfrac{900\\,000}{1\\,500\\,000} = 0{,}6$, soit 60 %.",
+                  "Importation : $1\\,500\\,000 - 900\\,000 = 600\\,000$ tonnes."
+                ],
+                "conclusion": "La production locale couvre 60 % de la consommation et il faut importer 600 000 tonnes. Pour atteindre l’autosuffisance, il faudrait produire 600 000 tonnes de plus."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Vers l’autosuffisance et un développement durable",
+            "contenu": [
+              "Le Sénégal importe encore une grande partie du riz qu’il consomme, ce qui coûte beaucoup de devises. Produire plus de riz local est donc une **priorité nationale**. La vallée est la première région de production, et c’est elle qui doit permettre de se rapprocher de l’**autosuffisance en riz**. Cela demande d’augmenter les surfaces cultivées, d’améliorer les rendements, de stocker et de commercialiser mieux.",
+              "Le développement durable consiste à produire sans épuiser les ressources : économiser l’eau, protéger les sols, limiter les produits chimiques, entretenir le fleuve et ses berges. Il faut aussi offrir aux jeunes des emplois attractifs, afin qu’ils restent dans la vallée. Étudier la vallée du fleuve montre qu’un grand aménagement doit toujours être accompagné de soins, d’entretien et de règles claires."
+            ],
+            "attention": "Méthode et pièges fréquents : pour chaque problème, donne la cause, la conséquence et une solution, dans cet ordre. Ne confonds pas salinisation (le sel qui s’accumule dans le sol) et eau salée du fleuve (la mer qui remonte), ni typha (une plante) et bilharziose (une maladie). Dans un calcul de couverture, divise la production par la consommation et exprime le résultat en pourcentage."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Problème, cause, solution",
+        "enonce": "Associe chaque problème à une solution : a) typha ; b) salinisation ; c) paludisme. Solutions : 1) moustiquaires et traitements ; 2) faucardage et fabrication de charbon ; 3) drainage et lessivage des sols.",
+        "corrige_etapes": [
+          "a) Typha : solution 2, le faucardage, avec valorisation en charbon ou en compost.",
+          "b) Salinisation : solution 3, le drainage et le lessivage avec de l’eau douce.",
+          "c) Paludisme : solution 1, les moustiquaires et les traitements."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pourquoi le typha pousse-t-il ?",
+        "enonce": "Explique en deux phrases pourquoi le typha s’est répandu après la construction de Diama.",
+        "corrige_etapes": [
+          "Diama garde une eau douce et calme toute l’année, sans remontée d’eau salée.",
+          "Ces conditions conviennent très bien au typha, qui forme alors des tapis épais qui bouchent les canaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si c’est vrai ou faux : a) La bilharziose se transmet dans l’eau infestée. b) Les pompes solaires augmentent la consommation de gasoil. c) La transformation locale crée des emplois.",
+        "corrige_etapes": [
+          "a) Vrai : des escargots d’eau douce transmettent la maladie.",
+          "b) Faux : les pompes solaires fonctionnent sans carburant et réduisent les coûts.",
+          "c) Vrai : rizeries, usines et fabrication de charbon de typha donnent du travail."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Taux de couverture",
+        "enonce": "Le pays consomme 1 200 000 tonnes de riz et la vallée en produit 840 000. 1) Quelle part de la consommation est couverte ? 2) Quelle quantité est importée ? 3) De combien faut-il augmenter la production pour être autosuffisant ?",
+        "corrige_etapes": [
+          "1) $\\dfrac{840\\,000}{1\\,200\\,000} = 0{,}7$, soit 70 %.",
+          "2) $1\\,200\\,000 - 840\\,000 = 360\\,000$ tonnes importées.",
+          "3) Il faut produire 360 000 tonnes de plus, soit une hausse de $\\dfrac{360\\,000}{840\\,000} \\approx 43$ %."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pompe solaire contre pompe au gasoil",
+        "enonce": "Une pompe au gasoil consomme 25 litres par jour pendant 120 jours de campagne, à 800 FCFA le litre. Une pompe solaire n’a pas besoin de carburant. 1) Calcule le coût du carburant pour une campagne. 2) Que peut faire le groupement avec cette économie ?",
+        "corrige_etapes": [
+          "1) $25 \\times 120 = 3\\,000$ litres ; $3\\,000 \\times 800 = 2\\,400\\,000$ FCFA par campagne.",
+          "2) Il peut payer les engrais, entretenir les canaux, rembourser un crédit ou acheter une machine de récolte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : problèmes et perspectives de la vallée",
+        "enonce": "Sujet : a) Cite trois problèmes liés aux aménagements du fleuve. b) Explique l’un d’eux avec sa cause et sa conséquence. c) Propose deux solutions. d) Pourquoi l’autosuffisance en riz est-elle importante ?",
+        "corrige_etapes": [
+          "a) Le typha, la salinisation des sols et les maladies liées à l’eau (ou le coût de l’irrigation, l’érosion à Saint-Louis).",
+          "b) Le typha : il pousse dans l’eau douce et calme gardée par Diama et bouche les canaux, ce qui gêne l’irrigation et la pêche.",
+          "c) Le faucardage avec valorisation du typha en charbon, et le drainage des sols ; les pompes solaires réduisent aussi les coûts.",
+          "d) Elle permet de nourrir le pays avec du riz produit localement, de réduire les importations coûteuses et de créer des emplois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le typha est :",
+        "options": [
+          "une plante aquatique envahissante",
+          "un poisson",
+          "un barrage",
+          "un village"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il bouche les canaux."
+      },
+      {
+        "question": "Le typha prolifère car l’eau est :",
+        "options": [
+          "douce et calme",
+          "salée et agitée",
+          "gelée",
+          "absente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Depuis Diama."
+      },
+      {
+        "question": "La bilharziose est transmise par :",
+        "options": [
+          "des escargots d’eau douce",
+          "les chameaux",
+          "le vent",
+          "le sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans l’eau infestée."
+      },
+      {
+        "question": "La salinisation est :",
+        "options": [
+          "l’accumulation de sel dans le sol",
+          "une pluie",
+          "une récolte",
+          "un vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle rend la terre stérile."
+      },
+      {
+        "question": "Pour lutter contre la salinisation :",
+        "options": [
+          "on draine et on lessive",
+          "on ajoute du sel",
+          "on coupe les arbres",
+          "on ferme les canaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Eau douce et drains."
+      },
+      {
+        "question": "Le faucardage consiste à :",
+        "options": [
+          "couper régulièrement les plantes aquatiques",
+          "planter du riz",
+          "creuser un puits",
+          "pêcher"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contre le typha."
+      },
+      {
+        "question": "Le typha peut servir à fabriquer :",
+        "options": [
+          "du charbon vert",
+          "des voitures",
+          "du verre",
+          "du fer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et du compost."
+      },
+      {
+        "question": "Une pompe solaire :",
+        "options": [
+          "n’utilise pas de gasoil",
+          "consomme beaucoup d’essence",
+          "fonctionne sous l’eau uniquement",
+          "ne marche jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle réduit les coûts."
+      },
+      {
+        "question": "La Langue de Barbarie est menacée par :",
+        "options": [
+          "l’érosion marine et la brèche",
+          "la neige",
+          "les volcans",
+          "le désert froid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guet-Ndar est touché."
+      },
+      {
+        "question": "L’autosuffisance en riz permet de :",
+        "options": [
+          "réduire les importations",
+          "arrêter de cultiver",
+          "fermer les rizeries",
+          "supprimer l’irrigation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le riz est produit localement."
+      },
+      {
+        "question": "Taux de couverture = :",
+        "options": [
+          "production ÷ consommation",
+          "consommation ÷ production",
+          "production + consommation",
+          "production − consommation"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’exprime en pourcentage."
+      }
+    ],
+    "fiche_memo": [
+      "Problèmes : typha, maladies liées à l’eau, salinisation, coût de l’irrigation, érosion à Saint-Louis, émigration.",
+      "Typha : eau douce et calme, canaux bouchés, faucardage et valorisation en charbon.",
+      "Maladies : paludisme et bilharziose ; moustiquaires, soins, eau potable.",
+      "Salinisation : drainage et lessivage avec de l’eau douce.",
+      "Pompes solaires, coopératives et transformation locale réduisent les coûts.",
+      "Objectif : autosuffisance en riz et développement durable."
+    ],
+    "lexique": [
+      {
+        "terme": "Typha",
+        "definition": "Roseau aquatique envahissant qui bouche les canaux."
+      },
+      {
+        "terme": "Salinisation",
+        "definition": "Accumulation de sel dans le sol."
+      },
+      {
+        "terme": "Faucardage",
+        "definition": "Coupe régulière des plantes aquatiques."
+      },
+      {
+        "terme": "Bilharziose",
+        "definition": "Maladie transmise par des escargots d’eau douce."
+      },
+      {
+        "terme": "Drainage",
+        "definition": "Évacuation de l’eau en excès des sols."
+      },
+      {
+        "terme": "Autosuffisance",
+        "definition": "Capacité de produire soi-même ce que l’on consomme."
+      },
+      {
+        "terme": "Développement durable",
+        "definition": "Développement qui protège les ressources pour l’avenir."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le typha ?",
+        "back": "Une plante aquatique envahissante qui bouche les canaux."
+      },
+      {
+        "tag": "Maladie",
+        "front": "Cite deux maladies liées à l’eau.",
+        "back": "Le paludisme et la bilharziose."
+      },
+      {
+        "tag": "Sol",
+        "front": "Que provoque une mauvaise irrigation ?",
+        "back": "La salinisation des sols."
+      },
+      {
+        "tag": "Solution",
+        "front": "Comment lutter contre le typha ?",
+        "back": "Faucardage et valorisation en charbon ou en compost."
+      },
+      {
+        "tag": "Énergie",
+        "front": "Pourquoi des pompes solaires ?",
+        "back": "Pour supprimer le coût du carburant."
+      },
+      {
+        "tag": "But",
+        "front": "Que veut dire autosuffisance en riz ?",
+        "back": "Produire assez de riz pour couvrir la consommation du pays."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : La vallée du Sénégal",
+    "resume_court": "Identifier les problèmes liés aux aménagements du fleuve (plantes envahissantes, salinisation, maladies, coût de l’irrigation, érosion côtière, émigration), en comprendre les causes et présenter des solutions et des perspectives : drainage, valorisation du typha, solaire, santé, transformation locale et autosuffisance en riz.",
+    "schemas": [
+      {
+        "id": "6g-27-problemes",
+        "titre": "Les problèmes de la vallée et leurs solutions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de la vallée du Sénégal (typha, salinisation, maladies liées à l’eau, coût de l’irrigation, érosion de la Langue de Barbarie, émigration) et des solutions (drainage, faucardage et valorisation du typha, santé, énergie solaire, transformation locale du riz, autosuffisance)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les problèmes de la vallée et les solutions</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">typha qui bouche les canaux</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sols qui se salinisent</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bilharziose et paludisme</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coût du pompage et des engrais</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">érosion et inondations à Saint-Louis</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">crue faible, départ des jeunes</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">baisse des rendements, dettes</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">faucardage et valorisation du typha</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">drainage et lessivage des sols</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">santé : moustiquaires, traitements</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pompes solaires, coopératives</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protection des berges, digues</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rizeries, emplois, formation</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">plus de riz local, moins d’importations</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objectif : l’autosuffisance en riz et un développement qui protège le fleuve et les habitants</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaque aménagement doit être entretenu, surveillé et partagé équitablement</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Typha, salinisation, maladies, coût de l’irrigation, érosion et émigration freinent le développement."
+          },
+          {
+            "num": 2,
+            "label": "Faucardage, drainage, soins, pompes solaires, protection des berges et transformation locale apportent des réponses."
+          },
+          {
+            "num": 3,
+            "label": "L’objectif est l’autosuffisance en riz avec un fleuve protégé."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-hist-01-intro-histoire",
     "niveau": "6eme",
     "serie": "Tronc Commun",

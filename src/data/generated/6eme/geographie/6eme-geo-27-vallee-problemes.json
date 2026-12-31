@@ -1,0 +1,504 @@
+{
+  "id": "6eme-geo-27-vallee-problemes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 27,
+  "titre_chapitre": "Problèmes et perspectives de développement",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les problèmes de la vallée et leurs causes.",
+    "Expliquer les conséquences sur la santé, les sols et les revenus.",
+    "Présenter des solutions concrètes.",
+    "Calculer un coût, un gain et un taux de couverture."
+  ],
+  "prerequis": [
+    "Connaître les aménagements du fleuve.",
+    "Savoir calculer des pourcentages simples."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le typha est :",
+      "options": [
+        "une plante aquatique envahissante",
+        "un barrage",
+        "un animal",
+        "une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il bouche les canaux."
+    },
+    {
+      "question": "La bilharziose est une maladie :",
+      "options": [
+        "liée à l’eau",
+        "liée au froid",
+        "des dents",
+        "des yeux seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transmise dans l’eau stagnante."
+    },
+    {
+      "question": "L’autosuffisance en riz signifie :",
+      "options": [
+        "produire assez de riz pour le pays",
+        "importer tout le riz",
+        "ne plus manger de riz",
+        "vendre tout le riz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Réduire les importations."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes de la vallée",
+      "introduction": [
+        "Les barrages et l’irrigation ont apporté beaucoup d’avantages à la vallée, mais ils ont aussi créé de nouveaux problèmes, qui s’ajoutent à des difficultés plus anciennes. Il faut les connaître pour pouvoir les corriger."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le typha et les maladies liées à l’eau",
+          "contenu": [
+            "Depuis la construction de Diama, l’eau du fleuve est douce et calme toute l’année. Cela a favorisé la prolifération de plantes aquatiques envahissantes, surtout le **typha**, un roseau qui forme des tapis épais. Il bouche les canaux d’irrigation, gêne la navigation et la pêche, et sert de refuge aux oiseaux qui mangent les récoltes. Son enlèvement coûte cher et doit être refait chaque année.",
+            "L’eau stagnante favorise aussi des maladies. Les moustiques se reproduisent dans les canaux et propagent le **paludisme**. Des petits escargots d’eau douce transmettent la **bilharziose**, une maladie qui s’attrape en se baignant ou en lavant le linge dans l’eau infestée. Les enfants sont les plus touchés. Sans soins, ces maladies fatiguent les familles et réduisent la capacité de travail."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les sols et le coût de l’irrigation",
+          "contenu": [
+            "Dans certaines zones, les sols irrigués sont mal drainés : l’eau d’arrosage s’évapore sous le soleil et laisse du sel à la surface. Cette **salinisation** rend la terre blanche et stérile. Chaque année, des parcelles sont abandonnées. L’usage excessif d’engrais et de produits chimiques peut aussi polluer l’eau du fleuve et des nappes.",
+            "L’irrigation coûte cher : il faut du carburant ou de l’électricité pour les pompes, des engrais, des semences, de l’entretien et des machines. Beaucoup de paysans s’endettent auprès des banques ou des commerçants. Si la récolte est mauvaise ou si le prix du riz est trop bas, ils ne peuvent pas rembourser. Le coût de l’énergie est l’un des premiers freins à la production."
+          ],
+          "tableau": {
+            "titre": "Problème, cause, conséquence",
+            "headers": [
+              "Problème",
+              "Cause principale",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Typha",
+                "Eau douce et calme toute l’année",
+                "Canaux bouchés, pêche gênée"
+              ],
+              [
+                "Maladies",
+                "Eau stagnante, moustiques, escargots",
+                "Paludisme, bilharziose"
+              ],
+              [
+                "Salinisation",
+                "Mauvais drainage, évaporation",
+                "Terres abandonnées"
+              ],
+              [
+                "Coût élevé",
+                "Pompage, engrais, entretien",
+                "Dettes des paysans"
+              ],
+              [
+                "Érosion côtière",
+                "Brèche, vagues, montée des eaux",
+                "Maisons menacées à Saint-Louis"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les menaces à Saint-Louis et les difficultés sociales",
+          "contenu": [
+            "À Saint-Louis, la **Langue de Barbarie**, bande de sable entre le fleuve et l’océan, est menacée. En 2003, pour protéger la ville d’une crue exceptionnelle, on a ouvert une brèche dans cette bande. Elle s’est élargie avec les vagues, a détruit des maisons du quartier de Guet-Ndar et menace aujourd’hui des familles de pêcheurs. La montée du niveau de la mer aggrave le danger.",
+            "Les difficultés sont aussi sociales. Les terres aménagées sont limitées et l’accès au foncier est source de conflits. Beaucoup de jeunes ne trouvent pas assez d’emplois et partent vers Dakar ou l’étranger. Les agriculteurs et les éleveurs se disputent parfois l’eau et les passages. Ces problèmes montrent que le développement doit être pensé pour tous les habitants."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-27-problemes"
+      ]
+    },
+    {
+      "titre": "Les solutions et les perspectives",
+      "introduction": [
+        "Pour rendre la vallée plus productive et plus durable, l’État, la SAED, l’OMVS, les communes et les paysans agissent ensemble. Les solutions touchent à l’eau, aux sols, à la santé et à l’économie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Mieux gérer l’eau, les sols et la santé",
+          "contenu": [
+            "Contre le typha, on pratique le **faucardage**, c’est-à-dire la coupe régulière de la plante, mécanique ou à la main. Le typha coupé n’est plus un déchet : on en fait du **charbon** vert, du compost, des matériaux de construction ou de l’aliment pour le bétail. Cela crée des emplois et protège les forêts, car on utilise moins de bois pour cuisiner.",
+            "Contre la salinisation, on construit des **drains** qui évacuent l’eau en excès et on lessive les sols avec de l’eau douce. Contre les maladies, on distribue des moustiquaires, on traite les canaux, on organise des campagnes de soins et on apprend aux habitants à ne pas se baigner dans l’eau infestée. L’eau potable et les latrines réduisent aussi les risques."
+          ],
+          "tableau": {
+            "titre": "Problème et solution",
+            "headers": [
+              "Problème",
+              "Solution",
+              "Qui agit ?"
+            ],
+            "rows": [
+              [
+                "Typha",
+                "Faucardage, charbon et compost",
+                "SAED, communes, jeunes entrepreneurs"
+              ],
+              [
+                "Salinisation",
+                "Drainage, lessivage, gestion de l’eau",
+                "SAED, coopératives"
+              ],
+              [
+                "Maladies",
+                "Moustiquaires, soins, eau potable",
+                "Ministère de la santé, villages"
+              ],
+              [
+                "Coût élevé",
+                "Pompes solaires, achats groupés",
+                "Coopératives, État"
+              ],
+              [
+                "Érosion côtière",
+                "Digues, protection des berges, déplacement",
+                "État, communes"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Réduire les coûts et transformer sur place",
+          "contenu": [
+            "Pour réduire les coûts, on installe des **pompes solaires**, qui n’utilisent pas de carburant, on achète en groupe les engrais et les semences et on entretient les canaux. Les coopératives de paysans négocient de meilleurs prix et partagent les machines. Des formations apprennent aux producteurs à mieux gérer l’eau, à choisir des semences adaptées et à planifier leurs dépenses.",
+            "La **transformation locale** augmente la valeur des produits : les rizeries décortiquent et emballent le riz de la vallée, les usines fabriquent du concentré de tomate, et la CSS produit du sucre. Plus on transforme sur place, plus on crée d’emplois et plus les revenus restent dans la région. Le riz local doit aussi être vendu à un prix correct pour concurrencer le riz importé."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le taux de couverture en riz",
+              "enonce": "Un pays consomme 1 500 000 tonnes de riz par an et en produit localement 900 000 tonnes. Quelle part de la consommation est couverte par la production locale ? Quelle quantité faut-il importer ?",
+              "etapes": [
+                "Part couverte : $\\dfrac{900\\,000}{1\\,500\\,000} = 0{,}6$, soit 60 %.",
+                "Importation : $1\\,500\\,000 - 900\\,000 = 600\\,000$ tonnes."
+              ],
+              "conclusion": "La production locale couvre 60 % de la consommation et il faut importer 600 000 tonnes. Pour atteindre l’autosuffisance, il faudrait produire 600 000 tonnes de plus."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Vers l’autosuffisance et un développement durable",
+          "contenu": [
+            "Le Sénégal importe encore une grande partie du riz qu’il consomme, ce qui coûte beaucoup de devises. Produire plus de riz local est donc une **priorité nationale**. La vallée est la première région de production, et c’est elle qui doit permettre de se rapprocher de l’**autosuffisance en riz**. Cela demande d’augmenter les surfaces cultivées, d’améliorer les rendements, de stocker et de commercialiser mieux.",
+            "Le développement durable consiste à produire sans épuiser les ressources : économiser l’eau, protéger les sols, limiter les produits chimiques, entretenir le fleuve et ses berges. Il faut aussi offrir aux jeunes des emplois attractifs, afin qu’ils restent dans la vallée. Étudier la vallée du fleuve montre qu’un grand aménagement doit toujours être accompagné de soins, d’entretien et de règles claires."
+          ],
+          "attention": "Méthode et pièges fréquents : pour chaque problème, donne la cause, la conséquence et une solution, dans cet ordre. Ne confonds pas salinisation (le sel qui s’accumule dans le sol) et eau salée du fleuve (la mer qui remonte), ni typha (une plante) et bilharziose (une maladie). Dans un calcul de couverture, divise la production par la consommation et exprime le résultat en pourcentage."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Problème, cause, solution",
+      "enonce": "Associe chaque problème à une solution : a) typha ; b) salinisation ; c) paludisme. Solutions : 1) moustiquaires et traitements ; 2) faucardage et fabrication de charbon ; 3) drainage et lessivage des sols.",
+      "corrige_etapes": [
+        "a) Typha : solution 2, le faucardage, avec valorisation en charbon ou en compost.",
+        "b) Salinisation : solution 3, le drainage et le lessivage avec de l’eau douce.",
+        "c) Paludisme : solution 1, les moustiquaires et les traitements."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pourquoi le typha pousse-t-il ?",
+      "enonce": "Explique en deux phrases pourquoi le typha s’est répandu après la construction de Diama.",
+      "corrige_etapes": [
+        "Diama garde une eau douce et calme toute l’année, sans remontée d’eau salée.",
+        "Ces conditions conviennent très bien au typha, qui forme alors des tapis épais qui bouchent les canaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si c’est vrai ou faux : a) La bilharziose se transmet dans l’eau infestée. b) Les pompes solaires augmentent la consommation de gasoil. c) La transformation locale crée des emplois.",
+      "corrige_etapes": [
+        "a) Vrai : des escargots d’eau douce transmettent la maladie.",
+        "b) Faux : les pompes solaires fonctionnent sans carburant et réduisent les coûts.",
+        "c) Vrai : rizeries, usines et fabrication de charbon de typha donnent du travail."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Taux de couverture",
+      "enonce": "Le pays consomme 1 200 000 tonnes de riz et la vallée en produit 840 000. 1) Quelle part de la consommation est couverte ? 2) Quelle quantité est importée ? 3) De combien faut-il augmenter la production pour être autosuffisant ?",
+      "corrige_etapes": [
+        "1) $\\dfrac{840\\,000}{1\\,200\\,000} = 0{,}7$, soit 70 %.",
+        "2) $1\\,200\\,000 - 840\\,000 = 360\\,000$ tonnes importées.",
+        "3) Il faut produire 360 000 tonnes de plus, soit une hausse de $\\dfrac{360\\,000}{840\\,000} \\approx 43$ %."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pompe solaire contre pompe au gasoil",
+      "enonce": "Une pompe au gasoil consomme 25 litres par jour pendant 120 jours de campagne, à 800 FCFA le litre. Une pompe solaire n’a pas besoin de carburant. 1) Calcule le coût du carburant pour une campagne. 2) Que peut faire le groupement avec cette économie ?",
+      "corrige_etapes": [
+        "1) $25 \\times 120 = 3\\,000$ litres ; $3\\,000 \\times 800 = 2\\,400\\,000$ FCFA par campagne.",
+        "2) Il peut payer les engrais, entretenir les canaux, rembourser un crédit ou acheter une machine de récolte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : problèmes et perspectives de la vallée",
+      "enonce": "Sujet : a) Cite trois problèmes liés aux aménagements du fleuve. b) Explique l’un d’eux avec sa cause et sa conséquence. c) Propose deux solutions. d) Pourquoi l’autosuffisance en riz est-elle importante ?",
+      "corrige_etapes": [
+        "a) Le typha, la salinisation des sols et les maladies liées à l’eau (ou le coût de l’irrigation, l’érosion à Saint-Louis).",
+        "b) Le typha : il pousse dans l’eau douce et calme gardée par Diama et bouche les canaux, ce qui gêne l’irrigation et la pêche.",
+        "c) Le faucardage avec valorisation du typha en charbon, et le drainage des sols ; les pompes solaires réduisent aussi les coûts.",
+        "d) Elle permet de nourrir le pays avec du riz produit localement, de réduire les importations coûteuses et de créer des emplois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le typha est :",
+      "options": [
+        "une plante aquatique envahissante",
+        "un poisson",
+        "un barrage",
+        "un village"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il bouche les canaux."
+    },
+    {
+      "question": "Le typha prolifère car l’eau est :",
+      "options": [
+        "douce et calme",
+        "salée et agitée",
+        "gelée",
+        "absente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depuis Diama."
+    },
+    {
+      "question": "La bilharziose est transmise par :",
+      "options": [
+        "des escargots d’eau douce",
+        "les chameaux",
+        "le vent",
+        "le sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans l’eau infestée."
+    },
+    {
+      "question": "La salinisation est :",
+      "options": [
+        "l’accumulation de sel dans le sol",
+        "une pluie",
+        "une récolte",
+        "un vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle rend la terre stérile."
+    },
+    {
+      "question": "Pour lutter contre la salinisation :",
+      "options": [
+        "on draine et on lessive",
+        "on ajoute du sel",
+        "on coupe les arbres",
+        "on ferme les canaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eau douce et drains."
+    },
+    {
+      "question": "Le faucardage consiste à :",
+      "options": [
+        "couper régulièrement les plantes aquatiques",
+        "planter du riz",
+        "creuser un puits",
+        "pêcher"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contre le typha."
+    },
+    {
+      "question": "Le typha peut servir à fabriquer :",
+      "options": [
+        "du charbon vert",
+        "des voitures",
+        "du verre",
+        "du fer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Et du compost."
+    },
+    {
+      "question": "Une pompe solaire :",
+      "options": [
+        "n’utilise pas de gasoil",
+        "consomme beaucoup d’essence",
+        "fonctionne sous l’eau uniquement",
+        "ne marche jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle réduit les coûts."
+    },
+    {
+      "question": "La Langue de Barbarie est menacée par :",
+      "options": [
+        "l’érosion marine et la brèche",
+        "la neige",
+        "les volcans",
+        "le désert froid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Guet-Ndar est touché."
+    },
+    {
+      "question": "L’autosuffisance en riz permet de :",
+      "options": [
+        "réduire les importations",
+        "arrêter de cultiver",
+        "fermer les rizeries",
+        "supprimer l’irrigation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le riz est produit localement."
+    },
+    {
+      "question": "Taux de couverture = :",
+      "options": [
+        "production ÷ consommation",
+        "consommation ÷ production",
+        "production + consommation",
+        "production − consommation"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’exprime en pourcentage."
+    }
+  ],
+  "fiche_memo": [
+    "Problèmes : typha, maladies liées à l’eau, salinisation, coût de l’irrigation, érosion à Saint-Louis, émigration.",
+    "Typha : eau douce et calme, canaux bouchés, faucardage et valorisation en charbon.",
+    "Maladies : paludisme et bilharziose ; moustiquaires, soins, eau potable.",
+    "Salinisation : drainage et lessivage avec de l’eau douce.",
+    "Pompes solaires, coopératives et transformation locale réduisent les coûts.",
+    "Objectif : autosuffisance en riz et développement durable."
+  ],
+  "lexique": [
+    {
+      "terme": "Typha",
+      "definition": "Roseau aquatique envahissant qui bouche les canaux."
+    },
+    {
+      "terme": "Salinisation",
+      "definition": "Accumulation de sel dans le sol."
+    },
+    {
+      "terme": "Faucardage",
+      "definition": "Coupe régulière des plantes aquatiques."
+    },
+    {
+      "terme": "Bilharziose",
+      "definition": "Maladie transmise par des escargots d’eau douce."
+    },
+    {
+      "terme": "Drainage",
+      "definition": "Évacuation de l’eau en excès des sols."
+    },
+    {
+      "terme": "Autosuffisance",
+      "definition": "Capacité de produire soi-même ce que l’on consomme."
+    },
+    {
+      "terme": "Développement durable",
+      "definition": "Développement qui protège les ressources pour l’avenir."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le typha ?",
+      "back": "Une plante aquatique envahissante qui bouche les canaux."
+    },
+    {
+      "tag": "Maladie",
+      "front": "Cite deux maladies liées à l’eau.",
+      "back": "Le paludisme et la bilharziose."
+    },
+    {
+      "tag": "Sol",
+      "front": "Que provoque une mauvaise irrigation ?",
+      "back": "La salinisation des sols."
+    },
+    {
+      "tag": "Solution",
+      "front": "Comment lutter contre le typha ?",
+      "back": "Faucardage et valorisation en charbon ou en compost."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Pourquoi des pompes solaires ?",
+      "back": "Pour supprimer le coût du carburant."
+    },
+    {
+      "tag": "But",
+      "front": "Que veut dire autosuffisance en riz ?",
+      "back": "Produire assez de riz pour couvrir la consommation du pays."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Identifier les problèmes liés aux aménagements du fleuve (plantes envahissantes, salinisation, maladies, coût de l’irrigation, érosion côtière, émigration), en comprendre les causes et présenter des solutions et des perspectives : drainage, valorisation du typha, solaire, santé, transformation locale et autosuffisance en riz.",
+  "schemas": [
+    {
+      "id": "6g-27-problemes",
+      "titre": "Les problèmes de la vallée et leurs solutions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de la vallée du Sénégal (typha, salinisation, maladies liées à l’eau, coût de l’irrigation, érosion de la Langue de Barbarie, émigration) et des solutions (drainage, faucardage et valorisation du typha, santé, énergie solaire, transformation locale du riz, autosuffisance)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les problèmes de la vallée et les solutions</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">typha qui bouche les canaux</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sols qui se salinisent</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bilharziose et paludisme</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">coût du pompage et des engrais</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">érosion et inondations à Saint-Louis</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">crue faible, départ des jeunes</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">baisse des rendements, dettes</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">faucardage et valorisation du typha</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">drainage et lessivage des sols</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">santé : moustiquaires, traitements</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pompes solaires, coopératives</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protection des berges, digues</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rizeries, emplois, formation</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">plus de riz local, moins d’importations</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objectif : l’autosuffisance en riz et un développement qui protège le fleuve et les habitants</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaque aménagement doit être entretenu, surveillé et partagé équitablement</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Typha, salinisation, maladies, coût de l’irrigation, érosion et émigration freinent le développement."
+        },
+        {
+          "num": 2,
+          "label": "Faucardage, drainage, soins, pompes solaires, protection des berges et transformation locale apportent des réponses."
+        },
+        {
+          "num": 3,
+          "label": "L’objectif est l’autosuffisance en riz avec un fleuve protégé."
+        }
+      ]
+    }
+  ]
+}

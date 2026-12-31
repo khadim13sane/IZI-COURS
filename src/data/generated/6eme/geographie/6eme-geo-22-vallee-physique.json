@@ -1,0 +1,472 @@
+{
+  "id": "6eme-geo-22-vallee-physique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 22,
+  "titre_chapitre": "Les conditions physiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire le relief et le climat de la vallée.",
+    "Expliquer pourquoi le fleuve a une crue et une décrue.",
+    "Distinguer le walo et le diéri.",
+    "Présenter le rôle du lac de Guiers."
+  ],
+  "prerequis": [
+    "Connaître la situation de la vallée.",
+    "Savoir ce qu’est un climat sahélien."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le walo est :",
+      "options": [
+        "la terre basse inondée par la crue",
+        "une montagne",
+        "un barrage",
+        "une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il reçoit l’eau et le limon du fleuve."
+    },
+    {
+      "question": "Le diéri est :",
+      "options": [
+        "la terre haute que la crue n’atteint pas",
+        "un lac",
+        "un bateau",
+        "une maladie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y construit les villages."
+    },
+    {
+      "question": "La crue du fleuve a lieu :",
+      "options": [
+        "d’août à octobre",
+        "en mars",
+        "toute l’année",
+        "jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Après les grandes pluies tombées en Guinée."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un relief plat et un climat sec",
+      "introduction": [
+        "Dans la vallée du fleuve Sénégal, le paysage est presque plat et le climat est sahélien. C’est le fleuve, bien plus que la pluie, qui décide où l’on cultive, où l’on vit et quand on travaille."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une grande plaine alluviale",
+          "contenu": [
+            "La vallée est une **plaine** très plate, dont l’altitude dépasse rarement quelques dizaines de mètres. Le fleuve y coule lentement, en dessinant de nombreux **méandres**, c’est-à-dire des courbes. Pendant des milliers d’années, il a déposé dans sa plaine de la boue fine appelée **limon**, ce qui a formé des sols **alluviaux** riches. Ces sols conservent l’eau et sont parmi les plus fertiles du pays, alors qu’autour d’eux les sols sableux sont pauvres.",
+            "Comme la plaine est presque horizontale, une petite différence d’altitude change beaucoup de choses. Quelques dizaines de centimètres de plus ou de moins déterminent si une terre est inondée ou non pendant la crue. C’est pourquoi les habitants distinguent précisément les terres hautes et les terres basses, comme nous le verrons plus loin."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un climat sahélien très chaud",
+          "contenu": [
+            "Le climat de la vallée est **sahélien**. Il pleut peu : de 200 à 500 mm par an selon les endroits, avec un peu plus de pluie dans l’ouest, près de la mer, que dans l’est. L’hivernage dure à peine trois mois, de juillet à septembre. Le reste de l’année est sec : de novembre à juin, l’air est chaud et sec, et l’**harmattan**, un vent venu du désert, soulève la poussière.",
+            "Les températures sont élevées toute l’année. Elles dépassent souvent 40 °C en avril et en mai, avant les premières pluies. Près de l’océan, dans le delta, l’air est plus frais et plus humide, car les alizés marins adoucissent la chaleur. Dans un climat aussi sec, la vie dépend du fleuve : sans lui, la végétation serait une steppe d’épineux comme dans le Ferlo."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "La végétation et l’eau en dehors du fleuve",
+          "contenu": [
+            "Loin du fleuve, la végétation est une **steppe** d’acacias et d’arbustes épineux. Le long des berges et dans les zones inondables, on trouve au contraire des forêts claires d’acacias, des roseaux et des prairies. Le **gonakié**, un acacia qui supporte l’eau, formait autrefois de grandes forêts le long du fleuve ; il a beaucoup reculé avec la coupe du bois et les changements du régime des eaux.",
+            "Les pluies sont trop faibles et trop irrégulières pour permettre de cultiver sans arrosage toute l’année. En dehors de la crue et de l’irrigation, l’eau est rare : les habitants utilisent l’eau du fleuve, des puits et des forages. Dans le delta, certaines nappes sont salées, car la mer est proche. Cette rareté de l’eau douce explique l’importance des aménagements dont nous parlerons plus loin."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-22-physique"
+      ]
+    },
+    {
+      "titre": "Le régime du fleuve, le walo et le diéri",
+      "introduction": [
+        "Le régime d’un fleuve est la façon dont son niveau change au cours de l’année. Pour le fleuve Sénégal, ce régime organise tout : les cultures, l’habitat et même le calendrier des familles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La crue et la décrue",
+          "contenu": [
+            "Le fleuve Sénégal reçoit son eau des pluies qui tombent dans le Fouta-Djalon, en Guinée, pendant l’hivernage. Cette eau met plusieurs semaines à descendre le fleuve. Au Sénégal, la **crue** commence en août et atteint son maximum en septembre ou octobre : le fleuve déborde de son lit et inonde la plaine. Puis la **décrue** commence en novembre, quand l’eau se retire peu à peu.",
+            "En saison sèche, le niveau du fleuve devient très bas : c’est l’**étiage**. Avant la construction des barrages, de mars à juin, le fleuve pouvait presque s’arrêter de couler et l’eau salée de la mer remontait loin dans le delta. Ce régime très irrégulier rendait la vie difficile : certaines années, la crue était trop faible et les récoltes mauvaises."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le walo et le diéri",
+          "contenu": [
+            "Selon l’altitude, la plaine se divise en deux grands types de terres. Le **walo** est la zone basse, proche du fleuve : ses sols argileux sont recouverts d’eau pendant la crue et gardent l’humidité après la décrue. Le **diéri** est la zone haute, sableuse, que la crue n’atteint pas : il reçoit seulement la pluie. Les deux zones sont complémentaires et chaque famille cherche à posséder des champs dans les deux.",
+            "Cette organisation explique l’habitat. Les villages sont construits sur le diéri, à l’abri de l’eau, juste à côté des champs du walo. Pendant la décrue, les paysans descendent dans le walo pour semer ; pendant l’hivernage, ils cultivent le mil sur le diéri. Ainsi, au fil de l’année, les mêmes familles utilisent tour à tour les deux milieux."
+          ],
+          "tableau": {
+            "titre": "Walo et diéri",
+            "headers": [
+              "Caractère",
+              "Walo",
+              "Diéri"
+            ],
+            "rows": [
+              [
+                "Position",
+                "Terre basse près du fleuve",
+                "Terre haute plus loin"
+              ],
+              [
+                "Sol",
+                "Argileux, riche en limon",
+                "Sableux, plus pauvre"
+              ],
+              [
+                "Eau",
+                "Inondé pendant la crue",
+                "Jamais inondé, pluie seulement"
+              ],
+              [
+                "Cultures",
+                "Sorgho, maïs, riz, patate douce",
+                "Mil, niébé, arachide"
+              ],
+              [
+                "Habitat",
+                "Rares maisons, champs",
+                "Villages et pâturages"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Le lac de Guiers et les autres réserves d’eau",
+          "contenu": [
+            "À l’ouest, près de Richard-Toll, le **lac de Guiers** est la plus grande réserve d’eau douce du Sénégal. Il est relié au fleuve par un canal, la Taouey, et se remplit pendant la crue. Il sert à l’irrigation, à l’élevage, à la pêche, et fournit une partie de l’eau potable de la ville de Dakar, par une longue conduite.",
+            "D’autres réserves d’eau existent dans la vallée : des marigots, des cuvettes et des mares qui se remplissent pendant la crue. Elles permettent d’abreuver le bétail et de pêcher. Pour les protéger, il faut éviter de les polluer et d’y couper les arbres des berges."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas walo (terre basse inondable) et diéri (terre haute sèche), ni crue (montée des eaux, août à octobre) et décrue (retrait des eaux, à partir de novembre). Rappelle-toi que la crue au Sénégal vient des pluies tombées en Guinée, pas des pluies locales. Pour décrire un climat, donne toujours la quantité de pluie, la durée de la saison sèche et la température.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée de la crue",
+              "enonce": "La crue commence au début du mois d’août et la décrue commence au début de novembre. Combien de mois dure la crue ? Si une famille peut semer dans le walo 2 mois après le début de la décrue, à quelle date sème-t-elle ?",
+              "etapes": [
+                "D’août à novembre : $3$ mois (août, septembre, octobre).",
+                "La décrue commence en novembre ; on ajoute $2$ mois : janvier."
+              ],
+              "conclusion": "La crue dure environ 3 mois et les semis de décrue se font vers janvier, sur une terre encore humide."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Walo ou diéri",
+      "enonce": "Pour chaque phrase, dis s’il s’agit du walo ou du diéri : a) terre haute sableuse ; b) terre inondée pendant la crue ; c) on y construit les villages ; d) on y sème le sorgho en décrue.",
+      "corrige_etapes": [
+        "a) Diéri : c’est la terre haute et sableuse.",
+        "b) Walo : il est inondé par la crue.",
+        "c) Diéri : les villages sont à l’abri de l’eau.",
+        "d) Walo : on sème après le retrait de l’eau sur la terre humide."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le calendrier du fleuve",
+      "enonce": "Complète : la crue a lieu d’… à …, la décrue commence en …, et le niveau du fleuve est le plus bas en fin de saison …, c’est l’….",
+      "corrige_etapes": [
+        "La crue a lieu d’août à octobre.",
+        "La décrue commence en novembre.",
+        "Le niveau est le plus bas en fin de saison sèche : c’est l’étiage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pourquoi une crue ?",
+      "enonce": "Explique en deux phrases pourquoi le fleuve Sénégal a sa crue en août–octobre alors qu’il pleut peu dans la vallée.",
+      "corrige_etapes": [
+        "Le fleuve reçoit l’eau des fortes pluies tombées dans le Fouta-Djalon, en Guinée, pendant l’hivernage.",
+        "Cette eau met plusieurs semaines à descendre le fleuve : elle arrive au Sénégal en août et atteint son maximum en septembre ou octobre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le climat de la vallée",
+      "enonce": "Une station de la vallée reçoit 320 mm de pluie par an, répartis ainsi : juillet 60 mm, août 130 mm, septembre 100 mm, octobre 30 mm. 1) Calcule le total des quatre mois. 2) Quel pourcentage de la pluie annuelle tombe en août ? 3) Que conclus-tu sur la saison des pluies ?",
+      "corrige_etapes": [
+        "1) $60 + 130 + 100 + 30 = 320$ mm : toute la pluie tombe en quatre mois.",
+        "2) $\\dfrac{130}{320} \\approx 0{,}41$, soit environ 41 % de la pluie annuelle en août.",
+        "3) La saison des pluies est courte et concentrée : le reste de l’année est sec, ce qui rend le fleuve indispensable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le calendrier d’une famille",
+      "enonce": "Une famille de la vallée possède un champ dans le walo et un champ dans le diéri. Décris en quatre phrases ce qu’elle fait au cours de l’année dans chaque champ.",
+      "corrige_etapes": [
+        "De juillet à septembre, elle sème le mil et le niébé sur le diéri avec les pluies.",
+        "D’août à octobre, le walo est inondé : elle ne peut pas y cultiver.",
+        "En novembre, quand l’eau se retire, elle sème le sorgho et le maïs sur la terre encore humide du walo.",
+        "Elle récolte les cultures de décrue en fin de saison sèche, quand la chaleur monte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les conditions physiques",
+      "enonce": "Sujet : a) Décris le relief de la vallée. b) Donne les caractères de son climat. c) Explique ce que sont la crue et la décrue. d) Distingue le walo et le diéri.",
+      "corrige_etapes": [
+        "a) Le relief est une plaine très plate, formée de dépôts de limon, avec un fleuve aux nombreux méandres.",
+        "b) Le climat est sahélien : 200 à 500 mm de pluie par an, un hivernage de trois mois, une longue saison sèche, de fortes chaleurs et l’harmattan.",
+        "c) La crue est la montée des eaux du fleuve, d’août à octobre ; la décrue est leur retrait, à partir de novembre.",
+        "d) Le walo est la terre basse argileuse inondée par la crue ; le diéri est la terre haute sableuse que la crue n’atteint pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le relief de la vallée est :",
+      "options": [
+        "une plaine très plate",
+        "une haute montagne",
+        "un volcan",
+        "un glacier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Altitude de quelques dizaines de mètres."
+    },
+    {
+      "question": "Le climat est :",
+      "options": [
+        "sahélien",
+        "équatorial",
+        "polaire",
+        "méditerranéen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peu de pluie, longue saison sèche."
+    },
+    {
+      "question": "L’harmattan est :",
+      "options": [
+        "un vent chaud et sec",
+        "une pluie",
+        "un fleuve",
+        "un poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il vient du désert."
+    },
+    {
+      "question": "La crue a lieu :",
+      "options": [
+        "d’août à octobre",
+        "en mars",
+        "en avril",
+        "en décembre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Après les pluies de Guinée."
+    },
+    {
+      "question": "Le retrait des eaux s’appelle :",
+      "options": [
+        "la décrue",
+        "la crue",
+        "la mousson",
+        "l’érosion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle commence en novembre."
+    },
+    {
+      "question": "Le niveau le plus bas du fleuve s’appelle :",
+      "options": [
+        "l’étiage",
+        "la crue",
+        "le delta",
+        "la source"
+      ],
+      "correctIndex": 0,
+      "explanation": "En fin de saison sèche."
+    },
+    {
+      "question": "Le walo est :",
+      "options": [
+        "une terre basse argileuse inondable",
+        "une terre haute sableuse",
+        "un lac",
+        "une route"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y fait les cultures de décrue."
+    },
+    {
+      "question": "Le diéri est :",
+      "options": [
+        "une terre haute que la crue n’atteint pas",
+        "une terre inondée",
+        "un barrage",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y cultive le mil."
+    },
+    {
+      "question": "Les villages sont construits sur :",
+      "options": [
+        "le diéri",
+        "le fond du walo",
+        "le lit du fleuve",
+        "la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l’abri de la crue."
+    },
+    {
+      "question": "Le lac de Guiers est :",
+      "options": [
+        "une grande réserve d’eau douce",
+        "une mer",
+        "un désert",
+        "une montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fournit aussi de l’eau à Dakar."
+    },
+    {
+      "question": "Le limon est :",
+      "options": [
+        "une boue fine déposée par le fleuve",
+        "un arbre",
+        "un outil",
+        "un poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il rend le walo fertile."
+    }
+  ],
+  "fiche_memo": [
+    "Relief : grande plaine très plate, sols alluviaux riches en limon.",
+    "Climat sahélien : 200 à 500 mm de pluie, hivernage de trois mois, harmattan.",
+    "Régime du fleuve : crue d’août à octobre, décrue dès novembre, étiage en fin de saison sèche.",
+    "Walo : terre basse argileuse inondée ; diéri : terre haute sableuse non inondée.",
+    "Villages sur le diéri, cultures de décrue dans le walo.",
+    "Lac de Guiers : grande réserve d’eau douce reliée au fleuve, alimente aussi Dakar."
+  ],
+  "lexique": [
+    {
+      "terme": "Crue",
+      "definition": "Montée des eaux d’un fleuve."
+    },
+    {
+      "terme": "Décrue",
+      "definition": "Retrait des eaux après la crue."
+    },
+    {
+      "terme": "Étiage",
+      "definition": "Niveau le plus bas d’un fleuve."
+    },
+    {
+      "terme": "Walo",
+      "definition": "Terre basse argileuse inondée par la crue."
+    },
+    {
+      "terme": "Diéri",
+      "definition": "Terre haute sableuse jamais inondée."
+    },
+    {
+      "terme": "Limon",
+      "definition": "Boue fine et fertile déposée par un fleuve."
+    },
+    {
+      "terme": "Méandre",
+      "definition": "Courbe d’un fleuve dans une plaine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le walo ?",
+      "back": "La terre basse argileuse inondée par la crue."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le diéri ?",
+      "back": "La terre haute sableuse que la crue n’atteint pas."
+    },
+    {
+      "tag": "Calendrier",
+      "front": "Quand a lieu la crue ?",
+      "back": "D’août à octobre."
+    },
+    {
+      "tag": "Cause",
+      "front": "D’où vient l’eau de la crue ?",
+      "back": "Des pluies du Fouta-Djalon, en Guinée."
+    },
+    {
+      "tag": "Lac",
+      "front": "À quoi sert le lac de Guiers ?",
+      "back": "Réserve d’eau douce pour l’irrigation, l’élevage et l’eau potable de Dakar."
+    },
+    {
+      "tag": "Climat",
+      "front": "Quel est le climat de la vallée ?",
+      "back": "Sahélien : peu de pluie et longue saison sèche."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Décrire le relief très plat, le climat sahélien et le régime du fleuve (crue, décrue, étiage), distinguer le walo et le diéri, présenter le lac de Guiers, et comprendre comment la crue détermine les activités et l’habitat.",
+  "schemas": [
+    {
+      "id": "6g-22-physique",
+      "titre": "Le fleuve, le walo et le diéri",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conditions physiques de la vallée du Sénégal : crue d’août à octobre, décrue, opposition entre le walo (terres basses argileuses inondables) et le diéri (terres hautes sableuses), lac de Guiers et climat sahélien\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le fleuve, le walo et le diéri</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le diéri</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terres hautes sableuses</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jamais inondées</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mil, niébé, pâturages</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">villages à l’abri de la crue</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le walo</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terres basses argileuses</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">inondées par la crue</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz, sorgho, maïs</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols riches en limon</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le fleuve</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">crue : août à octobre</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">décrue : novembre</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">étiage : avril à juin</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">eau venue de Guinée</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le lac de Guiers</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grande réserve d’eau douce</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">alimente aussi Dakar en eau potable</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un climat sahélien</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de pluie : 200 à 500 mm</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur forte, harmattan</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le fleuve apporte l’eau de la crue ; le walo reçoit l’eau et le limon, le diéri reste au sec</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les villages sont sur le diéri, les champs de décrue dans le walo</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le diéri, terre haute et sableuse, porte les villages et les cultures sous pluie."
+        },
+        {
+          "num": 2,
+          "label": "Le walo, terre basse et argileuse, est inondé pendant la crue puis cultivé en décrue."
+        },
+        {
+          "num": 3,
+          "label": "Le fleuve a une crue d’août à octobre, une décrue en novembre et un étiage en fin de saison sèche."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "id": "6eme-geo-25-vallee-traditionnelles",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 25,
+  "titre_chapitre": "Les activités traditionnelles",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Distinguer cultures sous pluie et cultures de décrue.",
+    "Décrire le calendrier agricole de la vallée.",
+    "Présenter l’élevage et la pêche dans la vallée.",
+    "Calculer une production à partir d’un rendement."
+  ],
+  "prerequis": [
+    "Connaître le walo et le diéri.",
+    "Savoir faire des multiplications avec des décimaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les cultures de décrue se font :",
+      "options": [
+        "sur les terres du walo après le retrait des eaux",
+        "sur la mer",
+        "sur le toit des maisons",
+        "dans le désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "On profite de l’humidité et du limon."
+    },
+    {
+      "question": "Le mil se cultive surtout :",
+      "options": [
+        "sur le diéri en hivernage",
+        "dans la mer",
+        "dans un lac",
+        "en saison sèche seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il dépend de la pluie."
+    },
+    {
+      "question": "Guet-Ndar est connu pour :",
+      "options": [
+        "ses pêcheurs",
+        "ses mines",
+        "son aéroport",
+        "ses volcans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur la Langue de Barbarie."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’agriculture traditionnelle",
+      "introduction": [
+        "Avant les grands barrages, les habitants de la vallée avaient mis au point un système agricole ingénieux, adapté aux caprices du fleuve. Il repose sur deux types de terres et deux saisons de culture."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les cultures sous pluie sur le diéri",
+          "contenu": [
+            "Sur le **diéri**, on cultive pendant l’hivernage, de juillet à octobre, avec l’eau de la pluie. Les principales cultures sont le **mil**, le **niébé** (un haricot), l’**arachide** et la pastèque. Les semis se font aux premières pluies et la récolte a lieu en octobre ou novembre. Les rendements sont faibles : le sol sableux retient mal l’eau et la pluie est irrégulière.",
+            "Ces cultures sont donc risquées. Quand les pluies sont tardives ou trop faibles, la récolte est mauvaise. Les paysans utilisent des semences adaptées, sèment en plusieurs fois et pratiquent l’association du mil et du niébé pour mieux profiter du sol. Le mil nourrit la famille, et les tiges servent à construire des clôtures et à nourrir les animaux."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les cultures de décrue dans le walo",
+          "contenu": [
+            "Quand la crue se retire, en novembre, la terre du **walo** reste imbibée d’eau et couverte de limon. Les paysans sèment alors directement sur cette terre humide, sans attendre la pluie : c’est la **culture de décrue**. On cultive surtout le **sorgho**, le **maïs**, la **patate douce**, le niébé et la pastèque. Les plantes poussent grâce à l’eau emmagasinée dans le sol. La récolte a lieu en mars ou avril, juste avant la grande chaleur.",
+            "Les cultures de décrue donnent de meilleurs rendements que celles du diéri, parce que le sol est riche et humide. Mais elles dépendent de la **crue** : si elle est faible, la surface inondée est petite et il y a peu de terre à cultiver ; si elle est trop forte, les semis sont retardés. Dans les années très sèches, la crue peut manquer presque complètement."
+          ],
+          "tableau": {
+            "titre": "Cultures sous pluie et cultures de décrue",
+            "headers": [
+              "Caractère",
+              "Sous pluie (diéri)",
+              "De décrue (walo)"
+            ],
+            "rows": [
+              [
+                "Saison",
+                "Juillet à octobre",
+                "Novembre à avril"
+              ],
+              [
+                "Eau",
+                "Pluie d’hivernage",
+                "Humidité laissée par la crue"
+              ],
+              [
+                "Sol",
+                "Sableux, pauvre",
+                "Argileux, riche en limon"
+              ],
+              [
+                "Cultures",
+                "Mil, niébé, arachide",
+                "Sorgho, maïs, patate douce"
+              ],
+              [
+                "Risque",
+                "Pluie en retard ou faible",
+                "Crue trop faible ou trop forte"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les jardins et les petites cultures",
+          "contenu": [
+            "Près des villages et sur les berges, les femmes entretiennent des **jardins** où poussent l’oignon, le piment, la tomate, le chou et le gombo. Ils sont arrosés à la main ou avec de petites pompes à partir du fleuve ou d’un puits. Ces jardins fournissent des légumes pour la famille et un petit revenu : les produits sont vendus au marché du village ou de la ville voisine.",
+            "On trouve aussi des arbres utiles : le palmier dattier, le jujubier, le tamarinier, le manguier près des points d’eau. Ces cultures complètent l’alimentation et apportent de l’ombre. Dans une région où l’agriculture est risquée, diversifier les cultures est une façon de se protéger contre les mauvaises années."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une production à partir d’un rendement",
+              "enonce": "Un paysan cultive 2,5 hectares de sorgho de décrue. Le rendement est de 1,2 tonne par hectare. Quelle quantité récolte-t-il ?",
+              "etapes": [
+                "Production = surface $\\times$ rendement.",
+                "$2{,}5 \\times 1{,}2 = 3$ tonnes."
+              ],
+              "conclusion": "Le paysan récolte 3 tonnes de sorgho, soit 3 000 kg, qui nourrissent sa famille pendant une grande partie de l’année."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-25-traditionnelles"
+      ]
+    },
+    {
+      "titre": "L’élevage, la pêche et les autres activités",
+      "introduction": [
+        "L’agriculture n’est pas la seule ressource de la vallée. Les familles pratiquent aussi l’élevage, la pêche, l’artisanat et le commerce, selon les saisons."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’élevage",
+          "contenu": [
+            "Les Peuls et de nombreux paysans élèvent des **bovins**, des **moutons**, des **chèvres** et des ânes. En hivernage, les troupeaux paissent dans la steppe voisine, sur le diéri et dans le Ferlo, pour éviter d’abîmer les cultures. Après les récoltes, les animaux reviennent dans le **walo** : ils broutent l’herbe des plaines qui sortent de l’eau et les tiges de sorgho laissées dans les champs, tandis que leur fumier enrichit le sol.",
+            "L’élevage est complémentaire de l’agriculture : les animaux fournissent du lait, de la viande, la force de traction pour les charrettes, et ils représentent une épargne. Mais les conflits sont possibles quand un troupeau entre dans un champ non récolté. C’est pourquoi les villages fixent des règles et des couloirs de passage."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La pêche fluviale et maritime",
+          "contenu": [
+            "La pêche est très ancienne. Dans le fleuve, les marigots et le lac de Guiers, les pêcheurs utilisent des filets, des nasses et des pirogues pour capturer des silures, des tilapias et des capitaines. La pêche est la plus abondante pendant la crue, quand les poissons entrent dans les zones inondées pour se reproduire. Le poisson est vendu frais ou fumé et séché pour être conservé.",
+            "À Saint-Louis, le quartier de **Guet-Ndar** est célèbre pour ses pêcheurs de mer, qui partent en grandes pirogues colorées sur l’océan. Ils pêchent des sardinelles, des thiofs et des capitaines, et leurs expéditions peuvent les mener loin, jusque dans les eaux de la Mauritanie. Les femmes transforment et vendent le poisson : c’est une activité qui fait vivre des milliers de familles."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "L’artisanat, le commerce et les échanges",
+          "contenu": [
+            "Les artisans de la vallée fabriquent des objets en cuir, en bois, en fer, des bijoux en or et en argent, des tissus et des poteries. Le travail du **cuir** et du **tissage** est particulièrement réputé dans le Fouta. Ces produits sont vendus sur les marchés hebdomadaires, appelés **loumas**, où se retrouvent producteurs et commerçants.",
+            "Le commerce a toujours été important : autrefois, la gomme arabique, les céréales, le bétail et le sel circulaient sur le fleuve. Aujourd’hui, les produits agricoles sont transportés par camion vers Dakar et vers la Mauritanie, et les commerçants rapportent des produits de la ville : riz importé, huile, tissus, outils. Les marchés sont aussi des lieux de rencontre et d’information."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas culture sous pluie (diéri, hivernage) et culture de décrue (walo, saison sèche), ni crue (montée des eaux) et décrue (retrait). Dans un calcul de production, multiplie la surface (en hectares) par le rendement (en tonnes par hectare) et écris l’unité du résultat. Pour décrire une activité, donne toujours la saison, le lieu et le produit."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Sous pluie ou de décrue",
+      "enonce": "Classe ces cultures en cultures sous pluie (diéri) ou cultures de décrue (walo) : a) mil ; b) sorgho semé en novembre ; c) niébé semé aux premières pluies ; d) patate douce semée après la crue.",
+      "corrige_etapes": [
+        "a) Le mil est une culture sous pluie du diéri.",
+        "b) Le sorgho semé en novembre est une culture de décrue dans le walo.",
+        "c) Le niébé semé aux premières pluies est une culture sous pluie.",
+        "d) La patate douce semée après la crue est une culture de décrue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les risques",
+      "enonce": "Pour chaque type de culture, donne le principal risque : a) culture sous pluie sur le diéri ; b) culture de décrue dans le walo.",
+      "corrige_etapes": [
+        "a) Le risque est une pluie en retard ou trop faible, qui fait manquer la récolte.",
+        "b) Le risque est une crue trop faible, qui inonde peu de terre, ou trop forte, qui retarde les semis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les activités",
+      "enonce": "Cite trois activités des habitants de la vallée autres que l’agriculture et donne un produit pour chacune.",
+      "corrige_etapes": [
+        "L’élevage fournit du lait, de la viande et des cuirs.",
+        "La pêche fournit du poisson frais, fumé ou séché.",
+        "L’artisanat fournit des objets en cuir, des bijoux ou des tissus vendus sur les marchés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Production et revenu",
+      "enonce": "Un paysan sème 4 hectares de maïs de décrue avec un rendement de 1,5 tonne par hectare. 1) Calcule sa production. 2) Il vend la moitié à 120 000 FCFA la tonne : quel revenu obtient-il ? 3) Que fait-il de l’autre moitié ?",
+      "corrige_etapes": [
+        "1) $4 \\times 1{,}5 = 6$ tonnes.",
+        "2) La moitié est $3$ tonnes ; $3 \\times 120\\,000 = 360\\,000$ FCFA.",
+        "3) Il garde l’autre moitié pour nourrir sa famille et pour les semences de l’année suivante."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le calendrier d’une famille",
+      "enonce": "Une famille cultive du mil sur le diéri en hivernage et du sorgho dans le walo en décrue. Si le cycle du sorgho dure 4 mois et qu’il est semé début novembre, quand récolte-t-on ? Que fait la famille en attendant ?",
+      "corrige_etapes": [
+        "Novembre + 4 mois : la récolte a lieu début mars.",
+        "En attendant, la famille surveille les champs, entretient son jardin, pêche, fait paître les troupeaux dans le walo et pratique l’artisanat ou le commerce."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les activités traditionnelles",
+      "enonce": "Sujet : a) Définis la culture de décrue. b) Compare-la aux cultures sous pluie. c) Présente la pêche autour de Saint-Louis. d) Explique pourquoi les familles pratiquent plusieurs activités.",
+      "corrige_etapes": [
+        "a) La culture de décrue est la culture pratiquée dans le walo après le retrait de la crue, sur la terre humide couverte de limon.",
+        "b) Les cultures sous pluie se font sur le diéri pendant l’hivernage et dépendent de la pluie ; celles de décrue se font en saison sèche et dépendent de la crue, avec de meilleurs rendements.",
+        "c) La pêche fluviale se fait dans le fleuve et le lac de Guiers ; la pêche maritime se fait à Guet-Ndar, avec de grandes pirogues qui vont en mer.",
+        "d) Pour réduire les risques : si la pluie ou la crue manque, l’élevage, la pêche ou le commerce assurent un revenu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les cultures sous pluie sont faites sur :",
+      "options": [
+        "le diéri",
+        "le fleuve",
+        "la mer",
+        "les routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pendant l’hivernage."
+    },
+    {
+      "question": "Les cultures de décrue sont faites dans :",
+      "options": [
+        "le walo",
+        "le diéri",
+        "la mer",
+        "les dunes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Après la crue."
+    },
+    {
+      "question": "Une culture de décrue est :",
+      "options": [
+        "le sorgho",
+        "le cacao",
+        "le café",
+        "le blé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Semé en novembre."
+    },
+    {
+      "question": "Le mil est semé :",
+      "options": [
+        "aux premières pluies",
+        "en pleine crue",
+        "en mars",
+        "en mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "En hivernage."
+    },
+    {
+      "question": "Le limon est :",
+      "options": [
+        "la boue fertile laissée par le fleuve",
+        "un animal",
+        "un outil",
+        "une fête"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il enrichit le sol."
+    },
+    {
+      "question": "Après les récoltes, les troupeaux vont :",
+      "options": [
+        "dans le walo",
+        "sur la mer",
+        "sur le toit",
+        "à Dakar uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils mangent les tiges et l’herbe."
+    },
+    {
+      "question": "Guet-Ndar est un quartier de :",
+      "options": [
+        "pêcheurs de mer",
+        "mineurs",
+        "éleveurs de chameaux",
+        "forgerons"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Saint-Louis."
+    },
+    {
+      "question": "Le poisson est conservé par :",
+      "options": [
+        "fumage et séchage",
+        "congélation industrielle partout",
+        "cuisson au soleil de la banquise",
+        "aucune méthode"
+      ],
+      "correctIndex": 0,
+      "explanation": "Méthode traditionnelle."
+    },
+    {
+      "question": "Les loumas sont :",
+      "options": [
+        "des marchés hebdomadaires",
+        "des poissons",
+        "des bateaux",
+        "des maisons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lieu d’échange."
+    },
+    {
+      "question": "Production = :",
+      "options": [
+        "surface × rendement",
+        "surface + rendement",
+        "surface − rendement",
+        "surface ÷ rendement"
+      ],
+      "correctIndex": 0,
+      "explanation": "On écrit l’unité."
+    },
+    {
+      "question": "Pour réduire les risques, les familles :",
+      "options": [
+        "pratiquent plusieurs activités",
+        "abandonnent la terre",
+        "ne cultivent qu’une plante",
+        "ferment les marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Agriculture, élevage, pêche, commerce."
+    }
+  ],
+  "fiche_memo": [
+    "Diéri, hivernage : mil, niébé, arachide, cultures sous pluie.",
+    "Walo, décrue : sorgho, maïs, patate douce semés en novembre.",
+    "Production = surface × rendement.",
+    "Élevage : troupeaux dans le walo après les récoltes, fumure des champs.",
+    "Pêche : fluviale dans le fleuve et le lac de Guiers ; maritime à Guet-Ndar.",
+    "Artisanat et commerce : cuir, tissage, bijoux, loumas."
+  ],
+  "lexique": [
+    {
+      "terme": "Culture de décrue",
+      "definition": "Culture faite sur la terre humide laissée par la crue."
+    },
+    {
+      "terme": "Culture sous pluie",
+      "definition": "Culture qui dépend de l’eau de la pluie."
+    },
+    {
+      "terme": "Rendement",
+      "definition": "Quantité récoltée sur un hectare."
+    },
+    {
+      "terme": "Hectare",
+      "definition": "Unité de surface valant 10 000 m²."
+    },
+    {
+      "terme": "Louma",
+      "definition": "Marché hebdomadaire de la vallée."
+    },
+    {
+      "terme": "Nasse",
+      "definition": "Piège en forme de panier pour attraper les poissons."
+    },
+    {
+      "terme": "Maraîchage",
+      "definition": "Culture de légumes dans des jardins."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une culture de décrue ?",
+      "back": "Une culture semée dans le walo après le retrait de la crue."
+    },
+    {
+      "tag": "Cultures",
+      "front": "Que cultive-t-on sur le diéri ?",
+      "back": "Mil, niébé et arachide sous la pluie."
+    },
+    {
+      "tag": "Calendrier",
+      "front": "Quand sème-t-on dans le walo ?",
+      "back": "En novembre, après la décrue."
+    },
+    {
+      "tag": "Pêche",
+      "front": "Où trouve-t-on les pêcheurs de mer de Saint-Louis ?",
+      "back": "À Guet-Ndar."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on une production ?",
+      "back": "Surface × rendement."
+    },
+    {
+      "tag": "Élevage",
+      "front": "Où vont les troupeaux après les récoltes ?",
+      "back": "Dans le walo, pour manger l’herbe et les tiges."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Décrire les cultures sous pluie du diéri et les cultures de décrue du walo, le calendrier agricole, l’élevage, la pêche fluviale et maritime, le maraîchage et l’artisanat, et calculer des rendements et des durées de culture.",
+  "schemas": [
+    {
+      "id": "6g-25-traditionnelles",
+      "titre": "Le calendrier des activités de la vallée",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du calendrier des activités traditionnelles de la vallée du Sénégal : cultures sous pluie sur le diéri en hivernage, cultures de décrue dans le walo après la crue, élevage, pêche fluviale et maritime (Guet-Ndar) et maraîchage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un calendrier rythmé par le fleuve</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Juillet à octobre</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">hivernage et crue</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mil et niébé sur le diéri</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le walo est sous l’eau</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pêche fluviale abondante</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Novembre à février</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">décrue : semis dans le walo</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sorgho, maïs, patate douce</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terre humide et limon</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">troupeaux dans le walo</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mars à juin</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récoltes de décrue</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison sèche et chaleur</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jardins, artisanat, commerce</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pêche en mer à Guet-Ndar</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cultures sous pluie : diéri</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dépendent de la pluie d’hivernage</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récolte incertaine si la pluie manque</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cultures de décrue : walo</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dépendent de la crue du fleuve</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récolte incertaine si la crue est faible</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les familles combinent plusieurs activités pour réduire les risques</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture, élevage, pêche, commerce : chaque saison a son travail</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Juillet à octobre : cultures sous pluie sur le diéri pendant que le walo est inondé."
+        },
+        {
+          "num": 2,
+          "label": "Novembre à février : semis de décrue dans le walo, sorgho, maïs, patate douce."
+        },
+        {
+          "num": 3,
+          "label": "Mars à juin : récoltes de décrue, jardins, artisanat, commerce et pêche en mer."
+        }
+      ]
+    }
+  ]
+}

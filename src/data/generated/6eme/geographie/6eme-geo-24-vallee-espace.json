@@ -1,0 +1,507 @@
+{
+  "id": "6eme-geo-24-vallee-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 24,
+  "titre_chapitre": "L’organisation de l’espace",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi les villages sont construits sur le diéri.",
+    "Citer les villes importantes de la vallée et leur rôle.",
+    "Présenter les axes de transport et la place du fleuve.",
+    "Décrire l’espace de la vallée à partir d’un schéma."
+  ],
+  "prerequis": [
+    "Connaître le walo, le diéri et la population de la vallée.",
+    "Savoir lire une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les villages anciens sont construits sur :",
+      "options": [
+        "le diéri",
+        "le fond du walo",
+        "la mer",
+        "le fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour éviter la crue."
+    },
+    {
+      "question": "L’ancienne capitale du Sénégal est :",
+      "options": [
+        "Saint-Louis",
+        "Matam",
+        "Podor",
+        "Bakel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est dans le delta."
+    },
+    {
+      "question": "La route qui longe la vallée est :",
+      "options": [
+        "la RN 2",
+        "l’autoroute Dakar–Mbour",
+        "la RN 6",
+        "la route de Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "De Saint-Louis vers l’est."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les villages et les terroirs",
+      "introduction": [
+        "Dans la vallée, l’espace est organisé par le fleuve et par ses crues. On ne construit pas n’importe où : chaque village, chaque champ et chaque route tient compte du niveau de l’eau."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des villages à l’abri de la crue",
+          "contenu": [
+            "Les villages traditionnels de la vallée sont construits sur le **diéri**, les terres hautes que la crue n’atteint jamais. Ils sont souvent situés au bord du walo, à quelques centaines de mètres des champs. Ils s’alignent le long du fleuve, séparés par des distances de quelques kilomètres. Quand une très forte crue menace, les habitants construisent des digues ou déplacent les maisons les plus exposées.",
+            "Le village est organisé autour de quelques lieux importants : la **mosquée**, la place où l’on se réunit, le puits ou le forage, l’école et le marché. Les concessions familiales sont entourées de murs de banco ou de ciment. Autour du village se trouvent les jardins, les champs du diéri et plus loin les champs du walo. Cet ensemble de terres exploitées par un village s’appelle son **terroir**."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les terroirs du walo et du diéri",
+          "contenu": [
+            "Chaque village possède un terroir divisé en plusieurs zones. Les **champs de case** sont près des maisons et reçoivent du fumier. Les **champs de diéri** sont cultivés en hivernage avec du mil. Les **champs de walo** sont cultivés après la crue. Les **berges** servent au jardinage et à la pêche, et la **steppe** plus loin sert de pâturage pour les troupeaux.",
+            "Aujourd’hui, avec les aménagements du fleuve, une partie des terres du walo est transformée en **périmètres irrigués**, de grandes parcelles planes entourées de canaux, où l’on cultive du riz. Ces périmètres changent le paysage : on voit des digues, des stations de pompage et des rizières à la place des champs de décrue."
+          ],
+          "tableau": {
+            "titre": "Les zones du terroir d’un village",
+            "headers": [
+              "Zone",
+              "Position",
+              "Utilisation"
+            ],
+            "rows": [
+              [
+                "Village et concessions",
+                "Diéri, terre haute",
+                "Habitat, mosquée, école, marché"
+              ],
+              [
+                "Champs de diéri",
+                "Autour du village",
+                "Mil, niébé, arachide (pluie)"
+              ],
+              [
+                "Champs de walo",
+                "Terre basse près du fleuve",
+                "Cultures de décrue, riz"
+              ],
+              [
+                "Berges et marigots",
+                "Bord de l’eau",
+                "Pêche, jardinage, abreuvement"
+              ],
+              [
+                "Steppe",
+                "Loin du fleuve",
+                "Pâturage, bois"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Un habitat qui change",
+          "contenu": [
+            "Autrefois, les villages étaient serrés, avec des maisons en banco aux toits de paille. Aujourd’hui, les maisons en ciment se multiplient, souvent financées par l’argent des émigrés. Certains villages s’étendent vers le fleuve, ce qui augmente les risques d’inondation en cas de forte crue. D’autres se rapprochent de la route pour être près des transports et des marchés.",
+            "L’électricité, l’eau courante et les téléphones sont arrivés dans beaucoup de villages, mais pas dans tous. Les petits villages éloignés de la route restent mal équipés : l’école et le poste de santé sont parfois à plusieurs kilomètres. Réduire ces écarts est un des objectifs de l’aménagement du territoire."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-24-espace"
+      ]
+    },
+    {
+      "titre": "Les villes et les routes",
+      "introduction": [
+        "Les villes de la vallée ont toutes une histoire liée au fleuve. Elles se sont installées là où l’on pouvait commercer, traverser, ou cultiver de grandes surfaces."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Saint-Louis, ville historique",
+          "contenu": [
+            "**Saint-Louis**, l’ancienne capitale du Sénégal, est construite sur une île du fleuve, entre le fleuve et la Langue de Barbarie, une étroite bande de sable qui la sépare de l’océan. Elle est reliée à la terre ferme par le **pont Faidherbe**. Son architecture coloniale lui a valu d’être classée au **patrimoine mondial de l’UNESCO**. Le quartier de **Guet-Ndar**, sur la Langue de Barbarie, est l’un des plus grands foyers de pêche du pays.",
+            "Saint-Louis est aujourd’hui une ville de services : la préfecture, des écoles, des hôpitaux et l’**Université Gaston Berger** y sont installés. Elle accueille aussi des touristes attirés par son histoire, son festival de jazz et le Parc national de la Langue de Barbarie, tout proche. Sa position à l’embouchure en fait la porte de la vallée."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Richard-Toll et les villes de l’intérieur",
+          "contenu": [
+            "**Richard-Toll**, dans le delta, est une ville agro-industrielle : la Compagnie sucrière sénégalaise (CSS) y cultive la canne à sucre et fabrique du sucre, ce qui en fait un grand employeur. À proximité se trouvent le lac de Guiers et la route qui mène vers Dakar. **Dagana** et **Podor** sont de petites villes commerciales, anciennes escales du fleuve, avec des marchés actifs et des rizeries.",
+            "Plus à l’est, **Matam** et sa voisine **Ourossogui** forment un important carrefour de la moyenne vallée, avec un grand marché. **Bakel**, dans la haute vallée, est une ville de commerce proche de la frontière du Mali, et **Kidira** est un poste frontière majeur sur la route du Mali. Ces villes sont des relais pour échanger les produits agricoles contre des biens venus d’ailleurs."
+          ],
+          "tableau": {
+            "titre": "Les villes de la vallée et leur fonction",
+            "headers": [
+              "Ville",
+              "Secteur",
+              "Fonction principale"
+            ],
+            "rows": [
+              [
+                "Saint-Louis",
+                "Delta",
+                "Services, université, pêche, tourisme"
+              ],
+              [
+                "Richard-Toll",
+                "Delta",
+                "Industrie du sucre, riz, commerce"
+              ],
+              [
+                "Dagana, Podor",
+                "Moyenne vallée",
+                "Commerce, riziculture, escales du fleuve"
+              ],
+              [
+                "Matam, Ourossogui",
+                "Moyenne vallée",
+                "Marché, services, carrefour"
+              ],
+              [
+                "Bakel, Kidira",
+                "Haute vallée",
+                "Commerce, frontière avec le Mali"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les axes de transport",
+          "contenu": [
+            "La **route nationale 2 (RN 2)** longe la vallée : elle part de Saint-Louis, passe par Richard-Toll, Dagana et Podor, puis rejoint Matam et Ourossogui et se prolonge vers Bakel et Kidira. Elle relie la vallée au reste du pays et à Dakar par la route de Louga. Elle est la colonne vertébrale de l’espace : les villages et les marchés se sont installés à sa proximité.",
+            "Le fleuve est aussi un axe de transport, plus léger : des pirogues et des bacs permettent de traverser vers la Mauritanie, comme à Rosso. Le transport par bateau, jadis très important, a beaucoup diminué à cause de la baisse du niveau en saison sèche, mais l’idée de relancer la navigation sur le fleuve revient régulièrement. Les routes sont aussi les premières victimes des crues : certaines sont coupées en septembre."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire un espace, cite toujours un lieu, sa position et sa fonction (par exemple Richard-Toll, delta, sucre). Ne confonds pas le terroir (terres exploitées par un village) avec le territoire d’une région, ni le site d’une ville (l’endroit où elle est construite) avec sa situation (sa position par rapport aux routes et aux villes voisines). Dans un calcul de temps, divise la distance par la vitesse.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un temps de trajet",
+              "enonce": "Un car roule de Saint-Louis à Richard-Toll à la vitesse moyenne de 70 km/h. La distance est de 105 km. Combien de temps dure le trajet ?",
+              "etapes": [
+                "On utilise : temps = distance $\\div$ vitesse.",
+                "$105 \\div 70 = 1{,}5$ heure, soit 1 h 30."
+              ],
+              "conclusion": "Le trajet dure 1 h 30 environ. Avec les arrêts et la circulation, il faut compter un peu plus."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Pourquoi sur le diéri ?",
+      "enonce": "Explique pourquoi les villages traditionnels de la vallée sont construits sur le diéri et pas dans le walo.",
+      "corrige_etapes": [
+        "Le walo est inondé pendant la crue, d’août à octobre : les maisons seraient noyées.",
+        "Le diéri est une terre haute que l’eau n’atteint pas : les habitants y vivent à l’abri, tout près des champs du walo."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Villes et fonctions",
+      "enonce": "Associe chaque ville à sa fonction : a) Saint-Louis ; b) Richard-Toll ; c) Bakel. Fonctions : 1) industrie du sucre ; 2) commerce près de la frontière du Mali ; 3) ancienne capitale, université et pêche.",
+      "corrige_etapes": [
+        "a) Saint-Louis : 3, ancienne capitale avec une université et un grand quartier de pêche (Guet-Ndar).",
+        "b) Richard-Toll : 1, la canne à sucre est transformée par la CSS.",
+        "c) Bakel : 2, ville de commerce dans la haute vallée, près du Mali."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "La RN 2",
+      "enonce": "Cite quatre villes traversées par la route nationale 2 en allant de Saint-Louis vers l’est.",
+      "corrige_etapes": [
+        "La RN 2 passe par Richard-Toll et Dagana.",
+        "Elle traverse ensuite Podor, puis la région de Matam et d’Ourossogui.",
+        "Elle se prolonge ensuite vers Bakel et Kidira."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Temps de trajet",
+      "enonce": "Un minibus part de Podor à 7 h et roule à 60 km/h jusqu’à Matam, distance de 240 km. 1) Quelle est la durée du trajet ? 2) À quelle heure arrive-t-il, sans arrêt ? 3) Pourquoi la durée réelle est-elle plus longue ?",
+      "corrige_etapes": [
+        "1) $240 \\div 60 = 4$ heures.",
+        "2) Il arrive à 11 h, puisque $7 + 4 = 11$.",
+        "3) Les arrêts, l’état de la route, les passages de villages et les coupures de crue rallongent le trajet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Décrire le terroir",
+      "enonce": "Fais la liste des cinq zones du terroir d’un village de la vallée, de la plus proche à la plus éloignée des maisons, et donne un usage pour chacune.",
+      "corrige_etapes": [
+        "Les concessions et jardins de case, près des maisons, pour l’habitat et les cultures fumées.",
+        "Les champs de diéri, autour du village, pour le mil et le niébé sous pluie.",
+        "Les champs de walo, près du fleuve, pour les cultures de décrue ou le riz.",
+        "Les berges et marigots, pour la pêche et l’abreuvement.",
+        "La steppe, plus loin, pour le pâturage des troupeaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’organisation de l’espace",
+      "enonce": "Sujet : a) Où construit-on les villages de la vallée et pourquoi ? b) Présente deux villes du fleuve et leur rôle. c) Cite un axe de transport et explique son importance. d) Donne un exemple de changement de l’espace.",
+      "corrige_etapes": [
+        "a) Sur le diéri, terre haute, pour être à l’abri de la crue, près des champs du walo.",
+        "b) Saint-Louis, ancienne capitale, ville de pêche, d’université et de tourisme ; Richard-Toll, ville de l’industrie du sucre et du riz.",
+        "c) La RN 2 longe la vallée et relie les villes et les villages à Saint-Louis et au reste du pays.",
+        "d) Les périmètres irrigués remplacent les champs de décrue du walo ; les maisons en ciment remplacent le banco."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les villages de la vallée sont construits sur :",
+      "options": [
+        "le diéri",
+        "le fond du fleuve",
+        "la mer",
+        "un glacier"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l’abri de la crue."
+    },
+    {
+      "question": "Un terroir est :",
+      "options": [
+        "l’ensemble des terres exploitées par un village",
+        "une ville",
+        "une route",
+        "un pays"
+      ],
+      "correctIndex": 0,
+      "explanation": "Champs, berges et steppe."
+    },
+    {
+      "question": "Saint-Louis est reliée à la terre par :",
+      "options": [
+        "le pont Faidherbe",
+        "un téléphérique",
+        "un tunnel",
+        "un avion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est bâtie sur une île."
+    },
+    {
+      "question": "Guet-Ndar est un quartier de :",
+      "options": [
+        "pêcheurs de Saint-Louis",
+        "cultivateurs de Bakel",
+        "éleveurs de Podor",
+        "mineurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur la Langue de Barbarie."
+    },
+    {
+      "question": "L’université de Saint-Louis s’appelle :",
+      "options": [
+        "Gaston Berger",
+        "Cheikh Anta Diop",
+        "Assane Seck",
+        "Amadou Hampâté Bâ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Située à Saint-Louis."
+    },
+    {
+      "question": "La CSS à Richard-Toll fabrique :",
+      "options": [
+        "du sucre",
+        "du ciment",
+        "des voitures",
+        "du papier"
+      ],
+      "correctIndex": 0,
+      "explanation": "À partir de canne à sucre."
+    },
+    {
+      "question": "Matam est jumelée avec :",
+      "options": [
+        "Ourossogui",
+        "Mbour",
+        "Thiès",
+        "Joal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles forment un carrefour."
+    },
+    {
+      "question": "Kidira est :",
+      "options": [
+        "un poste frontière avec le Mali",
+        "une île",
+        "un barrage",
+        "un lac"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la haute vallée."
+    },
+    {
+      "question": "La RN 2 :",
+      "options": [
+        "longe la vallée du fleuve",
+        "traverse l’océan",
+        "va à Ziguinchor",
+        "est un chemin de fer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saint-Louis vers Bakel."
+    },
+    {
+      "question": "Une ville classée à l’UNESCO dans la vallée est :",
+      "options": [
+        "Saint-Louis",
+        "Podor",
+        "Dagana",
+        "Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Patrimoine mondial."
+    },
+    {
+      "question": "Une rizière irriguée remplace :",
+      "options": [
+        "des champs de décrue",
+        "la mer",
+        "une montagne",
+        "une dune de sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le walo aménagé."
+    }
+  ],
+  "fiche_memo": [
+    "Villages sur le diéri, champs du walo à proximité : un village double.",
+    "Terroir : concessions, champs de diéri, champs de walo, berges, steppe.",
+    "Saint-Louis : île, pont Faidherbe, UNESCO, université, pêche à Guet-Ndar.",
+    "Richard-Toll : canne à sucre (CSS), riz, proche du lac de Guiers.",
+    "Matam, Ourossogui, Bakel, Kidira : villes de l’est et du commerce.",
+    "RN 2 : axe qui relie les villes de la vallée."
+  ],
+  "lexique": [
+    {
+      "terme": "Terroir",
+      "definition": "Ensemble des terres exploitées par un village."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Groupe de maisons habité par une famille."
+    },
+    {
+      "terme": "Périmètre irrigué",
+      "definition": "Parcelle aménagée pour être arrosée par des canaux."
+    },
+    {
+      "terme": "Site",
+      "definition": "Emplacement exact où une ville est construite."
+    },
+    {
+      "terme": "Situation",
+      "definition": "Position d’une ville par rapport aux autres lieux."
+    },
+    {
+      "terme": "Carrefour",
+      "definition": "Lieu où plusieurs routes se croisent."
+    },
+    {
+      "terme": "Patrimoine mondial",
+      "definition": "Lieu protégé par l’UNESCO pour sa valeur historique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Habitat",
+      "front": "Où construit-on les villages ?",
+      "back": "Sur le diéri, à l’abri de la crue."
+    },
+    {
+      "tag": "Ville",
+      "front": "Quelle ville a un pont Faidherbe ?",
+      "back": "Saint-Louis."
+    },
+    {
+      "tag": "Ville",
+      "front": "Quelle ville produit du sucre ?",
+      "back": "Richard-Toll."
+    },
+    {
+      "tag": "Route",
+      "front": "Quelle route longe la vallée ?",
+      "back": "La RN 2."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un terroir ?",
+      "back": "Les terres exploitées par un village."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on un temps de trajet ?",
+      "back": "Distance ÷ vitesse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Décrire l’habitat de la vallée (villages sur le diéri, champs dans le walo), présenter les villes du fleuve (Saint-Louis, Richard-Toll, Podor, Matam, Bakel), expliquer le rôle des routes et des ponts, et classer les villes selon leurs fonctions.",
+  "schemas": [
+    {
+      "id": "6g-24-espace",
+      "titre": "L’organisation de l’espace dans la vallée",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace dans la vallée du Sénégal : villages sur le diéri près des champs du walo, villes le long du fleuve (Saint-Louis, Richard-Toll, Podor, Matam, Bakel), route nationale 2 et ponts\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Villages, villes et routes de la vallée</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le village de la vallée</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sur le diéri, à l’abri de la crue</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">champs du walo en contrebas</text><text x=\"185\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mosquée, école, marché, puits</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">souvent un village double : diéri + walo</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les villes du fleuve</text><text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint-Louis : histoire, université, pêche</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Richard-Toll : sucre (CSS)</text><text x=\"535\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Podor, Dagana : commerce et riz</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Matam, Ourossogui, Bakel : l’est</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">La route nationale 2 (RN 2)</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">longe la vallée de Saint-Louis vers l’est</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relie les villes entre elles</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un axe de transport</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">route, pirogues et bateaux</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">passages vers la Mauritanie (Rosso)</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le fleuve organise l’espace : on bâtit à l’abri de la crue, près des champs, des marchés et de la route</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les villes sont des carrefours entre le fleuve, la route et l’océan</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les villages sont sur le diéri, avec les champs du walo en contrebas."
+        },
+        {
+          "num": 2,
+          "label": "Les villes jalonnent le fleuve : Saint-Louis, Richard-Toll, Podor, Matam, Bakel."
+        },
+        {
+          "num": 3,
+          "label": "La RN 2 relie ces villes et suit la vallée."
+        }
+      ]
+    }
+  ]
+}

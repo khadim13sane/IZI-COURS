@@ -1,0 +1,454 @@
+{
+  "id": "6eme-geo-21-vallee-situation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 21,
+  "titre_chapitre": "La situation de la vallée du fleuve Sénégal",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Situer la vallée du fleuve Sénégal par rapport à la Mauritanie et au reste du pays.",
+    "Nommer les trois secteurs de la vallée et leurs villes principales.",
+    "Raconter le trajet du fleuve depuis la Guinée jusqu’à l’océan Atlantique.",
+    "Calculer une distance réelle à partir d’une échelle de carte."
+  ],
+  "prerequis": [
+    "Savoir lire une carte du Sénégal.",
+    "Connaître le Ferlo et le Bassin arachidier."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le fleuve Sénégal sépare le Sénégal de :",
+      "options": [
+        "la Mauritanie",
+        "la Gambie",
+        "la Guinée-Bissau",
+        "le Cap-Vert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il forme la frontière nord du pays."
+    },
+    {
+      "question": "Le fleuve Sénégal se jette :",
+      "options": [
+        "dans l’océan Atlantique, à Saint-Louis",
+        "dans le lac Rose",
+        "dans le Sahara",
+        "dans le Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son embouchure est près de Saint-Louis."
+    },
+    {
+      "question": "Une ville de la haute vallée est :",
+      "options": [
+        "Bakel",
+        "Mbour",
+        "Ziguinchor",
+        "Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bakel est à l’est, près de la frontière du Mali."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Où se trouve la vallée du fleuve Sénégal ?",
+      "introduction": [
+        "Quand on regarde la carte du Sénégal, une longue bande bleue dessine la frontière nord du pays, puis tourne vers l’est. C’est le fleuve Sénégal. Autour de lui s’étend la vallée du fleuve, une région étroite et très habitée dans un pays où le climat est sec."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un fleuve qui sert de frontière",
+          "contenu": [
+            "Le **fleuve Sénégal** prend naissance dans le massif du **Fouta-Djalon**, en Guinée, où il pleut beaucoup. Il est formé par la rencontre de deux rivières, le **Bafing** et le **Bakoye**, qui se joignent au Mali. Ensuite il traverse l’ouest du Mali, reçoit la **Falémé** près de Bakel, puis il longe la **Mauritanie**. Au total, il mesure environ 1 700 km : c’est l’un des grands fleuves d’Afrique de l’Ouest.",
+            "Pour le Sénégal, le fleuve joue un rôle de **frontière naturelle**. La rive gauche est sénégalaise et la rive droite est mauritanienne. Le fleuve coule d’est en ouest, puis il se jette dans l’**océan Atlantique** près de Saint-Louis. Comme il vient d’une région très arrosée, il apporte de l’eau douce dans une zone sahélienne qui reçoit peu de pluie : c’est ce qui explique que la vallée soit comme un long ruban vert au milieu d’un pays sec."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Trois secteurs le long du fleuve",
+          "contenu": [
+            "Les géographes divisent la vallée en trois secteurs. La **haute vallée** va de Bakel à Matam : c’est la partie la plus à l’est, proche du Mali, où le fleuve est encaissé. La **moyenne vallée** va de Matam à Dagana : le fleuve y traverse de larges plaines inondables. Le **delta** va de Dagana à Saint-Louis : le terrain est très plat, le fleuve se divise en plusieurs bras et se rapproche de la mer.",
+            "Chaque secteur a ses villes. La haute vallée compte Bakel et Kidira. La moyenne vallée compte Matam (avec Ourossogui), Podor et Dagana. Dans le delta se trouvent Richard-Toll, Ross-Béthio et, à l’embouchure, **Saint-Louis**, l’ancienne capitale du Sénégal. Pour retenir l’ordre, rappelle-toi que l’on descend le fleuve d’est en ouest : Bakel, Matam, Podor, Dagana, Richard-Toll, Saint-Louis."
+          ],
+          "tableau": {
+            "titre": "Les trois secteurs de la vallée",
+            "headers": [
+              "Secteur",
+              "Limites",
+              "Villes principales"
+            ],
+            "rows": [
+              [
+                "Haute vallée",
+                "De Bakel à Matam",
+                "Bakel, Kidira"
+              ],
+              [
+                "Moyenne vallée",
+                "De Matam à Dagana",
+                "Matam, Ourossogui, Podor, Dagana"
+              ],
+              [
+                "Delta",
+                "De Dagana à Saint-Louis",
+                "Richard-Toll, Ross-Béthio, Saint-Louis"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Lire une carte et calculer une distance",
+          "contenu": [
+            "Pour décrire la situation d’un lieu, on utilise les **points cardinaux** et l’**échelle** de la carte. La vallée est au **nord** et à l’**est** du Sénégal. Elle est au nord du Ferlo, qui s’étend au sud du fleuve,. Elle est bordée à l’ouest par l’océan Atlantique.",
+            "L’échelle permet de passer de la carte à la réalité. Si l’échelle indique 1 cm pour 25 km, chaque centimètre mesuré sur la carte vaut 25 km sur le terrain. Pour trouver une distance réelle, on mesure avec la règle la distance sur la carte, puis on la multiplie par la valeur d’un centimètre. Cette méthode te servira pour comparer la longueur des trois secteurs."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la distance entre deux villes à partir de la carte",
+              "enonce": "Sur une carte à l’échelle 1 cm pour 25 km, la distance entre Podor et Dagana mesure 4,4 cm. Quelle est la distance réelle à vol d’oiseau ?",
+              "etapes": [
+                "On mesure la distance sur la carte : $4{,}4$ cm.",
+                "Un centimètre représente 25 km, donc on multiplie : $4{,}4 \\times 25 = 110$ km."
+              ],
+              "conclusion": "La distance réelle à vol d’oiseau est de 110 km. La distance par la route est un peu plus longue, car la route suit les courbes du fleuve."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-21-vallee"
+      ]
+    },
+    {
+      "titre": "Une région au bord de l’eau et du désert",
+      "introduction": [
+        "La vallée du fleuve Sénégal est un espace d’opposition : d’un côté l’eau du fleuve, de l’autre les terres sèches du Sahel. Cette position explique son histoire et son rôle dans le pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un ruban vert dans le Sahel",
+          "contenu": [
+            "La vallée se trouve dans la zone **sahélienne**. Il y pleut peu, entre 200 et 500 mm par an selon les endroits, et la saison sèche est longue. Pourtant, la présence du fleuve rend possible l’agriculture, la pêche et l’élevage tout au long de ses rives. C’est pourquoi la population se concentre près de l’eau, alors que la steppe voisine, comme le Ferlo, reste presque vide.",
+            "Au sud de la vallée commence le Ferlo, une zone d’élevage où les familles viennent parfois chercher de l’eau et du fourrage en saison sèche. Au nord, la Mauritanie est un pays où le désert est très proche. Le fleuve est donc une **ligne de vie** : sans lui, la bande de terre fertile n’existerait pas.",
+            "Cette position a aussi des conséquences pour les habitants. Les villages sont alignés le long de la rive, reliés par une route principale qui suit le fleuve. Les familles vivent de l’eau : elles cultivent les terres inondables, pêchent dans le fleuve et ses marigots, et font boire leurs animaux sur les berges. Quand la crue est faible ou que la sécheresse s’installe, c’est toute la région qui souffre. La situation de la vallée est donc à la fois un avantage, grâce à l’eau, et une fragilité, à cause du climat."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un axe d’histoire et d’échanges",
+          "contenu": [
+            "Depuis longtemps, le fleuve est une voie de circulation. Les bateaux remontaient le fleuve en hivernage, quand l’eau était haute, pour transporter la gomme arabique, les céréales et les marchandises entre l’océan et l’intérieur. **Saint-Louis**, fondée par les Français au XVIIe siècle sur une île à l’embouchure, est devenue un grand comptoir, puis la capitale du Sénégal jusqu’en 1958.",
+            "Aujourd’hui, le fleuve est aussi un enjeu de coopération entre pays. Le Sénégal, le Mali, la Mauritanie et la Guinée gèrent ensemble ses eaux au sein de l’**OMVS**, l’Organisation pour la mise en valeur du fleuve Sénégal. Étudier la vallée, c’est donc comprendre comment un fleuve relie des pays, des peuples et des activités."
+          ],
+          "attention": "Méthode et pièges fréquents : pour situer un lieu, donne toujours un point cardinal, un repère (fleuve, ville, frontière) et un voisin. Ne confonds pas haute vallée (à l’est, en amont) et delta (à l’ouest, en aval), ni la rive gauche (Sénégal) et la rive droite (Mauritanie). Dans un calcul d’échelle, multiplie la distance mesurée sur la carte par la valeur d’un centimètre."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois secteurs",
+      "enonce": "Cite, d’est en ouest, les trois secteurs de la vallée du fleuve Sénégal et une ville de chacun.",
+      "corrige_etapes": [
+        "La haute vallée va de Bakel à Matam : ville de Bakel.",
+        "La moyenne vallée va de Matam à Dagana : villes de Matam ou de Podor.",
+        "Le delta va de Dagana à Saint-Louis : villes de Richard-Toll ou de Saint-Louis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si chaque phrase est vraie ou fausse : a) Le fleuve Sénégal forme la frontière sud du pays. b) Il se jette dans l’océan Atlantique. c) Il prend sa source dans le Fouta-Djalon.",
+      "corrige_etapes": [
+        "a) Faux : il forme la frontière nord, avec la Mauritanie.",
+        "b) Vrai : l’embouchure est près de Saint-Louis.",
+        "c) Vrai : il naît dans le massif du Fouta-Djalon, en Guinée, où il pleut beaucoup."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Situer la vallée",
+      "enonce": "Complète : la vallée du fleuve Sénégal est située au … et à l’ … du Sénégal. Elle est au nord du … et elle est bordée à l’ouest par l’….",
+      "corrige_etapes": [
+        "Elle est située au nord et à l’est du Sénégal.",
+        "Elle est au nord du Ferlo.",
+        "Elle est bordée à l’ouest par l’océan Atlantique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer avec l’échelle",
+      "enonce": "Sur une carte, 1 cm représente 25 km. La distance entre Matam et Podor mesure 8 cm sur la carte. 1) Calcule la distance réelle. 2) Un camion roule à 50 km/h : combien de temps met-il à vol d’oiseau ? 3) Pourquoi le trajet par la route est-il plus long ?",
+      "corrige_etapes": [
+        "1) $8 \\times 25 = 200$ km à vol d’oiseau.",
+        "2) $200 \\div 50 = 4$ heures.",
+        "3) La route suit les courbes du fleuve et contourne les zones inondables : le trajet réel est donc plus long que la ligne droite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le trajet du fleuve",
+      "enonce": "Décris en trois phrases le trajet du fleuve Sénégal, de sa source à son embouchure, en citant deux pays et deux villes.",
+      "corrige_etapes": [
+        "Le fleuve naît dans le Fouta-Djalon, en Guinée, puis traverse l’ouest du Mali.",
+        "Il longe ensuite la Mauritanie, qui est sur sa rive droite, et le Sénégal, sur sa rive gauche, en passant par Bakel, Matam, Podor et Dagana.",
+        "Il se jette dans l’océan Atlantique à Saint-Louis, après le delta de Richard-Toll."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la situation de la vallée",
+      "enonce": "Sujet : a) Situe la vallée du fleuve Sénégal par rapport au reste du pays. b) Nomme ses trois secteurs. c) Explique pourquoi la population se concentre le long du fleuve. d) Cite un rôle historique de Saint-Louis.",
+      "corrige_etapes": [
+        "a) La vallée se trouve au nord et à l’est du Sénégal, le long de la frontière avec la Mauritanie.",
+        "b) Les trois secteurs sont la haute vallée (Bakel–Matam), la moyenne vallée (Matam–Dagana) et le delta (Dagana–Saint-Louis).",
+        "c) Le fleuve apporte de l’eau douce dans une zone sèche : on peut y cultiver, pêcher et élever des animaux, donc les habitants s’y installent.",
+        "d) Saint-Louis, fondée sur une île à l’embouchure, a été un grand comptoir et la capitale du Sénégal jusqu’en 1958."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le fleuve Sénégal prend sa source :",
+      "options": [
+        "dans le Fouta-Djalon",
+        "dans le désert du Sahara",
+        "au Cap-Vert",
+        "en Gambie"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Guinée, où il pleut beaucoup."
+    },
+    {
+      "question": "Il forme la frontière du Sénégal avec :",
+      "options": [
+        "la Mauritanie",
+        "la Guinée-Bissau",
+        "le Mali au sud",
+        "la Gambie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frontière nord."
+    },
+    {
+      "question": "Il se jette dans :",
+      "options": [
+        "l’océan Atlantique",
+        "la mer Rouge",
+        "le lac Rose",
+        "le Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Saint-Louis."
+    },
+    {
+      "question": "Sa longueur est d’environ :",
+      "options": [
+        "1 700 km",
+        "17 km",
+        "170 000 km",
+        "170 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un grand fleuve."
+    },
+    {
+      "question": "La haute vallée va de :",
+      "options": [
+        "Bakel à Matam",
+        "Dagana à Saint-Louis",
+        "Dakar à Thiès",
+        "Kolda à Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le secteur de l’est."
+    },
+    {
+      "question": "La moyenne vallée va de :",
+      "options": [
+        "Matam à Dagana",
+        "Bakel à Kidira",
+        "Saint-Louis à Louga",
+        "Podor à Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle comprend Podor."
+    },
+    {
+      "question": "Le delta se trouve :",
+      "options": [
+        "près de l’embouchure",
+        "près de la source",
+        "à Kédougou",
+        "au Mali"
+      ],
+      "correctIndex": 0,
+      "explanation": "De Dagana à Saint-Louis."
+    },
+    {
+      "question": "L’ancienne capitale du Sénégal est :",
+      "options": [
+        "Saint-Louis",
+        "Matam",
+        "Kaolack",
+        "Touba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capitale jusqu’en 1958."
+    },
+    {
+      "question": "Sur une carte au 1 cm pour 25 km, 4 cm représentent :",
+      "options": [
+        "100 km",
+        "29 km",
+        "6 km",
+        "25 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 25 = 100$ km."
+    },
+    {
+      "question": "L’OMVS gère :",
+      "options": [
+        "les eaux du fleuve Sénégal",
+        "les transports aériens",
+        "le football",
+        "les marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sénégal, Mali, Mauritanie et Guinée."
+    },
+    {
+      "question": "Le fleuve coule :",
+      "options": [
+        "d’est en ouest",
+        "du nord au sud",
+        "de l’ouest vers l’est",
+        "en cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "De Bakel vers Saint-Louis."
+    }
+  ],
+  "fiche_memo": [
+    "Le fleuve Sénégal naît dans le Fouta-Djalon (Guinée) et mesure environ 1 700 km.",
+    "Il forme la frontière nord du Sénégal avec la Mauritanie.",
+    "Trois secteurs d’est en ouest : haute vallée, moyenne vallée, delta.",
+    "Villes : Bakel, Matam, Podor, Dagana, Richard-Toll, Saint-Louis.",
+    "Il se jette dans l’océan Atlantique à Saint-Louis.",
+    "Distance réelle = distance sur la carte × valeur d’un centimètre."
+  ],
+  "lexique": [
+    {
+      "terme": "Fleuve",
+      "definition": "Grand cours d’eau qui se jette dans la mer."
+    },
+    {
+      "terme": "Delta",
+      "definition": "Embouchure où le fleuve se divise en plusieurs bras."
+    },
+    {
+      "terme": "Embouchure",
+      "definition": "Endroit où un fleuve se jette dans la mer."
+    },
+    {
+      "terme": "Frontière",
+      "definition": "Ligne qui sépare deux pays."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une distance sur la carte et la distance réelle."
+    },
+    {
+      "terme": "Rive",
+      "definition": "Bord d’un fleuve ; on distingue rive gauche et rive droite."
+    },
+    {
+      "terme": "OMVS",
+      "definition": "Organisation pour la mise en valeur du fleuve Sénégal."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où naît le fleuve Sénégal ?",
+      "back": "Dans le Fouta-Djalon, en Guinée."
+    },
+    {
+      "tag": "Frontière",
+      "front": "Quel pays est de l’autre côté du fleuve ?",
+      "back": "La Mauritanie."
+    },
+    {
+      "tag": "Secteurs",
+      "front": "Quels sont les trois secteurs de la vallée ?",
+      "back": "Haute vallée, moyenne vallée, delta."
+    },
+    {
+      "tag": "Ville",
+      "front": "Où le fleuve se jette-t-il dans la mer ?",
+      "back": "À Saint-Louis, dans l’océan Atlantique."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment trouve-t-on une distance réelle ?",
+      "back": "Distance sur la carte × valeur d’un centimètre."
+    },
+    {
+      "tag": "Sigle",
+      "front": "Que veut dire OMVS ?",
+      "back": "Organisation pour la mise en valeur du fleuve Sénégal."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Localiser la vallée du fleuve Sénégal au nord et à l’est du pays, suivre le cours du fleuve de sa source au Fouta-Djalon jusqu’à Saint-Louis, distinguer la haute vallée, la moyenne vallée et le delta, et lire une carte avec une échelle.",
+  "schemas": [
+    {
+      "id": "6g-21-vallee",
+      "titre": "La situation de la vallée du fleuve Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la situation de la vallée du fleuve Sénégal : de la source dans le Fouta-Djalon à l’embouchure à Saint-Louis, avec la haute vallée (Bakel à Matam), la moyenne vallée (Matam à Dagana) et le delta (Dagana à Saint-Louis), frontière avec la Mauritanie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le fleuve Sénégal, du Fouta-Djalon à Saint-Louis</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rive droite : MAURITANIE (le fleuve est la frontière nord du Sénégal)</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rive gauche : SÉNÉGAL</text>\n  <rect x=\"20\" y=\"108\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Haute vallée</text><text x=\"127\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Bakel à Matam</text><text x=\"127\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">région de l’est</text><text x=\"127\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bakel, Kidira (Falémé)</text><text x=\"127\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pays soninké</text>\n  <rect x=\"253\" y=\"108\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Moyenne vallée</text><text x=\"360\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Matam à Dagana</text><text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouta-Toro</text><text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Matam, Podor, Dagana</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pays toucouleur</text>\n  <rect x=\"486\" y=\"108\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Delta</text><text x=\"593\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Dagana à Saint-Louis</text><text x=\"593\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Richard-Toll, Ross-Béthio</text><text x=\"593\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrage de Diama</text><text x=\"593\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">embouchure dans l’Atlantique</text>\n  <line x1=\"170\" y1=\"252\" x2=\"191\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"191,244 205,252 191,260\" fill=\"#0F172A\"/><line x1=\"515\" y1=\"252\" x2=\"536\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"536,244 550,252 536,260\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le fleuve coule de l’est vers l’ouest</text>\n  <rect x=\"20\" y=\"274\" width=\"680\" height=\"42\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Longueur : environ 1 700 km depuis le Fouta-Djalon (Guinée) ; il traverse la Guinée, le Mali, puis longe la Mauritanie</text><text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sources : Bafing et Bakoye, qui se rejoignent au Mali ; la Falémé arrive près de Bakel</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le fleuve forme la frontière avec la Mauritanie et coule d’est en ouest."
+        },
+        {
+          "num": 2,
+          "label": "Trois secteurs : haute vallée, moyenne vallée et delta."
+        },
+        {
+          "num": 3,
+          "label": "Il naît dans le Fouta-Djalon et se jette dans l’Atlantique à Saint-Louis."
+        }
+      ]
+    }
+  ]
+}

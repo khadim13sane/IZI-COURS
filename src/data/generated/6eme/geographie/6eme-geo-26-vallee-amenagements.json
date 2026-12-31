@@ -1,0 +1,486 @@
+{
+  "id": "6eme-geo-26-vallee-amenagements",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 26,
+  "titre_chapitre": "Les aménagements modernes",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi on a construit des barrages sur le fleuve.",
+    "Distinguer les rôles de Diama et de Manantali.",
+    "Décrire un périmètre irrigué et ses cultures.",
+    "Calculer une production et un revenu d’une culture irriguée."
+  ],
+  "prerequis": [
+    "Connaître les cultures traditionnelles de la vallée.",
+    "Savoir calculer un rendement."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le barrage de Diama est situé :",
+      "options": [
+        "près de Saint-Louis",
+        "à Kédougou",
+        "à Mbour",
+        "à Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le delta."
+    },
+    {
+      "question": "L’irrigation est :",
+      "options": [
+        "l’apport d’eau aux cultures par canaux et pompes",
+        "une fête",
+        "une maladie",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle permet de cultiver en saison sèche."
+    },
+    {
+      "question": "L’OMVS réunit :",
+      "options": [
+        "plusieurs pays riverains du fleuve",
+        "des clubs de football",
+        "des écoles",
+        "des marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle gère le fleuve ensemble."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les grands barrages et l’OMVS",
+      "introduction": [
+        "Le fleuve Sénégal est capricieux : crue trop forte ou trop faible, eau salée qui remonte, saison sèche sans eau. Pour mieux utiliser son eau, les États riverains ont décidé de le maîtriser grâce à des barrages, dans les années 1970 et 1980."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’OMVS, une organisation commune",
+          "contenu": [
+            "Le fleuve traverse plusieurs pays : aucun ne peut décider seul de son usage. En 1972, le Sénégal, le Mali et la Mauritanie ont créé l’**OMVS**, l’Organisation pour la mise en valeur du fleuve Sénégal, que la Guinée a rejointe plus tard. Elle construit et gère les grands ouvrages et partage l’eau et l’électricité entre les pays.",
+            "Ses objectifs sont multiples : irriguer les terres pour produire plus de nourriture, produire de l’électricité, rendre le fleuve navigable toute l’année et protéger le milieu. Pour les atteindre, l’OMVS a fait construire deux barrages principaux, qui se complètent : Manantali en amont et Diama en aval."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les barrages de Diama et de Manantali",
+          "contenu": [
+            "Le barrage de **Manantali**, achevé à la fin des années 1980, est situé au Mali, sur le Bafing, un des cours d’eau qui forment le fleuve. Il retient l’eau de la crue dans un grand lac, puis la relâche pendant la saison sèche. Ainsi le fleuve garde un débit régulier toute l’année. Une centrale **hydroélectrique** y produit de l’électricité qui est partagée entre les pays de l’OMVS.",
+            "Le barrage de **Diama** est situé dans le delta, près de Saint-Louis. Il a été achevé en 1986. Il empêche l’**eau salée** de la mer de remonter dans le fleuve en saison sèche, et il garde une réserve d’**eau douce** en amont. Cette eau est utilisée pour l’irrigation et alimente le lac de Guiers, source d’eau potable pour Dakar. Un pont-barrage permet aussi de traverser le fleuve."
+          ],
+          "tableau": {
+            "titre": "Comparer Diama et Manantali",
+            "headers": [
+              "Barrage",
+              "Localisation",
+              "Rôles principaux"
+            ],
+            "rows": [
+              [
+                "Diama",
+                "Delta, près de Saint-Louis",
+                "Arrête l’eau salée, garde l’eau douce, alimente le lac de Guiers"
+              ],
+              [
+                "Manantali",
+                "Mali, sur le Bafing",
+                "Stocke l’eau, régularise le débit, produit de l’électricité"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Ce que les barrages ont changé",
+          "contenu": [
+            "Avant les barrages, le fleuve avait un régime naturel : une grande crue en saison des pluies, un niveau très bas en saison sèche, et l’eau salée qui remontait loin dans le delta. Désormais, le débit est **régulé** : on lâche de l’eau en saison sèche et on garde l’eau douce dans le delta. L’eau est disponible presque toute l’année, ce qui est une révolution pour l’agriculture.",
+            "En revanche, la crue naturelle a diminué : le walo est moins inondé et les cultures de décrue ont reculé dans certaines zones. Les habitants ont dû s’adapter en passant à l’irrigation. On peut résumer la situation ainsi : les barrages ont donné plus d’eau et plus de régularité, mais ils ont transformé la façon de vivre et de cultiver."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-26-amenagements"
+      ]
+    },
+    {
+      "titre": "L’agriculture irriguée",
+      "introduction": [
+        "Grâce à l’eau maîtrisée, la vallée est devenue la première région de production de riz du Sénégal. Les terres sont aménagées en grandes parcelles arrosées par des canaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les périmètres irrigués et la riziculture",
+          "contenu": [
+            "Un **périmètre irrigué** est une parcelle plane, entourée de digues, où l’eau du fleuve arrive par un canal et est répartie dans les champs. L’eau est amenée par des **stations de pompage** fonctionnant au gasoil, à l’électricité ou, de plus en plus, à l’énergie solaire. La **SAED** (Société nationale d’aménagement et d’exploitation des terres du delta et de la vallée du fleuve Sénégal) aménage les terres, forme les paysans et les aide à vendre leur riz.",
+            "Le **riz** est la culture principale. Avec l’irrigation, on peut faire deux récoltes par an : l’une en hivernage, l’autre en saison sèche chaude. Les rendements sont élevés, de 5 à 7 tonnes par hectare. Une partie du riz est décortiquée dans des rizeries de la vallée et vendue dans tout le pays. Les paysans se regroupent en coopératives pour acheter les engrais et partager les machines."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la production annuelle d’un périmètre de riz",
+              "enonce": "Un groupement cultive 20 hectares de riz irrigué avec deux récoltes par an. Le rendement est de 6 tonnes par hectare et par récolte. Quelle est la production annuelle ?",
+              "etapes": [
+                "Production d’une récolte : $20 \\times 6 = 120$ tonnes.",
+                "Production annuelle : $120 \\times 2 = 240$ tonnes."
+              ],
+              "conclusion": "Le groupement produit 240 tonnes de riz paddy par an. Sans irrigation, avec une seule récolte de décrue plus faible, la production serait très inférieure."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Sucre, tomate et autres cultures",
+          "contenu": [
+            "Autour de Richard-Toll, la **Compagnie sucrière sénégalaise** (CSS) cultive de très grandes plantations de **canne à sucre**, irriguées avec l’eau du lac de Guiers. La canne est transformée dans une usine proche, qui fournit du sucre à tout le pays et donne du travail à des milliers de salariés. C’est la plus grande entreprise agro-industrielle de la vallée.",
+            "La vallée cultive aussi de la **tomate industrielle**, transformée en concentré, ainsi que de l’oignon, de la patate douce, du maïs et des fruits. Des fermes de légumes d’exportation, comme le haricot vert, se sont installées dans le delta. Ces productions créent des emplois et rapportent des devises, mais elles demandent de l’eau, de l’engrais et un bon accès aux marchés."
+          ],
+          "tableau": {
+            "titre": "Les productions irriguées de la vallée",
+            "headers": [
+              "Production",
+              "Où ?",
+              "Débouchés"
+            ],
+            "rows": [
+              [
+                "Riz",
+                "Delta, Podor, Matam",
+                "Rizeries, marchés du pays"
+              ],
+              [
+                "Canne à sucre",
+                "Richard-Toll (CSS)",
+                "Usine de sucre, vente nationale"
+              ],
+              [
+                "Tomate industrielle",
+                "Delta et moyenne vallée",
+                "Usines de concentré"
+              ],
+              [
+                "Légumes (oignon, haricot vert)",
+                "Delta",
+                "Marchés et exportation"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Gains et conditions de réussite",
+          "contenu": [
+            "Les aménagements ont augmenté la production, créé des emplois et amélioré les revenus de nombreuses familles. La vallée fournit une grande partie du riz produit au Sénégal et réduit un peu les importations. Elle a aussi permis à des jeunes de rester au village en travaillant dans les périmètres, les rizeries et les services.",
+            "Pour que cela dure, plusieurs conditions sont nécessaires : un entretien régulier des canaux et des pompes, un accès au crédit pour acheter les engrais, des moyens de stockage, des routes pour transporter les récoltes et des prix de vente équitables. L’État, la SAED, les coopératives et les paysans doivent travailler ensemble."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas Diama (delta, anti-sel, eau douce) et Manantali (Mali, électricité, régularisation). Rappelle-toi qu’un barrage régularise le fleuve mais ne supprime pas toute la crue. Dans un calcul de production irriguée, multiplie la surface par le rendement puis par le nombre de récoltes par an. Pour parler d’un aménagement, donne toujours son rôle, son lieu et un avantage."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Diama ou Manantali",
+      "enonce": "Pour chaque rôle, dis s’il s’agit de Diama ou de Manantali : a) arrêter l’eau salée ; b) produire de l’électricité ; c) alimenter le lac de Guiers ; d) régulariser le débit en saison sèche.",
+      "corrige_etapes": [
+        "a) Diama : il bloque la remontée de l’eau de mer.",
+        "b) Manantali : sa centrale hydroélectrique produit l’énergie.",
+        "c) Diama : il garde l’eau douce qui alimente le lac de Guiers.",
+        "d) Manantali : il relâche l’eau stockée pendant la crue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Qu’est-ce que l’OMVS ?",
+      "enonce": "Explique en deux phrases ce qu’est l’OMVS et pourquoi elle est utile.",
+      "corrige_etapes": [
+        "L’OMVS est l’Organisation pour la mise en valeur du fleuve Sénégal, créée par le Sénégal, le Mali et la Mauritanie, rejointe ensuite par la Guinée.",
+        "Elle gère ensemble les barrages et l’eau du fleuve, qui traverse plusieurs pays, pour irriguer, produire de l’électricité et partager les ressources."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les cultures irriguées",
+      "enonce": "Cite trois cultures irriguées de la vallée et une ville ou une zone pour chacune.",
+      "corrige_etapes": [
+        "Le riz, dans le delta, à Podor et à Matam.",
+        "La canne à sucre, à Richard-Toll avec la CSS.",
+        "La tomate industrielle, dans le delta et la moyenne vallée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Production irriguée",
+      "enonce": "Une coopérative cultive 35 hectares de riz irrigué, avec 2 récoltes par an et un rendement de 5,5 tonnes par hectare et par récolte. 1) Calcule la production d’une récolte. 2) Calcule la production annuelle. 3) Si le kilo se vend 220 FCFA, quel est le revenu annuel ?",
+      "corrige_etapes": [
+        "1) $35 \\times 5{,}5 = 192{,}5$ tonnes.",
+        "2) $192{,}5 \\times 2 = 385$ tonnes par an.",
+        "3) 385 tonnes valent $385\\,000$ kg ; $385\\,000 \\times 220 = 84\\,700\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Avant et après",
+      "enonce": "Compare la culture du riz avant et après les barrages en une phrase pour l’eau, une pour le nombre de récoltes et une pour le rendement.",
+      "corrige_etapes": [
+        "Avant, le paysan dépendait de la crue ; après, l’eau est disponible presque toute l’année grâce aux barrages et aux canaux.",
+        "Avant, il y avait une seule récolte au mieux ; après, on peut faire deux récoltes par an.",
+        "Avant, les rendements étaient faibles et incertains ; après, ils atteignent plusieurs tonnes par hectare."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les aménagements modernes",
+      "enonce": "Sujet : a) Qu’est-ce que l’OMVS ? b) Présente les rôles de Diama et de Manantali. c) Décris un périmètre irrigué. d) Cite deux avantages et une condition de réussite des aménagements.",
+      "corrige_etapes": [
+        "a) L’OMVS est l’organisation de gestion commune du fleuve par le Sénégal, le Mali, la Mauritanie et la Guinée.",
+        "b) Diama, près de Saint-Louis, arrête l’eau salée et garde l’eau douce ; Manantali, au Mali, régularise le débit et produit de l’électricité.",
+        "c) Un périmètre irrigué est une parcelle plane entourée de digues, arrosée par des canaux et des pompes, où l’on cultive surtout le riz.",
+        "d) Avantages : plus de récoltes et plus d’emplois. Condition : entretenir les canaux et les pompes, avoir du crédit et des routes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L’OMVS a été créée en :",
+      "options": [
+        "1972",
+        "1300",
+        "2300",
+        "1999"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par le Sénégal, le Mali et la Mauritanie."
+    },
+    {
+      "question": "Manantali se trouve :",
+      "options": [
+        "au Mali",
+        "à Saint-Louis",
+        "à Dakar",
+        "en Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur le Bafing."
+    },
+    {
+      "question": "Diama est un barrage :",
+      "options": [
+        "anti-sel",
+        "à pétrole",
+        "volcanique",
+        "souterrain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il arrête l’eau de mer."
+    },
+    {
+      "question": "Manantali produit :",
+      "options": [
+        "de l’électricité",
+        "du sucre",
+        "du sel",
+        "du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hydroélectricité."
+    },
+    {
+      "question": "La SAED :",
+      "options": [
+        "aménage les terres irriguées",
+        "organise le football",
+        "construit des avions",
+        "gère des écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle encadre les paysans."
+    },
+    {
+      "question": "Un périmètre irrigué est :",
+      "options": [
+        "une parcelle arrosée par des canaux",
+        "un désert",
+        "une mer",
+        "un volcan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souvent entourée de digues."
+    },
+    {
+      "question": "Grâce à l’irrigation, on peut faire :",
+      "options": [
+        "deux récoltes de riz par an",
+        "zéro récolte",
+        "une récolte tous les 10 ans",
+        "aucune culture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hivernage et saison sèche chaude."
+    },
+    {
+      "question": "La CSS est installée à :",
+      "options": [
+        "Richard-Toll",
+        "Ziguinchor",
+        "Touba",
+        "Kolda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle fabrique du sucre."
+    },
+    {
+      "question": "La tomate industrielle est transformée en :",
+      "options": [
+        "concentré",
+        "béton",
+        "ciment",
+        "papier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans des usines."
+    },
+    {
+      "question": "Le lac de Guiers est alimenté par :",
+      "options": [
+        "le fleuve et le barrage de Diama",
+        "la mer directement",
+        "la neige",
+        "le Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eau douce."
+    },
+    {
+      "question": "Rendement 6 t/ha sur 10 ha donne :",
+      "options": [
+        "60 tonnes",
+        "16 tonnes",
+        "0,6 tonne",
+        "600 tonnes"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 \\times 6 = 60$."
+    }
+  ],
+  "fiche_memo": [
+    "OMVS : Sénégal, Mali, Mauritanie, Guinée gèrent ensemble le fleuve.",
+    "Manantali (Mali) : stockage, débit régulier, électricité.",
+    "Diama (delta) : barrage anti-sel, réserve d’eau douce, lac de Guiers.",
+    "SAED : aménage les terres et encadre les paysans.",
+    "Riz : deux récoltes par an, 5 à 7 t/ha.",
+    "Autres cultures : canne à sucre (CSS Richard-Toll), tomate, légumes."
+  ],
+  "lexique": [
+    {
+      "terme": "OMVS",
+      "definition": "Organisation pour la mise en valeur du fleuve Sénégal."
+    },
+    {
+      "terme": "Barrage",
+      "definition": "Ouvrage qui retient l’eau d’un cours d’eau."
+    },
+    {
+      "terme": "Irrigation",
+      "definition": "Apport d’eau aux cultures par canaux ou pompes."
+    },
+    {
+      "terme": "Périmètre irrigué",
+      "definition": "Parcelle aménagée pour être arrosée."
+    },
+    {
+      "terme": "Hydroélectricité",
+      "definition": "Électricité produite par la force de l’eau."
+    },
+    {
+      "terme": "SAED",
+      "definition": "Société d’aménagement des terres du fleuve Sénégal."
+    },
+    {
+      "terme": "Agro-industrie",
+      "definition": "Industrie qui transforme des produits agricoles."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Sigle",
+      "front": "Que veut dire OMVS ?",
+      "back": "Organisation pour la mise en valeur du fleuve Sénégal."
+    },
+    {
+      "tag": "Barrage",
+      "front": "À quoi sert Diama ?",
+      "back": "À arrêter l’eau salée et à garder l’eau douce."
+    },
+    {
+      "tag": "Barrage",
+      "front": "À quoi sert Manantali ?",
+      "back": "À stocker l’eau, régulariser le débit et produire de l’électricité."
+    },
+    {
+      "tag": "Culture",
+      "front": "Quelle est la principale culture irriguée ?",
+      "back": "Le riz."
+    },
+    {
+      "tag": "Ville",
+      "front": "Où est produite la canne à sucre ?",
+      "back": "À Richard-Toll, par la CSS."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Production annuelle irriguée ?",
+      "back": "Surface × rendement × nombre de récoltes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Présenter l’OMVS et les barrages de Diama et de Manantali, expliquer l’irrigation et les périmètres aménagés (riz, tomate, canne à sucre), et calculer une production irriguée, un coût et des gains en eau et en récolte.",
+  "schemas": [
+    {
+      "id": "6g-26-amenagements",
+      "titre": "Les barrages et l’agriculture irriguée de la vallée",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des aménagements modernes de la vallée du Sénégal : OMVS, barrage de Diama près de Saint-Louis (anti-sel, réserve d’eau douce), barrage de Manantali au Mali (régularisation et électricité), périmètres irrigués (riz, tomate, canne à sucre)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Maîtriser l’eau du fleuve</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Manantali (Mali)</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrage en amont</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">stocke l’eau de la crue</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">produit de l’électricité</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">régularise le débit</text>\n  <line x1=\"240\" y1=\"100\" x2=\"244\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,92 258,100 244,108\" fill=\"#0F172A\"/>\n  <rect x=\"262\" y=\"40\" width=\"200\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"362\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les cultures irriguées</text><text x=\"362\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">riz : deux récoltes par an</text><text x=\"362\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tomate industrielle</text><text x=\"362\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">canne à sucre (CSS)</text><text x=\"362\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">SAED : encadre les paysans</text>\n  <line x1=\"467\" y1=\"100\" x2=\"471\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"471,92 485,100 471,108\" fill=\"#0F172A\"/>\n  <rect x=\"489\" y=\"40\" width=\"211\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"594\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Diama (delta)</text><text x=\"594\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">barrage près de Saint-Louis</text><text x=\"594\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bloque l’eau salée de la mer</text><text x=\"594\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">garde l’eau douce en amont</text><text x=\"594\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">alimente le lac de Guiers</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’OMVS</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénégal, Mali, Mauritanie, Guinée</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gèrent ensemble l’eau et les barrages</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les gains</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de riz, de sucre, de légumes</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau douce toute l’année, emplois</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Les barrages ont changé le régime du fleuve : la crue naturelle est remplacée par une eau régulée</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’irrigation permet de cultiver même en saison sèche</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Manantali, au Mali, stocke l’eau et produit de l’électricité."
+        },
+        {
+          "num": 2,
+          "label": "Les périmètres irrigués produisent du riz, de la tomate et de la canne à sucre."
+        },
+        {
+          "num": 3,
+          "label": "Diama, près de Saint-Louis, bloque l’eau salée et garde l’eau douce."
+        }
+      ]
+    }
+  ]
+}

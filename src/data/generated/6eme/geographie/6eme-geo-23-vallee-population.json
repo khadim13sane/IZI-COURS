@@ -1,0 +1,480 @@
+{
+  "id": "6eme-geo-23-vallee-population",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 23,
+  "titre_chapitre": "La population",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi la population se concentre près du fleuve.",
+    "Citer les peuples de la vallée et leur zone.",
+    "Expliquer les causes de l’émigration et ses effets.",
+    "Calculer une densité de population."
+  ],
+  "prerequis": [
+    "Connaître les conditions physiques de la vallée.",
+    "Savoir faire des divisions."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La population de la vallée vit surtout :",
+      "options": [
+        "le long du fleuve",
+        "au milieu du désert",
+        "en mer",
+        "sur les montagnes"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau attire les habitants."
+    },
+    {
+      "question": "Les Soninkés vivent surtout près de :",
+      "options": [
+        "Bakel",
+        "Ziguinchor",
+        "Mbour",
+        "Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la haute vallée."
+    },
+    {
+      "question": "La diaspora est :",
+      "options": [
+        "l’ensemble des émigrés qui vivent à l’étranger",
+        "un fleuve",
+        "une fête",
+        "une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle aide les villages d’origine."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une population concentrée au bord du fleuve",
+      "introduction": [
+        "Dans un pays où le Nord est très sec, la vallée du fleuve Sénégal est une des régions les plus vivantes. Les habitants y sont nombreux, de plusieurs peuples, et beaucoup d’entre eux partent travailler loin de chez eux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un peuplement en ruban",
+          "contenu": [
+            "La population de la vallée est répartie en **ruban** : les villages s’alignent le long du fleuve, sur les terres hautes proches des champs du walo, et autour du lac de Guiers. Plus on s’éloigne du fleuve, moins il y a d’habitants, car l’eau devient rare. Cette organisation en bande étroite est l’inverse de celle du Ferlo, où la population est dispersée sur un très grand espace.",
+            "La **densité de population** est le nombre d’habitants par kilomètre carré. Dans la vallée, elle est plus forte que dans le Ferlo, mais elle reste bien plus faible que dans la région de Dakar. Certaines zones très proches du fleuve, comme les alentours de Saint-Louis, de Richard-Toll ou de Matam, sont beaucoup plus peuplées que les zones de steppe voisines."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité de population",
+              "enonce": "Un département de la vallée a 360 000 habitants pour une superficie de 4 000 km². Quelle est sa densité ?",
+              "etapes": [
+                "La formule est : densité = nombre d’habitants $\\div$ superficie.",
+                "On calcule : $360\\,000 \\div 4\\,000 = 90$."
+              ],
+              "conclusion": "La densité est de 90 habitants par km². C’est une valeur moyenne : le long du fleuve la densité est bien plus forte, et dans la steppe elle est plus faible."
+            }
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des peuples de la vallée",
+          "contenu": [
+            "Plusieurs peuples vivent dans la vallée. Les **Toucouleurs**, ou **Halpulaar** (ceux qui parlent le pulaar), forment la majorité dans la moyenne vallée, une région appelée **Fouta-Toro**. Les **Wolofs** vivent surtout dans le delta et dans l’ouest, l’ancien pays du Walo. Les **Soninkés** sont nombreux dans la haute vallée, autour de Bakel. On trouve aussi des **Peuls**, qui élèvent les troupeaux, et des **Maures**, présents dans le nord et dans les villes comme Saint-Louis.",
+            "Ces peuples partagent le même fleuve et se connaissent depuis très longtemps. Ils échangent des produits, se marient entre eux et se retrouvent aux grands marchés. Beaucoup de familles pratiquent à la fois plusieurs langues : le pulaar, le wolof, le soninké et le français. La religion principale est l’islam, installé très tôt dans le Fouta-Toro, ce qui a donné à la région une longue tradition d’écoles coraniques et de savants."
+          ],
+          "tableau": {
+            "titre": "Les peuples de la vallée",
+            "headers": [
+              "Peuple",
+              "Zone principale",
+              "Langue"
+            ],
+            "rows": [
+              [
+                "Toucouleurs (Halpulaar)",
+                "Moyenne vallée (Fouta-Toro)",
+                "Pulaar"
+              ],
+              [
+                "Wolofs",
+                "Delta et ouest (Walo)",
+                "Wolof"
+              ],
+              [
+                "Soninkés",
+                "Haute vallée (Bakel)",
+                "Soninké"
+              ],
+              [
+                "Peuls",
+                "Toute la vallée et le Ferlo",
+                "Pulaar"
+              ],
+              [
+                "Maures",
+                "Nord et grandes villes",
+                "Hassaniya"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les modes de vie",
+          "contenu": [
+            "Les habitants vivent surtout de l’**agriculture**, de l’**élevage** et de la **pêche**, mais aussi du commerce et des métiers. Les maisons sont des concessions familiales construites en briques de terre (banco) ou, de plus en plus, en ciment. La famille est grande et solidaire : plusieurs générations vivent dans la même concession et se partagent les récoltes et les dépenses.",
+            "Dans les villages, les femmes jouent un rôle important : elles cultivent des potagers, vendent des produits au marché, transforment le poisson et fabriquent de l’artisanat. Les fêtes, les mariages et les cérémonies religieuses rassemblent tout le village et renforcent les liens entre les familles. Malgré le travail de la terre, beaucoup de jeunes cherchent un emploi ailleurs."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-23-population"
+      ]
+    },
+    {
+      "titre": "L’émigration, une longue histoire",
+      "introduction": [
+        "La vallée du fleuve Sénégal est l’une des régions les plus marquées par l’émigration en Afrique de l’Ouest. Partir pour travailler ailleurs fait partie de l’histoire de beaucoup de familles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Pourquoi partir ?",
+          "contenu": [
+            "La première cause est le **manque de revenus**. Les terres sont limitées, les crues et les pluies sont irrégulières, et une mauvaise année peut ruiner une famille. Après les sécheresses des années 1970 et 1980, de nombreux jeunes hommes sont partis vers Dakar, vers d’autres pays d’Afrique (Côte d’Ivoire, Gabon, Congo), puis vers l’Europe, surtout la France, et vers d’autres continents.",
+            "D’autres causes s’ajoutent : le désir de gagner de l’argent pour construire une maison, payer un mariage ou aider ses parents, la recherche d’études ou d’un emploi qualifié, et l’exemple des voisins déjà partis. Les départs concernent surtout des hommes jeunes, mais de plus en plus de femmes émigrent aussi."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le rôle de la diaspora",
+          "contenu": [
+            "Les **émigrés** envoient régulièrement de l’argent à leur famille, par mobile money ou par des services de transfert. Cet argent paie la nourriture, les médicaments, l’école des enfants et les fêtes. Il finance aussi des projets collectifs : les émigrés d’un même village se regroupent en **associations de ressortissants** et construisent ensemble une école, une mosquée, un poste de santé, un forage ou une route.",
+            "Grâce à ces envois, de nombreux villages de la vallée ont des équipements qu’ils n’auraient pas pu financer seuls. Des immeubles et des maisons modernes apparaissent à Matam, à Bakel ou à Ourossogui. Pour l’ensemble du Sénégal, l’argent de la diaspora représente une part importante des revenus venant de l’extérieur."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le montant d’un transfert annuel",
+              "enonce": "Un émigré envoie 75 000 FCFA par mois à sa famille restée à Matam. Combien envoie-t-il en un an ? Quelle part représente l’école de ses 3 enfants si elle coûte 270 000 FCFA par an ?",
+              "etapes": [
+                "Montant annuel : $75\\,000 \\times 12 = 900\\,000$ FCFA.",
+                "Part de l’école : $\\dfrac{270\\,000}{900\\,000} = 0{,}3$, soit 30 %."
+              ],
+              "conclusion": "Il envoie 900 000 FCFA par an, dont 30 % servent à payer l’école des enfants, le reste couvrant la nourriture et les soins."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Avantages et limites de l’émigration",
+          "contenu": [
+            "L’émigration apporte des **avantages** : des revenus, des équipements, de nouvelles idées et des contacts à l’étranger. Mais elle a aussi des **limites**. Les villages perdent leurs jeunes actifs, et les travaux des champs reposent sur les femmes et les anciens. Certaines familles deviennent dépendantes de l’argent envoyé et investissent peu dans l’agriculture. Les départs en pirogue ou par des routes dangereuses ont aussi causé de nombreux drames.",
+            "Pour que l’émigration profite durablement à la vallée, il faut offrir des emplois sur place : c’est l’un des buts des aménagements du fleuve, qui créent des emplois dans l’agriculture irriguée, dans les usines et dans les services. Une partie des émigrés revient d’ailleurs investir dans leur région d’origine."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas émigration (partir d’un lieu) et immigration (arriver dans un lieu), ni densité (habitants par km²) et effectif (nombre total d’habitants). Pour parler d’un peuple, donne toujours son nom, sa zone et sa langue. Dans un calcul de densité, écris l’unité : habitants par km²."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les peuples",
+      "enonce": "Associe chaque peuple à sa zone : a) Toucouleurs ; b) Soninkés ; c) Wolofs. Zones : 1) delta et ouest ; 2) moyenne vallée (Fouta-Toro) ; 3) haute vallée autour de Bakel.",
+      "corrige_etapes": [
+        "a) Toucouleurs : 2, la moyenne vallée ou Fouta-Toro.",
+        "b) Soninkés : 3, la haute vallée autour de Bakel.",
+        "c) Wolofs : 1, le delta et l’ouest, ancien pays du Walo."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pourquoi le long du fleuve ?",
+      "enonce": "Explique en deux phrases pourquoi la population de la vallée vit surtout le long du fleuve.",
+      "corrige_etapes": [
+        "Le fleuve apporte l’eau douce, ce qui permet de cultiver, de pêcher et d’élever des animaux.",
+        "Loin du fleuve, la steppe est sèche et les habitants sont beaucoup moins nombreux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Émigration ou immigration",
+      "enonce": "Dis s’il s’agit d’émigration ou d’immigration : a) un jeune de Bakel part travailler en France ; b) un travailleur arrive à Saint-Louis depuis la Mauritanie ; c) un Sénégalais quitte Matam pour Dakar.",
+      "corrige_etapes": [
+        "a) Émigration : il quitte son pays d’origine pour un autre.",
+        "b) Immigration : il arrive dans le pays.",
+        "c) Migration interne : il quitte la vallée pour une autre région du pays, ce qu’on appelle l’exode rural."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Densité de population",
+      "enonce": "Un département compte 240 000 habitants sur 6 000 km². Un autre compte 90 000 habitants sur 15 000 km². 1) Calcule la densité de chacun. 2) Lequel est le plus peuplé ? 3) Lequel est sans doute dans la steppe ?",
+      "corrige_etapes": [
+        "1) Premier département : $240\\,000 \\div 6\\,000 = 40$ hab./km². Second : $90\\,000 \\div 15\\,000 = 6$ hab./km².",
+        "2) Le premier est le plus peuplé : 40 contre 6 habitants par km².",
+        "3) Le second, de faible densité, est sans doute dans la steppe, loin du fleuve ; le premier est proche de l’eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les envois de la diaspora",
+      "enonce": "Une association de ressortissants collecte 150 000 FCFA par mois auprès de ses membres pour construire un poste de santé de 3 600 000 FCFA. 1) Combien de mois faut-il pour réunir la somme ? 2) Quels autres équipements ces associations peuvent-elles financer ?",
+      "corrige_etapes": [
+        "1) $3\\,600\\,000 \\div 150\\,000 = 24$ mois, soit 2 ans.",
+        "2) Elles financent aussi des écoles, des mosquées, des forages, des routes et des maternités."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la population de la vallée",
+      "enonce": "Sujet : a) Décris la répartition de la population dans la vallée. b) Cite trois peuples et leur zone. c) Explique deux causes de l’émigration. d) Montre un effet positif et une limite de l’émigration.",
+      "corrige_etapes": [
+        "a) La population est concentrée en ruban le long du fleuve et du lac de Guiers, car l’eau permet de vivre ; elle est rare dans la steppe.",
+        "b) Les Toucouleurs dans la moyenne vallée, les Wolofs dans le delta et l’ouest, les Soninkés autour de Bakel.",
+        "c) Le manque de revenus à cause des crues irrégulières et des sécheresses ; le désir de gagner de l’argent pour aider la famille et de trouver un emploi.",
+        "d) Effet positif : les envois d’argent financent écoles, mosquées et postes de santé. Limite : les villages perdent leurs jeunes actifs et dépendent de l’argent envoyé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La population de la vallée est surtout :",
+      "options": [
+        "alignée le long du fleuve",
+        "répartie sur la mer",
+        "concentrée au sommet des montagnes",
+        "absente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peuplement en ruban."
+    },
+    {
+      "question": "La densité se calcule :",
+      "options": [
+        "habitants ÷ superficie",
+        "superficie ÷ habitants",
+        "habitants × superficie",
+        "habitants − superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’exprime en hab./km²."
+    },
+    {
+      "question": "Les Toucouleurs sont aussi appelés :",
+      "options": [
+        "Halpulaar",
+        "Diolas",
+        "Sérères",
+        "Lébous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils parlent le pulaar."
+    },
+    {
+      "question": "Le Fouta-Toro est :",
+      "options": [
+        "la moyenne vallée",
+        "la Casamance",
+        "les Niayes",
+        "les îles du Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pays des Toucouleurs."
+    },
+    {
+      "question": "Les Soninkés vivent autour de :",
+      "options": [
+        "Bakel",
+        "Mbour",
+        "Fatick",
+        "Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haute vallée."
+    },
+    {
+      "question": "Les Wolofs sont nombreux dans :",
+      "options": [
+        "le delta et l’ouest",
+        "la haute vallée",
+        "la Casamance",
+        "le Fouta-Djalon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ancien pays du Walo."
+    },
+    {
+      "question": "La religion principale de la vallée est :",
+      "options": [
+        "l’islam",
+        "le bouddhisme",
+        "le shintoïsme",
+        "l’hindouisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Installé très tôt dans le Fouta-Toro."
+    },
+    {
+      "question": "L’émigration est :",
+      "options": [
+        "le départ vers un autre pays",
+        "l’arrivée dans un pays",
+        "une récolte",
+        "une fête"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup de jeunes partent."
+    },
+    {
+      "question": "Une association de ressortissants :",
+      "options": [
+        "finance des équipements pour son village",
+        "ferme les écoles",
+        "construit des barrages en Chine",
+        "élève des chameaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "École, mosquée, poste de santé."
+    },
+    {
+      "question": "Les émigrés envoient :",
+      "options": [
+        "de l’argent à leur famille",
+        "du sable",
+        "de la neige",
+        "des poissons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souvent par mobile money."
+    },
+    {
+      "question": "L’exode rural est :",
+      "options": [
+        "le départ des campagnes vers les villes",
+        "l’arrivée de touristes",
+        "une danse",
+        "une pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par exemple de Matam vers Dakar."
+    }
+  ],
+  "fiche_memo": [
+    "Peuplement en ruban le long du fleuve et du lac de Guiers.",
+    "Peuples : Toucouleurs (Fouta-Toro), Wolofs (delta), Soninkés (Bakel), Peuls, Maures.",
+    "Densité = habitants ÷ superficie, en hab./km².",
+    "Activités : agriculture, élevage, pêche, commerce.",
+    "Émigration : manque de revenus, sécheresses, désir de réussir.",
+    "Diaspora : envois d’argent, associations qui financent écoles, mosquées, postes de santé."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre d’habitants par kilomètre carré."
+    },
+    {
+      "terme": "Émigration",
+      "definition": "Départ d’un pays ou d’une région pour s’installer ailleurs."
+    },
+    {
+      "terme": "Diaspora",
+      "definition": "Ensemble des émigrés d’un pays vivant à l’étranger."
+    },
+    {
+      "terme": "Halpulaar",
+      "definition": "Ceux qui parlent le pulaar : Toucouleurs et Peuls."
+    },
+    {
+      "terme": "Fouta-Toro",
+      "definition": "Région de la moyenne vallée du fleuve Sénégal."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Ensemble de maisons où vit une grande famille."
+    },
+    {
+      "terme": "Transfert d’argent",
+      "definition": "Argent envoyé par un émigré à sa famille."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Peuple",
+      "front": "Qui vit dans le Fouta-Toro ?",
+      "back": "Les Toucouleurs ou Halpulaar."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Quel peuple vit près de Bakel ?",
+      "back": "Les Soninkés."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la densité ?",
+      "back": "Le nombre d’habitants par kilomètre carré."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la diaspora ?",
+      "back": "L’ensemble des émigrés qui vivent à l’étranger."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi les jeunes partent-ils ?",
+      "back": "Manque de revenus, sécheresses, désir de réussir."
+    },
+    {
+      "tag": "Effet",
+      "front": "À quoi servent les envois d’argent ?",
+      "back": "Nourriture, école, santé, et équipements du village."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : La vallée du Sénégal",
+  "resume_court": "Décrire le peuplement en ruban de la vallée, présenter les principaux peuples (Toucouleurs, Wolofs, Soninkés, Peuls, Maures), expliquer l’émigration ancienne et le rôle de la diaspora, et calculer une densité et un transfert d’argent.",
+  "schemas": [
+    {
+      "id": "6g-23-population",
+      "titre": "Le peuplement de la vallée et l’émigration",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population de la vallée du Sénégal : peuplement en ruban le long du fleuve, peuples (Halpulaar ou Toucouleurs, Wolofs, Soninkés, Maures, Peuls), activités et émigration vers Dakar et l’étranger avec retour d’argent de la diaspora\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population de la vallée</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un peuplement en ruban</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villages alignés le long</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du fleuve et du lac de Guiers</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">densité plus forte</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">que dans la steppe voisine</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des peuples variés</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Toucouleurs : Fouta-Toro</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs : delta, Walo</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soninkés : région de Bakel</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Peuls, Maures</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des activités du fleuve</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture et riziculture</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêche et élevage</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce, artisanat</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">travail dans les villes</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’émigration</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers Dakar, l’Afrique centrale, l’Europe</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surtout des hommes jeunes</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le retour de la diaspora</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">envois d’argent aux familles</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles, mosquées, postes de santé</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Taux d’émigration élevé : les villages de la vallée vivent aussi grâce à l’argent des émigrés</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">densité = nombre d’habitants ÷ superficie (en hab./km²)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La population est concentrée en ruban le long du fleuve et du lac de Guiers."
+        },
+        {
+          "num": 2,
+          "label": "Toucouleurs, Wolofs, Soninkés, Peuls et Maures vivent dans la vallée."
+        },
+        {
+          "num": 3,
+          "label": "Beaucoup de jeunes émigrent ; leur argent aide les familles et finance des équipements."
+        }
+      ]
+    }
+  ]
+}
