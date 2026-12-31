@@ -126,8 +126,8 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
       customer: { name: 'Awa Ndiaye', email: 'eleve@example.sn' },
       metadata: { orderId: data.id, plan: 'QUARTERLY', userId: 'u1' },
       integrationMode: 'redirect',
-      successUrl: 'http://localhost:8090/?paiement=moneriz',
-      cancelUrl: 'http://localhost:8090/?paiement=moneriz&annule=1',
+      successUrl: `http://localhost:8090/?paiement=moneriz&commande=${data.id}`,
+      cancelUrl: `http://localhost:8090/?paiement=moneriz&commande=${data.id}&annule=1`,
       expiresInMinutes: 30,
     });
     expect(mockSession).toHaveBeenCalledWith(data.checkoutRequest, data.idempotencyKey, KEY);

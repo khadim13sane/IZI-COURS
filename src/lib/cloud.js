@@ -719,6 +719,16 @@ export async function fetchPassPlans() {
 }
 
 /**
+ * État d'UNE commande de Pass pour la page de retour de paiement. Le serveur ne répond
+ * « active » que pour un Pass actif de cet élève et de cette commande.
+ * @returns {Promise<{ok:boolean,status:number,data:any}>}
+ */
+export async function fetchPaymentReturn(commande) {
+  const query = commande ? `?commande=${encodeURIComponent(commande)}` : '';
+  return apiFetch(`/api/daraji/payments/return${query}`);
+}
+
+/**
  * action : 'activate' | 'cancel'. L'activation manuelle (sans paiement confirmé) est
  * réservée au super-administrateur et exige un motif ; le serveur le revérifie.
  */

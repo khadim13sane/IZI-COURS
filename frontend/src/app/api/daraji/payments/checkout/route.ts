@@ -45,9 +45,10 @@ function paymentBaseUrl(requested: string | undefined): URL {
   return url;
 }
 
-function paymentReturnUrl(requested: string | undefined): string {
+function paymentReturnUrl(requested: string | undefined, subscriptionId: string): string {
   const url = paymentBaseUrl(requested);
   url.searchParams.set('paiement', 'moneroo');
+  url.searchParams.set('commande', subscriptionId);
   return url.toString();
 }
 
@@ -198,7 +199,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         amountFcfa: plan.amountFcfa,
         description: `${plan.label} DaradjiSN`,
         customer: { email: user.email, ...splitName(user) },
-        returnUrl: paymentReturnUrl(parsed.data.returnUrl),
+        returnUrl: paymentReturnUrl(parsed.data.returnUrl, subscription.id),
         metadata: { subscription_id: subscription.id, plan: plan.id, user_id: userId },
       });
       await prisma.subscription.update({
