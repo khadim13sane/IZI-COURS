@@ -2996,3 +2996,9 @@
   font-weight: 700;
 }
 #comment-sinscrire, #tarifs { scroll-margin-top: 84px; }
+
+/* Barre de l'accueil sur ordinateur : liens en 18 px, environ 40 px entre les textes */
+@media (min-width: 1024px) {
+  .ld-pill-nav { gap: 20px; padding: 6px 18px; }
+  .ld-pill-link { font-size: 18px; }
+}
