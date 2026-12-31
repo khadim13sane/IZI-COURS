@@ -111,7 +111,7 @@ export function renderOnboardingModal(store) {
           </div>
 
           <div class="stack-sm">
-            <strong style="font-size:0.86rem;color:var(--indigo-700);">Lycée (Séries S, L, G)</strong>
+            <strong style="font-size:0.86rem;color:var(--indigo-700);">Lycée (Séries S, L, STEG)</strong>
             <div class="onboarding-class-grid">
               ${lyceeOpts
                 .map(
