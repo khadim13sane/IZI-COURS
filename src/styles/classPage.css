@@ -184,7 +184,7 @@
   margin: 0;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 15px;
-  font-weight: 800;
+  font-weight: var(--fw-heading);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--heading-color, #0D244D);
@@ -359,17 +359,8 @@
   flex-shrink: 0;
 }
 
+.cp-subject-pill-card:not(.cp-subject-pill-card--featured) .cp-subject-icon { background: var(--subj-tint, #EDE9FE); color: var(--subj-ink, #4C3DB5); }
 .cp-tone--featured { background: rgba(224, 79, 51, 0.22); color: #FDE4B8; }
-.cp-tone--mathematiques { background: #E0ECFF; color: #1D4ED8; }
-.cp-tone--francais { background: #FFEDE9; color: #C2410C; }
-.cp-tone--physique-chimie { background: #EDE9FE; color: #6D28D9; }
-.cp-tone--svt { background: #DCFCE7; color: #15803D; }
-.cp-tone--histoire { background: #FEF3C7; color: #B45309; }
-.cp-tone--geographie { background: #CCFBF1; color: #0F766E; }
-.cp-tone--anglais { background: #E0E7FF; color: #4338CA; }
-.cp-tone--philosophie { background: #FFE4E6; color: #BE123C; }
-.cp-tone--economie { background: #FDF3DF; color: #8C5A0B; }
-.cp-tone--default { background: #EDE9FE; color: #4C3DB5; }
 
 .cp-subject-info {
   min-width: 0;
@@ -445,16 +436,9 @@
 /* =========================================================
    Tuiles pastel (Classe, Matière) et cartes « couverture de manuel »
    ========================================================= */
-.subj-ac--mathematiques { --ac: #3B82F6; }
-.subj-ac--francais { --ac: #E85D44; }
-.subj-ac--physique-chimie { --ac: #8B5CF6; }
-.subj-ac--svt { --ac: #10B981; }
-.subj-ac--histoire { --ac: #F59E0B; }
-.subj-ac--geographie { --ac: #14B8A6; }
-.subj-ac--anglais { --ac: #6366F1; }
-.subj-ac--philosophie { --ac: #334155; }
-.subj-ac--economie { --ac: #8C5A0B; }
-.subj-ac--default { --ac: #4C3DB5; }
+
+/* L'accent des tuiles vient de la matière (src/data/subjectTheme.js). */
+.cp-subject-pill-card { --ac: var(--subj-accent, #4C3DB5); }
 
 /* ---- Page Classe : tuiles de matières ---- */
 .cp-subjects-grid {

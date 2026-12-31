@@ -10,30 +10,7 @@ import { ANNALES_PAPERS } from '../data/annales.js';
 import { isCloudPassActive, getPassRenewalInfo, formatPassDate, getCurrentUser } from '../lib/cloud.js';
 import { isAdminBypassActive } from './adminView.js';
 import { getExamCountdownInfo } from './homeView.js';
-
-const SUBJECT_COLORS = {
-  mathematiques: '#E85D44',
-  'physique-chimie': '#06B6D4',
-  francais: '#EAA835',
-  histoire: '#334155',
-  geographie: '#14B8A6',
-  svt: '#22C55E',
-  anglais: '#8B5CF6',
-  philosophie: '#475569',
-  economie: '#EAB308'
-};
-
-const SUBJECT_ICONS = {
-  mathematiques: 'math',
-  'physique-chimie': 'physics',
-  francais: 'french',
-  histoire: 'history',
-  geographie: 'geography',
-  svt: 'svt',
-  anglais: 'english',
-  philosophie: 'philosophy',
-  economie: 'economy'
-};
+import { subjectTheme } from '../data/subjectTheme.js';
 
 function greeting() {
   const h = Number(new Date().toLocaleString('fr-FR', { hour: 'numeric', hour12: false, timeZone: 'Africa/Dakar' }));
@@ -181,10 +158,10 @@ export function renderDashboardView(store) {
             <div class="dash-subject-grid">
               ${subjectStats
                 .map(({ subj, total, seen, percent }) => {
-                  const color = SUBJECT_COLORS[subj.id] || '#EAA835';
+                  const color = subjectTheme(subj.id).ink;
                   return `
                   <a class="dash-subject" href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}">
-                    <span class="dash-subject-top"><span class="dash-subject-icon" style="color:${color};">${dashIcon(SUBJECT_ICONS[subj.id] || 'book', 22)}</span><strong>${escapeHtml(subj.name)}</strong></span>
+                    <span class="dash-subject-top"><span class="dash-subject-icon" style="color:${color};">${dashIcon(subj.iconKey || subjectTheme(subj.id).icon, 22)}</span><strong>${escapeHtml(subj.name)}</strong></span>
                     <span class="dash-bar"><i style="width:${percent}%;background:${color};"></i></span>
                     <span class="dash-subject-foot"><span>${seen}/${total} chapitres</span><b style="color:${color};">${percent}%</b></span>
                   </a>`;

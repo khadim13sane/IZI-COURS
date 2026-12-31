@@ -16,9 +16,10 @@ function unitFor(days) {
 /**
  * @param {{ id?: string, freeHref?: string, freeAttrs?: string }} options
  *   id : ancre de la section (le menu « Tarifs FCFA » vise #tarifs) ;
- *   freeHref / freeAttrs : action du bouton « Commencer gratuitement ».
+ *   freeHref / freeAttrs : action du bouton « Commencer gratuitement » ;
+ *   showFree : false quand la personne est déjà dans les cours (page classe).
  */
-export function renderPassBanner({ id = 'tarifs', freeHref = '#/', freeAttrs = '' } = {}) {
+export function renderPassBanner({ id = 'tarifs', freeHref = '#/', freeAttrs = '', showFree = true } = {}) {
   return `
     <section id="${id}" class="pass-banner-section" tabindex="-1" aria-labelledby="${id}-title" data-pass-banner>
       <div class="pass-banner">
@@ -33,7 +34,7 @@ export function renderPassBanner({ id = 'tarifs', freeHref = '#/', freeAttrs = '
             <span class="pass-banner-from-unit" data-pass-banner-unit></span>
           </p>
           <a href="#/tarifs" class="pass-banner-btn pass-banner-btn--primary">Voir les tarifs</a>
-          <a href="${freeHref}" class="pass-banner-btn pass-banner-btn--outline"${freeAttrs}>Commencer gratuitement</a>
+          ${showFree ? `<a href="${freeHref}" class="pass-banner-btn pass-banner-btn--outline"${freeAttrs}>Commencer gratuitement</a>` : ''}
           <p class="pass-banner-note">Wave ou Orange Money · Aucun prélèvement automatique</p>
         </div>
       </div>

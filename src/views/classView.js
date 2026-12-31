@@ -1,7 +1,8 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon, hasIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
-import { renderPassBannerSection } from '../components/landing/PassBannerSection.js';
+import { renderPassBanner, bindPassBanner } from '../components/passBanner.js';
+import { subjectThemeStyle } from '../data/subjectTheme.js';
 import { isCloudPassActive } from '../lib/cloud.js';
 import { isAdminMode } from './adminView.js';
 
@@ -214,28 +215,14 @@ export function renderClassView(store, classId) {
               .map((subj) => {
                 const count = store.countChapters(cls.id, subj.id);
                 const iconKey = hasIcon(subj.iconKey) ? subj.iconKey : 'book';
-                const toneKey = [
-                  'mathematiques',
-                  'francais',
-                  'physique-chimie',
-                  'svt',
-                  'histoire',
-                  'geographie',
-                  'anglais',
-                  'philosophie',
-                  'economie'
-                ].includes(subj.id)
-                  ? subj.id
-                  : 'default';
-
                 return `
                   <a
                     href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}"
-                    class="cp-subject-pill-card subj-ac--${toneKey}"
+                    class="cp-subject-pill-card" style="${subjectThemeStyle(subj.id)}"
                     data-cp-subject-id="${escapeHtml(subj.id)}"
                     data-cp-subject-name="${escapeHtml(subj.name.toLowerCase())}"
                   >
-                    <span class="cp-subject-icon cp-tone--${escapeHtml(toneKey)}" aria-hidden="true">
+                    <span class="cp-subject-icon" aria-hidden="true">
                       ${renderIcon(iconKey, { size: 40 })}
                     </span>
                     <span class="cp-subject-info">
@@ -263,7 +250,7 @@ export function renderClassView(store, classId) {
                   <span>Pass Daradji actif — Accès illimité à tous tes cours, TD et Assistant IA</span>
                 </div>
               </div>`
-            : renderPassBannerSection({ ctaHref: '#/tarifs', scrollTarget: '' })
+            : renderPassBanner({ id: 'bloc-tarifs', showFree: false })
         }
       </div>
     </div>
@@ -274,6 +261,7 @@ export function bindClassView(container, store, classId) {
   const cls = store.getClassById(classId);
   if (!cls) return;
 
+  bindPassBanner(container);
   bindBreadcrumbShare(container, {
     title: `DaradjiSN — Classe de ${cls.name}`,
     text: `Matières et révisions de ${cls.name} sur DaradjiSN`

@@ -263,7 +263,7 @@
 .adm-card h2 {
   margin: 0 0 0.9rem;
   font-size: 1.1rem;
-  font-weight: 800;
+  font-weight: var(--fw-heading);
 }
 
 .adm-kpi-value {

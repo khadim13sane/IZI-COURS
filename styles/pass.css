@@ -295,7 +295,7 @@
 @media (min-width: 820px) {
   .pass-banner { grid-template-columns: 1.1fr 1fr; gap: 2.5rem; padding: 2rem 2rem; }
 }
-.pass-banner-title { margin: 0 0 0.9rem; font-size: clamp(1.6rem, 4.4vw, 2.1rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #fff; }
+.pass-banner-title { margin: 0 0 0.9rem; font-size: clamp(1.6rem, 4.4vw, 2.1rem); line-height: 1.15; font-weight: var(--fw-heading); letter-spacing: -0.02em; color: #fff; }
 .pass-banner-sub { margin: 0; max-width: 30rem; font-size: 0.98rem; line-height: 1.5; color: rgba(255, 255, 255, 0.78); }
 .pass-banner-actions { display: grid; gap: 0.7rem; text-align: center; }
 .pass-banner-from { margin: 0 0 0.1rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0.35rem; }
@@ -407,7 +407,7 @@
   border-radius: 20px;
   box-shadow: 0 12px 32px rgba(17, 26, 71, 0.1);
 }
-.pay-return-card h2 { margin: 0 0 1rem; font-size: 1.15rem; font-weight: 800; color: var(--pay-ink); }
+.pay-return-card h2 { margin: 0 0 1rem; font-size: 1.15rem; font-weight: var(--fw-heading); color: var(--pay-ink); }
 .pay-return-rows { margin: 0; }
 .pay-return-row {
   display: flex;

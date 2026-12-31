@@ -10,18 +10,7 @@ import { renderIcon } from './icons.js';
 import { METHODO_CLASSES } from '../data/methodoData.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { normalizeSubjectKey } from '../data/annales/helpers.js';
-
-const SUBJECT_DOT_COLORS = {
-  francais: '#E85D44',
-  mathematiques: '#3B82F6',
-  histoire: '#F59E0B',
-  geographie: '#14B8A6',
-  anglais: '#6366F1',
-  'physique-chimie': '#8B5CF6',
-  svt: '#10B981',
-  philosophie: '#334155',
-  economie: '#EAB308'
-};
+import { subjectTheme } from '../data/subjectTheme.js';
 
 function isSidebarCollapsedPref() {
   try {
@@ -69,7 +58,7 @@ export function renderClassSidebarShell(store, context, mainHtml) {
   const subjectAccordionHtml = subjects
     .map((subj) => {
       const isExpanded = subj.id === activeSubjectId;
-      const dotColor = SUBJECT_DOT_COLORS[subj.id] || '#EAA835';
+      const dotColor = subjectTheme(subj.id).accent;
       const coursCount = store.countResources(cls.id, subj.id, 'cours');
       const exCount = store.countResources(cls.id, subj.id, 'exercices');
       const tdCount = store.countResources(cls.id, subj.id, 'td');

@@ -1,6 +1,10 @@
 :root {
   /* Palette Daraji : Thème clair « Indigo, corail & or doux » */
   --bg-lavender: #F7F5FC;
+  /* Fond clair unique des panneaux et zones secondaires : même teinte que la page, fixe (ne suit pas le mode sombre). */
+  --bg-light: #F7F5FC;
+  /* Graisse des titres : h1 = 800 (base.css), tous les autres titres de section = 700. */
+  --fw-heading: 700;
   --bg-lavender-soft: #EFEBF8;
   --bg-lavender-muted: #E5DFF5;
   --bg-surface: #FFFFFF;

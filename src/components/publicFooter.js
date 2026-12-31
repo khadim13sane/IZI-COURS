@@ -1,7 +1,7 @@
 import { CONTACT_EMAIL } from '../lib/siteContact.js';
 
-/** Bas de page commun aux pages publiques (accueil, tarifs, cours, annales, FAQ). */
-export function renderPublicFooter({ ctaHref = '#/classe/3eme' } = {}) {
+/** Bas de page unique de l'application (accueil, cours, annales, FAQ, compte…). `extraLinksHtml` : liens légaux réglés par l'administration. */
+export function renderPublicFooter({ ctaHref = '#/classe/3eme', extraLinksHtml = '' } = {}) {
   const year = new Date().getFullYear();
   return `
     <footer class="public-footer">
@@ -10,6 +10,7 @@ export function renderPublicFooter({ ctaHref = '#/classe/3eme' } = {}) {
         <nav class="public-footer-links" aria-label="Pied de page">
           <a href="#/faq">FAQ</a>
           <a href="mailto:${CONTACT_EMAIL}">Contact</a>
+          ${extraLinksHtml}
         </nav>
         <p class="public-footer-mail"><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
         <p class="public-footer-copy">© ${year} DaradjiSN</p>

@@ -38,7 +38,6 @@ import {
   setAdminUnlockAll
 } from './views/adminView.js';
 import { renderIcon } from './components/icons.js';
-import { renderBrandLogo } from './components/brandLogo.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import {
   renderAnnalesHubView,
@@ -108,78 +107,13 @@ function renderAdminBar() {
   `;
 }
 
-/** Pages publiques : même bas de page que l'accueil. Les autres gardent le pied de page de l'application. */
-const PUBLIC_FOOTER_ROUTES = new Set(['faq', 'tarifs', 'pass', 'classe', 'lecon', 'annales']);
-
-function renderFooter() {
-  return `
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="stack-sm">
-            ${renderBrandLogo({ variant: 'horizontal', compact: true, inverse: true, height: 34 })}
-            <p style="font-size:0.9rem;color:#D8D2EE;">
-              Plateforme éducative francophone dédiée aux collégiens et lycéens du Sénégal : cours, exercices corrigés, quiz et préparation au BFEM et au Baccalauréat.
-            </p>
-          </div>
-
-          <div>
-            <h3 class="footer-title">Rubriques</h3>
-            <ul class="footer-links">
-              <li><a href="#/">Accueil</a></li>
-              <li><a href="/cours/">Plan des cours (toutes les classes)</a></li>
-              <li><a href="#/classe/3eme">Collège · 3ème (BFEM)</a></li>
-              <li><a href="#/classe/terminale">Lycée · Terminale (Bac)</a></li>
-              <li><a href="#/recherche?cat=quiz">Quiz interactifs</a></li>
-              <li><a href="#/recherche?tag=orientation">Orientation &amp; Concours</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="footer-title">Outils &amp; Espace</h3>
-            <ul class="footer-links">
-              <li><a href="#/compte">Mon compte élève</a></li>
-              <li><a href="#/prof">Espace Prof · Donner un devoir</a></li>
-              <li><a href="#/suivi">Tableau de suivi &amp; sources</a></li>
-              <li><a href="#/recherche">Rechercher une ressource</a></li>
-              ${isAdminMode() ? '<li><a href="#/admin">Administration des contenus</a></li>' : ''}
-              <li><a href="#/lecon/6eme-maths-01-nombres-decimaux">6ème Maths · Leçon 1</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="footer-title">Réseaux &amp; Informations</h3>
-            <ul class="footer-links">
-              <li><a href="#/recherche?tag=actualite">Actualités expliquées</a></li>
-              <li><a href="#/faq">Questions fréquentes (FAQ)</a></li>
-              <li><a href="mailto:${CONTACT_EMAIL}">Contact</a></li>
-              ${renderSiteSettingsLinks()}
-            </ul>
-          </div>
-        </div>
-
-        <div class="footer-bottom">
-          <span>© ${new Date().getFullYear()} DaradjiSN — Plateforme éducative · Sénégal.</span>
-          <span class="cluster" style="gap:0.75rem;">
-            <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
-          </span>
-        </div>
-      </div>
-    </footer>
-  `;
-}
-
-function escAttr(value) {
-  return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-}
-
 /** CGU, confidentialité et email de support renseignés par l'administration (rien s'ils sont vides). */
 function renderSiteSettingsLinks() {
   const { cguUrl, privacyUrl, supportEmail } = getSiteSettings();
   const link = (url, label) =>
-    url ? `<li><a href="${escAttr(url)}" ${url.startsWith('#') ? '' : 'target="_blank" rel="noopener noreferrer"'}>${label}</a></li>` : '';
+    url ? `<a href="${escAttr(url)}" ${url.startsWith('#') ? '' : 'target="_blank" rel="noopener noreferrer"'}>${label}</a>` : '';
   return `${link(cguUrl, 'Conditions d’utilisation')}${link(privacyUrl, 'Politique de confidentialité')}${
-    supportEmail ? `<li><a href="mailto:${escAttr(supportEmail)}">Contacter le support</a></li>` : ''
+    supportEmail ? `<a href="mailto:${escAttr(supportEmail)}">Contacter le support</a>` : ''
   }`;
 }
 
@@ -429,7 +363,7 @@ function renderApp() {
     <main id="main-content" class="site-main" tabindex="-1">
       ${mainHtml}
     </main>
-    ${PUBLIC_FOOTER_ROUTES.has(segments[0]) ? renderPublicFooter({ ctaHref: `#/classe/${store.getState().profile?.classId || '3eme'}` }) : renderFooter()}
+    ${renderPublicFooter({ ctaHref: `#/classe/${store.getState().profile?.classId || '3eme'}`, extraLinksHtml: renderSiteSettingsLinks() })}
     ${renderBottomNav(store, window.location.hash || '#/')}
     ${renderBackToTop()}
     ${renderOnboardingModal(store)}
