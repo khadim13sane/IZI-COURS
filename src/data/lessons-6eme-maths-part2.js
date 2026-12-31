@@ -372,6 +372,12 @@ export const LESSONS_6EME_MATHS_SUITE = [
         title: 'Exercice 3 (Niveau 3 — Variations d’un compte)',
         statement: 'Un élève note ses points dans un jeu : il commence à 0, gagne 12 points, perd 15 points, puis gagne 7 points.\nÉcris le calcul et donne son score final.',
         solution: 'Score = 0 + 12 + (−15) + 7 = −3 + 7 = +4 points.'
+      },
+      {
+        id: 'ex-6m9-4',
+        title: 'Exercice 4 (Niveau 3 — Gains et pertes d’un commerçant)',
+        statement: 'Un commerçant de Sandaga note chaque jour son résultat en milliers de FCFA : un gain est un nombre positif, une perte un nombre négatif (valeurs choisies pour l’exercice). Lundi : +12 ; mardi : −5 ; mercredi : −8 ; jeudi : +6.\n1) Quel jour a-t-il la plus grande perte ?\n2) Écris le calcul du résultat sur les quatre jours, puis calcule-le.\n3) A-t-il gagné ou perdu de l’argent sur ces quatre jours ? De combien en FCFA ?',
+        solution: '1) Les pertes sont −5 et −8. Le plus petit nombre est −8 : la plus grande perte a lieu mercredi.\n2) (+12) + (−5) + (−8) + (+6) = 12 − 5 − 8 + 6 = 5.\n3) Le résultat est +5 (en milliers de FCFA) : il a gagné 5 000 FCFA sur les quatre jours.'
       }
     ],
     memo: [
@@ -501,6 +507,12 @@ export const LESSONS_6EME_MATHS_SUITE = [
         title: 'Exercice 3 (Niveau 3 — Points sur les axes)',
         statement: 'Parmi les points P(0 ; 4), Q(−5 ; 0) et R(3 ; −2), lequel appartient à l’axe des ordonnées ? Lequel appartient à l’axe des abscisses ?',
         solution: '• P(0 ; 4) a une abscisse nulle : il appartient à l’axe des ordonnées.\n• Q(−5 ; 0) a une ordonnée nulle : il appartient à l’axe des abscisses.'
+      },
+      {
+        id: 'ex-6m10-4',
+        title: 'Exercice 4 (Niveau 3 — Le plan d’un village du Saloum)',
+        statement: 'Le plan d’un village du Saloum est tracé dans un repère orthogonal : 1 cm sur le plan représente 100 m dans la réalité (valeurs choisies pour l’exercice). L’école est en A(1 ; 2), le puits en B(4 ; 2), le marché en C(4 ; 5) et la mosquée en D(1 ; 5). La case de santé est en S(4 ; 0).\n1) Place ces cinq points. Quelle figure obtiens-tu en reliant A, B, C et D ?\n2) Quelle est la distance réelle entre l’école et le puits ?\n3) Sur quel axe se trouve la case de santé ? Quelle est la distance réelle entre le puits et la case de santé ?',
+        solution: '1) AB = 4 − 1 = 3 cm et BC = 5 − 2 = 3 cm ; les côtés sont parallèles aux axes, donc les angles sont droits. ABCD est un carré de côté 3 cm.\n2) AB = 3 cm sur le plan, soit 3 × 100 = 300 m dans la réalité.\n3) S a pour ordonnée 0 : elle est sur l’axe des abscisses. B et S ont la même abscisse 4, donc BS = 2 − 0 = 2 cm sur le plan, soit 200 m dans la réalité.'
       }
     ],
     memo: [
@@ -641,6 +653,12 @@ export const LESSONS_6EME_MATHS_SUITE = [
         title: 'Exercice 3 (Niveau 3 — Points alignés)',
         statement: 'On donne trois points M, N, P tels que MN = 3,4 cm, NP = 4,6 cm et MP = 8 cm.\nLes points M, N et P sont-ils alignés ? Si oui, lequel est entre les deux autres ?',
         solution: 'On constate que MN + NP = 3,4 + 4,6 = 8 cm = MP.\nD’après le cas d’égalité de l’inégalité triangulaire, M, N et P sont alignés et N appartient au segment [MP].'
+      },
+      {
+        id: 'ex-6m11-4',
+        title: 'Exercice 4 (Niveau 3 — Trois villages et l’inégalité triangulaire)',
+        statement: 'Trois villages imaginaires A, B et C d’une même région sont tels que AB = 12 km, BC = 7 km et AC = 20 km à vol d’oiseau (valeurs choisies pour l’exercice).\n1) Un élève affirme qu’on peut construire le triangle ABC. A-t-il raison ? Justifie.\n2) Quelle est la plus grande valeur possible de AC ? Dans ce cas, que peut-on dire des points A, B et C ?\n3) Si on avait AC = 15 km, pourrait-on construire le triangle ABC ?',
+        solution: '1) AB + BC = 12 + 7 = 19 km, et 19 < 20 = AC. Le plus grand côté dépasse la somme des deux autres : l’inégalité triangulaire n’est pas vérifiée. Il a tort, le triangle est impossible.\n2) Il faut AC ≤ AB + BC, donc AC ≤ 19 km. Pour AC = 19 km, on a AC = AB + BC : les points A, B et C sont alignés, B étant entre A et C.\n3) 15 < 12 + 7 = 19 ; de plus 12 < 7 + 15 et 7 < 12 + 15. Le triangle est constructible.'
       }
     ],
     memo: [
@@ -775,6 +793,12 @@ export const LESSONS_6EME_MATHS_SUITE = [
         title: 'Exercice 3 (Niveau 3 — Périmètre d’un bassin circulaire)',
         statement: 'Un bassin circulaire dans un jardin scolaire a un rayon de 2 m. On veut l’entourer d’une bordure.\nCalcule la longueur approchée de cette bordure (prends π ≈ 3,14).',
         solution: 'P = 2 × π × R ≈ 2 × 3,14 × 2 = 12,56 m.'
+      },
+      {
+        id: 'ex-6m12-4',
+        title: 'Exercice 4 (Niveau 3 — La place du baobab)',
+        statement: 'Autour du baobab d’un village, la place est un disque limité par un cercle de centre O (le baobab) et de rayon 6 m (valeur choisie pour l’exercice). Awa est en A tel que OA = 6 m, Samba est en S tel que OS = 4,5 m et Modou est en M tel que OM = 7,2 m.\n1) Quel est le diamètre de la place ?\n2) Précise la position de chaque personne par rapport au cercle.\n3) On veut border la place avec une corde. Calcule la longueur approchée de cette corde (prends π ≈ 3,14).',
+        solution: '1) Diamètre : 2 × 6 = 12 m.\n2) OA = 6 m = rayon : Awa est sur le cercle. OS = 4,5 m < 6 m : Samba est à l’intérieur du cercle. OM = 7,2 m > 6 m : Modou est à l’extérieur du cercle.\n3) Périmètre : 2 × 3,14 × 6 = 37,68 m. La corde mesure environ 37,68 m.'
       }
     ],
     memo: [

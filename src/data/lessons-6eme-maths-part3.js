@@ -127,6 +127,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: 'Exercice 3 (Niveau 3 — Médiatrice)',
         statement: 'Trace un segment [EF] de longueur 6 cm, puis trace sa médiatrice (Δ) qui coupe [EF] en I.\n1) Quelle est la longueur EI ?\n2) Place un point M sur (Δ) tel que MF = 5 cm. Sans mesurer, donne la longueur ME.',
         solution: '1) I est le milieu de [EF], donc EI = 6 ÷ 2 = 3 cm.\n2) M appartient à la médiatrice de [EF], donc il est équidistant de E et de F : ME = MF = 5 cm.'
+      },
+      {
+        id: 'ex-6m13-4',
+        title: 'Exercice 4 (Niveau 3 — Les rues d’un quartier de Pikine)',
+        statement: 'Sur le plan d’un quartier imaginaire de Pikine, les rues (a) et (c) sont toutes les deux perpendiculaires à la rue (b), et la rue (d) est parallèle à la rue (a).\n1) Que peux-tu dire des rues (a) et (c) ? Justifie.\n2) Que peux-tu dire des rues (d) et (b) ? Justifie.\n3) Un point H est placé sur le plan. Combien de droites passant par H sont parallèles à (b) ? Explique comment la tracer avec l’équerre et la règle.',
+        solution: '1) (a) ⊥ (b) et (c) ⊥ (b). Deux droites perpendiculaires à une même droite sont parallèles entre elles : (a) // (c).\n2) (d) // (a) et (a) ⊥ (b). Si deux droites sont parallèles, toute droite perpendiculaire à l’une est perpendiculaire à l’autre : (d) ⊥ (b).\n3) Il n’y en a qu’une seule. On trace d’abord, avec l’équerre, la perpendiculaire (p) à (b) passant par H. Puis on trace, avec l’équerre, la perpendiculaire à (p) passant par H : c’est la parallèle à (b) passant par H.'
       }
     ],
     memo: [
@@ -264,6 +270,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: 'Exercice 3 (Niveau 3 — Axes de symétrie)',
         statement: 'Indique le nombre d’axes de symétrie des figures suivantes : un segment [AB], un triangle isocèle (non équilatéral), un triangle équilatéral, un losange (non carré).',
         solution: '• Segment [AB] : 2 axes (sa médiatrice et la droite (AB)).\n• Triangle isocèle : 1 axe.\n• Triangle équilatéral : 3 axes.\n• Losange : 2 axes (ses deux diagonales).'
+      },
+      {
+        id: 'ex-6m14-4',
+        title: 'Exercice 4 (Niveau 3 — Les lettres de DAKAR et de THIES)',
+        statement: 'On écrit des mots en lettres majuscules d’imprimerie sans empattement. Une lettre peut avoir un axe de symétrie vertical, un axe horizontal, les deux ou aucun.\n1) Pour chaque lettre du mot DAKAR, donne le nombre d’axes de symétrie.\n2) Même question pour chaque lettre du mot THIES.\n3) Compare les deux mots : nombre de lettres ayant au moins un axe de symétrie, puis nombre total d’axes.',
+        solution: '1) D : 1 axe (horizontal). A : 1 axe (vertical). K : 1 axe (horizontal). A : 1 axe (vertical). R : aucun axe.\n2) T : 1 axe (vertical). H : 2 axes (vertical et horizontal). I : 2 axes (vertical et horizontal). E : 1 axe (horizontal). S : aucun axe.\n3) Dans DAKAR, 4 lettres sur 5 ont au moins un axe, et il y a 1 + 1 + 1 + 1 + 0 = 4 axes au total. Dans THIES, 4 lettres sur 5 ont au moins un axe, et il y a 1 + 2 + 2 + 1 + 0 = 6 axes au total. Le nombre de lettres est le même, mais THIES a plus d’axes en tout.'
       }
     ],
     memo: [
@@ -401,6 +413,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: 'Exercice 3 (Niveau 3 — Angles adjacents)',
         statement: 'Les angles AOB et BOC sont adjacents. Sachant que AOB = 38° et AOC = 90°, calcule BOC.',
         solution: 'BOC = AOC − AOB = 90° − 38° = 52°.'
+      },
+      {
+        id: 'ex-6m15-4',
+        title: 'Exercice 4 (Niveau 3 — Le cap d’une pirogue)',
+        statement: 'Une pirogue quitte la plage de Soumbédioune, à Dakar, en direction du nord. Le pêcheur tourne ensuite de 35° vers l’est (mesure choisie pour l’exercice). On rappelle que le nord et l’est forment un angle droit.\n1) Quelle est la mesure de l’angle entre la nouvelle direction et l’est ?\n2) Le pêcheur tourne encore de 60° vers l’est. Quelle est la mesure de l’angle entre la direction de départ (le nord) et sa direction finale ? Quelle est la nature de cet angle ?\n3) Construis cet angle au rapporteur.',
+        solution: '1) 90° − 35° = 55°. La nouvelle direction fait un angle de 55° avec l’est.\n2) 35° + 60° = 95°. Cet angle est supérieur à 90° et inférieur à 180° : il est obtus.\n3) On trace une demi-droite [Ox) (direction du nord), on place le centre du rapporteur en O avec le zéro sur [Ox), on marque le point à 95° et on trace la demi-droite [Oy) passant par ce point.'
       }
     ],
     memo: [
@@ -540,6 +558,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: 'Exercice 3 (Niveau 3 — Reconnaître un quadrilatère)',
         statement: 'Un quadrilatère ABCD a ses diagonales [AC] et [BD] qui se coupent en leur milieu O, vérifient AC = BD = 6 cm et sont perpendiculaires.\nQuelle est la nature précise de ABCD ?',
         solution: '• Diagonales se coupant en leur milieu et de même longueur → rectangle.\n• Diagonales perpendiculaires → losange.\nDonc ABCD est un carré.'
+      },
+      {
+        id: 'ex-6m16-4',
+        title: 'Exercice 4 (Niveau 3 — Clôturer un champ du fleuve Sénégal)',
+        statement: 'Un cultivateur de la vallée du fleuve Sénégal veut clôturer un champ ABCD qui a quatre angles droits, avec AB = 40 m et BC = 25 m (valeurs choisies pour l’exercice).\n1) Quelle est la nature de ABCD ? Quelles sont les longueurs de CD et de DA ?\n2) Calcule le périmètre du champ.\n3) Le grillage est vendu en rouleaux de 25 m à 18 500 FCFA le rouleau. Combien de rouleaux faut-il acheter ? Quel est le coût total ?',
+        solution: '1) Un quadrilatère qui a quatre angles droits est un rectangle. Ses côtés opposés sont égaux : CD = AB = 40 m et DA = BC = 25 m.\n2) Périmètre : 2 × (40 + 25) = 2 × 65 = 130 m.\n3) 130 ÷ 25 = 5,2. Avec 5 rouleaux on n’a que 125 m, ce qui ne suffit pas : il faut 6 rouleaux. Coût : 6 × 18 500 = 111 000 FCFA.'
       }
     ],
     memo: [
@@ -805,6 +829,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: 'Exercice 3 (Niveau 3 — Patron)',
         statement: 'Combien de carrés de 4 cm de côté faut-il dessiner pour réaliser le patron d’un cube d’arête 4 cm ? Quelle est l’aire totale du papier nécessaire ?',
         solution: 'Il faut 6 carrés identiques. Aire d’une face = 4 × 4 = 16 cm². Aire totale = 6 × 16 = 96 cm².'
+      },
+      {
+        id: 'ex-6m18-4',
+        title: 'Exercice 4 (Niveau 3 — Un réservoir d’eau de village)',
+        statement: 'Dans un village, un réservoir d’eau a la forme d’un pavé droit de 3 m de long, 2 m de large et 1,5 m de haut (dimensions choisies pour l’exercice).\n1) Calcule son volume en m³.\n2) Convertis ce volume en litres (1 m³ = 1 000 L).\n3) Le village consomme 1 500 L d’eau par jour. Pendant combien de jours le réservoir plein suffit-il ?',
+        solution: '1) Volume : 3 × 2 × 1,5 = 9 m³.\n2) 9 m³ = 9 × 1 000 = 9 000 L.\n3) 9 000 ÷ 1 500 = 6. Le réservoir plein suffit pendant 6 jours.'
       }
     ],
     memo: [

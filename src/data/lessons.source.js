@@ -465,6 +465,12 @@ const BASE_LESSONS = [
         title: 'Exercice 3 (Niveau 3 — Problème de trajets)',
         statement: 'Un chauffeur de car relie trois étapes : 48,7 km entre la gare et la première ville, puis 36,45 km jusqu’au carrefour, et enfin 14,85 km jusqu’au lycée.\n1) Donne un ordre de grandeur de la distance totale.\n2) Calcule la distance exacte parcourue.',
         solution: '1) Ordre de grandeur : 50 + 36 + 15 = 101 km.\n2) Distance exacte : 48,70 + 36,45 + 14,85 = 100 km (car 36,45 + 14,85 = 51,30 et 48,70 + 51,30 = 100,00).'
+      },
+      {
+        id: 'ex-6m2-4',
+        title: 'Exercice 4 (Niveau 3 — Au marché de Thiès)',
+        statement: 'Aminata achète au marché de Thiès 3,5 kg de mangues, 2,75 kg d’oignons et 1,25 kg de tomates (masses choisies pour l’exercice).\n1) Donne un ordre de grandeur de la masse totale de ses achats.\n2) Calcule cette masse exactement.\n3) Son panier ne peut pas contenir plus de 10 kg. Quelle masse peut-elle encore y ajouter ?',
+        solution: '1) 3,5 ≈ 4 ; 2,75 ≈ 3 ; 1,25 ≈ 1. Ordre de grandeur : 4 + 3 + 1 = 8 kg.\n2) 3,5 + 2,75 + 1,25 = 7,5 kg.\n3) 10 − 7,5 = 2,5 kg. Elle peut encore ajouter 2,5 kg.'
       }
     ],
     memo: [
@@ -599,6 +605,12 @@ const BASE_LESSONS = [
         title: 'Exercice 3 (Niveau 3 — Problème de tissu et de longueur)',
         statement: 'Une couturière dispose d’un rouleau de tissu de 15 m. Elle découpe un premier morceau de 4,35 m pour une robe et un second morceau de 2,8 m pour une chemise.\nQuelle longueur de tissu reste-t-il sur le rouleau ?',
         solution: 'Longueur totale découpée : 4,35 + 2,80 = 7,15 m.\nLongueur restante : 15,00 − 7,15 = 7,85 m.\nIl reste 7,85 m de tissu.'
+      },
+      {
+        id: 'ex-6m3-4',
+        title: 'Exercice 4 (Niveau 3 — La pêche d’un pêcheur de Mbour)',
+        statement: 'Un pêcheur de Mbour rentre avec 125,5 kg de poisson (masse choisie pour l’exercice). Il en vend 78,75 kg au marché, puis en donne 12,4 kg à sa famille.\n1) Quelle masse de poisson a-t-il vendue ou donnée en tout ?\n2) Quelle masse de poisson lui reste-t-il ?\n3) Vérifie ton résultat par une addition.',
+        solution: '1) 78,75 + 12,4 = 91,15 kg.\n2) 125,5 − 91,15 = 34,35 kg. Il lui reste 34,35 kg de poisson.\n3) Vérification : 34,35 + 91,15 = 125,5 kg, ce qui est bien la masse de départ.'
       }
     ],
     memo: [
