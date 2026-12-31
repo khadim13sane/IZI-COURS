@@ -285,6 +285,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le mouton de la Tabaski et le chat de la maison",
+      "enonce": "Awa observe la bouche de deux animaux de sa famille : un mouton acheté pour la Tabaski et le chat de la maison.\n- Le mouton n'a pas d'incisives à la mâchoire supérieure (une plaque dure les remplace), pas de canines, et des molaires larges à surface plate.\n- Le chat a des canines longues et pointues et des molaires tranchantes, appelées carnassières.\n1) Donne le régime alimentaire de chaque animal en justifiant avec sa dentition.\n2) À quoi servent les molaires plates du mouton ? À quoi servent les carnassières du chat ?\n3) Le mouton avale l'herbe presque sans la mâcher, puis la fait remonter dans sa bouche pour la mâcher de nouveau. Comment appelle-t-on ce comportement ? Combien de poches son estomac comporte-t-il ?\n4) Pour engraisser le mouton avant la fête, l'éleveur lui donne des fanes d'arachide et du son. Pourquoi ne lui donne-t-il pas de viande ?",
+      "corrige_etapes": [
+        "1) Le mouton est herbivore : ses molaires plates écrasent les végétaux et il n'a pas de canines pour déchirer de la chair. Le chat est carnivore : ses canines pointues saisissent et tuent la proie, ses carnassières coupent la viande.",
+        "2) Les molaires plates broient et écrasent les herbes ; les carnassières, tranchantes comme des ciseaux, découpent la viande en morceaux.",
+        "3) C'est la rumination : le mouton est un ruminant. Son estomac comporte $4$ poches (panse, bonnet, feuillet, caillette), ce qui lui permet de digérer longuement les végétaux riches en cellulose.",
+        "4) La viande n'est pas un aliment adapté à un herbivore : sa dentition et son appareil digestif sont faits pour les végétaux. Fanes d'arachide et son sont des aliments d'origine végétale, riches en énergie et faciles à trouver au Sénégal.",
+        "Conclusion : la dentition renseigne sur le régime alimentaire d'un animal."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

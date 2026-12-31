@@ -290,6 +290,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La carrière de calcaire de Bargny",
+      "enonce": "Dans une carrière de calcaire près de Bargny, qui fournit les cimenteries, on observe des couches horizontales superposées. On y trouve des coquilles de mollusques marins. Un geste simple : quelques gouttes de jus de citron déposées sur la roche font apparaître de petites bulles.\nLa partie exploitée mesure $12\\text{ m}$ d'épaisseur. On suppose que la roche s'est formée à la vitesse de $2\\text{ cm}$ tous les $1\\,000$ ans (valeur choisie pour l'exercice).\n1) Dans quel ordre se sont formées les couches ? Où se trouve la plus ancienne ?\n2) Que prouvent les coquilles marines sur le milieu où la roche s'est formée ?\n3) Que montrent les bulles ? À quoi reconnaît-on le calcaire ?\n4) Calcule la durée de formation des $12\\text{ m}$ de roche.\n5) Cette roche est-elle sédimentaire ? Justifie.",
+      "corrige_etapes": [
+        "1) Les couches se superposent : la plus ancienne est en bas, la plus récente en haut (principe de superposition).",
+        "2) Les coquilles de mollusques marins prouvent que la roche s'est formée dans la mer : cette région a été recouverte par la mer autrefois.",
+        "3) Les bulles sont un dégagement de gaz carbonique : le calcaire effervesce au contact d'un acide (citron, vinaigre, acide dilué).",
+        "4) $12\\text{ m} = 1\\,200\\text{ cm}$. Nombre de tranches de $2\\text{ cm}$ : $1\\,200 \\div 2 = 600$. Durée : $600 \\times 1\\,000 = 600\\,000$ ans.",
+        "5) Oui : elle s'est formée par dépôt de sédiments (coquilles, boues) en couches successives qui ont durci, et elle contient des fossiles.",
+        "Conclusion : une roche sédimentaire garde la mémoire d'anciens milieux."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

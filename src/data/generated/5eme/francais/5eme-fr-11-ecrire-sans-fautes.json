@@ -309,6 +309,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Corriger un message sur la préparation de la Tabaski",
+      "enonce": "Voici un texte écrit par un élève de 5ème à Dakar. Il contient cinq fautes d'orthographe.\n« Hier, les enfants son rentrés du marché de Sandaga. Ils on acheté deux moutons que leur père avait choisi. Ce matin, la famille ce prépare pour la Tabaski. Les filles ont lavé les boubous blanc. »\n1) Relève les cinq fautes et donne la forme correcte de chaque mot.\n2) Explique l'accord de « choisis » : pourquoi le participe passé s'accorde-t-il ?\n3) Pourquoi écrit-on « rentrés » avec un « s » et « lavé » sans accord dans ce texte ?\n4) Réécris la dernière phrase en remplaçant « boubous » par « robe » et « filles » par « fille ».",
+      "corrige_etapes": [
+        "1) « son » $\\to$ « sont » (verbe être, on peut dire « étaient ») ; « on » $\\to$ « ont » (verbe avoir, « avaient ») ; « choisi » $\\to$ « choisis » ; « ce » $\\to$ « se » (« se prépare », verbe pronominal) ; « blanc » $\\to$ « blancs » (l'adjectif s'accorde avec « boubous »).",
+        "2) Le participe passé employé avec « avoir » s'accorde avec le COD placé avant le verbe. Ici le COD « que » remplace « moutons » (masculin pluriel) et se trouve avant « avait choisi » : on écrit « choisis ».",
+        "3) « rentrés » est employé avec « être » : il s'accorde avec le sujet « les enfants » (masculin pluriel). « lavé » est employé avec « avoir » et son COD « les boubous » est placé après le verbe : il ne s'accorde pas.",
+        "4) « La fille a lavé la robe blanche. » (accord de l'adjectif « blanche » au féminin singulier ; « a lavé » sans accord car le COD suit le verbe).",
+        "Texte corrigé : « Hier, les enfants sont rentrés du marché de Sandaga. Ils ont acheté deux moutons que leur père avait choisis. Ce matin, la famille se prépare pour la Tabaski. Les filles ont lavé les boubous blancs. »"
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

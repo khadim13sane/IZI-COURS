@@ -269,6 +269,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le rond-point et les kiosques de quartier",
+      "enonce": "Sur le plan d'un quartier de Dakar, on place un repère d'origine $O$, le centre d'un rond-point. L'unité est de $50\\text{ m}$. Un kiosque à café est en $A(3\\,;\\,2)$ et un point de vente de crédit en $B(3\\,;\\,-4)$. On construit les symétriques $A'$ et $B'$ de $A$ et $B$ par rapport à $O$.\n1) Donne les coordonnées de $A'$ et $B'$.\n2) Calcule la longueur $AB$ en unités puis en mètres. Que peux-tu dire de $A'B'$ ?\n3) Montre que les droites $(AB)$ et $(A'B')$ sont parallèles.\n4) Que peux-tu dire du quadrilatère $ABA'B'$ ? Justifie avec ses diagonales.",
+      "corrige_etapes": [
+        "1) La symétrie centrale de centre $O$ change le signe des deux coordonnées : $A'(-3\\,;\\,-2)$ et $B'(-3\\,;\\,4)$.",
+        "2) $A$ et $B$ ont la même abscisse : $AB = |2 - (-4)| = 6$ unités, soit $6 \\times 50 = 300\\text{ m}$. La symétrie centrale conserve les longueurs : $A'B' = AB = 6$ unités, soit $300\\text{ m}$ ($|4-(-2)| = 6$, on le vérifie).",
+        "3) La symétrie centrale transforme une droite en une droite parallèle. Ici $(AB)$ est la droite d'abscisse $3$ et $(A'B')$ la droite d'abscisse $-3$ : toutes deux sont verticales, donc parallèles.",
+        "4) $O$ est le milieu de $[AA']$ et de $[BB']$ : les diagonales du quadrilatère $ABA'B'$ se coupent en leur milieu, c'est donc un parallélogramme.",
+        "Conclusion : le symétrique d'un point par rapport à $O$ s'obtient en changeant le signe des deux coordonnées."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

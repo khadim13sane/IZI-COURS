@@ -283,6 +283,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les sardinelles du port de Soumbédioune",
+      "enonce": "Des pêcheurs de Soumbédioune, à Dakar, débarquent des sardinelles. Quelques minutes hors de l'eau suffisent pour qu'elles ne respirent plus, alors qu'elles sont entourées d'un air riche en dioxygène.\nDonnées (valeurs arrondies) : l'air contient environ $210\\text{ mL}$ de dioxygène par litre ; l'eau en contient environ $7\\text{ mL}$ par litre, et moins encore quand elle est chaude.\n1) Quel est l'organe respiratoire d'un poisson ? Dans quel milieu fonctionne-t-il normalement ?\n2) Calcule combien de fois l'air contient plus de dioxygène que l'eau.\n3) Explique pourquoi un poisson doit faire passer beaucoup d'eau sur ses branchies.\n4) Hors de l'eau, les lamelles des branchies se collent entre elles. Explique pourquoi la sardinelle meurt malgré l'air riche en dioxygène.\n5) En saison chaude, des poissons d'un étang remontent près de la surface. Propose une explication.",
+      "corrige_etapes": [
+        "1) L'organe respiratoire du poisson est la branchie. Elle fonctionne dans l'eau.",
+        "2) $210 \\div 7 = 30$ : l'air contient environ $30$ fois plus de dioxygène que l'eau.",
+        "3) L'eau contient peu de dioxygène : le poisson doit renouveler constamment l'eau au contact de ses branchies (en la faisant entrer par la bouche et sortir par les ouïes) pour prélever assez de gaz.",
+        "4) Les lamelles, soutenues par l'eau, s'affaissent et se collent à l'air : la surface d'échange avec le sang diminue fortement et les lamelles se dessèchent. Le dioxygène ne peut plus passer dans le sang, le poisson s'asphyxie.",
+        "5) L'eau chaude dissout moins de dioxygène. Près de la surface, l'eau est un peu plus riche en dioxygène (échanges avec l'air) : les poissons s'y rapprochent pour mieux respirer.",
+        "Conclusion : un organe respiratoire est adapté à son milieu de vie."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -307,6 +307,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La tortue marine sur la plage : beaucoup d'œufs, peu d'adultes",
+      "enonce": "Chaque année, des tortues marines viennent pondre sur les plages du littoral sénégalais. Une femelle creuse un nid dans le sable et y dépose des œufs ; elle recouvre le nid puis retourne à la mer. Dans cet exercice, on suppose qu'une femelle pond $5$ nids de $100$ œufs et que $60\\ \\%$ des œufs éclosent. Parmi les petites tortues qui naissent, seules $3$ sur $300$ deviennent adultes (valeurs choisies pour l'exercice).\n1) La tortue est-elle ovipare ou vivipare ? La fécondation a lieu à l'intérieur ou à l'extérieur de la femelle ? Justifie.\n2) Calcule le nombre total d'œufs pondus, puis le nombre de petites tortues qui naissent.\n3) Calcule le pourcentage de nouveau-nés qui deviennent adultes.\n4) Une vache donne en général un seul veau par an. Compare avec la tortue et explique pourquoi la tortue pond autant d'œufs.",
+      "corrige_etapes": [
+        "1) La tortue est ovipare : elle pond des œufs qui se développent hors de son corps. La fécondation est interne : l'accouplement a lieu avant la ponte, les œufs sont fécondés dans le corps de la femelle.",
+        "2) Nombre d'œufs : $5 \\times 100 = 500$. Naissances : $500 \\times 0{,}60 = 300$ petites tortues.",
+        "3) $\\dfrac{3}{300} = 0{,}01$, soit $1\\ \\%$ des nouveau-nés.",
+        "4) La vache est vivipare : le petit se développe dans la mère, qui le protège puis l'allaite ; un seul veau a de fortes chances de survivre. La tortue n'assure aucune protection après la ponte : les œufs et les jeunes sont mangés par des crabes, des oiseaux ou des chiens, ou se perdent en mer. Elle compense par un grand nombre d'œufs, pour qu'au moins quelques jeunes arrivent à l'âge adulte.",
+        "Conclusion : moins les petits sont protégés, plus le nombre d'œufs est élevé."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

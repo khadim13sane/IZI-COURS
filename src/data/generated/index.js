@@ -102240,6 +102240,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Corriger un message sur la préparation de la Tabaski",
+        "enonce": "Voici un texte écrit par un élève de 5ème à Dakar. Il contient cinq fautes d'orthographe.\n« Hier, les enfants son rentrés du marché de Sandaga. Ils on acheté deux moutons que leur père avait choisi. Ce matin, la famille ce prépare pour la Tabaski. Les filles ont lavé les boubous blanc. »\n1) Relève les cinq fautes et donne la forme correcte de chaque mot.\n2) Explique l'accord de « choisis » : pourquoi le participe passé s'accorde-t-il ?\n3) Pourquoi écrit-on « rentrés » avec un « s » et « lavé » sans accord dans ce texte ?\n4) Réécris la dernière phrase en remplaçant « boubous » par « robe » et « filles » par « fille ».",
+        "corrige_etapes": [
+          "1) « son » $\\to$ « sont » (verbe être, on peut dire « étaient ») ; « on » $\\to$ « ont » (verbe avoir, « avaient ») ; « choisi » $\\to$ « choisis » ; « ce » $\\to$ « se » (« se prépare », verbe pronominal) ; « blanc » $\\to$ « blancs » (l'adjectif s'accorde avec « boubous »).",
+          "2) Le participe passé employé avec « avoir » s'accorde avec le COD placé avant le verbe. Ici le COD « que » remplace « moutons » (masculin pluriel) et se trouve avant « avait choisi » : on écrit « choisis ».",
+          "3) « rentrés » est employé avec « être » : il s'accorde avec le sujet « les enfants » (masculin pluriel). « lavé » est employé avec « avoir » et son COD « les boubous » est placé après le verbe : il ne s'accorde pas.",
+          "4) « La fille a lavé la robe blanche. » (accord de l'adjectif « blanche » au féminin singulier ; « a lavé » sans accord car le COD suit le verbe).",
+          "Texte corrigé : « Hier, les enfants sont rentrés du marché de Sandaga. Ils ont acheté deux moutons que leur père avait choisis. Ce matin, la famille se prépare pour la Tabaski. Les filles ont lavé les boubous blancs. »"
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -117763,6 +117777,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le rond-point et les kiosques de quartier",
+        "enonce": "Sur le plan d'un quartier de Dakar, on place un repère d'origine $O$, le centre d'un rond-point. L'unité est de $50\\text{ m}$. Un kiosque à café est en $A(3\\,;\\,2)$ et un point de vente de crédit en $B(3\\,;\\,-4)$. On construit les symétriques $A'$ et $B'$ de $A$ et $B$ par rapport à $O$.\n1) Donne les coordonnées de $A'$ et $B'$.\n2) Calcule la longueur $AB$ en unités puis en mètres. Que peux-tu dire de $A'B'$ ?\n3) Montre que les droites $(AB)$ et $(A'B')$ sont parallèles.\n4) Que peux-tu dire du quadrilatère $ABA'B'$ ? Justifie avec ses diagonales.",
+        "corrige_etapes": [
+          "1) La symétrie centrale de centre $O$ change le signe des deux coordonnées : $A'(-3\\,;\\,-2)$ et $B'(-3\\,;\\,4)$.",
+          "2) $A$ et $B$ ont la même abscisse : $AB = |2 - (-4)| = 6$ unités, soit $6 \\times 50 = 300\\text{ m}$. La symétrie centrale conserve les longueurs : $A'B' = AB = 6$ unités, soit $300\\text{ m}$ ($|4-(-2)| = 6$, on le vérifie).",
+          "3) La symétrie centrale transforme une droite en une droite parallèle. Ici $(AB)$ est la droite d'abscisse $3$ et $(A'B')$ la droite d'abscisse $-3$ : toutes deux sont verticales, donc parallèles.",
+          "4) $O$ est le milieu de $[AA']$ et de $[BB']$ : les diagonales du quadrilatère $ABA'B'$ se coupent en leur milieu, c'est donc un parallélogramme.",
+          "Conclusion : le symétrique d'un point par rapport à $O$ s'obtient en changeant le signe des deux coordonnées."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -121770,6 +121798,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le mouton de la Tabaski et le chat de la maison",
+        "enonce": "Awa observe la bouche de deux animaux de sa famille : un mouton acheté pour la Tabaski et le chat de la maison.\n- Le mouton n'a pas d'incisives à la mâchoire supérieure (une plaque dure les remplace), pas de canines, et des molaires larges à surface plate.\n- Le chat a des canines longues et pointues et des molaires tranchantes, appelées carnassières.\n1) Donne le régime alimentaire de chaque animal en justifiant avec sa dentition.\n2) À quoi servent les molaires plates du mouton ? À quoi servent les carnassières du chat ?\n3) Le mouton avale l'herbe presque sans la mâcher, puis la fait remonter dans sa bouche pour la mâcher de nouveau. Comment appelle-t-on ce comportement ? Combien de poches son estomac comporte-t-il ?\n4) Pour engraisser le mouton avant la fête, l'éleveur lui donne des fanes d'arachide et du son. Pourquoi ne lui donne-t-il pas de viande ?",
+        "corrige_etapes": [
+          "1) Le mouton est herbivore : ses molaires plates écrasent les végétaux et il n'a pas de canines pour déchirer de la chair. Le chat est carnivore : ses canines pointues saisissent et tuent la proie, ses carnassières coupent la viande.",
+          "2) Les molaires plates broient et écrasent les herbes ; les carnassières, tranchantes comme des ciseaux, découpent la viande en morceaux.",
+          "3) C'est la rumination : le mouton est un ruminant. Son estomac comporte $4$ poches (panse, bonnet, feuillet, caillette), ce qui lui permet de digérer longuement les végétaux riches en cellulose.",
+          "4) La viande n'est pas un aliment adapté à un herbivore : sa dentition et son appareil digestif sont faits pour les végétaux. Fanes d'arachide et son sont des aliments d'origine végétale, riches en énergie et faciles à trouver au Sénégal.",
+          "Conclusion : la dentition renseigne sur le régime alimentaire d'un animal."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -122818,6 +122860,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les sardinelles du port de Soumbédioune",
+        "enonce": "Des pêcheurs de Soumbédioune, à Dakar, débarquent des sardinelles. Quelques minutes hors de l'eau suffisent pour qu'elles ne respirent plus, alors qu'elles sont entourées d'un air riche en dioxygène.\nDonnées (valeurs arrondies) : l'air contient environ $210\\text{ mL}$ de dioxygène par litre ; l'eau en contient environ $7\\text{ mL}$ par litre, et moins encore quand elle est chaude.\n1) Quel est l'organe respiratoire d'un poisson ? Dans quel milieu fonctionne-t-il normalement ?\n2) Calcule combien de fois l'air contient plus de dioxygène que l'eau.\n3) Explique pourquoi un poisson doit faire passer beaucoup d'eau sur ses branchies.\n4) Hors de l'eau, les lamelles des branchies se collent entre elles. Explique pourquoi la sardinelle meurt malgré l'air riche en dioxygène.\n5) En saison chaude, des poissons d'un étang remontent près de la surface. Propose une explication.",
+        "corrige_etapes": [
+          "1) L'organe respiratoire du poisson est la branchie. Elle fonctionne dans l'eau.",
+          "2) $210 \\div 7 = 30$ : l'air contient environ $30$ fois plus de dioxygène que l'eau.",
+          "3) L'eau contient peu de dioxygène : le poisson doit renouveler constamment l'eau au contact de ses branchies (en la faisant entrer par la bouche et sortir par les ouïes) pour prélever assez de gaz.",
+          "4) Les lamelles, soutenues par l'eau, s'affaissent et se collent à l'air : la surface d'échange avec le sang diminue fortement et les lamelles se dessèchent. Le dioxygène ne peut plus passer dans le sang, le poisson s'asphyxie.",
+          "5) L'eau chaude dissout moins de dioxygène. Près de la surface, l'eau est un peu plus riche en dioxygène (échanges avec l'air) : les poissons s'y rapprochent pour mieux respirer.",
+          "Conclusion : un organe respiratoire est adapté à son milieu de vie."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -123350,6 +123407,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La tortue marine sur la plage : beaucoup d'œufs, peu d'adultes",
+        "enonce": "Chaque année, des tortues marines viennent pondre sur les plages du littoral sénégalais. Une femelle creuse un nid dans le sable et y dépose des œufs ; elle recouvre le nid puis retourne à la mer. Dans cet exercice, on suppose qu'une femelle pond $5$ nids de $100$ œufs et que $60\\ \\%$ des œufs éclosent. Parmi les petites tortues qui naissent, seules $3$ sur $300$ deviennent adultes (valeurs choisies pour l'exercice).\n1) La tortue est-elle ovipare ou vivipare ? La fécondation a lieu à l'intérieur ou à l'extérieur de la femelle ? Justifie.\n2) Calcule le nombre total d'œufs pondus, puis le nombre de petites tortues qui naissent.\n3) Calcule le pourcentage de nouveau-nés qui deviennent adultes.\n4) Une vache donne en général un seul veau par an. Compare avec la tortue et explique pourquoi la tortue pond autant d'œufs.",
+        "corrige_etapes": [
+          "1) La tortue est ovipare : elle pond des œufs qui se développent hors de son corps. La fécondation est interne : l'accouplement a lieu avant la ponte, les œufs sont fécondés dans le corps de la femelle.",
+          "2) Nombre d'œufs : $5 \\times 100 = 500$. Naissances : $500 \\times 0{,}60 = 300$ petites tortues.",
+          "3) $\\dfrac{3}{300} = 0{,}01$, soit $1\\ \\%$ des nouveau-nés.",
+          "4) La vache est vivipare : le petit se développe dans la mère, qui le protège puis l'allaite ; un seul veau a de fortes chances de survivre. La tortue n'assure aucune protection après la ponte : les œufs et les jeunes sont mangés par des crabes, des oiseaux ou des chiens, ou se perdent en mer. Elle compense par un grand nombre d'œufs, pour qu'au moins quelques jeunes arrivent à l'âge adulte.",
+          "Conclusion : moins les petits sont protégés, plus le nombre d'œufs est élevé."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -123861,6 +123932,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le verger de manguiers en Casamance",
+        "enonce": "Dans un verger de Ziguinchor, un agriculteur constate qu'un manguier produit très peu de mangues alors qu'il est couvert de fleurs. Un apiculteur du village lui propose de placer des ruches près des arbres. Sur une inflorescence, on compte $500$ fleurs et seulement $5$ donnent un fruit (valeurs choisies pour l'exercice).\n1) Définis la pollinisation. Qui peut transporter le pollen d'une fleur à une autre ?\n2) Pourquoi des ruches installées près des manguiers peuvent-elles augmenter la récolte ?\n3) Complète : après la fécondation, l'ovule devient la ........., l'ovaire devient le ......... et les autres pièces de la fleur (pétales, étamines) ..........\n4) Calcule le pourcentage de fleurs qui donnent un fruit.\n5) Pourquoi une fleur qui n'est pas pollinisée ne donne-t-elle pas de fruit ?",
+        "corrige_etapes": [
+          "1) La pollinisation est le transport du pollen, produit par les étamines, jusqu'au stigmate d'une fleur. Il peut être transporté par les insectes (abeilles), par le vent ou par l'eau.",
+          "2) Les abeilles visitent les fleurs pour récolter le nectar et transportent du pollen d'une fleur à l'autre : il y a plus de fleurs pollinisées, donc plus de fruits.",
+          "3) L'ovule devient la graine, l'ovaire devient le fruit, et les autres pièces de la fleur se fanent et tombent.",
+          "4) $\\dfrac{5}{500} = 0{,}01$, soit $1\\ \\%$ des fleurs.",
+          "5) Sans pollen sur le stigmate, il n'y a pas de fécondation : l'ovule n'est pas fécondé, il ne se transforme pas en graine et l'ovaire ne se transforme pas en fruit ; la fleur se dessèche et tombe.",
+          "Conclusion : la pollinisation puis la fécondation permettent la formation des graines et des fruits."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -124908,6 +124994,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Niayes ou vallée du fleuve : quel sol pour quelle culture ?",
+        "enonce": "Un élève prélève deux sols : le sol A dans les Niayes, près de Dakar (très sableux), et le sol B dans la vallée du fleuve Sénégal (argileux). Il verse $50\\text{ mL}$ d'eau sur $100\\text{ g}$ de chaque sol sec, placé dans un entonnoir avec un filtre, et mesure l'eau recueillie dans un tube après $10$ minutes (valeurs choisies pour l'exercice) :\n- Sol A : $40\\text{ mL}$ recueillis.\n- Sol B : $18\\text{ mL}$ recueillis.\n1) Calcule le volume d'eau retenu par chaque sol.\n2) Quel sol retient le mieux l'eau ? Lequel laisse l'eau s'écouler le plus vite ?\n3) Le riz demande beaucoup d'eau, alors que les cultures maraîchères des Niayes (oignons, pommes de terre) sont arrosées souvent. Associe chaque culture au sol qui lui convient et explique.\n4) Cite une façon d'améliorer un sol sableux.",
+        "corrige_etapes": [
+          "1) Volume retenu $=$ volume versé $-$ volume recueilli. Sol A : $50 - 40 = 10\\text{ mL}$. Sol B : $50 - 18 = 32\\text{ mL}$.",
+          "2) Le sol B (argileux) retient le mieux l'eau ; le sol A (sableux) la laisse s'écouler le plus vite.",
+          "3) Le riz de la vallée du fleuve convient au sol argileux qui garde l'eau. Dans les Niayes, le sol sableux laisse filer l'eau : le maraîchage demande des arrosages fréquents, mais la nappe est proche et le sol est facile à travailler.",
+          "4) Ajouter du fumier ou du compost (matière organique) : l'humus retient l'eau et apporte des sels minéraux ; on peut aussi couvrir le sol de paille pour limiter l'évaporation.",
+          "Conclusion : la nature du sol (sable, argile, humus) détermine sa capacité à retenir l'eau et les cultures possibles."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -125961,6 +126061,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La carrière de calcaire de Bargny",
+        "enonce": "Dans une carrière de calcaire près de Bargny, qui fournit les cimenteries, on observe des couches horizontales superposées. On y trouve des coquilles de mollusques marins. Un geste simple : quelques gouttes de jus de citron déposées sur la roche font apparaître de petites bulles.\nLa partie exploitée mesure $12\\text{ m}$ d'épaisseur. On suppose que la roche s'est formée à la vitesse de $2\\text{ cm}$ tous les $1\\,000$ ans (valeur choisie pour l'exercice).\n1) Dans quel ordre se sont formées les couches ? Où se trouve la plus ancienne ?\n2) Que prouvent les coquilles marines sur le milieu où la roche s'est formée ?\n3) Que montrent les bulles ? À quoi reconnaît-on le calcaire ?\n4) Calcule la durée de formation des $12\\text{ m}$ de roche.\n5) Cette roche est-elle sédimentaire ? Justifie.",
+        "corrige_etapes": [
+          "1) Les couches se superposent : la plus ancienne est en bas, la plus récente en haut (principe de superposition).",
+          "2) Les coquilles de mollusques marins prouvent que la roche s'est formée dans la mer : cette région a été recouverte par la mer autrefois.",
+          "3) Les bulles sont un dégagement de gaz carbonique : le calcaire effervesce au contact d'un acide (citron, vinaigre, acide dilué).",
+          "4) $12\\text{ m} = 1\\,200\\text{ cm}$. Nombre de tranches de $2\\text{ cm}$ : $1\\,200 \\div 2 = 600$. Durée : $600 \\times 1\\,000 = 600\\,000$ ans.",
+          "5) Oui : elle s'est formée par dépôt de sédiments (coquilles, boues) en couches successives qui ont durci, et elle contient des fossiles.",
+          "Conclusion : une roche sédimentaire garde la mémoire d'anciens milieux."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [

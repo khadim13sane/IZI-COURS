@@ -286,6 +286,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le verger de manguiers en Casamance",
+      "enonce": "Dans un verger de Ziguinchor, un agriculteur constate qu'un manguier produit très peu de mangues alors qu'il est couvert de fleurs. Un apiculteur du village lui propose de placer des ruches près des arbres. Sur une inflorescence, on compte $500$ fleurs et seulement $5$ donnent un fruit (valeurs choisies pour l'exercice).\n1) Définis la pollinisation. Qui peut transporter le pollen d'une fleur à une autre ?\n2) Pourquoi des ruches installées près des manguiers peuvent-elles augmenter la récolte ?\n3) Complète : après la fécondation, l'ovule devient la ........., l'ovaire devient le ......... et les autres pièces de la fleur (pétales, étamines) ..........\n4) Calcule le pourcentage de fleurs qui donnent un fruit.\n5) Pourquoi une fleur qui n'est pas pollinisée ne donne-t-elle pas de fruit ?",
+      "corrige_etapes": [
+        "1) La pollinisation est le transport du pollen, produit par les étamines, jusqu'au stigmate d'une fleur. Il peut être transporté par les insectes (abeilles), par le vent ou par l'eau.",
+        "2) Les abeilles visitent les fleurs pour récolter le nectar et transportent du pollen d'une fleur à l'autre : il y a plus de fleurs pollinisées, donc plus de fruits.",
+        "3) L'ovule devient la graine, l'ovaire devient le fruit, et les autres pièces de la fleur se fanent et tombent.",
+        "4) $\\dfrac{5}{500} = 0{,}01$, soit $1\\ \\%$ des fleurs.",
+        "5) Sans pollen sur le stigmate, il n'y a pas de fécondation : l'ovule n'est pas fécondé, il ne se transforme pas en graine et l'ovaire ne se transforme pas en fruit ; la fleur se dessèche et tombe.",
+        "Conclusion : la pollinisation puis la fécondation permettent la formation des graines et des fruits."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

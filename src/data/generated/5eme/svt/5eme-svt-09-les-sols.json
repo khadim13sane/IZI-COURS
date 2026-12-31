@@ -283,6 +283,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Niayes ou vallée du fleuve : quel sol pour quelle culture ?",
+      "enonce": "Un élève prélève deux sols : le sol A dans les Niayes, près de Dakar (très sableux), et le sol B dans la vallée du fleuve Sénégal (argileux). Il verse $50\\text{ mL}$ d'eau sur $100\\text{ g}$ de chaque sol sec, placé dans un entonnoir avec un filtre, et mesure l'eau recueillie dans un tube après $10$ minutes (valeurs choisies pour l'exercice) :\n- Sol A : $40\\text{ mL}$ recueillis.\n- Sol B : $18\\text{ mL}$ recueillis.\n1) Calcule le volume d'eau retenu par chaque sol.\n2) Quel sol retient le mieux l'eau ? Lequel laisse l'eau s'écouler le plus vite ?\n3) Le riz demande beaucoup d'eau, alors que les cultures maraîchères des Niayes (oignons, pommes de terre) sont arrosées souvent. Associe chaque culture au sol qui lui convient et explique.\n4) Cite une façon d'améliorer un sol sableux.",
+      "corrige_etapes": [
+        "1) Volume retenu $=$ volume versé $-$ volume recueilli. Sol A : $50 - 40 = 10\\text{ mL}$. Sol B : $50 - 18 = 32\\text{ mL}$.",
+        "2) Le sol B (argileux) retient le mieux l'eau ; le sol A (sableux) la laisse s'écouler le plus vite.",
+        "3) Le riz de la vallée du fleuve convient au sol argileux qui garde l'eau. Dans les Niayes, le sol sableux laisse filer l'eau : le maraîchage demande des arrosages fréquents, mais la nappe est proche et le sol est facile à travailler.",
+        "4) Ajouter du fumier ou du compost (matière organique) : l'humus retient l'eau et apporte des sels minéraux ; on peut aussi couvrir le sol de paille pour limiter l'évaporation.",
+        "Conclusion : la nature du sol (sable, argile, humus) détermine sa capacité à retenir l'eau et les cultures possibles."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
