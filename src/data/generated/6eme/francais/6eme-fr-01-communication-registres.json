@@ -1,0 +1,502 @@
+{
+  "id": "6eme-fr-01-communication-registres",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Communiquer : la situation de communication et les registres de langue",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Identifier l’émetteur, le récepteur, le message, le canal, le code et le référent.",
+    "Distinguer le code oral du code écrit.",
+    "Reconnaître les registres familier, courant et soutenu.",
+    "Adapter sa façon de parler ou d’écrire à son interlocuteur."
+  ],
+  "prerequis": [
+    "Savoir lire un court dialogue.",
+    "Savoir écrire une phrase simple avec une majuscule et un point."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quand un élève lit un message au tableau, qui est le récepteur ?",
+      "options": [
+        "L’élève qui lit",
+        "Les camarades qui écoutent",
+        "Le tableau",
+        "Le message"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le récepteur est celui qui reçoit le message : ici, les camarades qui écoutent."
+    },
+    {
+      "question": "Quelle phrase est la plus adaptée à un devoir de français ?",
+      "options": [
+        "J’ai trop la flemme de bosser.",
+        "Je n’ai pas envie de travailler.",
+        "Bosser, bof, pas question.",
+        "Tchip, j’y vais pas."
+      ],
+      "correctIndex": 1,
+      "explanation": "En classe, on emploie le registre courant : la deuxième phrase."
+    },
+    {
+      "question": "Par quel canal passe un message envoyé sur un téléphone ?",
+      "options": [
+        "Par l’air",
+        "Par l’écran et le réseau",
+        "Par la voix seulement",
+        "Par un geste"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un SMS est un message écrit qui passe par un écran et un réseau."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La situation de communication",
+      "introduction": [
+        "Dans la cour d’un collège de Dakar, Moussa crie à son ami Ibrahima : « N’oublie pas ton cahier de maths cet après-midi ! » Au même moment, le directeur lit une note devant tous les élèves rassemblés. Ces deux scènes sont très différentes, et pourtant elles obéissent aux mêmes règles : dans les deux cas, quelqu’un transmet un message à quelqu’un d’autre. Pour bien parler et bien écrire, il faut d’abord comprendre comment une communication fonctionne."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les six éléments d’une communication",
+          "contenu": [
+            "Toute communication met en jeu six éléments. L’**émetteur** est la personne qui parle ou qui écrit. Le **récepteur** (ou destinataire) est celui à qui le message s’adresse. Le **message** est ce qui est dit ou écrit. Le **canal** est le moyen matériel par lequel le message passe : l’air pour la voix, le papier pour une lettre, l’écran pour un SMS. Le **code** est la langue ou le système de signes utilisé : le français, le wolof, mais aussi les panneaux routiers ou les gestes. Enfin, le **référent** est ce dont on parle, avec le lieu et le moment.",
+            "Prenons un exemple. Awa envoie un SMS à sa tante restée à Saint-Louis : « Tante, je suis bien arrivée à Dakar ce matin. » L’émetteur est Awa, le récepteur est sa tante, le message est la phrase envoyée, le canal est le téléphone, le code est le français écrit, et le référent est l’arrivée d’Awa à Dakar. Quand on analyse une situation, on se pose six questions : qui parle ? à qui ? pour dire quoi ? par quel moyen ? dans quelle langue ? à propos de quoi ?",
+            "Le rôle d’émetteur et de récepteur peut changer d’un instant à l’autre. Quand la tante répond « Merci, appelle-moi ce soir ! », elle devient émettrice et Awa devient réceptrice. C’est ce qui se passe dans un dialogue : on parle à tour de rôle. Lorsque la communication fonctionne bien, le récepteur comprend ce que l’émetteur voulait dire ; lorsqu’elle fonctionne mal, il y a un malentendu, par exemple quand on parle trop vite ou avec des mots que l’autre ne connaît pas."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le canal et le code. Le canal est le moyen matériel (la voix, le papier, le téléphone), le code est la langue employée. Ne confonds pas non plus le récepteur et le référent : le récepteur est la personne qui reçoit le message, le référent est ce dont on parle. Pour analyser une situation, réponds toujours aux six questions dans l’ordre.",
+          "tableau": {
+            "titre": "Les six éléments de la communication",
+            "headers": [
+              "Élément",
+              "Question à se poser",
+              "Exemple (Awa et sa tante)"
+            ],
+            "rows": [
+              [
+                "Émetteur",
+                "Qui parle ou qui écrit ?",
+                "Awa"
+              ],
+              [
+                "Récepteur",
+                "À qui s’adresse le message ?",
+                "Sa tante de Saint-Louis"
+              ],
+              [
+                "Message",
+                "Qu’est-ce qui est dit ou écrit ?",
+                "« Je suis bien arrivée à Dakar ce matin. »"
+              ],
+              [
+                "Canal",
+                "Par quel moyen passe-t-il ?",
+                "Le téléphone (SMS)"
+              ],
+              [
+                "Code",
+                "Dans quelle langue ?",
+                "Le français écrit"
+              ],
+              [
+                "Référent",
+                "De quoi parle-t-on ?",
+                "L’arrivée d’Awa à Dakar"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Communiquer à l’oral et à l’écrit",
+          "contenu": [
+            "À l’oral, l’émetteur et le récepteur sont souvent face à face. On s’aide de la voix, des gestes et des expressions du visage. Si l’autre ne comprend pas, on peut répéter ou reformuler tout de suite. On se permet aussi des phrases courtes, inachevées, avec des hésitations : « Euh, tu sais, le truc, là… » Cela reste compréhensible parce que l’autre voit la situation.",
+            "À l’écrit, le destinataire n’est pas en face de nous. Il ne voit ni nos gestes ni notre visage, et il ne peut pas nous interrompre. Il faut donc écrire des phrases complètes, bien ponctuées, avec une orthographe soignée et des mots précis. Une lettre à un correspondant de Ziguinchor, un devoir remis au professeur ou une affiche de l’école doivent être clairs dès la première lecture.",
+            "Certaines situations mélangent les deux. Un message vocal est oral mais enregistré, un SMS est écrit mais très proche de la conversation. L’important est de se demander à chaque fois : à qui je m’adresse, par quel moyen, et que doit comprendre mon lecteur ou mon auditeur ? Cette question guide aussi le choix de la façon de parler, que l’on appelle le registre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Analyser une situation",
+              "enonce": "Le professeur dit aux élèves de 6ème B : « Rendez vos cahiers lundi matin. » Analyse la situation.",
+              "etapes": [
+                "L’émetteur est le professeur et les récepteurs sont les élèves de 6ème B.",
+                "Le message est « Rendez vos cahiers lundi matin », transmis par la voix : le canal est l’air.",
+                "Le code est le français oral et le référent est la remise des cahiers lundi."
+              ],
+              "conclusion": "Émetteur : le professeur ; récepteurs : les élèves ; canal : la voix ; code : le français oral ; référent : les cahiers à rendre lundi."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-01-communication"
+      ]
+    },
+    {
+      "titre": "Les registres de langue",
+      "introduction": [
+        "On ne parle pas de la même manière à son petit frère pendant la récréation, à son grand-père pendant la fête de Tabaski et à la directrice du collège. Le français offre plusieurs façons de dire la même chose : ce sont les registres de langue. Savoir en choisir un, c’est montrer qu’on respecte son interlocuteur et la situation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Familier, courant, soutenu",
+          "contenu": [
+            "Le registre **familier** est celui de la conversation entre amis ou en famille. Il emploie des mots relâchés (« bouquin », « gosse », « bosser »), des abréviations et parfois supprime le « ne » de la négation : « Je sais pas. » Il est naturel à l’oral avec des camarades, mais il n’a pas sa place dans un devoir.",
+            "Le registre **courant** est celui de l’école et de la vie de tous les jours. Les phrases sont correctes, les mots sont simples et connus de tous : « Je suis fatigué. » « Prête-moi ce livre, s’il te plaît. » C’est le registre que l’on attend dans une rédaction, une récitation ou un exposé. Quand on hésite, on choisit le registre courant : il convient presque partout.",
+            "Le registre **soutenu** est celui des lettres officielles, des discours et des textes littéraires. Le vocabulaire est recherché et les phrases sont plus longues : « Auriez-vous l’obligeance de me prêter cet ouvrage ? » On l’emploie pour s’adresser à une autorité ou pour écrire avec élégance. Mais il ne faut pas l’exagérer : une phrase trop pompeuse dans une conversation entre amis paraît ridicule."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une rédaction ou une réponse à un contrôle, évite les mots familiers comme « truc », « machin », « bouquin » ou « flemme » et n’oublie jamais le « ne » de la négation : on écrit « je ne sais pas », pas « je sais pas ». Pour repérer le registre d’une phrase, cherche d’abord les mots qui sonnent relâchés ou recherchés.",
+          "tableau": {
+            "titre": "Les trois registres",
+            "headers": [
+              "Registre",
+              "Quand l’utiliser ?",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Familier",
+                "Entre amis ou en famille, à l’oral",
+                "« Passe-moi vite ce bouquin ! »"
+              ],
+              [
+                "Courant",
+                "En classe, dans les devoirs, au quotidien",
+                "« Prête-moi ce livre, s’il te plaît. »"
+              ],
+              [
+                "Soutenu",
+                "Lettre officielle, discours, texte littéraire",
+                "« Auriez-vous l’obligeance de me prêter cet ouvrage ? »"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Changer de registre selon l’interlocuteur",
+          "contenu": [
+            "Pour choisir un registre, on pense à l’interlocuteur et à la situation. À qui je parle : un camarade, un parent, un professeur, le directeur ? Où sommes-nous : dans la cour, en classe, dans un bureau ? Je parle à voix haute ou j’écris ? Selon les réponses, on adapte les mots, la longueur des phrases et la politesse. Une même demande peut se dire de trois façons.",
+            "Voici un exemple. Pour demander à quelqu’un de se dépêcher, on dit en familier : « Grouille-toi, le car part ! » En courant : « Dépêche-toi, le car va partir. » En soutenu : « Je vous prie de vous hâter, le car est sur le point de partir. » Le sens ne change pas, mais le ton et l’effet sur le récepteur changent. Un élève qui dit « Grouille-toi » au directeur passerait pour impoli.",
+            "Pour passer d’un registre à l’autre, on remplace les mots familiers par des mots courants, on rétablit les négations complètes, on développe les phrases abrégées. Dans une lettre à la directrice du collège pour demander l’accès à la bibliothèque, on écrira : « Madame la Directrice, les élèves de 6ème B souhaiteraient utiliser la bibliothèque le mercredi après-midi. Nous vous remercions de votre attention. » Cette phrase est polie, claire et bien construite."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Transformer un registre",
+              "enonce": "Réécris en registre courant : « Mon vieux, je pige rien à cet exo, c’est trop dur ! »",
+              "etapes": [
+                "On repère les mots familiers : « mon vieux », « je pige rien », « exo », « trop dur ».",
+                "On les remplace : « mon ami », « je ne comprends pas », « exercice », « très difficile ».",
+                "On rétablit la négation complète avec « ne »."
+              ],
+              "conclusion": "« Mon ami, je ne comprends pas cet exercice, il est très difficile. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyser un SMS",
+      "enonce": "Fatou envoie ce SMS à sa cousine qui habite à Thiès : « Je viens samedi par le car de 9 h. Rendez-vous à la gare ! » Identifie l’émetteur, le récepteur, le canal, le code et le référent.",
+      "corrige_etapes": [
+        "Émetteur : Fatou. Récepteur : sa cousine de Thiès. Canal : le téléphone, car le message est un SMS.",
+        "Code : le français écrit. Référent : la visite de Fatou à Thiès samedi, en car, avec rendez-vous à la gare.",
+        "On répond ainsi aux six questions : qui, à qui, par quel moyen, dans quelle langue, de quoi, et le message lui-même."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Reconnaître le registre",
+      "enonce": "Classe chaque phrase en familier, courant ou soutenu : a) « J’ai trop la flemme de sortir. » b) « Je suis fatigué, je reste à la maison. » c) « Je me vois contraint de demeurer chez moi. »",
+      "corrige_etapes": [
+        "a) Familier : « trop la flemme » est une expression relâchée.",
+        "b) Courant : la phrase est correcte et simple, adaptée à l’école.",
+        "c) Soutenu : « je me vois contraint de demeurer » est un vocabulaire recherché."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Oral ou écrit ?",
+      "enonce": "Pour chaque situation, dis si le code est oral ou écrit : a) un élève récite une poésie ; b) une affiche de l’école annonce la fête de fin d’année ; c) un élève envoie une lettre à son correspondant.",
+      "corrige_etapes": [
+        "a) Code oral : l’élève parle, avec sa voix et ses gestes.",
+        "b) Code écrit : l’affiche doit être lisible et compréhensible sans explication.",
+        "c) Code écrit : la lettre est lue plus tard, donc les phrases doivent être complètes et soignées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Changer de registre",
+      "enonce": "Réécris en registre courant : a) « Grouille-toi, le car va démarrer ! » b) « J’ai trop bossé pour ce contrôle. » c) « Il a paumé son bouquin. »",
+      "corrige_etapes": [
+        "a) « Dépêche-toi, le car va partir. » On remplace « grouille-toi » et « démarrer ».",
+        "b) « J’ai beaucoup travaillé pour ce contrôle. » On remplace « trop bossé ».",
+        "c) « Il a perdu son livre. » On remplace « paumé » et « bouquin » par des mots courants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Adapter son message",
+      "enonce": "Tu veux emprunter un livre. Écris la phrase que tu dis a) à ton meilleur ami, b) à ton professeur de français, c) dans une lettre au directeur de la bibliothèque municipale de Dakar.",
+      "corrige_etapes": [
+        "a) Familier ou courant : « Passe-moi ton livre, s’il te plaît. »",
+        "b) Courant : « Monsieur, pourriez-vous me prêter ce livre, s’il vous plaît ? »",
+        "c) Soutenu : « Monsieur le Directeur, auriez-vous l’obligeance de me prêter cet ouvrage ? » La politesse et le vocabulaire augmentent avec la distance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger une demande",
+      "enonce": "Sujet : les élèves de ta classe veulent organiser un club de lecture le mercredi après-midi dans la bibliothèque du collège. Rédige, en registre courant ou soutenu, trois à cinq phrases adressées à la directrice pour lui demander l’autorisation. Puis indique l’émetteur, le récepteur, le canal et le code.",
+      "corrige_etapes": [
+        "Modèle : « Madame la Directrice, les élèves de 6ème B souhaiteraient organiser un club de lecture chaque mercredi après-midi. Auriez-vous l’amabilité de nous autoriser à utiliser la bibliothèque ? Nous vous remercions de votre attention. »",
+        "Émetteur : les élèves de 6ème B ; récepteur : la directrice ; canal : le papier ; code : le français écrit.",
+        "On vérifie : aucun mot familier, la négation complète si elle apparaît, des phrases correctes, une formule de politesse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans « Le professeur explique la consigne aux élèves », qui est le récepteur ?",
+      "options": [
+        "Le professeur",
+        "Les élèves",
+        "La consigne",
+        "Le tableau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les élèves reçoivent le message : ils sont les récepteurs."
+    },
+    {
+      "question": "Le canal est :",
+      "options": [
+        "La langue utilisée",
+        "Le moyen matériel du message",
+        "Le sujet dont on parle",
+        "Celui qui écoute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le canal est le moyen matériel : voix, papier, écran."
+    },
+    {
+      "question": "Le code d’un message en français est :",
+      "options": [
+        "Le français",
+        "Le téléphone",
+        "L’émetteur",
+        "Le référent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le code est la langue employée."
+    },
+    {
+      "question": "Le référent désigne :",
+      "options": [
+        "Celui qui parle",
+        "Le sujet dont on parle",
+        "Le moyen de transmission",
+        "La langue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le référent est ce dont on parle."
+    },
+    {
+      "question": "« Passe-moi vite ce bouquin ! » est écrit en registre :",
+      "options": [
+        "familier",
+        "courant",
+        "soutenu",
+        "poétique"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Bouquin » est un mot familier."
+    },
+    {
+      "question": "Quel registre emploie-t-on dans un devoir de français ?",
+      "options": [
+        "Familier",
+        "Courant",
+        "Argotique",
+        "Aucun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le registre courant est celui des travaux scolaires."
+    },
+    {
+      "question": "« Auriez-vous l’obligeance de me prêter cet ouvrage ? » est en registre :",
+      "options": [
+        "familier",
+        "courant",
+        "soutenu",
+        "argotique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le vocabulaire recherché indique le registre soutenu."
+    },
+    {
+      "question": "À l’écrit, il faut surtout :",
+      "options": [
+        "Écrire des phrases complètes et soignées",
+        "Utiliser des gestes",
+        "Parler plus fort",
+        "Supprimer la ponctuation"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l’écrit, le destinataire ne voit pas l’émetteur : tout doit être clair dans le texte."
+    },
+    {
+      "question": "Un SMS est un message :",
+      "options": [
+        "oral",
+        "écrit",
+        "gestuel",
+        "musical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un SMS est un message écrit transmis par un téléphone."
+    },
+    {
+      "question": "Dans « Je sais pas », que manque-t-il pour le registre courant ?",
+      "options": [
+        "Le mot « ne »",
+        "Un point d’exclamation",
+        "Un adjectif",
+        "Un pronom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la négation complète, on écrit « je ne sais pas »."
+    },
+    {
+      "question": "À qui peut-on dire « Grouille-toi ! » sans impolitesse ?",
+      "options": [
+        "Au directeur",
+        "À un ami proche",
+        "À un inspecteur",
+        "À un grand-père en visite officielle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le registre familier convient entre amis proches."
+    }
+  ],
+  "fiche_memo": [
+    "Six éléments : émetteur, récepteur, message, canal, code, référent.",
+    "Le canal est le moyen matériel ; le code est la langue.",
+    "À l’oral on s’aide de la voix et des gestes ; à l’écrit tout doit être dans le texte.",
+    "Trois registres : familier (amis), courant (école), soutenu (lettres, discours).",
+    "En cas de doute, on choisit le registre courant.",
+    "On adapte son langage à l’interlocuteur et à la situation."
+  ],
+  "lexique": [
+    {
+      "terme": "Émetteur",
+      "definition": "Personne qui parle ou qui écrit."
+    },
+    {
+      "terme": "Récepteur",
+      "definition": "Personne à qui le message s’adresse."
+    },
+    {
+      "terme": "Canal",
+      "definition": "Moyen matériel de transmission : voix, lettre, écran."
+    },
+    {
+      "terme": "Code",
+      "definition": "Langue ou système de signes utilisé."
+    },
+    {
+      "terme": "Référent",
+      "definition": "Ce dont on parle : sujet, lieu, moment."
+    },
+    {
+      "terme": "Registre de langue",
+      "definition": "Façon de s’exprimer adaptée à la situation."
+    },
+    {
+      "terme": "Malentendu",
+      "definition": "Erreur de compréhension entre deux personnes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’émetteur ?",
+      "back": "La personne qui parle ou qui écrit."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle différence entre canal et code ?",
+      "back": "Le canal est le moyen matériel ; le code est la langue."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le référent ?",
+      "back": "Ce dont on parle."
+    },
+    {
+      "tag": "Classement",
+      "front": "Quels sont les trois registres ?",
+      "back": "Familier, courant, soutenu."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel registre emploie-t-on en classe ?",
+      "back": "Le registre courant."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rendre une phrase familière courante ?",
+      "back": "Remplacer les mots relâchés et rétablir le « ne » de la négation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Communiquer, lire et écrire",
+  "resume_court": "Identifier les six éléments d’une situation de communication (émetteur, récepteur, message, canal, code, référent), distinguer l’oral de l’écrit, reconnaître les trois registres de langue et choisir celui qui convient à son interlocuteur.",
+  "schemas": [
+    {
+      "id": "6f-01-communication",
+      "titre": "Schéma : la situation de communication et les trois registres",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la situation de communication : un émetteur envoie un message à un récepteur par un canal avec un code, et trois registres de langue : familier, courant, soutenu\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La situation de communication et les registres</text>\n  <rect x=\"20\" y=\"42\" width=\"170\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"105\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Émetteur</text><text x=\"105\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">celui qui parle</text><text x=\"105\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ou qui écrit</text>\n  <line x1=\"190\" y1=\"82\" x2=\"231\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"231,74 245,82 231,90\" fill=\"#0F172A\"/>\n  <rect x=\"245\" y=\"42\" width=\"230\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Message</text><text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">canal : voix, lettre, SMS</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">code : langue utilisée</text>\n  <line x1=\"475\" y1=\"82\" x2=\"516\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"516,74 530,82 516,90\" fill=\"#0F172A\"/>\n  <rect x=\"530\" y=\"42\" width=\"170\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Récepteur</text><text x=\"615\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">celui qui écoute</text><text x=\"615\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ou qui lit</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le référent est ce dont on parle : le sujet, le lieu, le moment.</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Trois registres de langue</text>\n  <rect x=\"20\" y=\"198\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Familier</text><text x=\"127\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">entre amis, en famille</text><text x=\"127\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« J’ai la dalle. »</text><text x=\"127\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots relâchés</text>\n  <rect x=\"252\" y=\"198\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Courant</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">école, vie de tous les jours</text><text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« J’ai faim. »</text><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le registre des devoirs</text>\n  <rect x=\"485\" y=\"198\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Soutenu</text><text x=\"592\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">lettre officielle, discours</text><text x=\"592\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Je suis affamé. »</text><text x=\"592\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots recherchés</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’émetteur envoie un message au récepteur par un canal, avec un code."
+        },
+        {
+          "num": 2,
+          "label": "Le référent est ce dont on parle : le sujet, le lieu, le moment."
+        },
+        {
+          "num": 3,
+          "label": "Le registre familier est réservé aux proches, le courant à l’école, le soutenu aux textes officiels."
+        }
+      ]
+    }
+  ]
+}

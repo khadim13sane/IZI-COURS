@@ -1,0 +1,470 @@
+{
+  "id": "6eme-fr-03-texte-narratif",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Raconter : le texte narratif",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer un texte narratif d’un texte descriptif ou injonctif.",
+    "Employer l’imparfait et le passé simple dans un récit.",
+    "Organiser la chronologie avec des connecteurs de temps et de lieu.",
+    "Reconnaître le narrateur et rédiger un court récit."
+  ],
+  "prerequis": [
+    "Savoir conjuguer quelques verbes au présent.",
+    "Connaître les étapes d’un conte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un texte qui raconte une suite d’événements est :",
+      "options": [
+        "narratif",
+        "injonctif",
+        "informatif seulement",
+        "poétique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le texte narratif raconte des événements dans l’ordre."
+    },
+    {
+      "question": "Quel temps décrit le décor d’un récit au passé ?",
+      "options": [
+        "L’imparfait",
+        "Le futur",
+        "L’impératif",
+        "Le présent"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’imparfait décrit le décor."
+    },
+    {
+      "question": "Dans « Je rentrai à la maison », qui raconte ?",
+      "options": [
+        "Un narrateur qui dit « je »",
+        "Un narrateur extérieur",
+        "Le lecteur",
+        "Personne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pronom « je » montre un narrateur personnage."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les temps et l’organisation du récit",
+      "introduction": [
+        "Au retour de l’école, tu racontes à ta mère ce qui s’est passé dans la cour : qui a couru, qui est tombé, ce que le professeur a dit. Raconter, c’est présenter des événements dans un ordre compréhensible. À l’écrit, on le fait avec un texte narratif, où les verbes et les petits mots de liaison jouent un rôle essentiel."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Imparfait et passé simple",
+          "contenu": [
+            "Un **texte narratif** raconte une suite d’événements dans le temps. On le reconnaît à ses personnages, à ses actions successives et à ses verbes au passé. Il se distingue du texte **descriptif**, qui décrit un lieu ou une personne sans faire avancer l’histoire, et du texte **injonctif**, qui donne des ordres, comme une recette ou une règle de jeu.",
+            "Dans un récit au passé, on emploie deux temps principaux. L’**imparfait** sert à décrire le décor, à parler des habitudes et des actions qui durent : « La nuit tombait sur Saint-Louis, les pirogues revenaient lentement. » Le **passé simple** sert à raconter les actions brèves qui se suivent et font avancer l’histoire : « Awa ouvrit la porte, entra et appela sa grand-mère. » On peut dire que l’imparfait est l’arrière-plan du récit et que le passé simple est le premier plan.",
+            "Voici les terminaisons. Au passé simple, les verbes du premier groupe se terminent par **-ai, -as, -a, -âmes, -âtes, -èrent** : « je chantai, il chanta, ils chantèrent ». Beaucoup de verbes du troisième groupe ont des terminaisons en **-is, -it, -irent** ou **-us, -ut, -urent** : « il finit, ils partirent, elle fut, ils eurent ». À l’imparfait, toutes les terminaisons sont **-ais, -ais, -ait, -ions, -iez, -aient** : « je chantais, ils chantaient ». Le passé simple s’emploie à la troisième personne la plupart du temps."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélange pas les temps au hasard. Pour les verbes du premier groupe, la terminaison de la troisième personne du singulier au passé simple est -a (il chanta) et non -ât ou -e. Le passé simple et l’imparfait se terminent parfois de la même manière à l’oral : vérifie en remplaçant par « hier » ou « souvent » pour savoir si l’action est brève ou durable.",
+          "tableau": {
+            "titre": "Les temps du récit au passé",
+            "headers": [
+              "Temps",
+              "Valeur dans le récit",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Imparfait",
+                "Décor, habitude, action qui dure",
+                "Le vent soufflait sur la plage."
+              ],
+              [
+                "Passé simple",
+                "Action brève et successive",
+                "Il ouvrit la porte et sortit."
+              ],
+              [
+                "Passé composé",
+                "Récit oral ou action proche",
+                "Hier, j’ai marché jusqu’au marché."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Organiser la chronologie du récit",
+          "contenu": [
+            "Pour que le lecteur suive bien l’histoire, on emploie des **connecteurs temporels** qui montrent l’ordre des événements : « d’abord », « ensuite », « puis », « soudain », « peu après », « enfin », « le lendemain ». On emploie aussi des **indicateurs de lieu** : « devant la maison », « à l’entrée du marché », « au bord du fleuve ». Ils situent l’action et évitent que le texte paraisse flou.",
+            "Un récit s’organise souvent en quatre moments : on présente la situation de départ (qui, où, quand), puis un événement qui change la situation, ensuite les actions qui en découlent, enfin la conclusion. Pour ne pas se perdre, on prépare un petit plan avant d’écrire : une phrase par moment. Chaque paragraphe commence par un connecteur ou une indication de lieu ou de temps qui marque le passage à une nouvelle étape.",
+            "On évite de répéter les mêmes mots. Au lieu d’écrire cinq fois « Awa », on utilise « elle », « la fillette », « la jeune élève ». On veille aussi à garder le même temps de référence pendant tout le texte, sauf dans un dialogue, où les paroles des personnages peuvent être au présent. Enfin, on ponctue soigneusement : majuscule en début de phrase, point à la fin, virgules devant les connecteurs."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mettre un récit au passé",
+              "enonce": "Conjugue au temps qui convient : « Il (faire) nuit quand Moussa (arriver) au village. »",
+              "etapes": [
+                "« Il faisait nuit » décrit le décor : on emploie l’imparfait.",
+                "« Moussa arriva au village » est une action brève : on emploie le passé simple.",
+                "On accorde les verbes avec leurs sujets : il faisait, Moussa arriva."
+              ],
+              "conclusion": "« Il faisait nuit quand Moussa arriva au village. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-03-recit"
+      ]
+    },
+    {
+      "titre": "Le narrateur et l’écriture d’un récit",
+      "introduction": [
+        "Quand on lit une histoire, il faut se demander qui la raconte. Le narrateur n’est pas l’auteur : c’est la voix qui raconte, et cette voix peut être celle d’un personnage ou celle d’un témoin extérieur. Cette différence change la façon d’écrire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Qui raconte ? Le point de vue",
+          "contenu": [
+            "Le narrateur peut être un **personnage** de l’histoire : il dit « je » et nous fait vivre les événements de l’intérieur. Il ne connaît que ce qu’il voit ou ressent : « Je courus vers le marché, le cœur battant. » On parle de narrateur **interne**. Le narrateur peut aussi être **extérieur** à l’histoire : il dit « il » ou « elle » et peut présenter plusieurs personnages sans en faire partie : « Elle courut vers le marché, inquiète. » On parle de narrateur **externe**.",
+            "Le **point de vue** est la façon dont on voit les événements. Avec un narrateur personnage, on connaît ses pensées et ses émotions mais pas celles des autres. Avec un narrateur extérieur, on peut parfois connaître les pensées de plusieurs personnages. Pour repérer le point de vue, on cherche les pronoms de la première personne (« je », « nous ») ou de la troisième personne (« il », « elle », « ils »).",
+            "On choisit son narrateur avant d’écrire et on le garde jusqu’au bout. Un récit qui commence par « Je » ne doit pas basculer sans raison vers « il ». Raconter à la première personne donne de la vie et de la proximité, tandis que la troisième personne permet de décrire plusieurs lieux. Dans un devoir, les deux sont possibles ; l’essentiel est la cohérence."
+          ],
+          "tableau": {
+            "titre": "Deux types de narrateur",
+            "headers": [
+              "Narrateur",
+              "Pronom",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Interne (personnage)",
+                "je, nous",
+                "Je courus vers le marché."
+              ],
+              [
+                "Externe (extérieur)",
+                "il, elle, ils",
+                "Elle courut vers le marché."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Rédiger un court récit",
+          "contenu": [
+            "Pour rédiger un récit, suis une méthode. Commence par relire le sujet et repère le lieu, les personnages, le moment et l’événement de départ. Prépare un plan en quatre phrases : situation initiale, événement qui change tout, actions, conclusion. Choisis ensuite ton narrateur et ton temps de référence. Écris alors au brouillon, paragraphe par paragraphe, en variant le vocabulaire. Termine par une relecture attentive de l’orthographe, de la ponctuation et des accords.",
+            "Voici un modèle court : « C’était un matin de marché à Kaolack. Les vendeuses installaient leurs étals de mangues et de mil. Soudain, un petit garçon, Ibrahima, vit un portefeuille tombé près d’une bascule. Il le ramassa, chercha des yeux son propriétaire et le rendit à un vieux commerçant, qui le remercia en souriant. Depuis ce jour, tout le marché connaissait l’honnêteté du garçon. » On y trouve l’imparfait pour le décor, le passé simple pour les actions et des connecteurs de temps.",
+            "Un bon récit se reconnaît à trois qualités. Il est **cohérent** : les événements s’enchaînent logiquement. Il est **lisible** : les paragraphes sont séparés et la ponctuation est correcte. Il est **vivant** : on y trouve des détails précis, un dialogue ou une émotion. Pour progresser, on relit toujours son texte à voix haute en cherchant les répétitions et les phrases trop longues."
+          ],
+          "attention": "Méthode et pièges fréquents : ne change pas de narrateur ni de temps en cours de route sans raison. Évite aussi de commencer toutes les phrases par « Puis » ou « Ensuite » : varie les connecteurs. Et n’oublie pas les majuscules et les points : un récit sans ponctuation devient illisible."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Imparfait ou passé simple ?",
+      "enonce": "Conjugue les verbes entre parenthèses au temps qui convient : « Le soleil (se coucher) sur Dakar. Soudain, Fatou (entendre) un bruit et (se retourner). »",
+      "corrige_etapes": [
+        "« Le soleil se couchait sur Dakar » : l’imparfait décrit le décor qui dure.",
+        "« Fatou entendit un bruit et se retourna » : le passé simple exprime deux actions brèves.",
+        "On accorde chaque verbe avec son sujet : le soleil, Fatou."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Repérer les connecteurs",
+      "enonce": "Relève les connecteurs de temps et de lieu : « D’abord, nous quittâmes le village. Ensuite, nous marchâmes jusqu’au fleuve. Enfin, au bord de l’eau, nous nous reposâmes. »",
+      "corrige_etapes": [
+        "Connecteurs de temps : « d’abord », « ensuite », « enfin ».",
+        "Indicateur de lieu : « au bord de l’eau ».",
+        "Ils montrent l’ordre des événements et situent l’action dans l’espace."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Qui raconte ?",
+      "enonce": "Donne le type de narrateur : a) « Je me levai avant l’aube. » b) « Moussa se leva avant l’aube. » c) « Nous partîmes vers le champ. »",
+      "corrige_etapes": [
+        "a) Narrateur interne : il dit « je ».",
+        "b) Narrateur externe : il parle de Moussa à la troisième personne.",
+        "c) Narrateur interne : « nous » montre qu’il participe à l’histoire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Passer à la troisième personne",
+      "enonce": "Récris à la troisième personne du singulier (elle) : « Je courus vers le marché, j’achetai des mangues et je rentrai avant la nuit. »",
+      "corrige_etapes": [
+        "« Elle courut vers le marché, elle acheta des mangues et elle rentra avant la nuit. »",
+        "On change « je » en « elle » et on accorde les verbes au passé simple : courut, acheta, rentra.",
+        "Le narrateur devient extérieur : il parle d’une autre personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les temps",
+      "enonce": "Corrige les temps dans ce récit : « Il faisait chaud. Awa entrait dans la cuisine, prenait un verre et buvait. Pendant ce temps, sa mère préparait le repas. »",
+      "corrige_etapes": [
+        "« Entrait, prenait, buvait » sont des actions brèves qui se suivent : passé simple, « entra, prit, but ».",
+        "« Il faisait chaud » et « sa mère préparait le repas » restent à l’imparfait : le décor et l’action qui dure.",
+        "Texte corrigé : « Il faisait chaud. Awa entra dans la cuisine, prit un verre et but. Pendant ce temps, sa mère préparait le repas. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un récit",
+      "enonce": "Sujet de rédaction : un matin de marché à Thiès, un élève découvre un portefeuille abandonné près d’un étal. Rédige un récit d’une douzaine de lignes, à la troisième personne, avec le passé simple et l’imparfait, des connecteurs de temps et de lieu et une conclusion.",
+      "corrige_etapes": [
+        "Le récit présente le lieu et le moment à l’imparfait, puis raconte les actions au passé simple : il ramassa, chercha, rendit.",
+        "On emploie des connecteurs comme « d’abord », « soudain », « enfin » et des lieux comme « près de l’étal », « à l’entrée du marché ».",
+        "On vérifie la cohérence, la ponctuation, l’orthographe et la conclusion qui donne le dénouement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un texte narratif sert à :",
+      "options": [
+        "Raconter des événements",
+        "Donner des ordres",
+        "Décrire seulement un lieu",
+        "Convaincre uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il raconte une suite d’événements."
+    },
+    {
+      "question": "L’imparfait sert surtout à :",
+      "options": [
+        "Décrire le décor",
+        "Donner un ordre",
+        "Annoncer l’avenir",
+        "Poser une question"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’imparfait décrit le décor et les actions qui durent."
+    },
+    {
+      "question": "Le passé simple sert à :",
+      "options": [
+        "Raconter les actions brèves",
+        "Décrire un paysage",
+        "Donner un conseil",
+        "Faire une liste"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le passé simple raconte les actions brèves."
+    },
+    {
+      "question": "Passé simple de « il chanter » :",
+      "options": [
+        "il chantait",
+        "il chanta",
+        "il chantera",
+        "il chantât"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au passé simple, il chanta."
+    },
+    {
+      "question": "Imparfait de « elles marcher » :",
+      "options": [
+        "elles marchaient",
+        "elles marchèrent",
+        "elles marcheront",
+        "elles marchent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les terminaisons de l’imparfait sont -aient."
+    },
+    {
+      "question": "Un connecteur de temps est :",
+      "options": [
+        "soudain",
+        "devant",
+        "mais",
+        "avec"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Soudain » indique un moment."
+    },
+    {
+      "question": "Un indicateur de lieu est :",
+      "options": [
+        "au bord du fleuve",
+        "ensuite",
+        "alors",
+        "enfin"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Au bord du fleuve » situe l’action."
+    },
+    {
+      "question": "« Je courus » est raconté par un narrateur :",
+      "options": [
+        "interne",
+        "externe",
+        "absent",
+        "collectif seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pronom je indique un narrateur personnage."
+    },
+    {
+      "question": "Quel pronom indique un narrateur extérieur ?",
+      "options": [
+        "je",
+        "nous",
+        "elle",
+        "tu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Elle est un pronom de la troisième personne."
+    },
+    {
+      "question": "Dans un récit, il faut garder :",
+      "options": [
+        "le même narrateur et le même temps de référence",
+        "des temps différents à chaque phrase",
+        "aucune ponctuation",
+        "un seul paragraphe"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cohérence est une qualité du récit."
+    },
+    {
+      "question": "Un texte injonctif est par exemple :",
+      "options": [
+        "Une recette de cuisine",
+        "Un conte",
+        "Un roman",
+        "Un journal intime"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il donne des ordres ou des consignes."
+    }
+  ],
+  "fiche_memo": [
+    "Texte narratif : suite d’événements dans le temps.",
+    "Imparfait : décor, habitudes, actions qui durent.",
+    "Passé simple : actions brèves qui se suivent.",
+    "Connecteurs : d’abord, ensuite, soudain, enfin ; lieux : au bord de…, devant…",
+    "Narrateur interne : je ; narrateur externe : il, elle.",
+    "Garder le même narrateur et le même temps de référence."
+  ],
+  "lexique": [
+    {
+      "terme": "Récit",
+      "definition": "Texte qui raconte des événements."
+    },
+    {
+      "terme": "Imparfait",
+      "definition": "Temps du passé pour le décor et les actions qui durent."
+    },
+    {
+      "terme": "Passé simple",
+      "definition": "Temps du passé pour les actions brèves et successives."
+    },
+    {
+      "terme": "Connecteur",
+      "definition": "Mot qui relie les événements et indique l’ordre."
+    },
+    {
+      "terme": "Narrateur",
+      "definition": "Voix qui raconte l’histoire."
+    },
+    {
+      "terme": "Point de vue",
+      "definition": "Façon dont les événements sont vus."
+    },
+    {
+      "terme": "Chronologie",
+      "definition": "Ordre dans lequel les événements se produisent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "À quoi sert l’imparfait dans un récit ?",
+      "back": "À décrire le décor et les actions qui durent."
+    },
+    {
+      "tag": "Règle",
+      "front": "À quoi sert le passé simple ?",
+      "back": "À raconter les actions brèves qui se succèdent."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment organiser un récit ?",
+      "back": "Avec des connecteurs de temps et de lieu et un plan."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un narrateur interne ?",
+      "back": "Un personnage qui raconte avec « je »."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un narrateur externe ?",
+      "back": "Une voix extérieure qui dit « il » ou « elle »."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que garder pendant tout le récit ?",
+      "back": "Le même narrateur et le même temps de référence."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Communiquer, lire et écrire",
+  "resume_court": "Reconnaître un texte narratif, employer l’imparfait et le passé simple dans un récit au passé, organiser la chronologie avec des connecteurs de temps et de lieu, distinguer le narrateur et son point de vue, puis rédiger un récit cohérent.",
+  "schemas": [
+    {
+      "id": "6f-03-recit",
+      "titre": "Schéma : les temps du récit et le narrateur",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du récit au passé : l’imparfait pour le décor et les actions longues, le passé simple pour les actions brèves qui se succèdent, et deux points de vue : narrateur personnage avec je, narrateur extérieur avec il\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Raconter : les temps du récit et le point de vue</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Imparfait</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le décor, les habitudes,</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les actions qui durent</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Il faisait nuit, le vent soufflait. »</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Passé simple</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les actions brèves</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qui se suivent</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Il ouvrit la porte et sortit. »</text>\n  <text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Qui raconte ?</text>\n  <rect x=\"20\" y=\"196\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Narrateur personnage</text><text x=\"185\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">il dit « je »</text><text x=\"185\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Je courus vers le marché. »</text>\n  <rect x=\"370\" y=\"196\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Narrateur extérieur</text><text x=\"535\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">il dit « il » ou « elle »</text><text x=\"535\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Elle courut vers le marché. »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’imparfait décrit le décor, les habitudes et les actions qui durent."
+        },
+        {
+          "num": 2,
+          "label": "Le passé simple raconte les actions brèves qui se succèdent."
+        },
+        {
+          "num": 3,
+          "label": "Le narrateur dit « je » (personnage) ou « il, elle » (extérieur)."
+        }
+      ]
+    }
+  ]
+}

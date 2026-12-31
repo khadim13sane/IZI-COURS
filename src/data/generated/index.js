@@ -154438,6 +154438,3894 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-fr-01-communication-registres",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Communiquer : la situation de communication et les registres de langue",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Identifier l’émetteur, le récepteur, le message, le canal, le code et le référent.",
+      "Distinguer le code oral du code écrit.",
+      "Reconnaître les registres familier, courant et soutenu.",
+      "Adapter sa façon de parler ou d’écrire à son interlocuteur."
+    ],
+    "prerequis": [
+      "Savoir lire un court dialogue.",
+      "Savoir écrire une phrase simple avec une majuscule et un point."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quand un élève lit un message au tableau, qui est le récepteur ?",
+        "options": [
+          "L’élève qui lit",
+          "Les camarades qui écoutent",
+          "Le tableau",
+          "Le message"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le récepteur est celui qui reçoit le message : ici, les camarades qui écoutent."
+      },
+      {
+        "question": "Quelle phrase est la plus adaptée à un devoir de français ?",
+        "options": [
+          "J’ai trop la flemme de bosser.",
+          "Je n’ai pas envie de travailler.",
+          "Bosser, bof, pas question.",
+          "Tchip, j’y vais pas."
+        ],
+        "correctIndex": 1,
+        "explanation": "En classe, on emploie le registre courant : la deuxième phrase."
+      },
+      {
+        "question": "Par quel canal passe un message envoyé sur un téléphone ?",
+        "options": [
+          "Par l’air",
+          "Par l’écran et le réseau",
+          "Par la voix seulement",
+          "Par un geste"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un SMS est un message écrit qui passe par un écran et un réseau."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La situation de communication",
+        "introduction": [
+          "Dans la cour d’un collège de Dakar, Moussa crie à son ami Ibrahima : « N’oublie pas ton cahier de maths cet après-midi ! » Au même moment, le directeur lit une note devant tous les élèves rassemblés. Ces deux scènes sont très différentes, et pourtant elles obéissent aux mêmes règles : dans les deux cas, quelqu’un transmet un message à quelqu’un d’autre. Pour bien parler et bien écrire, il faut d’abord comprendre comment une communication fonctionne."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les six éléments d’une communication",
+            "contenu": [
+              "Toute communication met en jeu six éléments. L’**émetteur** est la personne qui parle ou qui écrit. Le **récepteur** (ou destinataire) est celui à qui le message s’adresse. Le **message** est ce qui est dit ou écrit. Le **canal** est le moyen matériel par lequel le message passe : l’air pour la voix, le papier pour une lettre, l’écran pour un SMS. Le **code** est la langue ou le système de signes utilisé : le français, le wolof, mais aussi les panneaux routiers ou les gestes. Enfin, le **référent** est ce dont on parle, avec le lieu et le moment.",
+              "Prenons un exemple. Awa envoie un SMS à sa tante restée à Saint-Louis : « Tante, je suis bien arrivée à Dakar ce matin. » L’émetteur est Awa, le récepteur est sa tante, le message est la phrase envoyée, le canal est le téléphone, le code est le français écrit, et le référent est l’arrivée d’Awa à Dakar. Quand on analyse une situation, on se pose six questions : qui parle ? à qui ? pour dire quoi ? par quel moyen ? dans quelle langue ? à propos de quoi ?",
+              "Le rôle d’émetteur et de récepteur peut changer d’un instant à l’autre. Quand la tante répond « Merci, appelle-moi ce soir ! », elle devient émettrice et Awa devient réceptrice. C’est ce qui se passe dans un dialogue : on parle à tour de rôle. Lorsque la communication fonctionne bien, le récepteur comprend ce que l’émetteur voulait dire ; lorsqu’elle fonctionne mal, il y a un malentendu, par exemple quand on parle trop vite ou avec des mots que l’autre ne connaît pas."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le canal et le code. Le canal est le moyen matériel (la voix, le papier, le téléphone), le code est la langue employée. Ne confonds pas non plus le récepteur et le référent : le récepteur est la personne qui reçoit le message, le référent est ce dont on parle. Pour analyser une situation, réponds toujours aux six questions dans l’ordre.",
+            "tableau": {
+              "titre": "Les six éléments de la communication",
+              "headers": [
+                "Élément",
+                "Question à se poser",
+                "Exemple (Awa et sa tante)"
+              ],
+              "rows": [
+                [
+                  "Émetteur",
+                  "Qui parle ou qui écrit ?",
+                  "Awa"
+                ],
+                [
+                  "Récepteur",
+                  "À qui s’adresse le message ?",
+                  "Sa tante de Saint-Louis"
+                ],
+                [
+                  "Message",
+                  "Qu’est-ce qui est dit ou écrit ?",
+                  "« Je suis bien arrivée à Dakar ce matin. »"
+                ],
+                [
+                  "Canal",
+                  "Par quel moyen passe-t-il ?",
+                  "Le téléphone (SMS)"
+                ],
+                [
+                  "Code",
+                  "Dans quelle langue ?",
+                  "Le français écrit"
+                ],
+                [
+                  "Référent",
+                  "De quoi parle-t-on ?",
+                  "L’arrivée d’Awa à Dakar"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Communiquer à l’oral et à l’écrit",
+            "contenu": [
+              "À l’oral, l’émetteur et le récepteur sont souvent face à face. On s’aide de la voix, des gestes et des expressions du visage. Si l’autre ne comprend pas, on peut répéter ou reformuler tout de suite. On se permet aussi des phrases courtes, inachevées, avec des hésitations : « Euh, tu sais, le truc, là… » Cela reste compréhensible parce que l’autre voit la situation.",
+              "À l’écrit, le destinataire n’est pas en face de nous. Il ne voit ni nos gestes ni notre visage, et il ne peut pas nous interrompre. Il faut donc écrire des phrases complètes, bien ponctuées, avec une orthographe soignée et des mots précis. Une lettre à un correspondant de Ziguinchor, un devoir remis au professeur ou une affiche de l’école doivent être clairs dès la première lecture.",
+              "Certaines situations mélangent les deux. Un message vocal est oral mais enregistré, un SMS est écrit mais très proche de la conversation. L’important est de se demander à chaque fois : à qui je m’adresse, par quel moyen, et que doit comprendre mon lecteur ou mon auditeur ? Cette question guide aussi le choix de la façon de parler, que l’on appelle le registre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Analyser une situation",
+                "enonce": "Le professeur dit aux élèves de 6ème B : « Rendez vos cahiers lundi matin. » Analyse la situation.",
+                "etapes": [
+                  "L’émetteur est le professeur et les récepteurs sont les élèves de 6ème B.",
+                  "Le message est « Rendez vos cahiers lundi matin », transmis par la voix : le canal est l’air.",
+                  "Le code est le français oral et le référent est la remise des cahiers lundi."
+                ],
+                "conclusion": "Émetteur : le professeur ; récepteurs : les élèves ; canal : la voix ; code : le français oral ; référent : les cahiers à rendre lundi."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-01-communication"
+        ]
+      },
+      {
+        "titre": "Les registres de langue",
+        "introduction": [
+          "On ne parle pas de la même manière à son petit frère pendant la récréation, à son grand-père pendant la fête de Tabaski et à la directrice du collège. Le français offre plusieurs façons de dire la même chose : ce sont les registres de langue. Savoir en choisir un, c’est montrer qu’on respecte son interlocuteur et la situation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Familier, courant, soutenu",
+            "contenu": [
+              "Le registre **familier** est celui de la conversation entre amis ou en famille. Il emploie des mots relâchés (« bouquin », « gosse », « bosser »), des abréviations et parfois supprime le « ne » de la négation : « Je sais pas. » Il est naturel à l’oral avec des camarades, mais il n’a pas sa place dans un devoir.",
+              "Le registre **courant** est celui de l’école et de la vie de tous les jours. Les phrases sont correctes, les mots sont simples et connus de tous : « Je suis fatigué. » « Prête-moi ce livre, s’il te plaît. » C’est le registre que l’on attend dans une rédaction, une récitation ou un exposé. Quand on hésite, on choisit le registre courant : il convient presque partout.",
+              "Le registre **soutenu** est celui des lettres officielles, des discours et des textes littéraires. Le vocabulaire est recherché et les phrases sont plus longues : « Auriez-vous l’obligeance de me prêter cet ouvrage ? » On l’emploie pour s’adresser à une autorité ou pour écrire avec élégance. Mais il ne faut pas l’exagérer : une phrase trop pompeuse dans une conversation entre amis paraît ridicule."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une rédaction ou une réponse à un contrôle, évite les mots familiers comme « truc », « machin », « bouquin » ou « flemme » et n’oublie jamais le « ne » de la négation : on écrit « je ne sais pas », pas « je sais pas ». Pour repérer le registre d’une phrase, cherche d’abord les mots qui sonnent relâchés ou recherchés.",
+            "tableau": {
+              "titre": "Les trois registres",
+              "headers": [
+                "Registre",
+                "Quand l’utiliser ?",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Familier",
+                  "Entre amis ou en famille, à l’oral",
+                  "« Passe-moi vite ce bouquin ! »"
+                ],
+                [
+                  "Courant",
+                  "En classe, dans les devoirs, au quotidien",
+                  "« Prête-moi ce livre, s’il te plaît. »"
+                ],
+                [
+                  "Soutenu",
+                  "Lettre officielle, discours, texte littéraire",
+                  "« Auriez-vous l’obligeance de me prêter cet ouvrage ? »"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Changer de registre selon l’interlocuteur",
+            "contenu": [
+              "Pour choisir un registre, on pense à l’interlocuteur et à la situation. À qui je parle : un camarade, un parent, un professeur, le directeur ? Où sommes-nous : dans la cour, en classe, dans un bureau ? Je parle à voix haute ou j’écris ? Selon les réponses, on adapte les mots, la longueur des phrases et la politesse. Une même demande peut se dire de trois façons.",
+              "Voici un exemple. Pour demander à quelqu’un de se dépêcher, on dit en familier : « Grouille-toi, le car part ! » En courant : « Dépêche-toi, le car va partir. » En soutenu : « Je vous prie de vous hâter, le car est sur le point de partir. » Le sens ne change pas, mais le ton et l’effet sur le récepteur changent. Un élève qui dit « Grouille-toi » au directeur passerait pour impoli.",
+              "Pour passer d’un registre à l’autre, on remplace les mots familiers par des mots courants, on rétablit les négations complètes, on développe les phrases abrégées. Dans une lettre à la directrice du collège pour demander l’accès à la bibliothèque, on écrira : « Madame la Directrice, les élèves de 6ème B souhaiteraient utiliser la bibliothèque le mercredi après-midi. Nous vous remercions de votre attention. » Cette phrase est polie, claire et bien construite."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Transformer un registre",
+                "enonce": "Réécris en registre courant : « Mon vieux, je pige rien à cet exo, c’est trop dur ! »",
+                "etapes": [
+                  "On repère les mots familiers : « mon vieux », « je pige rien », « exo », « trop dur ».",
+                  "On les remplace : « mon ami », « je ne comprends pas », « exercice », « très difficile ».",
+                  "On rétablit la négation complète avec « ne »."
+                ],
+                "conclusion": "« Mon ami, je ne comprends pas cet exercice, il est très difficile. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Analyser un SMS",
+        "enonce": "Fatou envoie ce SMS à sa cousine qui habite à Thiès : « Je viens samedi par le car de 9 h. Rendez-vous à la gare ! » Identifie l’émetteur, le récepteur, le canal, le code et le référent.",
+        "corrige_etapes": [
+          "Émetteur : Fatou. Récepteur : sa cousine de Thiès. Canal : le téléphone, car le message est un SMS.",
+          "Code : le français écrit. Référent : la visite de Fatou à Thiès samedi, en car, avec rendez-vous à la gare.",
+          "On répond ainsi aux six questions : qui, à qui, par quel moyen, dans quelle langue, de quoi, et le message lui-même."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Reconnaître le registre",
+        "enonce": "Classe chaque phrase en familier, courant ou soutenu : a) « J’ai trop la flemme de sortir. » b) « Je suis fatigué, je reste à la maison. » c) « Je me vois contraint de demeurer chez moi. »",
+        "corrige_etapes": [
+          "a) Familier : « trop la flemme » est une expression relâchée.",
+          "b) Courant : la phrase est correcte et simple, adaptée à l’école.",
+          "c) Soutenu : « je me vois contraint de demeurer » est un vocabulaire recherché."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Oral ou écrit ?",
+        "enonce": "Pour chaque situation, dis si le code est oral ou écrit : a) un élève récite une poésie ; b) une affiche de l’école annonce la fête de fin d’année ; c) un élève envoie une lettre à son correspondant.",
+        "corrige_etapes": [
+          "a) Code oral : l’élève parle, avec sa voix et ses gestes.",
+          "b) Code écrit : l’affiche doit être lisible et compréhensible sans explication.",
+          "c) Code écrit : la lettre est lue plus tard, donc les phrases doivent être complètes et soignées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Changer de registre",
+        "enonce": "Réécris en registre courant : a) « Grouille-toi, le car va démarrer ! » b) « J’ai trop bossé pour ce contrôle. » c) « Il a paumé son bouquin. »",
+        "corrige_etapes": [
+          "a) « Dépêche-toi, le car va partir. » On remplace « grouille-toi » et « démarrer ».",
+          "b) « J’ai beaucoup travaillé pour ce contrôle. » On remplace « trop bossé ».",
+          "c) « Il a perdu son livre. » On remplace « paumé » et « bouquin » par des mots courants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Adapter son message",
+        "enonce": "Tu veux emprunter un livre. Écris la phrase que tu dis a) à ton meilleur ami, b) à ton professeur de français, c) dans une lettre au directeur de la bibliothèque municipale de Dakar.",
+        "corrige_etapes": [
+          "a) Familier ou courant : « Passe-moi ton livre, s’il te plaît. »",
+          "b) Courant : « Monsieur, pourriez-vous me prêter ce livre, s’il vous plaît ? »",
+          "c) Soutenu : « Monsieur le Directeur, auriez-vous l’obligeance de me prêter cet ouvrage ? » La politesse et le vocabulaire augmentent avec la distance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger une demande",
+        "enonce": "Sujet : les élèves de ta classe veulent organiser un club de lecture le mercredi après-midi dans la bibliothèque du collège. Rédige, en registre courant ou soutenu, trois à cinq phrases adressées à la directrice pour lui demander l’autorisation. Puis indique l’émetteur, le récepteur, le canal et le code.",
+        "corrige_etapes": [
+          "Modèle : « Madame la Directrice, les élèves de 6ème B souhaiteraient organiser un club de lecture chaque mercredi après-midi. Auriez-vous l’amabilité de nous autoriser à utiliser la bibliothèque ? Nous vous remercions de votre attention. »",
+          "Émetteur : les élèves de 6ème B ; récepteur : la directrice ; canal : le papier ; code : le français écrit.",
+          "On vérifie : aucun mot familier, la négation complète si elle apparaît, des phrases correctes, une formule de politesse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans « Le professeur explique la consigne aux élèves », qui est le récepteur ?",
+        "options": [
+          "Le professeur",
+          "Les élèves",
+          "La consigne",
+          "Le tableau"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les élèves reçoivent le message : ils sont les récepteurs."
+      },
+      {
+        "question": "Le canal est :",
+        "options": [
+          "La langue utilisée",
+          "Le moyen matériel du message",
+          "Le sujet dont on parle",
+          "Celui qui écoute"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le canal est le moyen matériel : voix, papier, écran."
+      },
+      {
+        "question": "Le code d’un message en français est :",
+        "options": [
+          "Le français",
+          "Le téléphone",
+          "L’émetteur",
+          "Le référent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le code est la langue employée."
+      },
+      {
+        "question": "Le référent désigne :",
+        "options": [
+          "Celui qui parle",
+          "Le sujet dont on parle",
+          "Le moyen de transmission",
+          "La langue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le référent est ce dont on parle."
+      },
+      {
+        "question": "« Passe-moi vite ce bouquin ! » est écrit en registre :",
+        "options": [
+          "familier",
+          "courant",
+          "soutenu",
+          "poétique"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Bouquin » est un mot familier."
+      },
+      {
+        "question": "Quel registre emploie-t-on dans un devoir de français ?",
+        "options": [
+          "Familier",
+          "Courant",
+          "Argotique",
+          "Aucun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le registre courant est celui des travaux scolaires."
+      },
+      {
+        "question": "« Auriez-vous l’obligeance de me prêter cet ouvrage ? » est en registre :",
+        "options": [
+          "familier",
+          "courant",
+          "soutenu",
+          "argotique"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le vocabulaire recherché indique le registre soutenu."
+      },
+      {
+        "question": "À l’écrit, il faut surtout :",
+        "options": [
+          "Écrire des phrases complètes et soignées",
+          "Utiliser des gestes",
+          "Parler plus fort",
+          "Supprimer la ponctuation"
+        ],
+        "correctIndex": 0,
+        "explanation": "À l’écrit, le destinataire ne voit pas l’émetteur : tout doit être clair dans le texte."
+      },
+      {
+        "question": "Un SMS est un message :",
+        "options": [
+          "oral",
+          "écrit",
+          "gestuel",
+          "musical"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un SMS est un message écrit transmis par un téléphone."
+      },
+      {
+        "question": "Dans « Je sais pas », que manque-t-il pour le registre courant ?",
+        "options": [
+          "Le mot « ne »",
+          "Un point d’exclamation",
+          "Un adjectif",
+          "Un pronom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la négation complète, on écrit « je ne sais pas »."
+      },
+      {
+        "question": "À qui peut-on dire « Grouille-toi ! » sans impolitesse ?",
+        "options": [
+          "Au directeur",
+          "À un ami proche",
+          "À un inspecteur",
+          "À un grand-père en visite officielle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le registre familier convient entre amis proches."
+      }
+    ],
+    "fiche_memo": [
+      "Six éléments : émetteur, récepteur, message, canal, code, référent.",
+      "Le canal est le moyen matériel ; le code est la langue.",
+      "À l’oral on s’aide de la voix et des gestes ; à l’écrit tout doit être dans le texte.",
+      "Trois registres : familier (amis), courant (école), soutenu (lettres, discours).",
+      "En cas de doute, on choisit le registre courant.",
+      "On adapte son langage à l’interlocuteur et à la situation."
+    ],
+    "lexique": [
+      {
+        "terme": "Émetteur",
+        "definition": "Personne qui parle ou qui écrit."
+      },
+      {
+        "terme": "Récepteur",
+        "definition": "Personne à qui le message s’adresse."
+      },
+      {
+        "terme": "Canal",
+        "definition": "Moyen matériel de transmission : voix, lettre, écran."
+      },
+      {
+        "terme": "Code",
+        "definition": "Langue ou système de signes utilisé."
+      },
+      {
+        "terme": "Référent",
+        "definition": "Ce dont on parle : sujet, lieu, moment."
+      },
+      {
+        "terme": "Registre de langue",
+        "definition": "Façon de s’exprimer adaptée à la situation."
+      },
+      {
+        "terme": "Malentendu",
+        "definition": "Erreur de compréhension entre deux personnes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’émetteur ?",
+        "back": "La personne qui parle ou qui écrit."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle différence entre canal et code ?",
+        "back": "Le canal est le moyen matériel ; le code est la langue."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le référent ?",
+        "back": "Ce dont on parle."
+      },
+      {
+        "tag": "Classement",
+        "front": "Quels sont les trois registres ?",
+        "back": "Familier, courant, soutenu."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel registre emploie-t-on en classe ?",
+        "back": "Le registre courant."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rendre une phrase familière courante ?",
+        "back": "Remplacer les mots relâchés et rétablir le « ne » de la négation."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Communiquer, lire et écrire",
+    "resume_court": "Identifier les six éléments d’une situation de communication (émetteur, récepteur, message, canal, code, référent), distinguer l’oral de l’écrit, reconnaître les trois registres de langue et choisir celui qui convient à son interlocuteur.",
+    "schemas": [
+      {
+        "id": "6f-01-communication",
+        "titre": "Schéma : la situation de communication et les trois registres",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la situation de communication : un émetteur envoie un message à un récepteur par un canal avec un code, et trois registres de langue : familier, courant, soutenu\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La situation de communication et les registres</text>\n  <rect x=\"20\" y=\"42\" width=\"170\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"105\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Émetteur</text><text x=\"105\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">celui qui parle</text><text x=\"105\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ou qui écrit</text>\n  <line x1=\"190\" y1=\"82\" x2=\"231\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"231,74 245,82 231,90\" fill=\"#0F172A\"/>\n  <rect x=\"245\" y=\"42\" width=\"230\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Message</text><text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">canal : voix, lettre, SMS</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">code : langue utilisée</text>\n  <line x1=\"475\" y1=\"82\" x2=\"516\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"516,74 530,82 516,90\" fill=\"#0F172A\"/>\n  <rect x=\"530\" y=\"42\" width=\"170\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Récepteur</text><text x=\"615\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">celui qui écoute</text><text x=\"615\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ou qui lit</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le référent est ce dont on parle : le sujet, le lieu, le moment.</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Trois registres de langue</text>\n  <rect x=\"20\" y=\"198\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Familier</text><text x=\"127\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">entre amis, en famille</text><text x=\"127\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« J’ai la dalle. »</text><text x=\"127\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots relâchés</text>\n  <rect x=\"252\" y=\"198\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Courant</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">école, vie de tous les jours</text><text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« J’ai faim. »</text><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le registre des devoirs</text>\n  <rect x=\"485\" y=\"198\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Soutenu</text><text x=\"592\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">lettre officielle, discours</text><text x=\"592\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Je suis affamé. »</text><text x=\"592\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots recherchés</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’émetteur envoie un message au récepteur par un canal, avec un code."
+          },
+          {
+            "num": 2,
+            "label": "Le référent est ce dont on parle : le sujet, le lieu, le moment."
+          },
+          {
+            "num": 3,
+            "label": "Le registre familier est réservé aux proches, le courant à l’école, le soutenu aux textes officiels."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-02-conte-merveilleux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Le conte et le récit merveilleux",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Reconnaître les formules d’ouverture et de clôture et le merveilleux dans un conte.",
+      "Repérer les cinq étapes du schéma narratif.",
+      "Identifier le héros, la quête, l’adjuvant et l’opposant.",
+      "Dégager la morale d’un conte et en rédiger la fin."
+    ],
+    "prerequis": [
+      "Savoir lire un court récit.",
+      "Savoir distinguer un personnage principal d’un personnage secondaire."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle formule ouvre souvent un conte ?",
+        "options": [
+          "Il était une fois",
+          "Cher ami",
+          "Article premier",
+          "Allô"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il était une fois est la formule d’ouverture la plus connue."
+      },
+      {
+        "question": "Dans un conte, un animal qui parle est un élément :",
+        "options": [
+          "de réalité",
+          "merveilleux",
+          "scientifique",
+          "publicitaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un animal qui parle est un élément merveilleux."
+      },
+      {
+        "question": "Que raconte la fin d’un conte ?",
+        "options": [
+          "Le problème est résolu",
+          "On présente le héros",
+          "Le héros naît",
+          "Rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "À la fin du conte, la situation s’arrange et une morale apparaît souvent."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Reconnaître un conte",
+        "introduction": [
+          "Le soir, sous l’arbre à palabres d’un village du Saloum ou autour de la grand-mère à Dakar, on écoute des histoires où le lièvre Leuk déjoue l’hyène Bouki et où des animaux parlent comme des hommes. Ces histoires sont des contes. On les a racontés bien avant de les écrire : c’est une longue tradition orale que les écrivains ont ensuite recueillie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les caractéristiques du conte",
+            "contenu": [
+              "Le **conte** est un récit court, souvent d’origine orale, qui raconte une histoire imaginaire. Il commence presque toujours par une **formule d’ouverture** : « Il était une fois… », « Jadis, dans un village lointain… ». Cette formule annonce que l’histoire se passe dans un temps et un lieu indéterminés. Il se termine souvent par une **formule de clôture** : « Et c’est depuis ce jour que… », « Mon conte est fini, il est passé par ici… ». Entre les deux, le conteur fait vivre des personnages, des épreuves et des événements extraordinaires.",
+              "Dans beaucoup de contes, on trouve du **merveilleux** : des éléments surnaturels, comme des animaux qui parlent, des génies bienveillants, des calebasses magiques, un arbre qui exauce des vœux. Les personnages ne s’en étonnent pas : pour eux, c’est normal. Le conte ne cherche pas à être vrai, mais à émerveiller et à instruire. C’est pourquoi on dit qu’il comporte une **morale** : une leçon sur la vie, sur la ruse, le courage ou la générosité.",
+              "Le conte reste proche de l’oral. On y trouve des répétitions (un même événement se produit trois fois), des dialogues vifs, des chansons ou des refrains que l’auditoire reprend avec le conteur. Les personnages sont souvent simples : le courageux, le rusé, le méchant, le naïf. Leuk le lièvre représente l’intelligence qui triomphe de la force ; Bouki l’hyène représente la bêtise et la gourmandise."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le merveilleux et le fantastique. Dans le merveilleux, les personnages acceptent l’extraordinaire sans peur ni surprise ; dans le fantastique, un événement étrange fait peur. Ne confonds pas non plus la morale et le résumé : la morale est la leçon qu’on en tire, elle ne répète pas l’histoire.",
+            "tableau": {
+              "titre": "Les marques d’un conte",
+              "headers": [
+                "Marque",
+                "Ce que c’est",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Formule d’ouverture",
+                  "Début qui situe l’histoire hors du temps",
+                  "« Il était une fois… »"
+                ],
+                [
+                  "Merveilleux",
+                  "Éléments magiques acceptés comme normaux",
+                  "Un lièvre qui parle, une calebasse magique"
+                ],
+                [
+                  "Répétitions",
+                  "Événements ou phrases qui reviennent",
+                  "Trois épreuves successives"
+                ],
+                [
+                  "Formule de clôture",
+                  "Fin traditionnelle du conte",
+                  "« Mon conte est fini. »"
+                ],
+                [
+                  "Morale",
+                  "Leçon que l’on retient de l’histoire",
+                  "La ruse vaut mieux que la force"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un exemple : Leuk le lièvre et Bouki l’hyène",
+            "contenu": [
+              "Voici un petit résumé inspiré de la tradition sénégalaise. Il était une fois, au bord du fleuve Sénégal, un lièvre nommé Leuk et une hyène nommée Bouki. Un jour de grande sécheresse, Bouki, très affamée, décida de manger Leuk. Mais Leuk, plus malin, lui dit : « Si tu me manges maintenant, tu n’auras pas la grosse récolte de mil que je cache près du puits. »",
+              "Bouki, gourmande, suivit le lièvre jusqu’au puits. Leuk lui montra le reflet de la lune dans l’eau en disant : « Voici le plus gros fromage du village, descends dans le seau pour le prendre ! » Bouki monta dans le seau, descendit, et resta coincée au fond. Leuk s’éloigna en riant. La morale est claire : la ruse et l’intelligence l’emportent sur la force et la gourmandise.",
+              "Dans cette histoire, on repère les marques du conte : la formule « il était une fois », des animaux qui parlent, des personnages simples, un piège répété et une morale. On voit aussi comment l’histoire est construite : un manque (la faim), des tentatives, puis une solution. C’est cette construction que l’on appelle le schéma narratif."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Comprendre et écrire un conte",
+        "introduction": [
+          "Pour comprendre comment une histoire est construite, on repère ses étapes et le rôle de ses personnages. Cette méthode aide aussi à écrire : quand on connaît les étapes, on peut inventer la fin d’un conte sans se perdre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le schéma narratif et le schéma actantiel",
+            "contenu": [
+              "Le **schéma narratif** compte cinq étapes. La **situation initiale** présente les personnages, le lieu et le moment : « Il était une fois un lièvre malin. » L’**élément perturbateur** casse l’équilibre : un manque, un danger, une promesse. Les **péripéties** sont les épreuves que le héros traverse, avec des aides ou des obstacles. Le **dénouement** résout le problème. La **situation finale** montre le nouvel équilibre et donne la morale.",
+              "Le **schéma actantiel** explique les rôles des personnages. Le **héros** est celui qui agit. La **quête** est ce qu’il veut obtenir ou accomplir. L’**adjuvant** est celui qui l’aide (un animal, un objet magique, un ami). L’**opposant** est celui qui l’en empêche (un méchant, un obstacle). Dans notre exemple, le héros est Leuk, la quête est d’échapper à Bouki, l’opposant est Bouki et l’adjuvant est la ruse du lièvre, accompagnée du puits.",
+              "On peut reconnaître ces étapes en lisant : après la formule d’ouverture, on cherche l’événement qui change tout. Puis on compte les épreuves ; dans un conte, elles sont souvent au nombre de trois. Enfin, on repère le moment où tout s’arrange et la leçon qui suit. Une bonne façon de vérifier est de résumer chaque étape en une phrase courte."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas l’élément perturbateur et le dénouement. Le premier lance l’histoire, le second la termine. Ne confonds pas non plus l’adjuvant (qui aide) et l’opposant (qui gêne) : demande-toi toujours si le personnage aide le héros ou lui nuit.",
+            "tableau": {
+              "titre": "Les cinq étapes du schéma narratif",
+              "headers": [
+                "Étape",
+                "Rôle dans l’histoire",
+                "Exemple (Leuk et Bouki)"
+              ],
+              "rows": [
+                [
+                  "Situation initiale",
+                  "Présenter personnages et lieu",
+                  "Un lièvre et une hyène au bord du fleuve"
+                ],
+                [
+                  "Élément perturbateur",
+                  "Rompre l’équilibre",
+                  "Bouki affamée veut manger Leuk"
+                ],
+                [
+                  "Péripéties",
+                  "Épreuves et ruses",
+                  "Leuk promet une récolte et conduit Bouki au puits"
+                ],
+                [
+                  "Dénouement",
+                  "Résoudre le problème",
+                  "Bouki reste coincée dans le puits"
+                ],
+                [
+                  "Situation finale",
+                  "Nouvel équilibre et morale",
+                  "Leuk est sauf : la ruse l’emporte sur la force"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Imaginer et écrire la fin d’un conte",
+            "contenu": [
+              "Pour écrire la fin d’un conte, on reprend d’abord les éléments donnés : qui est le héros, quelle est sa quête, quel obstacle reste à franchir. Puis on choisit un dénouement logique : le héros réussit grâce à son courage, sa ruse ou l’aide d’un adjuvant. On écrit ensuite la situation finale, qui montre que la vie est revenue à la normale, puis on termine par une formule de clôture et, si on le souhaite, une morale.",
+              "On écrit au **passé** : les actions principales au passé simple (« il bondit », « elle trouva »), le décor et les habitudes à l’imparfait (« la nuit était noire »). On utilise des connecteurs de temps : « d’abord », « puis », « soudain », « enfin ». On varie les phrases, on soigne la ponctuation du dialogue avec des tirets ou des guillemets, et l’on relit à haute voix pour vérifier que l’histoire s’écoute bien, comme un conte raconté le soir.",
+              "Voici un exemple de fin : « Alors Leuk, de loin, cria à Bouki : “Reste là, ami, la lune ne se mange pas !” Dès l’aube, les villageois retirèrent l’hyène du puits, qui promit de ne plus tromper personne. Et c’est depuis ce jour que le lièvre est respecté dans la savane. Mon conte est fini. » On y trouve un dénouement, une situation finale, une morale implicite et une formule de clôture."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Repérer les rôles",
+                "enonce": "Dans « Awa, la petite bergère, doit retrouver sa chèvre perdue. Un vieux baobab lui indique le chemin, mais un serpent lui barre la route », identifie les rôles.",
+                "etapes": [
+                  "Le héros est celui qui agit : Awa. La quête est de retrouver la chèvre.",
+                  "Celui qui aide est l’adjuvant : le baobab qui indique le chemin.",
+                  "Celui qui gêne est l’opposant : le serpent."
+                ],
+                "conclusion": "Héros : Awa ; quête : retrouver la chèvre ; adjuvant : le baobab ; opposant : le serpent."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-02-conte"
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Repérer les marques du conte",
+        "enonce": "Relève dans ce début les marques du conte : « Il était une fois, dans un village du Saloum, un lièvre qui parlait aux oiseaux et possédait une calebasse magique. »",
+        "corrige_etapes": [
+          "La formule d’ouverture est « Il était une fois ».",
+          "Le merveilleux apparaît avec un lièvre qui parle aux oiseaux et une calebasse magique.",
+          "Le lieu est vague (un village du Saloum) et l’époque n’est pas précisée, comme dans un conte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer les étapes",
+        "enonce": "Remets dans l’ordre les étapes du schéma narratif : dénouement, situation initiale, péripéties, situation finale, élément perturbateur.",
+        "corrige_etapes": [
+          "L’ordre est : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+          "La situation initiale présente, l’élément perturbateur change tout, les péripéties racontent les épreuves.",
+          "Le dénouement résout le problème et la situation finale montre le nouvel équilibre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les rôles des personnages",
+        "enonce": "Dans « Ibrahima veut rapporter de l’eau au village. Un génie lui offre un seau magique, mais une sorcière le poursuit », donne le héros, la quête, l’adjuvant et l’opposant.",
+        "corrige_etapes": [
+          "Le héros est Ibrahima et sa quête est de rapporter de l’eau au village.",
+          "L’adjuvant est le génie, qui lui offre un seau magique.",
+          "L’opposant est la sorcière, qui le poursuit pour l’en empêcher."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Dégager une morale",
+        "enonce": "Après avoir résumé Leuk et Bouki, formule la morale du conte en une phrase et explique en quoi elle s’applique à un élève de ton collège à Dakar.",
+        "corrige_etapes": [
+          "Morale possible : la ruse et l’intelligence valent mieux que la force et la gourmandise.",
+          "Un élève peut en tirer qu’il vaut mieux réfléchir avant d’agir plutôt que de se laisser tromper par l’envie.",
+          "La morale est une leçon générale : elle ne répète pas l’histoire, elle la dépasse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Compléter le schéma narratif",
+        "enonce": "Complète le schéma d’un conte : situation initiale : un pêcheur de Saint-Louis vit pauvre avec son fils ; élément perturbateur : le filet est déchiré ; péripéties : ... ; dénouement : ... ; situation finale : ...",
+        "corrige_etapes": [
+          "Péripéties possibles : le pêcheur rencontre un poisson parlant, passe trois épreuves et reçoit un filet magique.",
+          "Dénouement possible : le filet magique remplit les pirogues sans que personne ne soit lésé.",
+          "Situation finale : le pêcheur et son fils vivent heureux et partagent leurs poissons avec le village."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire la fin d’un conte",
+        "enonce": "Sujet de rédaction : Awa, une petite fille de Kaolack, doit apporter une calebasse d’eau à sa grand-mère malade. Un serpent lui barre le chemin et un vieux baobab lui parle. Rédige la fin du conte en quinze lignes, avec un dénouement, une situation finale, une morale et une formule de clôture.",
+        "corrige_etapes": [
+          "La fin met en scène le baobab (adjuvant) qui aide Awa à éloigner le serpent (opposant), puis la guérison de la grand-mère.",
+          "Les verbes de l’action sont au passé simple (elle courut, il disparut) et le décor à l’imparfait (la nuit tombait).",
+          "On vérifie la morale (la bonté est récompensée), la formule de clôture (« Mon conte est fini ») et la ponctuation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« Il était une fois » est une formule :",
+        "options": [
+          "d’ouverture",
+          "de clôture",
+          "de politesse",
+          "de lettre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la formule d’ouverture du conte."
+      },
+      {
+        "question": "Le merveilleux désigne :",
+        "options": [
+          "Des éléments magiques acceptés comme normaux",
+          "Un événement qui fait peur",
+          "Un récit vrai",
+          "Un poème"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les personnages acceptent le merveilleux sans surprise."
+      },
+      {
+        "question": "Leuk le lièvre représente :",
+        "options": [
+          "La ruse et l’intelligence",
+          "La paresse",
+          "La force brutale",
+          "La peur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leuk est le rusé qui l’emporte par son intelligence."
+      },
+      {
+        "question": "Le schéma narratif comporte combien d’étapes ?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        "correctIndex": 2,
+        "explanation": "Il en compte cinq."
+      },
+      {
+        "question": "L’étape qui casse l’équilibre du début est :",
+        "options": [
+          "La situation finale",
+          "L’élément perturbateur",
+          "Le dénouement",
+          "La morale"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’élément perturbateur lance l’histoire."
+      },
+      {
+        "question": "L’adjuvant est celui qui :",
+        "options": [
+          "Aide le héros",
+          "Gêne le héros",
+          "Écrit le conte",
+          "Raconte le conte"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’adjuvant aide le héros dans sa quête."
+      },
+      {
+        "question": "L’opposant est celui qui :",
+        "options": [
+          "Aide le héros",
+          "Empêche le héros de réussir",
+          "Termine le conte",
+          "Ouvre le conte"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’opposant est un obstacle pour le héros."
+      },
+      {
+        "question": "La morale d’un conte est :",
+        "options": [
+          "Une leçon que l’on en tire",
+          "Le titre",
+          "Le nom du héros",
+          "Le lieu"
+        ],
+        "correctIndex": 0,
+        "explanation": "La morale est la leçon de l’histoire."
+      },
+      {
+        "question": "Les actions principales d’un récit s’écrivent le plus souvent :",
+        "options": [
+          "au passé simple",
+          "au futur",
+          "au présent seulement",
+          "au conditionnel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le passé simple raconte les actions principales."
+      },
+      {
+        "question": "Le décor et les habitudes se mettent à :",
+        "options": [
+          "l’imparfait",
+          "l’impératif",
+          "le futur",
+          "le passé simple"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’imparfait décrit le décor et les actions longues."
+      },
+      {
+        "question": "« Mon conte est fini » est une formule :",
+        "options": [
+          "d’ouverture",
+          "de clôture",
+          "de lettre",
+          "de description"
+        ],
+        "correctIndex": 1,
+        "explanation": "C’est une formule de clôture."
+      }
+    ],
+    "fiche_memo": [
+      "Conte : récit court, souvent oral, avec formule d’ouverture, merveilleux et morale.",
+      "Merveilleux : éléments magiques acceptés par les personnages.",
+      "Cinq étapes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+      "Rôles : héros, quête, adjuvant (aide), opposant (gêne).",
+      "La morale est une leçon, pas un résumé.",
+      "Passé simple pour les actions principales, imparfait pour le décor."
+    ],
+    "lexique": [
+      {
+        "terme": "Conte",
+        "definition": "Récit court, souvent oral, qui raconte une histoire imaginaire."
+      },
+      {
+        "terme": "Merveilleux",
+        "definition": "Ensemble d’éléments magiques acceptés comme normaux."
+      },
+      {
+        "terme": "Morale",
+        "definition": "Leçon que l’on tire d’une histoire."
+      },
+      {
+        "terme": "Péripétie",
+        "definition": "Événement qui fait avancer l’histoire, souvent une épreuve."
+      },
+      {
+        "terme": "Dénouement",
+        "definition": "Moment où le problème est résolu."
+      },
+      {
+        "terme": "Adjuvant",
+        "definition": "Personnage ou objet qui aide le héros."
+      },
+      {
+        "terme": "Opposant",
+        "definition": "Personnage ou obstacle qui s’oppose au héros."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le merveilleux ?",
+        "back": "Des éléments magiques que les personnages acceptent comme normaux."
+      },
+      {
+        "tag": "Structure",
+        "front": "Quelles sont les cinq étapes du schéma narratif ?",
+        "back": "Situation initiale, élément perturbateur, péripéties, dénouement, situation finale."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un adjuvant ?",
+        "back": "Celui qui aide le héros."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un opposant ?",
+        "back": "Celui qui gêne le héros."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quels temps pour raconter un conte ?",
+        "back": "Passé simple pour l’action, imparfait pour le décor."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la morale ?",
+        "back": "La leçon que l’on retient de l’histoire."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Communiquer, lire et écrire",
+    "resume_court": "Reconnaître les caractéristiques d’un conte (formules d’ouverture et de clôture, oralité, merveilleux, morale), repérer les cinq étapes du schéma narratif et les rôles des personnages, puis écrire la fin d’un conte.",
+    "schemas": [
+      {
+        "id": "6f-02-conte",
+        "titre": "Schéma : les cinq étapes du conte et les rôles des personnages",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma narratif en cinq étapes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale, et schéma actantiel avec héros, quête, adjuvant et opposant\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le conte : cinq étapes et cinq rôles</text>\n  <rect x=\"14\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"78\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"78\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">initiale</text><text x=\"78\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Il était une fois</text>\n  <line x1=\"142\" y1=\"82\" x2=\"146\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"146,74 160,82 146,90\" fill=\"#0F172A\"/>\n  <rect x=\"160\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"224\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Élément</text><text x=\"224\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">perturbateur</text><text x=\"224\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un manque, un danger</text>\n  <line x1=\"288\" y1=\"82\" x2=\"292\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"292,74 306,82 292,90\" fill=\"#0F172A\"/>\n  <rect x=\"306\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"370\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Péripéties</text><text x=\"370\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">épreuves et aides</text><text x=\"370\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">magiques</text>\n  <line x1=\"434\" y1=\"82\" x2=\"438\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"438,74 452,82 438,90\" fill=\"#0F172A\"/>\n  <rect x=\"452\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"516\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Dénouement</text><text x=\"516\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le problème</text><text x=\"516\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">est résolu</text>\n  <line x1=\"580\" y1=\"82\" x2=\"584\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"584,74 598,82 584,90\" fill=\"#0F172A\"/>\n  <rect x=\"598\" y=\"40\" width=\"108\" height=\"84\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"652\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"652\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">finale</text><text x=\"652\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">et morale</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les rôles des personnages (schéma actantiel)</text>\n  <rect x=\"20\" y=\"172\" width=\"160\" height=\"66\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le héros</text><text x=\"100\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">celui qui agit</text>\n  <rect x=\"200\" y=\"172\" width=\"160\" height=\"66\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">La quête</text><text x=\"280\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ce qu’il doit obtenir</text>\n  <rect x=\"380\" y=\"172\" width=\"160\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’adjuvant</text><text x=\"460\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">celui qui aide</text>\n  <rect x=\"560\" y=\"172\" width=\"140\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’opposant</text><text x=\"630\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">celui qui gêne</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Exemple : Leuk le lièvre (héros) veut traverser le fleuve (quête),</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">le pélican l’aide (adjuvant), Bouki l’hyène le piège (opposant).</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le conte suit cinq étapes, de la situation initiale à la situation finale."
+          },
+          {
+            "num": 2,
+            "label": "L’élément perturbateur lance l’histoire ; le dénouement la termine."
+          },
+          {
+            "num": 3,
+            "label": "Le héros mène une quête avec l’aide d’un adjuvant, face à un opposant."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-03-texte-narratif",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Raconter : le texte narratif",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer un texte narratif d’un texte descriptif ou injonctif.",
+      "Employer l’imparfait et le passé simple dans un récit.",
+      "Organiser la chronologie avec des connecteurs de temps et de lieu.",
+      "Reconnaître le narrateur et rédiger un court récit."
+    ],
+    "prerequis": [
+      "Savoir conjuguer quelques verbes au présent.",
+      "Connaître les étapes d’un conte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un texte qui raconte une suite d’événements est :",
+        "options": [
+          "narratif",
+          "injonctif",
+          "informatif seulement",
+          "poétique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le texte narratif raconte des événements dans l’ordre."
+      },
+      {
+        "question": "Quel temps décrit le décor d’un récit au passé ?",
+        "options": [
+          "L’imparfait",
+          "Le futur",
+          "L’impératif",
+          "Le présent"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’imparfait décrit le décor."
+      },
+      {
+        "question": "Dans « Je rentrai à la maison », qui raconte ?",
+        "options": [
+          "Un narrateur qui dit « je »",
+          "Un narrateur extérieur",
+          "Le lecteur",
+          "Personne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pronom « je » montre un narrateur personnage."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les temps et l’organisation du récit",
+        "introduction": [
+          "Au retour de l’école, tu racontes à ta mère ce qui s’est passé dans la cour : qui a couru, qui est tombé, ce que le professeur a dit. Raconter, c’est présenter des événements dans un ordre compréhensible. À l’écrit, on le fait avec un texte narratif, où les verbes et les petits mots de liaison jouent un rôle essentiel."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Imparfait et passé simple",
+            "contenu": [
+              "Un **texte narratif** raconte une suite d’événements dans le temps. On le reconnaît à ses personnages, à ses actions successives et à ses verbes au passé. Il se distingue du texte **descriptif**, qui décrit un lieu ou une personne sans faire avancer l’histoire, et du texte **injonctif**, qui donne des ordres, comme une recette ou une règle de jeu.",
+              "Dans un récit au passé, on emploie deux temps principaux. L’**imparfait** sert à décrire le décor, à parler des habitudes et des actions qui durent : « La nuit tombait sur Saint-Louis, les pirogues revenaient lentement. » Le **passé simple** sert à raconter les actions brèves qui se suivent et font avancer l’histoire : « Awa ouvrit la porte, entra et appela sa grand-mère. » On peut dire que l’imparfait est l’arrière-plan du récit et que le passé simple est le premier plan.",
+              "Voici les terminaisons. Au passé simple, les verbes du premier groupe se terminent par **-ai, -as, -a, -âmes, -âtes, -èrent** : « je chantai, il chanta, ils chantèrent ». Beaucoup de verbes du troisième groupe ont des terminaisons en **-is, -it, -irent** ou **-us, -ut, -urent** : « il finit, ils partirent, elle fut, ils eurent ». À l’imparfait, toutes les terminaisons sont **-ais, -ais, -ait, -ions, -iez, -aient** : « je chantais, ils chantaient ». Le passé simple s’emploie à la troisième personne la plupart du temps."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélange pas les temps au hasard. Pour les verbes du premier groupe, la terminaison de la troisième personne du singulier au passé simple est -a (il chanta) et non -ât ou -e. Le passé simple et l’imparfait se terminent parfois de la même manière à l’oral : vérifie en remplaçant par « hier » ou « souvent » pour savoir si l’action est brève ou durable.",
+            "tableau": {
+              "titre": "Les temps du récit au passé",
+              "headers": [
+                "Temps",
+                "Valeur dans le récit",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Imparfait",
+                  "Décor, habitude, action qui dure",
+                  "Le vent soufflait sur la plage."
+                ],
+                [
+                  "Passé simple",
+                  "Action brève et successive",
+                  "Il ouvrit la porte et sortit."
+                ],
+                [
+                  "Passé composé",
+                  "Récit oral ou action proche",
+                  "Hier, j’ai marché jusqu’au marché."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Organiser la chronologie du récit",
+            "contenu": [
+              "Pour que le lecteur suive bien l’histoire, on emploie des **connecteurs temporels** qui montrent l’ordre des événements : « d’abord », « ensuite », « puis », « soudain », « peu après », « enfin », « le lendemain ». On emploie aussi des **indicateurs de lieu** : « devant la maison », « à l’entrée du marché », « au bord du fleuve ». Ils situent l’action et évitent que le texte paraisse flou.",
+              "Un récit s’organise souvent en quatre moments : on présente la situation de départ (qui, où, quand), puis un événement qui change la situation, ensuite les actions qui en découlent, enfin la conclusion. Pour ne pas se perdre, on prépare un petit plan avant d’écrire : une phrase par moment. Chaque paragraphe commence par un connecteur ou une indication de lieu ou de temps qui marque le passage à une nouvelle étape.",
+              "On évite de répéter les mêmes mots. Au lieu d’écrire cinq fois « Awa », on utilise « elle », « la fillette », « la jeune élève ». On veille aussi à garder le même temps de référence pendant tout le texte, sauf dans un dialogue, où les paroles des personnages peuvent être au présent. Enfin, on ponctue soigneusement : majuscule en début de phrase, point à la fin, virgules devant les connecteurs."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Mettre un récit au passé",
+                "enonce": "Conjugue au temps qui convient : « Il (faire) nuit quand Moussa (arriver) au village. »",
+                "etapes": [
+                  "« Il faisait nuit » décrit le décor : on emploie l’imparfait.",
+                  "« Moussa arriva au village » est une action brève : on emploie le passé simple.",
+                  "On accorde les verbes avec leurs sujets : il faisait, Moussa arriva."
+                ],
+                "conclusion": "« Il faisait nuit quand Moussa arriva au village. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-03-recit"
+        ]
+      },
+      {
+        "titre": "Le narrateur et l’écriture d’un récit",
+        "introduction": [
+          "Quand on lit une histoire, il faut se demander qui la raconte. Le narrateur n’est pas l’auteur : c’est la voix qui raconte, et cette voix peut être celle d’un personnage ou celle d’un témoin extérieur. Cette différence change la façon d’écrire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Qui raconte ? Le point de vue",
+            "contenu": [
+              "Le narrateur peut être un **personnage** de l’histoire : il dit « je » et nous fait vivre les événements de l’intérieur. Il ne connaît que ce qu’il voit ou ressent : « Je courus vers le marché, le cœur battant. » On parle de narrateur **interne**. Le narrateur peut aussi être **extérieur** à l’histoire : il dit « il » ou « elle » et peut présenter plusieurs personnages sans en faire partie : « Elle courut vers le marché, inquiète. » On parle de narrateur **externe**.",
+              "Le **point de vue** est la façon dont on voit les événements. Avec un narrateur personnage, on connaît ses pensées et ses émotions mais pas celles des autres. Avec un narrateur extérieur, on peut parfois connaître les pensées de plusieurs personnages. Pour repérer le point de vue, on cherche les pronoms de la première personne (« je », « nous ») ou de la troisième personne (« il », « elle », « ils »).",
+              "On choisit son narrateur avant d’écrire et on le garde jusqu’au bout. Un récit qui commence par « Je » ne doit pas basculer sans raison vers « il ». Raconter à la première personne donne de la vie et de la proximité, tandis que la troisième personne permet de décrire plusieurs lieux. Dans un devoir, les deux sont possibles ; l’essentiel est la cohérence."
+            ],
+            "tableau": {
+              "titre": "Deux types de narrateur",
+              "headers": [
+                "Narrateur",
+                "Pronom",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Interne (personnage)",
+                  "je, nous",
+                  "Je courus vers le marché."
+                ],
+                [
+                  "Externe (extérieur)",
+                  "il, elle, ils",
+                  "Elle courut vers le marché."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Rédiger un court récit",
+            "contenu": [
+              "Pour rédiger un récit, suis une méthode. Commence par relire le sujet et repère le lieu, les personnages, le moment et l’événement de départ. Prépare un plan en quatre phrases : situation initiale, événement qui change tout, actions, conclusion. Choisis ensuite ton narrateur et ton temps de référence. Écris alors au brouillon, paragraphe par paragraphe, en variant le vocabulaire. Termine par une relecture attentive de l’orthographe, de la ponctuation et des accords.",
+              "Voici un modèle court : « C’était un matin de marché à Kaolack. Les vendeuses installaient leurs étals de mangues et de mil. Soudain, un petit garçon, Ibrahima, vit un portefeuille tombé près d’une bascule. Il le ramassa, chercha des yeux son propriétaire et le rendit à un vieux commerçant, qui le remercia en souriant. Depuis ce jour, tout le marché connaissait l’honnêteté du garçon. » On y trouve l’imparfait pour le décor, le passé simple pour les actions et des connecteurs de temps.",
+              "Un bon récit se reconnaît à trois qualités. Il est **cohérent** : les événements s’enchaînent logiquement. Il est **lisible** : les paragraphes sont séparés et la ponctuation est correcte. Il est **vivant** : on y trouve des détails précis, un dialogue ou une émotion. Pour progresser, on relit toujours son texte à voix haute en cherchant les répétitions et les phrases trop longues."
+            ],
+            "attention": "Méthode et pièges fréquents : ne change pas de narrateur ni de temps en cours de route sans raison. Évite aussi de commencer toutes les phrases par « Puis » ou « Ensuite » : varie les connecteurs. Et n’oublie pas les majuscules et les points : un récit sans ponctuation devient illisible."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Imparfait ou passé simple ?",
+        "enonce": "Conjugue les verbes entre parenthèses au temps qui convient : « Le soleil (se coucher) sur Dakar. Soudain, Fatou (entendre) un bruit et (se retourner). »",
+        "corrige_etapes": [
+          "« Le soleil se couchait sur Dakar » : l’imparfait décrit le décor qui dure.",
+          "« Fatou entendit un bruit et se retourna » : le passé simple exprime deux actions brèves.",
+          "On accorde chaque verbe avec son sujet : le soleil, Fatou."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Repérer les connecteurs",
+        "enonce": "Relève les connecteurs de temps et de lieu : « D’abord, nous quittâmes le village. Ensuite, nous marchâmes jusqu’au fleuve. Enfin, au bord de l’eau, nous nous reposâmes. »",
+        "corrige_etapes": [
+          "Connecteurs de temps : « d’abord », « ensuite », « enfin ».",
+          "Indicateur de lieu : « au bord de l’eau ».",
+          "Ils montrent l’ordre des événements et situent l’action dans l’espace."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Qui raconte ?",
+        "enonce": "Donne le type de narrateur : a) « Je me levai avant l’aube. » b) « Moussa se leva avant l’aube. » c) « Nous partîmes vers le champ. »",
+        "corrige_etapes": [
+          "a) Narrateur interne : il dit « je ».",
+          "b) Narrateur externe : il parle de Moussa à la troisième personne.",
+          "c) Narrateur interne : « nous » montre qu’il participe à l’histoire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Passer à la troisième personne",
+        "enonce": "Récris à la troisième personne du singulier (elle) : « Je courus vers le marché, j’achetai des mangues et je rentrai avant la nuit. »",
+        "corrige_etapes": [
+          "« Elle courut vers le marché, elle acheta des mangues et elle rentra avant la nuit. »",
+          "On change « je » en « elle » et on accorde les verbes au passé simple : courut, acheta, rentra.",
+          "Le narrateur devient extérieur : il parle d’une autre personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les temps",
+        "enonce": "Corrige les temps dans ce récit : « Il faisait chaud. Awa entrait dans la cuisine, prenait un verre et buvait. Pendant ce temps, sa mère préparait le repas. »",
+        "corrige_etapes": [
+          "« Entrait, prenait, buvait » sont des actions brèves qui se suivent : passé simple, « entra, prit, but ».",
+          "« Il faisait chaud » et « sa mère préparait le repas » restent à l’imparfait : le décor et l’action qui dure.",
+          "Texte corrigé : « Il faisait chaud. Awa entra dans la cuisine, prit un verre et but. Pendant ce temps, sa mère préparait le repas. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un récit",
+        "enonce": "Sujet de rédaction : un matin de marché à Thiès, un élève découvre un portefeuille abandonné près d’un étal. Rédige un récit d’une douzaine de lignes, à la troisième personne, avec le passé simple et l’imparfait, des connecteurs de temps et de lieu et une conclusion.",
+        "corrige_etapes": [
+          "Le récit présente le lieu et le moment à l’imparfait, puis raconte les actions au passé simple : il ramassa, chercha, rendit.",
+          "On emploie des connecteurs comme « d’abord », « soudain », « enfin » et des lieux comme « près de l’étal », « à l’entrée du marché ».",
+          "On vérifie la cohérence, la ponctuation, l’orthographe et la conclusion qui donne le dénouement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un texte narratif sert à :",
+        "options": [
+          "Raconter des événements",
+          "Donner des ordres",
+          "Décrire seulement un lieu",
+          "Convaincre uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il raconte une suite d’événements."
+      },
+      {
+        "question": "L’imparfait sert surtout à :",
+        "options": [
+          "Décrire le décor",
+          "Donner un ordre",
+          "Annoncer l’avenir",
+          "Poser une question"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’imparfait décrit le décor et les actions qui durent."
+      },
+      {
+        "question": "Le passé simple sert à :",
+        "options": [
+          "Raconter les actions brèves",
+          "Décrire un paysage",
+          "Donner un conseil",
+          "Faire une liste"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le passé simple raconte les actions brèves."
+      },
+      {
+        "question": "Passé simple de « il chanter » :",
+        "options": [
+          "il chantait",
+          "il chanta",
+          "il chantera",
+          "il chantât"
+        ],
+        "correctIndex": 1,
+        "explanation": "Au passé simple, il chanta."
+      },
+      {
+        "question": "Imparfait de « elles marcher » :",
+        "options": [
+          "elles marchaient",
+          "elles marchèrent",
+          "elles marcheront",
+          "elles marchent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les terminaisons de l’imparfait sont -aient."
+      },
+      {
+        "question": "Un connecteur de temps est :",
+        "options": [
+          "soudain",
+          "devant",
+          "mais",
+          "avec"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Soudain » indique un moment."
+      },
+      {
+        "question": "Un indicateur de lieu est :",
+        "options": [
+          "au bord du fleuve",
+          "ensuite",
+          "alors",
+          "enfin"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Au bord du fleuve » situe l’action."
+      },
+      {
+        "question": "« Je courus » est raconté par un narrateur :",
+        "options": [
+          "interne",
+          "externe",
+          "absent",
+          "collectif seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pronom je indique un narrateur personnage."
+      },
+      {
+        "question": "Quel pronom indique un narrateur extérieur ?",
+        "options": [
+          "je",
+          "nous",
+          "elle",
+          "tu"
+        ],
+        "correctIndex": 2,
+        "explanation": "Elle est un pronom de la troisième personne."
+      },
+      {
+        "question": "Dans un récit, il faut garder :",
+        "options": [
+          "le même narrateur et le même temps de référence",
+          "des temps différents à chaque phrase",
+          "aucune ponctuation",
+          "un seul paragraphe"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cohérence est une qualité du récit."
+      },
+      {
+        "question": "Un texte injonctif est par exemple :",
+        "options": [
+          "Une recette de cuisine",
+          "Un conte",
+          "Un roman",
+          "Un journal intime"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il donne des ordres ou des consignes."
+      }
+    ],
+    "fiche_memo": [
+      "Texte narratif : suite d’événements dans le temps.",
+      "Imparfait : décor, habitudes, actions qui durent.",
+      "Passé simple : actions brèves qui se suivent.",
+      "Connecteurs : d’abord, ensuite, soudain, enfin ; lieux : au bord de…, devant…",
+      "Narrateur interne : je ; narrateur externe : il, elle.",
+      "Garder le même narrateur et le même temps de référence."
+    ],
+    "lexique": [
+      {
+        "terme": "Récit",
+        "definition": "Texte qui raconte des événements."
+      },
+      {
+        "terme": "Imparfait",
+        "definition": "Temps du passé pour le décor et les actions qui durent."
+      },
+      {
+        "terme": "Passé simple",
+        "definition": "Temps du passé pour les actions brèves et successives."
+      },
+      {
+        "terme": "Connecteur",
+        "definition": "Mot qui relie les événements et indique l’ordre."
+      },
+      {
+        "terme": "Narrateur",
+        "definition": "Voix qui raconte l’histoire."
+      },
+      {
+        "terme": "Point de vue",
+        "definition": "Façon dont les événements sont vus."
+      },
+      {
+        "terme": "Chronologie",
+        "definition": "Ordre dans lequel les événements se produisent."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "À quoi sert l’imparfait dans un récit ?",
+        "back": "À décrire le décor et les actions qui durent."
+      },
+      {
+        "tag": "Règle",
+        "front": "À quoi sert le passé simple ?",
+        "back": "À raconter les actions brèves qui se succèdent."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment organiser un récit ?",
+        "back": "Avec des connecteurs de temps et de lieu et un plan."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un narrateur interne ?",
+        "back": "Un personnage qui raconte avec « je »."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un narrateur externe ?",
+        "back": "Une voix extérieure qui dit « il » ou « elle »."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que garder pendant tout le récit ?",
+        "back": "Le même narrateur et le même temps de référence."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Communiquer, lire et écrire",
+    "resume_court": "Reconnaître un texte narratif, employer l’imparfait et le passé simple dans un récit au passé, organiser la chronologie avec des connecteurs de temps et de lieu, distinguer le narrateur et son point de vue, puis rédiger un récit cohérent.",
+    "schemas": [
+      {
+        "id": "6f-03-recit",
+        "titre": "Schéma : les temps du récit et le narrateur",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du récit au passé : l’imparfait pour le décor et les actions longues, le passé simple pour les actions brèves qui se succèdent, et deux points de vue : narrateur personnage avec je, narrateur extérieur avec il\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Raconter : les temps du récit et le point de vue</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Imparfait</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le décor, les habitudes,</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les actions qui durent</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Il faisait nuit, le vent soufflait. »</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Passé simple</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les actions brèves</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qui se suivent</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Il ouvrit la porte et sortit. »</text>\n  <text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Qui raconte ?</text>\n  <rect x=\"20\" y=\"196\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Narrateur personnage</text><text x=\"185\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">il dit « je »</text><text x=\"185\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Je courus vers le marché. »</text>\n  <rect x=\"370\" y=\"196\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Narrateur extérieur</text><text x=\"535\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">il dit « il » ou « elle »</text><text x=\"535\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« Elle courut vers le marché. »</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’imparfait décrit le décor, les habitudes et les actions qui durent."
+          },
+          {
+            "num": 2,
+            "label": "Le passé simple raconte les actions brèves qui se succèdent."
+          },
+          {
+            "num": 3,
+            "label": "Le narrateur dit « je » (personnage) ou « il, elle » (extérieur)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-04-description-image",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Décrire un lieu, un personnage, une image",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Repérer un passage descriptif et comprendre son rôle.",
+      "Organiser une description du général au particulier et d’un plan à l’autre.",
+      "Rédiger un portrait physique et moral.",
+      "Lire et décrire une image."
+    ],
+    "prerequis": [
+      "Savoir reconnaître un nom et un adjectif.",
+      "Savoir écrire une phrase complète à l’imparfait."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Une description sert à :",
+        "options": [
+          "faire voir un lieu, une personne ou un objet",
+          "donner un ordre",
+          "raconter une suite d’événements",
+          "poser une question"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une description fait voir ce que l’on décrit."
+      },
+      {
+        "question": "Dans « une grande case », « grande » est :",
+        "options": [
+          "un adjectif",
+          "un verbe",
+          "un adverbe",
+          "un pronom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grande est un adjectif qui précise le nom case."
+      },
+      {
+        "question": "Pour décrire un paysage, on peut aller :",
+        "options": [
+          "du premier plan à l’arrière-plan",
+          "au hasard",
+          "de la fin au début",
+          "sans ordre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On organise la description dans l’espace."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Organiser une description",
+        "introduction": [
+          "Tu arrives pour la première fois au marché de Sandaga à Dakar et tu veux raconter à un ami ce que tu y as vu. Si tu dis simplement « il y avait beaucoup de choses », il ne verra rien. Décrire, c’est faire voir par des mots : on choisit des détails précis et on les range dans un ordre que le lecteur peut suivre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Décrire un lieu ou un personnage",
+            "contenu": [
+              "Un passage **descriptif** arrête le récit pour faire voir un lieu, une personne ou un objet. Il est souvent écrit à l’**imparfait** et contient beaucoup d’adjectifs et de compléments. Il a un rôle précis : situer l’action, présenter un personnage, créer une ambiance. On le repère à des verbes d’état (était, semblait), à des indications de lieu et à des détails qui s’ajoutent les uns aux autres.",
+              "Pour décrire un **lieu**, on choisit un ordre. On peut aller du **général au particulier** : d’abord l’ensemble (« Le marché s’étendait sur toute la place »), puis des détails (« Au premier rang, des vendeuses vendaient des mangues »). On peut aussi parcourir l’espace : de gauche à droite, de haut en bas, du premier plan à l’arrière-plan. Ce choix doit être annoncé par des indicateurs comme « devant », « au centre », « au loin ».",
+              "Pour décrire un **personnage**, on fait un portrait. Le **portrait physique** donne l’âge, la taille, les cheveux, le visage, les vêtements, la démarche. Le **portrait moral** présente le caractère : courageux, timide, généreux. On peut les mélanger : « Le vieux pêcheur, grand et maigre, regardait la mer avec patience. » On évite de tout décrire d’un coup : on choisit les détails les plus parlants."
+            ],
+            "attention": "Méthode et pièges fréquents : ne liste pas les détails au hasard. Annonce toujours un ordre et garde-le jusqu’au bout. Évite aussi de répéter « il y a » : remplace-le par des verbes précis (se dresser, s’étendre, entourer). Et n’oublie pas qu’une description s’écrit le plus souvent à l’imparfait.",
+            "tableau": {
+              "titre": "Choisir un ordre de description",
+              "headers": [
+                "Ordre",
+                "Indicateurs utiles",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Du général au particulier",
+                  "dans l’ensemble, en particulier",
+                  "Le village, puis la case, puis la porte"
+                ],
+                [
+                  "De l’avant vers l’arrière",
+                  "devant, au centre, au loin",
+                  "Les étals, la rue, la mer"
+                ],
+                [
+                  "De gauche à droite",
+                  "à gauche, à droite, au milieu",
+                  "Un manguier, une case, un puits"
+                ],
+                [
+                  "De haut en bas",
+                  "en haut, en bas, sous",
+                  "Le ciel, les toits, le sol"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Enrichir une description : les expansions du nom",
+            "contenu": [
+              "Pour que la description soit précise, on **enrichit les groupes nominaux**. Un groupe nominal peut recevoir plusieurs expansions. L’**adjectif qualificatif** précise le nom : « une case ronde ». Le **complément du nom** est introduit par une préposition (de, à, en) : « une case de paille ». La **proposition relative** commence par « qui », « que » ou « où » : « une case qui sent la fumée ».",
+              "Voici comment on enrichit. Phrase simple : « Une case se dressait. » Phrase enrichie : « Une grande case ronde, au toit de paille, se dressait près du baobab où jouaient les enfants. » On a ajouté deux adjectifs (grande, ronde), un complément du nom (au toit de paille) et une relative (où jouaient les enfants). La phrase est plus longue mais reste claire.",
+              "Il faut cependant garder la mesure. Trop d’expansions rendent la phrase lourde. Un bon moyen est de répartir les détails sur plusieurs phrases courtes. On peut aussi employer des comparaisons : « Ses mains étaient aussi rugueuses que l’écorce d’un baobab. » Une comparaison fait voir plus vite qu’une longue explication."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Enrichir une phrase",
+                "enonce": "Enrichis la phrase « Un marché s’étendait. » avec un adjectif, un complément du nom et une relative.",
+                "etapes": [
+                  "On ajoute un adjectif : « Un grand marché ».",
+                  "On ajoute un complément du nom : « un grand marché de poissons ».",
+                  "On ajoute une relative : « qui sentait la mer »."
+                ],
+                "conclusion": "« Un grand marché de poissons, qui sentait la mer, s’étendait. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-04-description"
+        ]
+      },
+      {
+        "titre": "Écrire un portrait et lire une image",
+        "introduction": [
+          "Une description ne se limite pas aux textes : on décrit aussi une photographie, un tableau, une affiche. Lire une image demande autant de méthode que lire un texte, et ses résultats peuvent aider à écrire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Lire et décrire une image",
+            "contenu": [
+              "Pour décrire une image, on commence par la présenter : sa nature (photographie, dessin, tableau), son sujet et son titre. On observe ensuite son **cadrage** : l’image est-elle large ou resserrée sur un détail ? On repère les **plans** : le premier plan (ce qui est devant), le plan moyen et l’arrière-plan (le fond). On note enfin les **couleurs** et la **lumière** : couleurs chaudes ou froides, ombre ou soleil.",
+              "Prenons une photographie d’un pêcheur à Saint-Louis. Au premier plan, on voit un pêcheur courbé sur son filet. Au plan moyen, des pirogues colorées sont alignées sur le sable. À l’arrière-plan, on aperçoit la mer et un ciel orangé. Les couleurs chaudes (orange, rouge) donnent une impression de chaleur et de calme. L’éclairage vient de la gauche : le soleil est bas, c’est le soir.",
+              "Une bonne description d’image ne se contente pas de nommer : elle interprète avec prudence. On peut dire : « Le pêcheur semble fatigué mais fier. » On utilise des verbes comme « sembler » ou « paraître » pour garder une marge. Il faut toujours s’appuyer sur ce que l’on voit réellement. Un détail précis, comme « les mains abîmées par le sel », vaut mieux qu’une impression vague."
+            ],
+            "tableau": {
+              "titre": "Les critères d’analyse d’une image",
+              "headers": [
+                "Critère",
+                "Questions à poser",
+                "Exemple (pêcheur à Saint-Louis)"
+              ],
+              "rows": [
+                [
+                  "Nature et sujet",
+                  "Photo, dessin ? Que montre-t-elle ?",
+                  "Une photographie d’un pêcheur"
+                ],
+                [
+                  "Plans",
+                  "Qu’y a-t-il devant, au centre, au fond ?",
+                  "Pêcheur, pirogues, mer"
+                ],
+                [
+                  "Couleurs",
+                  "Chaudes ou froides ?",
+                  "Orange et rouge : chaleur"
+                ],
+                [
+                  "Lumière",
+                  "D’où vient-elle ? Quel moment ?",
+                  "Soleil bas : le soir"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Écrire un portrait",
+            "contenu": [
+              "Pour écrire un portrait, on prépare d’abord une fiche : nom, âge, physique, vêtements, caractère, une habitude ou un geste caractéristique. On choisit ensuite un ordre, par exemple du visage vers le corps, puis du physique vers le moral. On écrit à l’imparfait, avec des phrases variées et des expansions du nom. On termine par un détail qui résume le personnage.",
+              "Voici un exemple : « Mamadou, le vieux tisserand du village, avait un visage ridé et des yeux noirs très vifs. Il portait un boubou bleu délavé, qu’il ne quittait jamais. Ses mains agiles passaient de fil en fil avec une patience infinie. Il était généreux : chaque soir, il offrait du thé aux enfants qui venaient l’écouter. » Dans ce portrait, on trouve le physique, les vêtements, le geste et le caractère.",
+              "Un portrait réussi montre au lieu de dire. Au lieu d’écrire « il est gentil », on écrit « il offrait du thé aux enfants ». Cette méthode, qui s’appuie sur des faits, rend le personnage vivant. Elle s’emploie aussi pour décrire une ambiance : plutôt que « il fait chaud », on écrit « la sueur coulait sur les fronts et les ventilateurs tournaient sans relâche »."
+            ],
+            "attention": "Méthode et pièges fréquents : ne fais pas de portrait qui ne soit qu’une liste de qualités. Montre le caractère par un geste ou une habitude. Évite aussi les adjectifs vagues comme « beau », « gentil » ou « bien » : choisis des mots précis (élancé, généreux, impatient). Relis enfin ton portrait en vérifiant les accords des adjectifs."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Portrait physique ou moral ?",
+        "enonce": "Classe chaque détail en portrait physique ou moral : a) « de grands yeux noirs » ; b) « un caractère généreux » ; c) « il marchait avec lenteur » ; d) « elle était très courageuse ».",
+        "corrige_etapes": [
+          "a) Physique : les yeux décrivent le visage.",
+          "b) Moral : la générosité est un trait de caractère.",
+          "c) Physique : la démarche est une manière de se déplacer.",
+          "d) Moral : le courage est une qualité du caractère."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Repérer les expansions",
+        "enonce": "Dans « Une grande case ronde, au toit de paille, se dressait près du baobab où jouaient les enfants », relève l’adjectif, le complément du nom et la relative.",
+        "corrige_etapes": [
+          "Les adjectifs sont « grande » et « ronde ».",
+          "Le complément du nom est « au toit de paille » (il complète « case »).",
+          "La proposition relative est « où jouaient les enfants », qui complète « baobab »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Ordonner une description",
+        "enonce": "Remets dans l’ordre du premier plan à l’arrière-plan : a) la mer bleue s’étendait à l’horizon ; b) devant nous, une vendeuse triait ses mangues ; c) au milieu de la rue, des enfants jouaient.",
+        "corrige_etapes": [
+          "Ordre : b), c), a).",
+          "La vendeuse est au premier plan, les enfants au plan moyen et la mer à l’arrière-plan.",
+          "Les indicateurs « devant nous », « au milieu » et « à l’horizon » montrent l’ordre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Enrichir une phrase",
+        "enonce": "Enrichis chaque phrase avec un adjectif, un complément du nom ou une relative : a) « Un pêcheur réparait son filet. » b) « Une pirogue attendait. »",
+        "corrige_etapes": [
+          "a) « Un vieux pêcheur de Saint-Louis réparait son filet qui était déchiré. »",
+          "b) « Une pirogue colorée, aux rames de bois, attendait sur la plage. »",
+          "Les expansions apportent des détails précis sans rendre la phrase illisible."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Décrire une image",
+        "enonce": "Une photographie montre un marché de Dakar : au premier plan, une vendeuse de légumes ; au centre, une foule ; au fond, un grand bâtiment gris. Les couleurs sont vives. Rédige une description de cinq lignes.",
+        "corrige_etapes": [
+          "Modèle : « Cette photographie montre un marché animé de Dakar. Au premier plan, une vendeuse de légumes sourit derrière ses étals. Au centre, la foule se presse entre les passants. À l’arrière-plan, on aperçoit un grand bâtiment gris. Les couleurs vives donnent une impression de vie. »",
+          "On vérifie l’ordre des plans, l’imparfait ou le présent de description et les détails précis.",
+          "On utilise des indicateurs de lieu : au premier plan, au centre, à l’arrière-plan."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Décrire un lieu familier",
+        "enonce": "Sujet de rédaction : décris en douze lignes la cour de ton collège à la récréation. Suis un ordre (du premier plan à l’arrière-plan), utilise l’imparfait, au moins trois expansions du nom et un détail sur un personnage.",
+        "corrige_etapes": [
+          "La description annonce un ordre : d’abord ce qui est devant (le préau), puis la cour, enfin le mur du fond.",
+          "On emploie l’imparfait (les élèves jouaient, la cloche sonnait) et des expansions : adjectifs, compléments du nom, relatives.",
+          "On ajoute un portrait rapide : un élève qui court, un gardien qui surveille. On relit pour les accords et la ponctuation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une description sert à :",
+        "options": [
+          "Faire voir un lieu ou une personne",
+          "Donner un ordre",
+          "Poser une question",
+          "Résumer un texte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle fait voir par des mots."
+      },
+      {
+        "question": "Une description s’écrit souvent :",
+        "options": [
+          "À l’imparfait",
+          "Au futur",
+          "À l’impératif",
+          "Au passé simple"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’imparfait convient à la description."
+      },
+      {
+        "question": "Le portrait physique décrit :",
+        "options": [
+          "Le caractère",
+          "L’apparence",
+          "Le métier",
+          "Les goûts"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il décrit l’apparence."
+      },
+      {
+        "question": "Le portrait moral décrit :",
+        "options": [
+          "Le caractère",
+          "Les vêtements",
+          "La taille",
+          "Les cheveux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il présente les qualités et les défauts."
+      },
+      {
+        "question": "« Au premier plan » est un indicateur de :",
+        "options": [
+          "lieu",
+          "temps",
+          "cause",
+          "but"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il situe dans l’espace."
+      },
+      {
+        "question": "Dans « une case de paille », « de paille » est :",
+        "options": [
+          "un complément du nom",
+          "un adjectif",
+          "un verbe",
+          "une relative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est introduit par la préposition de."
+      },
+      {
+        "question": "Dans « un arbre qui donne de l’ombre », la proposition relative est :",
+        "options": [
+          "qui donne de l’ombre",
+          "un arbre",
+          "de l’ombre",
+          "donne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle commence par qui."
+      },
+      {
+        "question": "Les couleurs chaudes sont par exemple :",
+        "options": [
+          "le rouge et l’orange",
+          "le bleu et le vert",
+          "le gris",
+          "le noir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le rouge et l’orange sont des couleurs chaudes."
+      },
+      {
+        "question": "Le plan le plus éloigné d’une image s’appelle :",
+        "options": [
+          "l’arrière-plan",
+          "le premier plan",
+          "le plan moyen",
+          "le cadrage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fond est l’arrière-plan."
+      },
+      {
+        "question": "Pour interpréter une image avec prudence, on emploie :",
+        "options": [
+          "sembler, paraître",
+          "toujours, jamais",
+          "devoir seulement",
+          "des ordres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ces verbes gardent une marge."
+      },
+      {
+        "question": "Une description réussie :",
+        "options": [
+          "Choisit un ordre et des détails précis",
+          "Liste au hasard",
+          "Répète il y a",
+          "Évite les adjectifs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un ordre et des détails précis."
+      }
+    ],
+    "fiche_memo": [
+      "Description : faire voir un lieu, une personne ou une image.",
+      "On choisit un ordre : général au particulier, ou du premier plan à l’arrière-plan.",
+      "Portrait physique (apparence) et portrait moral (caractère).",
+      "Expansions du nom : adjectif, complément du nom, proposition relative.",
+      "Lire une image : nature, plans, couleurs, lumière.",
+      "Montrer plutôt que dire : un détail précis vaut mieux qu’un adjectif vague."
+    ],
+    "lexique": [
+      {
+        "terme": "Description",
+        "definition": "Texte qui fait voir un lieu, une personne ou un objet."
+      },
+      {
+        "terme": "Portrait",
+        "definition": "Description d’une personne : physique et moral."
+      },
+      {
+        "terme": "Expansion du nom",
+        "definition": "Élément qui complète le nom (adjectif, complément, relative)."
+      },
+      {
+        "terme": "Cadrage",
+        "definition": "Manière dont une image est découpée."
+      },
+      {
+        "terme": "Premier plan",
+        "definition": "Ce qui est le plus proche dans une image."
+      },
+      {
+        "terme": "Arrière-plan",
+        "definition": "Ce qui est le plus éloigné dans une image."
+      },
+      {
+        "terme": "Comparaison",
+        "definition": "Rapprochement entre deux éléments avec « comme » ou « aussi… que »."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "À quoi sert une description ?",
+        "back": "À faire voir un lieu, une personne ou un objet."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment organiser un lieu ?",
+        "back": "Du général au particulier ou du premier plan à l’arrière-plan."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un portrait moral ?",
+        "back": "Une description du caractère."
+      },
+      {
+        "tag": "Classement",
+        "front": "Trois expansions du nom ?",
+        "back": "Adjectif, complément du nom, proposition relative."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que regarde-t-on dans une image ?",
+        "back": "Le cadrage, les plans, les couleurs, la lumière."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rendre un portrait vivant ?",
+        "back": "En montrant un geste ou une habitude."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Communiquer, lire et écrire",
+    "resume_court": "Repérer et organiser une description dans l’espace, écrire un portrait physique et moral, enrichir les groupes nominaux par des expansions et lire une image en observant les plans, les couleurs et la lumière.",
+    "schemas": [
+      {
+        "id": "6f-04-description",
+        "titre": "Schéma : organiser et enrichir une description",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la description : organiser un lieu du premier plan à l’arrière-plan, le portrait physique et moral, et les expansions du nom : adjectif, complément du nom, proposition relative\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire : organiser et enrichir</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"112\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Premier plan</text><text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ce qui est tout près</text><text x=\"127\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">les étals, les clients</text>\n  <line x1=\"235\" y1=\"96\" x2=\"238\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"238,88 252,96 238,104\" fill=\"#0F172A\"/>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"112\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Plan moyen</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ce qui est au centre</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">la rue, les maisons</text>\n  <line x1=\"467\" y1=\"96\" x2=\"470\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,88 484,96 470,104\" fill=\"#0F172A\"/>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"112\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Arrière-plan</text><text x=\"592\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ce qui est au loin</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">la mer, le ciel</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Enrichir un groupe nominal</text>\n  <rect x=\"20\" y=\"200\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adjectif</text><text x=\"127\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">une grande case</text><text x=\"127\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">précise le nom</text>\n  <rect x=\"252\" y=\"200\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complément du nom</text><text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">une case de paille</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">introduit par de, à, en</text>\n  <rect x=\"484\" y=\"200\" width=\"216\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Proposition relative</text><text x=\"592\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">une case qui sent le feu</text><text x=\"592\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commence par qui, que</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On décrit un lieu du premier plan à l’arrière-plan, avec des indicateurs de lieu."
+          },
+          {
+            "num": 2,
+            "label": "Le portrait associe le physique et le moral."
+          },
+          {
+            "num": 3,
+            "label": "Les expansions du nom sont l’adjectif, le complément du nom et la proposition relative."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-05-lettre-personnelle",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 5,
+    "titre_chapitre": "La lettre personnelle",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Connaître les éléments obligatoires d’une lettre personnelle.",
+      "Adapter la formule d’appel et la prise de congé au destinataire.",
+      "Organiser le corps de la lettre en paragraphes.",
+      "Écrire l’adresse sur une enveloppe."
+    ],
+    "prerequis": [
+      "Connaître les registres de langue.",
+      "Savoir écrire plusieurs phrases à la suite."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où place-t-on la date dans une lettre ?",
+        "options": [
+          "En haut à droite",
+          "En bas à gauche",
+          "Au milieu",
+          "Sur l’enveloppe seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le lieu et la date se placent en haut, à droite."
+      },
+      {
+        "question": "Quelle formule d’appel convient pour un ami ?",
+        "options": [
+          "Cher Ibrahima,",
+          "Monsieur le Directeur,",
+          "Madame l’Inspectrice,",
+          "Messieurs,"
+        ],
+        "correctIndex": 0,
+        "explanation": "On écrit « Cher… » à un ami."
+      },
+      {
+        "question": "Sur une enveloppe, l’adresse du destinataire se place :",
+        "options": [
+          "au centre ou à droite",
+          "tout en haut à gauche",
+          "au dos seulement",
+          "n’importe où"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’adresse du destinataire est au centre ou à droite."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les éléments d’une lettre personnelle",
+        "introduction": [
+          "Ton cousin vient de s’installer à Ziguinchor et tu veux lui donner de tes nouvelles. Tu peux lui envoyer un message sur un téléphone, mais une lettre écrite à la main montre plus d’attention. La lettre personnelle suit des règles précises de disposition et de politesse : les connaître permet d’écrire sans hésiter."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les éléments obligatoires",
+            "contenu": [
+              "Une lettre personnelle comporte six éléments. En haut à droite, on écrit le **lieu et la date** : « Dakar, le 12 mai 2026. » À gauche, un peu plus bas, on écrit la **formule d’appel**, qui s’adresse au destinataire : « Cher Moussa, » ou « Chère tante, ». Vient ensuite le **corps de la lettre**, qui contient le message. On le termine par une **prise de congé** (formule de politesse) : « Je t’embrasse très fort. » Enfin on écrit sa **signature**, en bas à droite, souvent le seul prénom.",
+              "On laisse des **marges** et on **saute des lignes** entre les éléments. Chaque paragraphe commence par un petit **retrait** (alinéa). Le corps de la lettre ne commence pas par « je », mais plutôt par un mot aimable ou une question. Après la formule d’appel, on met une virgule et on commence la première phrase par une majuscule à la ligne suivante.",
+              "Voici un exemple d’en-tête et de fin : « Dakar, le 12 mai. Cher Moussa, J’espère que tu vas bien. [corps] Écris-moi vite. Je t’embrasse. Fatou. » On remarque que la lettre garde le ton de la conversation : phrases simples, registre courant ou familier selon le lien avec le destinataire, mais toujours correctes."
+            ],
+            "attention": "Méthode et pièges fréquents : n’oublie pas le lieu avant la date et la virgule après la formule d’appel. Ne commence pas ta lettre par « Je » et ne termine pas par un simple « Au revoir ». Pense à signer, car une lettre sans signature est incomplète.",
+            "tableau": {
+              "titre": "Les éléments d’une lettre personnelle",
+              "headers": [
+                "Élément",
+                "Place sur la page",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Lieu et date",
+                  "En haut à droite",
+                  "Dakar, le 12 mai 2026"
+                ],
+                [
+                  "Formule d’appel",
+                  "À gauche, plus bas",
+                  "Cher Moussa,"
+                ],
+                [
+                  "Corps de la lettre",
+                  "Au centre, en paragraphes",
+                  "Je t’écris pour te donner des nouvelles…"
+                ],
+                [
+                  "Prise de congé",
+                  "Après le corps",
+                  "Je t’embrasse très fort."
+                ],
+                [
+                  "Signature",
+                  "En bas à droite",
+                  "Fatou"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Adapter les formules au destinataire",
+            "contenu": [
+              "Les formules changent selon la personne. À un **ami** ou un cousin, on écrit « Cher Ibrahima, » et l’on termine par « Je t’embrasse », « À bientôt » ou « Ton ami Moussa ». À un **parent** ou à un grand-père, on emploie « Chère grand-mère, » et « Je t’embrasse affectueusement ». À un **professeur** ou à une personne que l’on respecte, on écrit « Madame, » ou « Monsieur, » et l’on termine par « Je vous prie d’agréer, Madame, l’expression de mon respect ».",
+              "Le **registre** suit le destinataire. Avec un ami, le registre familier ou courant est possible, mais on garde un français correct. Avec un adulte que l’on respecte, on emploie le vouvoiement et un registre courant ou soutenu : « Je vous remercie de votre accueil. » On adapte aussi le contenu : on peut raconter une blague à un cousin, pas à un directeur.",
+              "Pour choisir, on se pose deux questions : quelle est ma relation avec le destinataire ? Quel ton convient ? Si la lettre est destinée à la fois à l’école et à la famille, on garde un ton respectueux. Dans tous les cas, on relit pour s’assurer que la formule d’appel et la prise de congé sont cohérentes entre elles : « Cher ami » avec « Je t’embrasse » ; « Monsieur » avec « Veuillez agréer »."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir les formules",
+                "enonce": "Donne une formule d’appel et une prise de congé pour une lettre : a) à ta grand-mère à Louga ; b) à ton professeur de français.",
+                "etapes": [
+                  "Pour la grand-mère : on écrit « Chère grand-mère, » et l’on termine par « Je t’embrasse affectueusement ».",
+                  "Pour le professeur : « Madame, » et « Je vous prie d’agréer l’expression de mon respect ».",
+                  "On vérifie le tutoiement (grand-mère) et le vouvoiement (professeur)."
+                ],
+                "conclusion": "a) Chère grand-mère, … Je t’embrasse affectueusement. b) Madame, … Je vous prie d’agréer l’expression de mon respect."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-05-lettre"
+        ]
+      },
+      {
+        "titre": "Rédiger la lettre et l’enveloppe",
+        "introduction": [
+          "Une fois les éléments connus, il faut écrire le message lui-même et l’envoyer. Le corps de la lettre doit être clair et ordonné, et l’enveloppe doit permettre au facteur de trouver le bon destinataire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Organiser le corps de la lettre",
+            "contenu": [
+              "Le corps d’une lettre personnelle s’organise en **paragraphes**. Le premier paragraphe donne des nouvelles et répond à la dernière lettre : « Merci pour ta lettre, j’étais heureuse de te lire. » Le deuxième raconte quelque chose : un événement, un voyage, un souvenir. Le troisième pose des questions et parle d’un projet : « Viendras-tu pour les vacances ? » On peut ajouter une courte conclusion avant la prise de congé.",
+              "On écrit à la **première personne** pour parler de soi (« je ») et à la **deuxième** pour s’adresser au destinataire (« tu » ou « vous »). Les temps sont variés : le présent pour parler de la situation actuelle, le passé composé pour raconter ce qui s’est passé, le futur ou le présent pour parler des projets. Les connecteurs aident à enchaîner : « d’abord », « ensuite », « aussi », « enfin ».",
+              "Voici un exemple de corps de lettre : « Je suis bien arrivée à Saint-Louis. Le voyage en car a duré cinq heures, mais j’ai regardé les paysages du Ferlo. Hier, avec ma tante, nous sommes allées voir les pirogues sur la plage. J’espère que tu pourras venir pendant les vacances. Dis bonjour à tout le monde de ma part. » On voit des nouvelles, un récit, une invitation, une formule aimable. Chaque phrase est complète et la ponctuation est correcte."
+            ],
+            "attention": "Méthode et pièges fréquents : ne fais pas un seul gros paragraphe, aère ta lettre. N’abrège pas les mots comme dans un SMS (« bjr », « tkt ») et vérifie le tutoiement ou le vouvoiement tout au long de la lettre. Relis avant de recopier au propre."
+          },
+          {
+            "numero": "2.2",
+            "titre": "Rédiger l’adresse sur l’enveloppe",
+            "contenu": [
+              "L’enveloppe porte deux adresses. En haut à gauche, on écrit l’adresse de l’**expéditeur** : nom, adresse, ville, par exemple « Moussa Sow, BP 123, Dakar ». Au centre ou plus à droite, on écrit l’adresse du **destinataire** : le nom précédé de « Monsieur », « Madame » ou « Mademoiselle », puis le quartier ou la boîte postale, puis la ville. On peut ajouter le pays pour une lettre à l’étranger.",
+              "On écrit lisiblement, en lettres bien formées, et on aligne les lignes à gauche. On colle le timbre en haut à droite. Une adresse mal écrite peut empêcher la lettre d’arriver. Au Sénégal, l’adresse peut comporter une boîte postale (BP) ou un quartier ; l’important est de donner assez de précisions pour que le facteur retrouve la personne.",
+              "Voici un exemple : en haut à gauche, « Moussa Sow, BP 123, Dakar » ; au centre, « Mademoiselle Awa Diop, Quartier Escale, Saint-Louis ». Avant de fermer, on relit la lettre une dernière fois, on la plie et on la glisse dans l’enveloppe. L’expéditeur permet au facteur de renvoyer la lettre en cas d’erreur."
+            ],
+            "tableau": {
+              "titre": "L’enveloppe",
+              "headers": [
+                "Élément",
+                "Place",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Expéditeur",
+                  "En haut à gauche",
+                  "Moussa Sow, BP 123, Dakar"
+                ],
+                [
+                  "Destinataire",
+                  "Au centre ou à droite",
+                  "Mademoiselle Awa Diop, Quartier Escale, Saint-Louis"
+                ],
+                [
+                  "Timbre",
+                  "En haut à droite",
+                  "Un timbre postal"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Remettre en ordre",
+        "enonce": "Remets dans l’ordre les éléments d’une lettre : signature, corps de la lettre, lieu et date, prise de congé, formule d’appel.",
+        "corrige_etapes": [
+          "L’ordre est : lieu et date, formule d’appel, corps de la lettre, prise de congé, signature.",
+          "Le lieu et la date sont en haut à droite et la signature est en bas à droite.",
+          "On vérifie aussi la virgule après la formule d’appel et le retrait des paragraphes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir les formules",
+        "enonce": "Pour chaque destinataire, propose une formule d’appel : a) ta meilleure amie ; b) ta tante ; c) le directeur de ton collège.",
+        "corrige_etapes": [
+          "a) « Chère Awa, » : le prénom précédé de « Chère ».",
+          "b) « Chère tante, » : on emploie le lien de parenté.",
+          "c) « Monsieur le Directeur, » : un titre respectueux, avec vouvoiement dans la lettre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Tutoiement ou vouvoiement",
+        "enonce": "Dis s’il faut tutoyer ou vouvoyer : a) un cousin de Thiès ; b) une inspectrice de l’éducation ; c) un grand-père très respecté.",
+        "corrige_etapes": [
+          "a) Tutoiement : un cousin est un proche du même âge.",
+          "b) Vouvoiement : l’inspectrice est une autorité.",
+          "c) Selon la tradition de la famille, on peut tutoyer ou vouvoyer ; l’essentiel est de rester respectueux et cohérent dans toute la lettre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Rédiger une enveloppe",
+        "enonce": "Rédige l’enveloppe d’une lettre écrite par Ibrahima Ndiaye, BP 45, Kaolack, à Madame Aminata Fall, Rue 12, Médina, Dakar.",
+        "corrige_etapes": [
+          "En haut à gauche, l’expéditeur : « Ibrahima Ndiaye, BP 45, Kaolack ».",
+          "Au centre ou à droite, le destinataire : « Madame Aminata Fall, Rue 12, Médina, Dakar ».",
+          "On colle un timbre en haut à droite et l’on écrit lisiblement, ligne après ligne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger une lettre",
+        "enonce": "Corrige ce début : « Salut, je suis Moussa. J’ai rien fait cette semaine, tkt. Tchao. » Il s’adresse à ton professeur de français.",
+        "corrige_etapes": [
+          "La formule « Salut » est familière : on écrit « Madame, ».",
+          "« J’ai rien fait » devient « Je n’ai rien fait » et « tkt » doit disparaître.",
+          "La prise de congé « Tchao » est remplacée par « Je vous prie d’agréer l’expression de mon respect »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire une lettre complète",
+        "enonce": "Sujet de rédaction : tu écris à un ami qui a déménagé à Ziguinchor. Rédige une lettre d’une quinzaine de lignes : donne des nouvelles de ton collège à Dakar, raconte une fête de quartier et invite-le pour les vacances. Respecte la disposition d’une lettre et rédige l’enveloppe.",
+        "corrige_etapes": [
+          "La lettre comporte lieu et date, formule d’appel, au moins trois paragraphes, prise de congé et signature.",
+          "On utilise le tutoiement, le passé composé pour raconter la fête et le futur ou le présent pour l’invitation.",
+          "L’enveloppe porte l’expéditeur en haut à gauche et le destinataire au centre ; on vérifie la ponctuation et les accords."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Où place-t-on le lieu et la date ?",
+        "options": [
+          "En haut à droite",
+          "En bas à gauche",
+          "Au milieu",
+          "À la fin"
+        ],
+        "correctIndex": 0,
+        "explanation": "En haut à droite."
+      },
+      {
+        "question": "« Cher Ibrahima, » est :",
+        "options": [
+          "une formule d’appel",
+          "une signature",
+          "une prise de congé",
+          "une adresse"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une formule d’appel."
+      },
+      {
+        "question": "« Je t’embrasse » est :",
+        "options": [
+          "une prise de congé",
+          "une formule d’appel",
+          "une date",
+          "un titre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une formule de fin."
+      },
+      {
+        "question": "Après la formule d’appel, on met :",
+        "options": [
+          "Une virgule",
+          "Un point d’interrogation",
+          "Aucun signe",
+          "Un tiret"
+        ],
+        "correctIndex": 0,
+        "explanation": "On met une virgule."
+      },
+      {
+        "question": "La signature se place :",
+        "options": [
+          "En bas à droite",
+          "En haut à gauche",
+          "Au début",
+          "Sur l’enveloppe"
+        ],
+        "correctIndex": 0,
+        "explanation": "En bas à droite."
+      },
+      {
+        "question": "Pour écrire à un directeur, on emploie :",
+        "options": [
+          "le vouvoiement",
+          "le tutoiement",
+          "des abréviations",
+          "un SMS"
+        ],
+        "correctIndex": 0,
+        "explanation": "On vouvoie une autorité."
+      },
+      {
+        "question": "L’expéditeur est :",
+        "options": [
+          "Celui qui envoie la lettre",
+          "Celui qui la reçoit",
+          "Le facteur",
+          "Le timbre"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’expéditeur envoie la lettre."
+      },
+      {
+        "question": "Le destinataire est :",
+        "options": [
+          "Celui qui reçoit la lettre",
+          "Celui qui l’envoie",
+          "Le facteur",
+          "Le directeur toujours"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le destinataire reçoit la lettre."
+      },
+      {
+        "question": "L’adresse de l’expéditeur se place :",
+        "options": [
+          "En haut à gauche de l’enveloppe",
+          "Au centre",
+          "Sur le timbre",
+          "Au dos"
+        ],
+        "correctIndex": 0,
+        "explanation": "En haut à gauche."
+      },
+      {
+        "question": "Un paragraphe commence par :",
+        "options": [
+          "Un alinéa",
+          "Un tiret",
+          "Une majuscule seulement",
+          "Une virgule"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un retrait de ligne marque le paragraphe."
+      },
+      {
+        "question": "Dans une lettre, on évite :",
+        "options": [
+          "Les abréviations de SMS",
+          "La ponctuation",
+          "Les majuscules",
+          "Les paragraphes"
+        ],
+        "correctIndex": 0,
+        "explanation": "On écrit des phrases complètes."
+      }
+    ],
+    "fiche_memo": [
+      "Éléments : lieu et date, formule d’appel, corps, prise de congé, signature.",
+      "Le lieu et la date sont en haut à droite ; la signature en bas à droite.",
+      "Formules adaptées au destinataire : ami, parent, adulte respecté.",
+      "Corps : nouvelles, récit, projets, en paragraphes.",
+      "Enveloppe : expéditeur en haut à gauche, destinataire au centre.",
+      "Pas d’abréviations de SMS ; tutoiement ou vouvoiement cohérent."
+    ],
+    "lexique": [
+      {
+        "terme": "Expéditeur",
+        "definition": "Personne qui envoie la lettre."
+      },
+      {
+        "terme": "Destinataire",
+        "definition": "Personne qui reçoit la lettre."
+      },
+      {
+        "terme": "Formule d’appel",
+        "definition": "Mots qui s’adressent au destinataire au début."
+      },
+      {
+        "terme": "Prise de congé",
+        "definition": "Formule de politesse qui termine la lettre."
+      },
+      {
+        "terme": "Signature",
+        "definition": "Nom de l’expéditeur écrit à la fin."
+      },
+      {
+        "terme": "Alinéa",
+        "definition": "Retrait au début d’un paragraphe."
+      },
+      {
+        "terme": "Boîte postale",
+        "definition": "Numéro de boîte où l’on reçoit le courrier."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Disposition",
+        "front": "Où place-t-on la date ?",
+        "back": "En haut à droite, avec le lieu."
+      },
+      {
+        "tag": "Formule",
+        "front": "Une formule d’appel pour un ami ?",
+        "back": "Cher… ou Chère…, suivi d’une virgule."
+      },
+      {
+        "tag": "Formule",
+        "front": "Une prise de congé pour un ami ?",
+        "back": "Je t’embrasse, à bientôt."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment écrire à un directeur ?",
+        "back": "Avec le vouvoiement et un registre courant ou soutenu."
+      },
+      {
+        "tag": "Disposition",
+        "front": "Où écrire l’expéditeur sur l’enveloppe ?",
+        "back": "En haut à gauche."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment organiser le corps ?",
+        "back": "En paragraphes : nouvelles, récit, projets."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Communiquer, lire et écrire",
+    "resume_court": "Connaître la disposition d’une lettre personnelle (lieu et date, formule d’appel, corps, prise de congé, signature), adapter les formules au destinataire, organiser le corps en paragraphes et rédiger l’enveloppe.",
+    "schemas": [
+      {
+        "id": "6f-05-lettre",
+        "titre": "Schéma : la disposition d’une lettre et d’une enveloppe",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Disposition d’une lettre personnelle : lieu et date en haut à droite, formule d’appel, corps de la lettre en paragraphes, formule de politesse, signature, et enveloppe avec adresse du destinataire et de l’expéditeur\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La lettre personnelle et son enveloppe</text>\n  <rect x=\"20\" y=\"38\" width=\"390\" height=\"276\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"250\" y=\"48\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"325\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dakar, le 12 mai</text>\n  <rect x=\"32\" y=\"90\" width=\"140\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"102\" y=\"109\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chère Awa,</text>\n  <rect x=\"32\" y=\"128\" width=\"366\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"215\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Corps de la lettre</text><text x=\"215\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphe 1 : nouvelles</text><text x=\"215\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphe 2 : récit, questions</text><text x=\"215\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphe 3 : projets, invitation</text>\n  <rect x=\"32\" y=\"234\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"152\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je t’embrasse très fort.</text>\n  <rect x=\"290\" y=\"276\" width=\"108\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"344\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Moussa</text>\n  <rect x=\"440\" y=\"60\" width=\"260\" height=\"170\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"570\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Enveloppe</text>\n  <text x=\"510\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Moussa Sow</text><text x=\"510\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">BP 123, Dakar</text>\n  <text x=\"620\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Mademoiselle Awa Diop</text><text x=\"620\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Quartier Escale</text><text x=\"620\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint-Louis</text>\n  <text x=\"570\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Expéditeur en haut à gauche,</text><text x=\"570\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">destinataire à droite, plus bas</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le lieu et la date sont en haut à droite, la formule d’appel à gauche."
+          },
+          {
+            "num": 2,
+            "label": "Le corps de la lettre est organisé en paragraphes, suivi de la prise de congé et de la signature."
+          },
+          {
+            "num": 3,
+            "label": "Sur l’enveloppe : l’expéditeur en haut à gauche, le destinataire au centre ou à droite."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-06-decouvrir-poesie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Découvrir la poésie",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer un poème en vers d’un texte en prose.",
+      "Identifier les vers, les strophes et les rimes.",
+      "Comprendre une comparaison et le sens figuré.",
+      "Dire un poème avec le rythme et les pauses."
+    ],
+    "prerequis": [
+      "Savoir lire à haute voix.",
+      "Connaître la différence entre une phrase et un paragraphe."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un poème est écrit en :",
+        "options": [
+          "vers",
+          "paragraphes seulement",
+          "lettres",
+          "tableaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un poème est écrit en vers."
+      },
+      {
+        "question": "Deux mots riment quand :",
+        "options": [
+          "ils ont le même son final",
+          "ils ont la même taille",
+          "ils sont courts",
+          "ils sont des verbes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils riment quand ils se terminent par le même son."
+      },
+      {
+        "question": "« Un cœur de pierre » veut dire :",
+        "options": [
+          "un cœur insensible",
+          "un cœur en pierre",
+          "une maladie",
+          "un objet"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le sens figuré : un cœur sans pitié."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Vers, strophes et rimes",
+        "introduction": [
+          "À l’école, tu as déjà récité un poème devant la classe. Les poèmes ne ressemblent pas aux autres textes : ils sont disposés en lignes courtes et sonnent comme une chanson. Au Sénégal, de grands poètes, comme Léopold Sédar Senghor, ont fait chanter la langue française avec des images venues de l’Afrique. Pour entrer dans la poésie, on commence par apprendre à regarder comment un poème est construit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Poème et prose, vers et strophes",
+            "contenu": [
+              "Un texte en **prose** s’écrit en lignes continues et se divise en paragraphes. Un **poème** est écrit en **vers**, c’est-à-dire en lignes courtes qui commencent chacune par une majuscule dans la poésie classique. Un vers est une ligne du poème, même s’il ne remplit pas toute la ligne. Les vers sont regroupés en **strophes**, séparées par un blanc. Une strophe est un peu comme un paragraphe de poème.",
+              "Les strophes ont un nom selon le nombre de vers : un **distique** (2 vers), un **tercet** (3), un **quatrain** (4), un **quintil** (5), un **sizain** (6). Les poèmes de l’école comptent souvent des quatrains. Pour connaître le nombre de vers d’une strophe, on compte les lignes. Dans la poésie moderne, les vers peuvent être de longueurs très différentes, et certains poèmes n’ont ni rimes ni strophes : on parle alors de **vers libres**.",
+              "Le poème parle aussi à l’oreille. Il joue sur les sons : la **rime** est le retour du même son à la fin de deux vers (« soleil » et « sommeil »), l’**assonance** est la répétition d’un même son voyelle (« la lune sur la dune »). Ces jeux de sons créent un **rythme**. Le poème est fait pour être dit autant que pour être lu : on l’écoute, on le répète, on le récite."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le vers et la phrase. Une phrase peut occuper deux ou trois vers ; un vers peut contenir plusieurs phrases. Ne confonds pas non plus la strophe (groupe de vers) et le vers (une ligne). Pour compter les vers, regarde les retours à la ligne, pas les points.",
+            "tableau": {
+              "titre": "Les noms des strophes",
+              "headers": [
+                "Nombre de vers",
+                "Nom",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "2",
+                  "Distique",
+                  "Deux vers qui riment"
+                ],
+                [
+                  "3",
+                  "Tercet",
+                  "Trois vers"
+                ],
+                [
+                  "4",
+                  "Quatrain",
+                  "Le plus courant à l’école"
+                ],
+                [
+                  "5",
+                  "Quintil",
+                  "Cinq vers"
+                ],
+                [
+                  "6",
+                  "Sizain",
+                  "Six vers"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les dispositions de rimes",
+            "contenu": [
+              "Dans un poème rimé, les rimes sont disposées de façon régulière. Pour les repérer, on note la dernière syllabe de chaque vers et on donne la **même lettre** (A, B…) aux vers qui riment ensemble. Les **rimes suivies** (ou plates) suivent le schéma **AABB** : les deux premiers vers riment ensemble, puis les deux suivants. Les **rimes croisées** suivent le schéma **ABAB** : les rimes alternent. Les **rimes embrassées** suivent le schéma **ABBA** : une rime en enveloppe une autre.",
+              "Voici un petit exemple : « Le soleil se lève sur la mer (A), / Les pirogues partent dans l’air (A), / Le vent chante dans les filets (B), / Les pêcheurs rentrent à jamais (B). » Les deux premiers vers riment en « -er » et « -air » : on les note A, A. Les deux suivants riment en « -ets » et « -ais » : on les note B, B. Le schéma est AABB, donc des rimes suivies.",
+              "Une rime est bonne quand les sons se ressemblent : « mer » et « air » se prononcent de façon voisine ; « chat » et « jour » ne riment pas. On vérifie à l’oreille, pas à l’orthographe : « sang » et « blanc » riment alors qu’ils ne s’écrivent pas de la même façon. Dans une strophe de quatre vers, il existe donc trois schémas courants à savoir reconnaître."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Repérer une disposition de rimes",
+                "enonce": "Quelle est la disposition des rimes : « Le jour se lève (A), la mer chante (B), la lumière est brève (A), la vague est lente (B) » ?",
+                "etapes": [
+                  "On note la rime de chaque vers : lève (A), chante (B), brève (A), lente (B).",
+                  "Les rimes alternent : A, B, A, B.",
+                  "Ce schéma s’appelle ABAB."
+                ],
+                "conclusion": "Ce sont des rimes croisées (ABAB)."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-06-poesie"
+        ]
+      },
+      {
+        "titre": "Images poétiques et récitation",
+        "introduction": [
+          "Un poème ne se contente pas de décrire : il fait voir et sentir. Pour cela, le poète utilise des images, c’est-à-dire des mots qui parlent à l’imagination. Pour bien les comprendre, il faut savoir distinguer le sens propre du sens figuré."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Sens propre, sens figuré et comparaison",
+            "contenu": [
+              "Un mot a un **sens propre** quand il garde son sens habituel : « brûler du bois » est un sens propre. Il a un **sens figuré** quand il est employé avec un autre sens, imagé : « brûler de colère » ou « un cœur de pierre ». On comprend le sens figuré grâce au contexte. Le poète emploie beaucoup d’images pour dire ce que les mots ordinaires ne disent pas.",
+              "La **comparaison** rapproche deux éléments à l’aide d’un **outil de comparaison** : « comme », « tel », « pareil à », « semblable à », « on dirait ». Elle comporte un comparé (ce dont on parle), un comparant (ce à quoi on le compare) et un outil. Exemple : « La lune est comme une calebasse. » La lune est le comparé, la calebasse est le comparant et « comme » est l’outil. Elle permet de faire voir : la forme ronde et lumineuse de la lune.",
+              "On peut aussi comparer sans outil : c’est la **métaphore**. « Le baobab est un géant » dit que l’arbre est grand et fort sans employer « comme ». Les poètes sénégalais emploient souvent des images empruntées à la nature de leur pays : le fleuve, le baobab, le soleil, la savane. Pour comprendre une image, on se demande toujours : à quoi cela ressemble, et qu’est-ce que cela me fait ressentir ?"
+            ],
+            "tableau": {
+              "titre": "Comprendre une comparaison",
+              "headers": [
+                "Élément",
+                "Rôle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Comparé",
+                  "Ce dont on parle",
+                  "La lune"
+                ],
+                [
+                  "Outil",
+                  "Mot qui rapproche",
+                  "comme"
+                ],
+                [
+                  "Comparant",
+                  "Ce à quoi on compare",
+                  "une calebasse"
+                ],
+                [
+                  "Sens de l’image",
+                  "Ce que l’image fait voir",
+                  "Une forme ronde et brillante"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Dire et réciter un poème",
+            "contenu": [
+              "Pour réciter un poème, on commence par bien le comprendre : on lit chaque strophe, on cherche le sens des mots difficiles et on repère les images. On apprend ensuite par petits morceaux : un vers, puis deux, puis une strophe. On le répète à haute voix, plusieurs fois, en marchant ou devant un miroir.",
+              "À l’oral, on respecte le **rythme** : on s’arrête un peu à la fin de chaque vers, plus longtemps à la fin d’une strophe, et on respecte la ponctuation. On varie le **ton** : doux pour une image tendre, ferme pour un passage solennel. On articule les rimes pour qu’elles s’entendent. On regarde le public et on garde un dos droit, une voix claire et un débit calme. Une récitation réussie fait ressentir le poème.",
+              "Pour écrire un petit poème, on choisit un thème (la mer, le marché, la pluie), on cherche trois ou quatre images (comparaisons), puis on écrit des vers courts. On peut se donner une contrainte de rimes (AABB). Après avoir écrit, on lit à haute voix et on corrige les vers qui sonnent mal. Un poème n’a pas besoin d’être long : quelques vers bien choisis suffisent."
+            ],
+            "attention": "Méthode et pièges fréquents : ne récite pas trop vite, un poème a besoin de pauses. Ne lis pas les points comme des fins de vers : respecte la ponctuation, pas seulement les retours à la ligne. Enfin, pour la comparaison, ne confonds pas le comparé et le comparant : le comparé est ce dont on parle."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compter vers et strophes",
+        "enonce": "Un poème comporte douze lignes séparées en trois groupes égaux par des blancs. Combien a-t-il de vers, de strophes et comment s’appelle chaque strophe ?",
+        "corrige_etapes": [
+          "Il a douze vers, car chaque ligne est un vers.",
+          "Les blancs séparent trois strophes de quatre vers chacune.",
+          "Une strophe de quatre vers s’appelle un quatrain."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Repérer les rimes",
+        "enonce": "Donne la disposition des rimes : « La nuit tombe sur la plage (A), les étoiles viennent (B), le vent dans le feuillage (A), chante sa chanson lointaine (B). »",
+        "corrige_etapes": [
+          "Les rimes sont plage (A), viennent (B), feuillage (A), lointaine (B).",
+          "Les rimes alternent : A, B, A, B.",
+          "C’est la disposition des rimes croisées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Sens propre ou figuré ?",
+        "enonce": "Dis si le sens est propre ou figuré : a) « Il a un cœur d’or. » b) « Il a soigné son cœur malade. » c) « Elle fond de joie. » d) « La neige fond au soleil. »",
+        "corrige_etapes": [
+          "a) Figuré : un cœur d’or signifie très généreux.",
+          "b) Propre : le cœur est l’organe du corps.",
+          "c) Figuré : « fond de joie » exprime une grande émotion ; d) propre : la neige fond réellement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser une comparaison",
+        "enonce": "Dans « Le baobab est comme un vieux sage », relève le comparé, l’outil et le comparant, et explique ce que l’image fait voir.",
+        "corrige_etapes": [
+          "Le comparé est « le baobab » ; l’outil est « comme » ; le comparant est « un vieux sage ».",
+          "L’image fait voir un arbre immense, ancien, calme, qui semble avoir beaucoup vécu.",
+          "Elle donne au baobab des qualités humaines : la sagesse et la patience."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Compléter un poème",
+        "enonce": "Complète le dernier vers pour obtenir des rimes suivies (AABB) : « Le soleil dort sur la plage, / Les oiseaux chantent dans les nuages, / Les enfants jouent près du fleuve, / ... »",
+        "corrige_etapes": [
+          "Les deux premiers vers riment (plage, nuages) : c’est la rime A. Le troisième vers finit par « fleuve » : le quatrième doit rimer avec lui (rime B).",
+          "Proposition : « Et la nuit tombe, calme et neuve. » Les mots « fleuve » et « neuve » ont le même son final.",
+          "On vérifie à l’oreille que les rimes sont bien suivies et que le vers a un rythme proche des autres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire un petit poème",
+        "enonce": "Sujet : écris un poème de quatre vers sur le marché de Dakar. Il doit comporter des rimes (suivies ou croisées), une comparaison avec « comme » et un mot au sens figuré. Indique la disposition des rimes.",
+        "corrige_etapes": [
+          "Modèle : « Le marché brille comme un grand feu (A), / Les couleurs dansent sous le ciel bleu (A), / Les vendeuses ont le cœur léger (B), / Et chantent pour mieux nous charmer (B). »",
+          "Disposition : AABB, des rimes suivies. La comparaison est « brille comme un grand feu ».",
+          "« Le cœur léger » est un sens figuré : il signifie joyeux. On vérifie le rythme à voix haute."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un poème est écrit en :",
+        "options": [
+          "vers",
+          "prose",
+          "tableaux",
+          "listes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un poème est en vers."
+      },
+      {
+        "question": "Une strophe de quatre vers est :",
+        "options": [
+          "un quatrain",
+          "un tercet",
+          "un distique",
+          "un sizain"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quatre vers : quatrain."
+      },
+      {
+        "question": "Deux mots riment quand :",
+        "options": [
+          "ils ont le même son final",
+          "ils ont la même longueur",
+          "ils commencent pareil",
+          "ils sont des noms"
+        ],
+        "correctIndex": 0,
+        "explanation": "La rime est le retour du même son."
+      },
+      {
+        "question": "ABAB désigne des rimes :",
+        "options": [
+          "croisées",
+          "suivies",
+          "embrassées",
+          "libres"
+        ],
+        "correctIndex": 0,
+        "explanation": "ABAB : rimes croisées."
+      },
+      {
+        "question": "AABB désigne des rimes :",
+        "options": [
+          "suivies",
+          "croisées",
+          "embrassées",
+          "absentes"
+        ],
+        "correctIndex": 0,
+        "explanation": "AABB : rimes suivies."
+      },
+      {
+        "question": "ABBA désigne des rimes :",
+        "options": [
+          "embrassées",
+          "suivies",
+          "croisées",
+          "libres"
+        ],
+        "correctIndex": 0,
+        "explanation": "ABBA : rimes embrassées."
+      },
+      {
+        "question": "« Brûler de colère » est un sens :",
+        "options": [
+          "figuré",
+          "propre",
+          "exact",
+          "technique"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un sens figuré."
+      },
+      {
+        "question": "Un outil de comparaison est par exemple :",
+        "options": [
+          "comme",
+          "puis",
+          "donc",
+          "avec"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Comme » est l’outil le plus courant."
+      },
+      {
+        "question": "Dans « La lune est comme une calebasse », le comparant est :",
+        "options": [
+          "une calebasse",
+          "la lune",
+          "comme",
+          "est"
+        ],
+        "correctIndex": 0,
+        "explanation": "La calebasse est le comparant."
+      },
+      {
+        "question": "Des vers sans rime ni strophe régulière sont :",
+        "options": [
+          "des vers libres",
+          "des vers suivis",
+          "des tercets",
+          "de la prose"
+        ],
+        "correctIndex": 0,
+        "explanation": "On parle de vers libres."
+      },
+      {
+        "question": "Pour réciter un poème, on respecte :",
+        "options": [
+          "le rythme et les pauses",
+          "la vitesse maximale",
+          "le silence total",
+          "les ordres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le rythme et les pauses sont essentiels."
+      }
+    ],
+    "fiche_memo": [
+      "Un poème est en vers, regroupés en strophes.",
+      "Strophes : distique 2, tercet 3, quatrain 4, quintil 5, sizain 6.",
+      "Rimes : suivies AABB, croisées ABAB, embrassées ABBA.",
+      "Sens propre : le sens habituel ; sens figuré : un sens imagé.",
+      "Comparaison : comparé + outil (comme) + comparant.",
+      "Réciter : comprendre, apprendre, respecter rythme et pauses."
+    ],
+    "lexique": [
+      {
+        "terme": "Vers",
+        "definition": "Ligne d’un poème."
+      },
+      {
+        "terme": "Strophe",
+        "definition": "Groupe de vers séparé par un blanc."
+      },
+      {
+        "terme": "Rime",
+        "definition": "Retour du même son à la fin de deux vers."
+      },
+      {
+        "terme": "Sens figuré",
+        "definition": "Sens imagé d’un mot."
+      },
+      {
+        "terme": "Comparaison",
+        "definition": "Rapprochement de deux éléments avec un outil."
+      },
+      {
+        "terme": "Métaphore",
+        "definition": "Comparaison sans outil."
+      },
+      {
+        "terme": "Rythme",
+        "definition": "Cadence créée par les sons et les pauses."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un vers ?",
+        "back": "Une ligne de poème."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une strophe ?",
+        "back": "Un groupe de vers séparé par un blanc."
+      },
+      {
+        "tag": "Classement",
+        "front": "Rimes suivies ?",
+        "back": "AABB."
+      },
+      {
+        "tag": "Classement",
+        "front": "Rimes croisées ?",
+        "back": "ABAB."
+      },
+      {
+        "tag": "Classement",
+        "front": "Rimes embrassées ?",
+        "back": "ABBA."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que contient une comparaison ?",
+        "back": "Un comparé, un outil et un comparant."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Poésie, fables et théâtre",
+    "resume_court": "Distinguer un poème d’un texte en prose, identifier les vers, les strophes et les dispositions de rimes, comprendre les images poétiques (comparaison, sens figuré) et réciter un poème en respectant le rythme.",
+    "schemas": [
+      {
+        "id": "6f-06-poesie",
+        "titre": "Schéma : les rimes et les images du poème",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la poésie : un poème est formé de vers regroupés en strophes, trois dispositions de rimes : suivies AABB, croisées ABAB, embrassées ABBA, et la comparaison avec comme\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le poème : vers, strophes et rimes</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rimes suivies</text><text x=\"127\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">A A B B</text>\n  <text x=\"127\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le soleil / le sommeil</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">la mer / l’air</text><text x=\"127\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">deux vers qui riment de suite</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rimes croisées</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">A B A B</text>\n  <text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le jour / la mer</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">l’amour / l’air</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les rimes alternent</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rimes embrassées</text><text x=\"592\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">A B B A</text>\n  <text x=\"592\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le ciel / la nuit</text><text x=\"592\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le bruit / l’appel</text><text x=\"592\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">une rime en enveloppe l’autre</text>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une image poétique</text>\n  <rect x=\"20\" y=\"204\" width=\"330\" height=\"88\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparaison</text><text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« La lune est comme une calebasse »</text><text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">outil de comparaison : comme, tel, pareil à</text>\n  <rect x=\"370\" y=\"204\" width=\"330\" height=\"88\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sens propre / sens figuré</text><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">brûler : un feu / une colère</text><text x=\"535\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le figuré fait entendre autre chose</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois dispositions de rimes : AABB suivies, ABAB croisées, ABBA embrassées."
+          },
+          {
+            "num": 2,
+            "label": "Une comparaison rapproche un comparé et un comparant avec un outil."
+          },
+          {
+            "num": 3,
+            "label": "Le sens figuré fait entendre un autre sens que le sens propre."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-07-fables-theatre",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Fables, proverbes, devinettes et premières scènes de théâtre",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Comprendre la structure d’une fable et sa morale.",
+      "Expliquer le sens d’un proverbe et résoudre une devinette.",
+      "Distinguer répliques et didascalies.",
+      "Écrire une courte scène de théâtre."
+    ],
+    "prerequis": [
+      "Connaître le conte et le schéma narratif.",
+      "Savoir écrire un dialogue."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Une fable se termine souvent par :",
+        "options": [
+          "une morale",
+          "une recette",
+          "une adresse",
+          "un tableau"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fable se termine par une morale."
+      },
+      {
+        "question": "Un proverbe est :",
+        "options": [
+          "une phrase courte qui exprime une sagesse",
+          "un long récit",
+          "une lettre",
+          "un poème"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une phrase courte de sagesse populaire."
+      },
+      {
+        "question": "Au théâtre, les paroles des personnages s’appellent :",
+        "options": [
+          "des répliques",
+          "des strophes",
+          "des chapitres",
+          "des paragraphes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les paroles des personnages sont des répliques."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Fables, proverbes et devinettes",
+        "introduction": [
+          "Le soir, dans un village du Sénégal, les anciens ne racontent pas seulement des contes : ils lancent aussi des proverbes pour donner un conseil et des devinettes pour amuser les enfants. Ces petites formes courtes sont faciles à retenir et enseignent beaucoup en peu de mots. Elles ont en commun de dire autre chose que ce qu’elles semblent dire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La fable et sa morale",
+            "contenu": [
+              "La **fable** est un récit court, souvent en vers, dont les personnages sont des animaux qui parlent et agissent comme des hommes. Elle se termine par une **morale**, c’est-à-dire une leçon donnée en une phrase. La morale peut être placée au début ou à la fin. Le fabuliste ne critique pas directement les hommes : il leur montre leurs défauts à travers les animaux, ce qui rend la leçon plus facile à accepter.",
+              "Voici un exemple connu, « Le Corbeau et le Renard » de Jean de La Fontaine. Un corbeau tient un fromage dans son bec. Un renard rusé le flatte : « Vous êtes le plus beau des oiseaux ! » Le corbeau, flatté, ouvre le bec pour chanter et laisse tomber le fromage. Le renard s’en empare. La morale est : « Tout flatteur vit aux dépens de celui qui l’écoute. » Chaque animal représente un type d’homme : le corbeau vaniteux, le renard flatteur.",
+              "En Afrique de l’Ouest, des fables semblables sont racontées avec Leuk le lièvre, Bouki l’hyène ou le singe. Pour étudier une fable, on repère trois choses : les personnages et ce qu’ils représentent, l’histoire courte qui est racontée, la morale qu’on en tire. On se demande ensuite si la morale est toujours vraie aujourd’hui, par exemple à propos de la flatterie ou de la ruse."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas la fable et le conte. La fable est plus courte, met en scène des animaux qui représentent des défauts humains et se termine toujours par une morale explicite. Ne confonds pas non plus le récit et la morale : la morale est une phrase générale, pas un résumé de l’histoire.",
+            "tableau": {
+              "titre": "Étudier une fable",
+              "headers": [
+                "Élément",
+                "Question à se poser",
+                "Exemple (Le Corbeau et le Renard)"
+              ],
+              "rows": [
+                [
+                  "Personnages",
+                  "Qui sont-ils ? Que représentent-ils ?",
+                  "Le corbeau vaniteux, le renard flatteur"
+                ],
+                [
+                  "Récit",
+                  "Que se passe-t-il ?",
+                  "Le renard flatte le corbeau et lui prend le fromage"
+                ],
+                [
+                  "Morale",
+                  "Quelle leçon ?",
+                  "Il faut se méfier des flatteurs"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Proverbes et devinettes",
+            "contenu": [
+              "Un **proverbe** est une phrase courte, souvent imagée, qui exprime une vérité ou un conseil transmis par la tradition. On le comprend au **sens figuré**. Exemple wolof : « Ndank ndank mooy jàpp golo ci naan » (« Doucement, doucement, on attrape le singe dans la forêt »). Il signifie qu’avec de la patience, on réussit même les choses difficiles. On emploie un proverbe dans un discours pour appuyer une idée.",
+              "Pour expliquer un proverbe, on suit trois étapes : on le lit au sens propre, on se demande ce qu’il veut dire au sens figuré, puis on donne une situation où on pourrait l’employer. Autre exemple : « Petit à petit, l’oiseau fait son nid. » Au sens propre, il parle d’un oiseau ; au sens figuré, il dit qu’on construit quelque chose avec du temps et des efforts. On peut l’employer pour encourager un élève qui progresse lentement.",
+              "La **devinette** est une question à énigme dont il faut trouver la réponse. Elle joue sur les mots ou sur des images : « Qu’est-ce qui a des dents mais ne mord pas ? » Réponse : le peigne. « Qu’est-ce qui est à moi mais que les autres utilisent plus que moi ? » Réponse : mon prénom. Les devinettes aiguisent l’esprit, enrichissent le vocabulaire et se transmettent à l’oral lors des veillées."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Expliquer un proverbe",
+                "enonce": "Explique le proverbe « Petit à petit, l’oiseau fait son nid ».",
+                "etapes": [
+                  "Au sens propre : un oiseau construit son nid brin par brin.",
+                  "Au sens figuré : on réussit un grand travail en avançant un peu chaque jour.",
+                  "On peut l’employer pour encourager un élève qui révise régulièrement avant le BFEM."
+                ],
+                "conclusion": "Le proverbe invite à la patience et à la persévérance : les petits efforts réguliers mènent à de grands résultats."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-07-formes-courtes"
+        ]
+      },
+      {
+        "titre": "Les premières scènes de théâtre",
+        "introduction": [
+          "Chaque année, des élèves de collège montent une courte pièce pour la fête de fin d’année. Avant de jouer, ils lisent un texte de théâtre, qui se présente autrement qu’un récit : on y voit surtout des paroles et des indications pour les acteurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Répliques et didascalies",
+            "contenu": [
+              "Un texte de théâtre est écrit pour être **joué** devant un public. Il n’y a pas de narrateur : l’histoire passe par les paroles des personnages. Le nom du personnage est écrit en majuscules, suivi de ses paroles : c’est la **réplique**. Dans un dialogue, les répliques se répondent à tour de rôle. Quand un personnage parle longtemps, on parle de **tirade**.",
+              "Les **didascalies** sont les indications de l’auteur : décor, gestes, ton, entrées et sorties. Elles sont écrites entre parenthèses ou en italique et ne se prononcent pas. Par exemple : « AWA, (en courant) : Maman, j’ai réussi ! » La didascalie « en courant » aide l’acteur à jouer. Sans les didascalies, le lecteur ne verrait ni les mouvements ni les émotions.",
+              "Le texte est découpé en **actes** et en **scènes**. Une nouvelle scène commence à l’entrée ou à la sortie d’un personnage. Au théâtre, il n’y a pas de guillemets, car on ne rapporte pas des paroles : on les prononce. Les répliques sont souvent courtes pour garder le rythme. Les acteurs s’aident de la voix, des gestes et de la place sur scène pour faire comprendre l’histoire."
+            ],
+            "tableau": {
+              "titre": "Les éléments d’un texte de théâtre",
+              "headers": [
+                "Élément",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Réplique",
+                  "Parole d’un personnage",
+                  "AWA : Maman, j’ai réussi !"
+                ],
+                [
+                  "Didascalie",
+                  "Indication de jeu non prononcée",
+                  "(Elle entre en courant.)"
+                ],
+                [
+                  "Tirade",
+                  "Longue réplique sans interruption",
+                  "Un personnage raconte sa journée"
+                ],
+                [
+                  "Scène",
+                  "Partie de l’acte marquée par une entrée ou une sortie",
+                  "Scène 1 : Awa et sa mère"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Écrire une courte scène de théâtre",
+            "contenu": [
+              "Pour écrire une scène, on choisit deux personnages, un lieu, un moment et une situation de départ. On écrit d’abord le **titre** et le lieu : « Scène 1. La cour du collège à Dakar. » Puis on note la liste des personnages. On écrit ensuite les répliques : le nom du personnage en majuscules, suivi de ses paroles, avec une ligne par réplique. Les didascalies se placent entre parenthèses, avant ou après la réplique.",
+              "Voici un exemple. « Scène 1. La cour du collège à Dakar. Personnages : AWA et MOUSSA. (AWA arrive en courant, son cahier à la main.) AWA : Moussa, j’ai oublié mon devoir de français ! MOUSSA : (calmement) Respire, Awa. On va le refaire ensemble. AWA : (soulagée) Merci, tu es un vrai ami. » Dans cet extrait, les répliques sont courtes et les didascalies indiquent le geste et le ton.",
+              "Pour réussir sa scène, on relit à voix haute avec un camarade. On vérifie que chaque réplique sonne naturellement, que les didascalies aident à jouer et que l’histoire a un début, un milieu et une chute. On corrige l’orthographe et la ponctuation, sans guillemets. Une scène réussie se joue facilement et fait réagir le public."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mets pas de guillemets ni de verbes comme « dit-il » dans un texte de théâtre. Ne lis pas les didascalies à voix haute : on les joue. Pense à écrire les noms des personnages en majuscules et à passer à la ligne à chaque nouvelle réplique."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Repérer la morale",
+        "enonce": "Après avoir lu « Le Corbeau et le Renard », donne la morale de la fable et dis ce que représentent les deux animaux.",
+        "corrige_etapes": [
+          "La morale est : « Tout flatteur vit aux dépens de celui qui l’écoute » ; il faut se méfier des flatteries.",
+          "Le corbeau représente la vanité de celui qui se laisse flatter.",
+          "Le renard représente la ruse du flatteur, qui obtient ce qu’il veut par de belles paroles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Répliques ou didascalies ?",
+        "enonce": "Relève les répliques et les didascalies : « MOUSSA, (en riant) : Tu as vu ce poisson ? AWA : (surprise) Il est énorme ! »",
+        "corrige_etapes": [
+          "Les répliques sont « Tu as vu ce poisson ? » et « Il est énorme ! ».",
+          "Les didascalies sont « (en riant) » et « (surprise) » : elles indiquent le ton.",
+          "Elles ne se prononcent pas, on les joue avec la voix et le visage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Résoudre une devinette",
+        "enonce": "Trouve la réponse : a) Qu’est-ce qui a des dents mais ne mord pas ? b) Qu’est-ce qui monte et descend sans bouger ?",
+        "corrige_etapes": [
+          "a) Le peigne : il a des dents, mais ne mord pas.",
+          "b) L’escalier : il monte et descend, mais reste immobile.",
+          "Les devinettes jouent sur le double sens des mots (dents, monter) et sur l’imagination."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Expliquer un proverbe",
+        "enonce": "Explique le proverbe « Ndank ndank mooy jàpp golo ci naan » (Doucement, doucement, on attrape le singe dans la forêt) : sens propre, sens figuré et une situation où l’employer.",
+        "corrige_etapes": [
+          "Au sens propre : en avançant doucement, on peut attraper un singe, animal très rapide.",
+          "Au sens figuré : avec patience et calme, on vient à bout des choses difficiles.",
+          "On peut l’employer à un élève qui s’énerve devant un exercice difficile de mathématiques : il faut prendre son temps."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Transformer en théâtre",
+        "enonce": "Transforme ce récit en texte de théâtre : « Fatou entra dans la boutique et demanda du sucre. Le boutiquier, distrait, lui tendit du sel. Elle le regarda, étonnée. »",
+        "corrige_etapes": [
+          "On écrit : « Une boutique à Kaolack. FATOU, entrant : Bonjour, je voudrais du sucre. LE BOUTIQUIER, (distrait, tendant un sachet) : Voilà. FATOU, (étonnée) : Mais c’est du sel ! »",
+          "Les verbes de parole disparaissent, les gestes passent en didascalies et les noms sont en majuscules.",
+          "Il n’y a ni guillemets ni narrateur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire une courte scène",
+        "enonce": "Sujet : écris une scène de douze lignes entre deux élèves de ta classe à Dakar. Un élève a oublié son cahier et son camarade lui propose de l’aider. Respecte la mise en page théâtrale : lieu, personnages, répliques, au moins deux didascalies.",
+        "corrige_etapes": [
+          "La scène commence par le lieu et la liste des personnages, puis les répliques s’enchaînent à la ligne.",
+          "Les didascalies sont entre parenthèses et indiquent un geste ou un ton ; les noms sont en majuscules.",
+          "Il n’y a pas de guillemets. On vérifie la politesse, la ponctuation et la chute de la scène."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une fable se termine par :",
+        "options": [
+          "une morale",
+          "une recette",
+          "une lettre",
+          "un portrait"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se termine par une morale."
+      },
+      {
+        "question": "Les personnages d’une fable sont souvent :",
+        "options": [
+          "des animaux",
+          "des machines",
+          "des dieux seulement",
+          "des voyageurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont souvent des animaux."
+      },
+      {
+        "question": "Un proverbe se comprend au :",
+        "options": [
+          "sens figuré",
+          "sens propre seulement",
+          "sens technique",
+          "sens mathématique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se comprend au sens figuré."
+      },
+      {
+        "question": "« Petit à petit, l’oiseau fait son nid » invite à :",
+        "options": [
+          "la patience",
+          "la colère",
+          "la vitesse",
+          "la paresse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le proverbe invite à la patience."
+      },
+      {
+        "question": "Une devinette est :",
+        "options": [
+          "une question à énigme",
+          "une morale",
+          "une lettre",
+          "une loi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle pose une énigme."
+      },
+      {
+        "question": "Les paroles des personnages au théâtre sont :",
+        "options": [
+          "des répliques",
+          "des strophes",
+          "des chapitres",
+          "des titres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont des répliques."
+      },
+      {
+        "question": "Une didascalie est :",
+        "options": [
+          "une indication de jeu non prononcée",
+          "une réplique",
+          "un acte",
+          "un personnage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle n’est pas prononcée."
+      },
+      {
+        "question": "Le nom du personnage s’écrit :",
+        "options": [
+          "en majuscules",
+          "entre guillemets",
+          "en gras seulement",
+          "à la fin"
+        ],
+        "correctIndex": 0,
+        "explanation": "En majuscules."
+      },
+      {
+        "question": "Au théâtre, on emploie :",
+        "options": [
+          "pas de guillemets",
+          "toujours des guillemets",
+          "des tirets seulement",
+          "des points de suspension"
+        ],
+        "correctIndex": 0,
+        "explanation": "On n’emploie pas de guillemets."
+      },
+      {
+        "question": "Une pièce est découpée en :",
+        "options": [
+          "actes et scènes",
+          "strophes et vers",
+          "chapitres",
+          "paragraphes seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les actes sont divisés en scènes."
+      },
+      {
+        "question": "« Le Corbeau et le Renard » est une fable de :",
+        "options": [
+          "La Fontaine",
+          "Senghor",
+          "Molière",
+          "Hugo"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Fontaine est l’auteur de cette fable."
+      }
+    ],
+    "fiche_memo": [
+      "Fable : récit court avec des animaux et une morale.",
+      "Proverbe : phrase courte de sagesse, au sens figuré.",
+      "Devinette : question à énigme, jeu sur les mots.",
+      "Théâtre : répliques (paroles) et didascalies (indications).",
+      "Nom du personnage en majuscules, pas de guillemets.",
+      "Scène : partie d’un acte, marquée par une entrée ou une sortie."
+    ],
+    "lexique": [
+      {
+        "terme": "Fable",
+        "definition": "Récit court avec une morale, souvent en vers."
+      },
+      {
+        "terme": "Morale",
+        "definition": "Leçon donnée à la fin d’une fable."
+      },
+      {
+        "terme": "Proverbe",
+        "definition": "Phrase courte qui exprime une sagesse populaire."
+      },
+      {
+        "terme": "Devinette",
+        "definition": "Question à énigme dont on doit trouver la réponse."
+      },
+      {
+        "terme": "Réplique",
+        "definition": "Parole d’un personnage au théâtre."
+      },
+      {
+        "terme": "Didascalie",
+        "definition": "Indication de jeu non prononcée."
+      },
+      {
+        "terme": "Tirade",
+        "definition": "Longue réplique sans interruption."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une fable ?",
+        "back": "Un récit court avec des animaux et une morale."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un proverbe ?",
+        "back": "Une phrase courte de sagesse, au sens figuré."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une devinette ?",
+        "back": "Une question à énigme."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une didascalie ?",
+        "back": "Une indication de jeu qu’on ne prononce pas."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment présenter une réplique ?",
+        "back": "Nom en majuscules, paroles, retour à la ligne."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment expliquer un proverbe ?",
+        "back": "Sens propre, sens figuré, situation d’emploi."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Poésie, fables et théâtre",
+    "resume_court": "Comprendre la structure d’une fable (récit court et morale), le sens d’un proverbe et d’une devinette, reconnaître répliques et didascalies dans un texte de théâtre et écrire une courte scène dialoguée.",
+    "schemas": [
+      {
+        "id": "6f-07-formes-courtes",
+        "titre": "Schéma : fable, proverbe, devinette et théâtre",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma : la fable est un récit court suivi d’une morale, le proverbe est une phrase de sagesse populaire, la devinette est une question à énigme, et le texte de théâtre comprend répliques et didascalies\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Fable, proverbe, devinette et théâtre</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Fable</text><text x=\"100\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">récit court</text><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">+ morale</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">animaux qui parlent</text>\n  <rect x=\"200\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Proverbe</text><text x=\"280\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">phrase courte</text><text x=\"280\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de sagesse</text><text x=\"280\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sens figuré</text>\n  <rect x=\"380\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Devinette</text><text x=\"460\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">question à énigme</text><text x=\"460\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qu’on doit résoudre</text><text x=\"460\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">jeu de langage</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Théâtre</text><text x=\"630\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">texte à jouer</text><text x=\"630\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sans narrateur</text><text x=\"630\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">dialogue</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un texte de théâtre</text>\n  <rect x=\"20\" y=\"200\" width=\"330\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Répliques</text><text x=\"185\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">paroles des personnages</text><text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nom en majuscules + paroles</text>\n  <rect x=\"370\" y=\"200\" width=\"330\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Didascalies</text><text x=\"535\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">indications de jeu</text><text x=\"535\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">entre parenthèses, non prononcées</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La fable est un récit court avec des animaux et une morale."
+          },
+          {
+            "num": 2,
+            "label": "Le proverbe et la devinette sont des formes courtes qui jouent sur le sens figuré."
+          },
+          {
+            "num": 3,
+            "label": "Un texte de théâtre est fait de répliques et de didascalies."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-fr-08-phrase-groupe-nominal",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 8,
+    "titre_chapitre": "La phrase simple et le groupe nominal",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer les quatre types de phrases et les formes affirmative et négative.",
+      "Repérer le groupe nominal sujet et le groupe verbal.",
+      "Identifier le nom, le déterminant, l’adjectif et le pronom personnel.",
+      "Remplacer un groupe nominal par un pronom pour éviter les répétitions."
+    ],
+    "prerequis": [
+      "Savoir reconnaître un verbe conjugué.",
+      "Savoir écrire une phrase avec majuscule et ponctuation."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La phrase « Quelle belle journée ! » est :",
+        "options": [
+          "exclamative",
+          "interrogative",
+          "injonctive",
+          "négative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle exprime une émotion : c’est une phrase exclamative."
+      },
+      {
+        "question": "Dans « Le petit chat dort », le sujet est :",
+        "options": [
+          "Le petit chat",
+          "dort",
+          "chat dort",
+          "petit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le groupe nominal sujet est « Le petit chat »."
+      },
+      {
+        "question": "Quel mot est un déterminant ?",
+        "options": [
+          "le",
+          "courir",
+          "rapide",
+          "vite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le est un déterminant, il accompagne un nom."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Types et formes de phrases",
+        "introduction": [
+          "Quand tu parles avec tes camarades, tu poses des questions, tu donnes des ordres, tu racontes, tu t’exclames. Chaque fois, tu emploies un type de phrase différent. Reconnaître le type de phrase aide à comprendre un texte et à écrire avec la ponctuation qui convient."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les quatre types de phrases",
+            "contenu": [
+              "Une **phrase** commence par une majuscule et se termine par un signe de ponctuation. On distingue quatre types. La phrase **déclarative** raconte ou informe : « Le marché ouvre à sept heures. » Elle se termine par un point. La phrase **interrogative** pose une question : « Quand le marché ouvre-t-il ? » Elle se termine par un point d’interrogation. La phrase **injonctive** (ou impérative) donne un ordre ou un conseil : « Viens au marché avec moi. » Elle se termine par un point ou un point d’exclamation. La phrase **exclamative** exprime une émotion : « Quel beau marché ! » Elle se termine par un point d’exclamation.",
+              "Chaque phrase peut aussi avoir deux **formes**. À la **forme affirmative**, on dit que quelque chose est vrai : « Awa aime le thé. » À la **forme négative**, on le nie avec deux mots qui encadrent le verbe : « Awa n’aime pas le thé. » Les deux mots de négation sont souvent **ne … pas**, mais on trouve aussi **ne … jamais**, **ne … plus**, **ne … rien**. À l’oral, on oublie parfois « ne », mais à l’écrit on doit l’écrire.",
+              "Pour reconnaître le type, on regarde d’abord la ponctuation, puis le sens et le verbe. L’injonctive emploie l’impératif, sans sujet exprimé : « Ferme la porte. » L’interrogative peut se faire de trois façons : avec « est-ce que » (« Est-ce que tu viens ? »), avec l’inversion du sujet (« Viens-tu ? ») ou avec l’intonation seule à l’oral. Une phrase peut combiner un type et une forme : « Ne cours pas dans la cour ! » est injonctive et négative."
+            ],
+            "attention": "Méthode et pièges fréquents : ne te fie pas au seul point d’exclamation, car une phrase injonctive peut aussi l’avoir. Regarde le sens : donne-t-on un ordre ou exprime-t-on une émotion ? Pense aussi à écrire les deux mots de la négation : « Je ne sais pas », jamais « je sais pas » à l’écrit.",
+            "tableau": {
+              "titre": "Les quatre types de phrases",
+              "headers": [
+                "Type",
+                "Rôle et ponctuation",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Déclarative",
+                  "Raconter, informer ; point",
+                  "Le car part à huit heures."
+                ],
+                [
+                  "Interrogative",
+                  "Poser une question ; point d’interrogation",
+                  "À quelle heure le car part-il ?"
+                ],
+                [
+                  "Injonctive",
+                  "Ordre, conseil ; point ou point d’exclamation",
+                  "Prends ton billet avant de monter."
+                ],
+                [
+                  "Exclamative",
+                  "Exprimer une émotion ; point d’exclamation",
+                  "Quel long voyage !"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "La phrase simple : groupe nominal sujet et groupe verbal",
+            "contenu": [
+              "Une **phrase simple** contient un seul verbe conjugué. Elle se découpe en deux grands groupes : le **groupe nominal sujet** (GNS) et le **groupe verbal** (GV). Le GNS dit de qui ou de quoi on parle : « Le petit pêcheur ». Le GV dit ce que fait le sujet ou comment il est : « répare son filet ». Pour trouver le sujet, on pose la question « Qui est-ce qui ? » ou « Qu’est-ce qui ? » devant le verbe : « Qui est-ce qui répare son filet ? Le petit pêcheur. »",
+              "Un autre test est l’**encadrement** par « c’est … qui » : « C’est le petit pêcheur qui répare son filet. » Le sujet est le groupe encadré. Le sujet commande l’accord du verbe : « Les pêcheurs réparent leurs filets. » Il peut être un groupe nominal, mais aussi un pronom : « Ils réparent leurs filets. » Le verbe est le noyau du GV : il s’accorde avec le sujet en personne et en nombre.",
+              "On peut faire des phrases de plus en plus riches en ajoutant des compléments dans le GV ou des adjectifs dans le GNS. La phrase « Un pêcheur répare. » devient « Le vieux pêcheur de Saint-Louis répare soigneusement son grand filet bleu. » Mais la structure reste la même : un GNS et un GV, avec un seul verbe conjugué."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Découper une phrase",
+                "enonce": "Découpe en GNS et GV : « La petite Awa vend des mangues au marché. »",
+                "etapes": [
+                  "On cherche le sujet : « Qui est-ce qui vend des mangues ? » La petite Awa.",
+                  "On encadre : « C’est la petite Awa qui vend des mangues au marché. »",
+                  "Le reste de la phrase est le groupe verbal : vend des mangues au marché."
+                ],
+                "conclusion": "GNS : « La petite Awa » ; GV : « vend des mangues au marché »."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6f-08-phrase"
+        ]
+      },
+      {
+        "titre": "Le groupe nominal et les pronoms personnels",
+        "introduction": [
+          "Le groupe nominal est l’un des éléments de phrase que l’on rencontre le plus souvent. Savoir le décomposer permet de bien accorder les mots et d’enrichir ses phrases."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Déterminant, nom et adjectif",
+            "contenu": [
+              "Un **groupe nominal** (GN) a pour noyau un **nom**. Il est le plus souvent accompagné d’un **déterminant** placé avant lui, et d’un ou plusieurs **adjectifs qualificatifs**. Exemple : « le courageux pêcheur » : le est le déterminant, pêcheur est le nom, courageux est l’adjectif. Le déterminant indique le genre et le nombre du nom : « un », « une », « des », « le », « la », « les », « ce », « mon », « leur ».",
+              "On distingue plusieurs déterminants : les **articles** (le, la, les, un, une, des), les **déterminants possessifs** (mon, ma, mes, ton, son, notre…) et les **déterminants démonstratifs** (ce, cette, ces). L’**adjectif qualificatif** donne une qualité du nom : « une longue route », « des mangues mûres ». Il s’accorde en genre et en nombre avec le nom : un grand baobab, une grande case, des grands arbres.",
+              "Le nom peut être **commun** (une ville, un fleuve) ou **propre** (Dakar, Awa, le Sénégal). Le nom propre porte une majuscule. Le nom commun se met souvent avec un déterminant. On peut l’enrichir par un adjectif avant ou après : « une belle ville », « une ville ancienne ». L’ordre peut changer le sens ou l’effet de la phrase, mais il faut toujours accorder correctement."
+            ],
+            "tableau": {
+              "titre": "Les constituants du groupe nominal",
+              "headers": [
+                "Constituant",
+                "Rôle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Déterminant",
+                  "Précise le genre et le nombre",
+                  "le, une, mon, ces"
+                ],
+                [
+                  "Nom",
+                  "Désigne un être, un lieu, une chose",
+                  "pêcheur, Dakar, fleuve"
+                ],
+                [
+                  "Adjectif qualificatif",
+                  "Donne une qualité du nom",
+                  "courageux, longue, mûres"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les pronoms personnels et la reprise du nom",
+            "contenu": [
+              "Un **pronom personnel** remplace un groupe nominal pour éviter de le répéter. Les pronoms sujets sont : je, tu, il, elle, on, nous, vous, ils, elles. Exemple : « Awa vend des mangues. Elle les vend au marché. » Ici, « elle » remplace « Awa » et « les » remplace « des mangues ». On évite ainsi de répéter « Awa » et « mangues ». Le pronom s’accorde avec le nom qu’il remplace en genre et en nombre.",
+              "On emploie le pronom de la **1re personne** (je, nous) quand on parle de soi, de la **2e personne** (tu, vous) quand on s’adresse à quelqu’un, de la **3e personne** (il, elle, ils, elles) quand on parle d’une autre personne ou d’une chose. Le pronom « on » a un sens souvent proche de « nous » ou « les gens », mais il s’accorde à la 3e personne du singulier : « On mange au marché. »",
+              "Dans un texte, on alterne le nom et le pronom pour éviter les répétitions et garder la clarté. Il faut toujours vérifier que l’on sait qui est désigné par le pronom : si on écrit « Awa et sa mère parlent. Elle sourit. », on ne sait pas laquelle sourit. Dans ce cas, on répète le nom ou on précise. C’est ainsi qu’on écrit un texte à la fois simple et clair."
+            ],
+            "attention": "Méthode et pièges fréquents : accorde toujours l’adjectif avec le nom (des mangues mûres, pas mûre) et le verbe avec le sujet. Ne remplace pas un nom par un pronom si l’on ne comprend plus de qui on parle. Enfin, n’oublie pas la majuscule du nom propre : Dakar, Awa."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Types et formes",
+        "enonce": "Donne le type et la forme de chaque phrase : a) « Le marché n’ouvre pas le dimanche. » b) « Quand ouvre-t-il ? » c) « Viens avec moi ! » d) « Quel marché animé ! »",
+        "corrige_etapes": [
+          "a) Déclarative, forme négative (ne … pas).",
+          "b) Interrogative, forme affirmative.",
+          "c) Injonctive, forme affirmative ; d) exclamative, forme affirmative."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Trouver le sujet",
+        "enonce": "Souligne le groupe nominal sujet : a) « Les vendeuses de Sandaga crient leurs prix. » b) « Un petit garçon court dans la rue. »",
+        "corrige_etapes": [
+          "a) Le GNS est « Les vendeuses de Sandaga » : on répond à « Qui est-ce qui crie ? ».",
+          "b) Le GNS est « Un petit garçon » : on répond à « Qui est-ce qui court ? ».",
+          "Le test de l’encadrement le confirme : « C’est … qui »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Analyser un GN",
+        "enonce": "Dans « ces vieux baobabs immenses », donne le déterminant, le nom et les adjectifs.",
+        "corrige_etapes": [
+          "Le déterminant est « ces », un déterminant démonstratif.",
+          "Le nom est « baobabs ».",
+          "Les adjectifs qualificatifs sont « vieux » et « immenses » ; ils s’accordent avec baobabs (masculin pluriel)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Passer à la forme négative",
+        "enonce": "Mets à la forme négative : a) « Awa aime le poisson. » b) « Nous allons au marché. » c) « Tu comprends cet exercice. »",
+        "corrige_etapes": [
+          "a) « Awa n’aime pas le poisson. » : ne devient n’ devant une voyelle.",
+          "b) « Nous n’allons pas au marché. »",
+          "c) « Tu ne comprends pas cet exercice. » Les deux mots de négation encadrent le verbe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Éviter les répétitions",
+        "enonce": "Remplace les répétitions par des pronoms : « Moussa prend le car. Moussa montre son billet au contrôleur. Le contrôleur remercie Moussa. »",
+        "corrige_etapes": [
+          "« Moussa prend le car. Il montre son billet au contrôleur. Celui-ci le remercie. »",
+          "Le pronom « il » remplace Moussa et « le » remplace Moussa complément.",
+          "Le texte est plus fluide, et on comprend toujours qui fait quoi."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire un texte varié",
+        "enonce": "Sujet : rédige un court texte de huit lignes sur un marché de Thiès. Il doit contenir une phrase de chaque type (déclarative, interrogative, injonctive, exclamative), une phrase négative, trois groupes nominaux enrichis par un adjectif et des pronoms pour éviter les répétitions.",
+        "corrige_etapes": [
+          "Modèle : « Le marché de Thiès est très animé. Les vendeuses exposent leurs mangues. Que vendent-elles ? Elles proposent de grosses papayes. Viens goûter ! Quel délicieux fruit ! Je n’en ai jamais mangé de meilleur. »",
+          "On vérifie les quatre types de phrases, la négative, les adjectifs accordés (très animé, grosses papayes, délicieux fruit) et les pronoms.",
+          "On relit pour la ponctuation et l’orthographe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« Ferme la porte. » est une phrase :",
+        "options": [
+          "injonctive",
+          "interrogative",
+          "exclamative",
+          "déclarative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle donne un ordre."
+      },
+      {
+        "question": "« Viens-tu ? » est une phrase :",
+        "options": [
+          "interrogative",
+          "injonctive",
+          "déclarative",
+          "exclamative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle pose une question."
+      },
+      {
+        "question": "Les deux mots de la négation sont :",
+        "options": [
+          "ne … pas",
+          "et … ou",
+          "mais … car",
+          "si … alors"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ne … pas encadre le verbe."
+      },
+      {
+        "question": "Le groupe nominal sujet répond à la question :",
+        "options": [
+          "Qui est-ce qui ?",
+          "Où ?",
+          "Quand ?",
+          "Comment ?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qui est-ce qui ? ou Qu’est-ce qui ?"
+      },
+      {
+        "question": "Dans « le grand arbre », l’adjectif est :",
+        "options": [
+          "grand",
+          "le",
+          "arbre",
+          "le grand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grand est l’adjectif qualificatif."
+      },
+      {
+        "question": "Dans « mes cahiers », le déterminant est :",
+        "options": [
+          "mes",
+          "cahiers",
+          "aucun",
+          "cahier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mes est un déterminant possessif."
+      },
+      {
+        "question": "Un nom propre s’écrit :",
+        "options": [
+          "avec une majuscule",
+          "toujours en minuscule",
+          "en italique",
+          "en gras"
+        ],
+        "correctIndex": 0,
+        "explanation": "On écrit Dakar avec une majuscule."
+      },
+      {
+        "question": "Dans « Elle chante », « elle » est :",
+        "options": [
+          "un pronom personnel",
+          "un nom",
+          "un adjectif",
+          "un verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle remplace un groupe nominal."
+      },
+      {
+        "question": "Le pronom « on » s’accorde avec le verbe à :",
+        "options": [
+          "la 3e personne du singulier",
+          "la 1re du pluriel",
+          "la 2e du pluriel",
+          "l’infinitif"
+        ],
+        "correctIndex": 0,
+        "explanation": "On mange : 3e personne du singulier."
+      },
+      {
+        "question": "Le groupe verbal contient :",
+        "options": [
+          "le verbe et ses compléments",
+          "le sujet seul",
+          "le déterminant seulement",
+          "la ponctuation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il contient le verbe et ses compléments."
+      },
+      {
+        "question": "Pour éviter une répétition, on emploie :",
+        "options": [
+          "un pronom",
+          "un point",
+          "une virgule",
+          "un tiret"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un pronom remplace un groupe nominal."
+      }
+    ],
+    "fiche_memo": [
+      "Quatre types : déclarative, interrogative, injonctive, exclamative.",
+      "Deux formes : affirmative et négative (ne … pas).",
+      "Phrase simple : groupe nominal sujet + groupe verbal.",
+      "GN : déterminant + nom + adjectif(s).",
+      "Le pronom personnel remplace un groupe nominal.",
+      "On accorde le verbe avec le sujet et l’adjectif avec le nom."
+    ],
+    "lexique": [
+      {
+        "terme": "Phrase",
+        "definition": "Suite de mots qui commence par une majuscule et finit par un signe de ponctuation."
+      },
+      {
+        "terme": "Sujet",
+        "definition": "Groupe de mots qui commande l’accord du verbe."
+      },
+      {
+        "terme": "Groupe verbal",
+        "definition": "Verbe et ses compléments."
+      },
+      {
+        "terme": "Déterminant",
+        "definition": "Mot qui accompagne le nom et précise genre et nombre."
+      },
+      {
+        "terme": "Adjectif qualificatif",
+        "definition": "Mot qui donne une qualité du nom."
+      },
+      {
+        "terme": "Nom propre",
+        "definition": "Nom d’une personne ou d’un lieu, avec une majuscule."
+      },
+      {
+        "terme": "Pronom personnel",
+        "definition": "Mot qui remplace un groupe nominal."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Classement",
+        "front": "Quels sont les quatre types de phrases ?",
+        "back": "Déclarative, interrogative, injonctive, exclamative."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment forme-t-on la négation ?",
+        "back": "Avec ne … pas autour du verbe."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver le sujet ?",
+        "back": "Avec « Qui est-ce qui ? » ou l’encadrement « c’est … qui »."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un groupe nominal ?",
+        "back": "Un nom avec son déterminant et ses adjectifs."
+      },
+      {
+        "tag": "Définition",
+        "front": "À quoi sert un pronom personnel ?",
+        "back": "À remplacer un groupe nominal."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que fait l’adjectif avec le nom ?",
+        "back": "Il s’accorde en genre et en nombre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Distinguer les types et les formes de phrases, repérer le groupe nominal sujet et le groupe verbal, identifier le nom, les déterminants, les adjectifs qualificatifs et les pronoms personnels, et éviter les répétitions.",
+    "schemas": [
+      {
+        "id": "6f-08-phrase",
+        "titre": "Schéma : types de phrases, GNS et GV, constituants du GN",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la phrase simple : les quatre types de phrases déclarative, interrogative, injonctive, exclamative, et la phrase décomposée en groupe nominal sujet et groupe verbal, avec le groupe nominal formé d’un déterminant, d’un nom et d’un adjectif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La phrase et le groupe nominal</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déclarative</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">raconte, informe</text><text x=\"100\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Il pleut. (.)</text>\n  <rect x=\"200\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Interrogative</text><text x=\"280\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pose une question</text><text x=\"280\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Pleut-il ? (?)</text>\n  <rect x=\"380\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Injonctive</text><text x=\"460\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ordre, conseil</text><text x=\"460\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Sors vite. (. ou !)</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exclamative</text><text x=\"630\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">émotion</text><text x=\"630\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Quel orage ! (!)</text>\n  <text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Phrase simple = GN sujet + GV</text>\n  <rect x=\"20\" y=\"176\" width=\"330\" height=\"54\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Groupe nominal sujet (GNS)</text><text x=\"185\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le petit pêcheur</text>\n  <rect x=\"370\" y=\"176\" width=\"330\" height=\"54\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Groupe verbal (GV)</text><text x=\"535\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">répare son filet</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un groupe nominal</text>\n  <rect x=\"130\" y=\"270\" width=\"130\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le (déterminant)</text>\n  <rect x=\"280\" y=\"270\" width=\"130\" height=\"34\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"345\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêcheur (nom)</text>\n  <rect x=\"430\" y=\"270\" width=\"160\" height=\"34\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"510\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">courageux (adjectif)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Quatre types de phrases : déclarative, interrogative, injonctive, exclamative."
+          },
+          {
+            "num": 2,
+            "label": "La phrase simple se découpe en un groupe nominal sujet et un groupe verbal."
+          },
+          {
+            "num": 3,
+            "label": "Un groupe nominal contient un déterminant, un nom et un adjectif."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

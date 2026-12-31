@@ -1,0 +1,480 @@
+{
+  "id": "6eme-fr-07-fables-theatre",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Fables, proverbes, devinettes et premières scènes de théâtre",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Comprendre la structure d’une fable et sa morale.",
+    "Expliquer le sens d’un proverbe et résoudre une devinette.",
+    "Distinguer répliques et didascalies.",
+    "Écrire une courte scène de théâtre."
+  ],
+  "prerequis": [
+    "Connaître le conte et le schéma narratif.",
+    "Savoir écrire un dialogue."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Une fable se termine souvent par :",
+      "options": [
+        "une morale",
+        "une recette",
+        "une adresse",
+        "un tableau"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fable se termine par une morale."
+    },
+    {
+      "question": "Un proverbe est :",
+      "options": [
+        "une phrase courte qui exprime une sagesse",
+        "un long récit",
+        "une lettre",
+        "un poème"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une phrase courte de sagesse populaire."
+    },
+    {
+      "question": "Au théâtre, les paroles des personnages s’appellent :",
+      "options": [
+        "des répliques",
+        "des strophes",
+        "des chapitres",
+        "des paragraphes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les paroles des personnages sont des répliques."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Fables, proverbes et devinettes",
+      "introduction": [
+        "Le soir, dans un village du Sénégal, les anciens ne racontent pas seulement des contes : ils lancent aussi des proverbes pour donner un conseil et des devinettes pour amuser les enfants. Ces petites formes courtes sont faciles à retenir et enseignent beaucoup en peu de mots. Elles ont en commun de dire autre chose que ce qu’elles semblent dire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La fable et sa morale",
+          "contenu": [
+            "La **fable** est un récit court, souvent en vers, dont les personnages sont des animaux qui parlent et agissent comme des hommes. Elle se termine par une **morale**, c’est-à-dire une leçon donnée en une phrase. La morale peut être placée au début ou à la fin. Le fabuliste ne critique pas directement les hommes : il leur montre leurs défauts à travers les animaux, ce qui rend la leçon plus facile à accepter.",
+            "Voici un exemple connu, « Le Corbeau et le Renard » de Jean de La Fontaine. Un corbeau tient un fromage dans son bec. Un renard rusé le flatte : « Vous êtes le plus beau des oiseaux ! » Le corbeau, flatté, ouvre le bec pour chanter et laisse tomber le fromage. Le renard s’en empare. La morale est : « Tout flatteur vit aux dépens de celui qui l’écoute. » Chaque animal représente un type d’homme : le corbeau vaniteux, le renard flatteur.",
+            "En Afrique de l’Ouest, des fables semblables sont racontées avec Leuk le lièvre, Bouki l’hyène ou le singe. Pour étudier une fable, on repère trois choses : les personnages et ce qu’ils représentent, l’histoire courte qui est racontée, la morale qu’on en tire. On se demande ensuite si la morale est toujours vraie aujourd’hui, par exemple à propos de la flatterie ou de la ruse."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas la fable et le conte. La fable est plus courte, met en scène des animaux qui représentent des défauts humains et se termine toujours par une morale explicite. Ne confonds pas non plus le récit et la morale : la morale est une phrase générale, pas un résumé de l’histoire.",
+          "tableau": {
+            "titre": "Étudier une fable",
+            "headers": [
+              "Élément",
+              "Question à se poser",
+              "Exemple (Le Corbeau et le Renard)"
+            ],
+            "rows": [
+              [
+                "Personnages",
+                "Qui sont-ils ? Que représentent-ils ?",
+                "Le corbeau vaniteux, le renard flatteur"
+              ],
+              [
+                "Récit",
+                "Que se passe-t-il ?",
+                "Le renard flatte le corbeau et lui prend le fromage"
+              ],
+              [
+                "Morale",
+                "Quelle leçon ?",
+                "Il faut se méfier des flatteurs"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Proverbes et devinettes",
+          "contenu": [
+            "Un **proverbe** est une phrase courte, souvent imagée, qui exprime une vérité ou un conseil transmis par la tradition. On le comprend au **sens figuré**. Exemple wolof : « Ndank ndank mooy jàpp golo ci naan » (« Doucement, doucement, on attrape le singe dans la forêt »). Il signifie qu’avec de la patience, on réussit même les choses difficiles. On emploie un proverbe dans un discours pour appuyer une idée.",
+            "Pour expliquer un proverbe, on suit trois étapes : on le lit au sens propre, on se demande ce qu’il veut dire au sens figuré, puis on donne une situation où on pourrait l’employer. Autre exemple : « Petit à petit, l’oiseau fait son nid. » Au sens propre, il parle d’un oiseau ; au sens figuré, il dit qu’on construit quelque chose avec du temps et des efforts. On peut l’employer pour encourager un élève qui progresse lentement.",
+            "La **devinette** est une question à énigme dont il faut trouver la réponse. Elle joue sur les mots ou sur des images : « Qu’est-ce qui a des dents mais ne mord pas ? » Réponse : le peigne. « Qu’est-ce qui est à moi mais que les autres utilisent plus que moi ? » Réponse : mon prénom. Les devinettes aiguisent l’esprit, enrichissent le vocabulaire et se transmettent à l’oral lors des veillées."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Expliquer un proverbe",
+              "enonce": "Explique le proverbe « Petit à petit, l’oiseau fait son nid ».",
+              "etapes": [
+                "Au sens propre : un oiseau construit son nid brin par brin.",
+                "Au sens figuré : on réussit un grand travail en avançant un peu chaque jour.",
+                "On peut l’employer pour encourager un élève qui révise régulièrement avant le BFEM."
+              ],
+              "conclusion": "Le proverbe invite à la patience et à la persévérance : les petits efforts réguliers mènent à de grands résultats."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-07-formes-courtes"
+      ]
+    },
+    {
+      "titre": "Les premières scènes de théâtre",
+      "introduction": [
+        "Chaque année, des élèves de collège montent une courte pièce pour la fête de fin d’année. Avant de jouer, ils lisent un texte de théâtre, qui se présente autrement qu’un récit : on y voit surtout des paroles et des indications pour les acteurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Répliques et didascalies",
+          "contenu": [
+            "Un texte de théâtre est écrit pour être **joué** devant un public. Il n’y a pas de narrateur : l’histoire passe par les paroles des personnages. Le nom du personnage est écrit en majuscules, suivi de ses paroles : c’est la **réplique**. Dans un dialogue, les répliques se répondent à tour de rôle. Quand un personnage parle longtemps, on parle de **tirade**.",
+            "Les **didascalies** sont les indications de l’auteur : décor, gestes, ton, entrées et sorties. Elles sont écrites entre parenthèses ou en italique et ne se prononcent pas. Par exemple : « AWA, (en courant) : Maman, j’ai réussi ! » La didascalie « en courant » aide l’acteur à jouer. Sans les didascalies, le lecteur ne verrait ni les mouvements ni les émotions.",
+            "Le texte est découpé en **actes** et en **scènes**. Une nouvelle scène commence à l’entrée ou à la sortie d’un personnage. Au théâtre, il n’y a pas de guillemets, car on ne rapporte pas des paroles : on les prononce. Les répliques sont souvent courtes pour garder le rythme. Les acteurs s’aident de la voix, des gestes et de la place sur scène pour faire comprendre l’histoire."
+          ],
+          "tableau": {
+            "titre": "Les éléments d’un texte de théâtre",
+            "headers": [
+              "Élément",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Réplique",
+                "Parole d’un personnage",
+                "AWA : Maman, j’ai réussi !"
+              ],
+              [
+                "Didascalie",
+                "Indication de jeu non prononcée",
+                "(Elle entre en courant.)"
+              ],
+              [
+                "Tirade",
+                "Longue réplique sans interruption",
+                "Un personnage raconte sa journée"
+              ],
+              [
+                "Scène",
+                "Partie de l’acte marquée par une entrée ou une sortie",
+                "Scène 1 : Awa et sa mère"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Écrire une courte scène de théâtre",
+          "contenu": [
+            "Pour écrire une scène, on choisit deux personnages, un lieu, un moment et une situation de départ. On écrit d’abord le **titre** et le lieu : « Scène 1. La cour du collège à Dakar. » Puis on note la liste des personnages. On écrit ensuite les répliques : le nom du personnage en majuscules, suivi de ses paroles, avec une ligne par réplique. Les didascalies se placent entre parenthèses, avant ou après la réplique.",
+            "Voici un exemple. « Scène 1. La cour du collège à Dakar. Personnages : AWA et MOUSSA. (AWA arrive en courant, son cahier à la main.) AWA : Moussa, j’ai oublié mon devoir de français ! MOUSSA : (calmement) Respire, Awa. On va le refaire ensemble. AWA : (soulagée) Merci, tu es un vrai ami. » Dans cet extrait, les répliques sont courtes et les didascalies indiquent le geste et le ton.",
+            "Pour réussir sa scène, on relit à voix haute avec un camarade. On vérifie que chaque réplique sonne naturellement, que les didascalies aident à jouer et que l’histoire a un début, un milieu et une chute. On corrige l’orthographe et la ponctuation, sans guillemets. Une scène réussie se joue facilement et fait réagir le public."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mets pas de guillemets ni de verbes comme « dit-il » dans un texte de théâtre. Ne lis pas les didascalies à voix haute : on les joue. Pense à écrire les noms des personnages en majuscules et à passer à la ligne à chaque nouvelle réplique."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repérer la morale",
+      "enonce": "Après avoir lu « Le Corbeau et le Renard », donne la morale de la fable et dis ce que représentent les deux animaux.",
+      "corrige_etapes": [
+        "La morale est : « Tout flatteur vit aux dépens de celui qui l’écoute » ; il faut se méfier des flatteries.",
+        "Le corbeau représente la vanité de celui qui se laisse flatter.",
+        "Le renard représente la ruse du flatteur, qui obtient ce qu’il veut par de belles paroles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Répliques ou didascalies ?",
+      "enonce": "Relève les répliques et les didascalies : « MOUSSA, (en riant) : Tu as vu ce poisson ? AWA : (surprise) Il est énorme ! »",
+      "corrige_etapes": [
+        "Les répliques sont « Tu as vu ce poisson ? » et « Il est énorme ! ».",
+        "Les didascalies sont « (en riant) » et « (surprise) » : elles indiquent le ton.",
+        "Elles ne se prononcent pas, on les joue avec la voix et le visage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Résoudre une devinette",
+      "enonce": "Trouve la réponse : a) Qu’est-ce qui a des dents mais ne mord pas ? b) Qu’est-ce qui monte et descend sans bouger ?",
+      "corrige_etapes": [
+        "a) Le peigne : il a des dents, mais ne mord pas.",
+        "b) L’escalier : il monte et descend, mais reste immobile.",
+        "Les devinettes jouent sur le double sens des mots (dents, monter) et sur l’imagination."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Expliquer un proverbe",
+      "enonce": "Explique le proverbe « Ndank ndank mooy jàpp golo ci naan » (Doucement, doucement, on attrape le singe dans la forêt) : sens propre, sens figuré et une situation où l’employer.",
+      "corrige_etapes": [
+        "Au sens propre : en avançant doucement, on peut attraper un singe, animal très rapide.",
+        "Au sens figuré : avec patience et calme, on vient à bout des choses difficiles.",
+        "On peut l’employer à un élève qui s’énerve devant un exercice difficile de mathématiques : il faut prendre son temps."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Transformer en théâtre",
+      "enonce": "Transforme ce récit en texte de théâtre : « Fatou entra dans la boutique et demanda du sucre. Le boutiquier, distrait, lui tendit du sel. Elle le regarda, étonnée. »",
+      "corrige_etapes": [
+        "On écrit : « Une boutique à Kaolack. FATOU, entrant : Bonjour, je voudrais du sucre. LE BOUTIQUIER, (distrait, tendant un sachet) : Voilà. FATOU, (étonnée) : Mais c’est du sel ! »",
+        "Les verbes de parole disparaissent, les gestes passent en didascalies et les noms sont en majuscules.",
+        "Il n’y a ni guillemets ni narrateur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire une courte scène",
+      "enonce": "Sujet : écris une scène de douze lignes entre deux élèves de ta classe à Dakar. Un élève a oublié son cahier et son camarade lui propose de l’aider. Respecte la mise en page théâtrale : lieu, personnages, répliques, au moins deux didascalies.",
+      "corrige_etapes": [
+        "La scène commence par le lieu et la liste des personnages, puis les répliques s’enchaînent à la ligne.",
+        "Les didascalies sont entre parenthèses et indiquent un geste ou un ton ; les noms sont en majuscules.",
+        "Il n’y a pas de guillemets. On vérifie la politesse, la ponctuation et la chute de la scène."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une fable se termine par :",
+      "options": [
+        "une morale",
+        "une recette",
+        "une lettre",
+        "un portrait"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se termine par une morale."
+    },
+    {
+      "question": "Les personnages d’une fable sont souvent :",
+      "options": [
+        "des animaux",
+        "des machines",
+        "des dieux seulement",
+        "des voyageurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont souvent des animaux."
+    },
+    {
+      "question": "Un proverbe se comprend au :",
+      "options": [
+        "sens figuré",
+        "sens propre seulement",
+        "sens technique",
+        "sens mathématique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se comprend au sens figuré."
+    },
+    {
+      "question": "« Petit à petit, l’oiseau fait son nid » invite à :",
+      "options": [
+        "la patience",
+        "la colère",
+        "la vitesse",
+        "la paresse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le proverbe invite à la patience."
+    },
+    {
+      "question": "Une devinette est :",
+      "options": [
+        "une question à énigme",
+        "une morale",
+        "une lettre",
+        "une loi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle pose une énigme."
+    },
+    {
+      "question": "Les paroles des personnages au théâtre sont :",
+      "options": [
+        "des répliques",
+        "des strophes",
+        "des chapitres",
+        "des titres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont des répliques."
+    },
+    {
+      "question": "Une didascalie est :",
+      "options": [
+        "une indication de jeu non prononcée",
+        "une réplique",
+        "un acte",
+        "un personnage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle n’est pas prononcée."
+    },
+    {
+      "question": "Le nom du personnage s’écrit :",
+      "options": [
+        "en majuscules",
+        "entre guillemets",
+        "en gras seulement",
+        "à la fin"
+      ],
+      "correctIndex": 0,
+      "explanation": "En majuscules."
+    },
+    {
+      "question": "Au théâtre, on emploie :",
+      "options": [
+        "pas de guillemets",
+        "toujours des guillemets",
+        "des tirets seulement",
+        "des points de suspension"
+      ],
+      "correctIndex": 0,
+      "explanation": "On n’emploie pas de guillemets."
+    },
+    {
+      "question": "Une pièce est découpée en :",
+      "options": [
+        "actes et scènes",
+        "strophes et vers",
+        "chapitres",
+        "paragraphes seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les actes sont divisés en scènes."
+    },
+    {
+      "question": "« Le Corbeau et le Renard » est une fable de :",
+      "options": [
+        "La Fontaine",
+        "Senghor",
+        "Molière",
+        "Hugo"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Fontaine est l’auteur de cette fable."
+    }
+  ],
+  "fiche_memo": [
+    "Fable : récit court avec des animaux et une morale.",
+    "Proverbe : phrase courte de sagesse, au sens figuré.",
+    "Devinette : question à énigme, jeu sur les mots.",
+    "Théâtre : répliques (paroles) et didascalies (indications).",
+    "Nom du personnage en majuscules, pas de guillemets.",
+    "Scène : partie d’un acte, marquée par une entrée ou une sortie."
+  ],
+  "lexique": [
+    {
+      "terme": "Fable",
+      "definition": "Récit court avec une morale, souvent en vers."
+    },
+    {
+      "terme": "Morale",
+      "definition": "Leçon donnée à la fin d’une fable."
+    },
+    {
+      "terme": "Proverbe",
+      "definition": "Phrase courte qui exprime une sagesse populaire."
+    },
+    {
+      "terme": "Devinette",
+      "definition": "Question à énigme dont on doit trouver la réponse."
+    },
+    {
+      "terme": "Réplique",
+      "definition": "Parole d’un personnage au théâtre."
+    },
+    {
+      "terme": "Didascalie",
+      "definition": "Indication de jeu non prononcée."
+    },
+    {
+      "terme": "Tirade",
+      "definition": "Longue réplique sans interruption."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une fable ?",
+      "back": "Un récit court avec des animaux et une morale."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un proverbe ?",
+      "back": "Une phrase courte de sagesse, au sens figuré."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une devinette ?",
+      "back": "Une question à énigme."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une didascalie ?",
+      "back": "Une indication de jeu qu’on ne prononce pas."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment présenter une réplique ?",
+      "back": "Nom en majuscules, paroles, retour à la ligne."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment expliquer un proverbe ?",
+      "back": "Sens propre, sens figuré, situation d’emploi."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Poésie, fables et théâtre",
+  "resume_court": "Comprendre la structure d’une fable (récit court et morale), le sens d’un proverbe et d’une devinette, reconnaître répliques et didascalies dans un texte de théâtre et écrire une courte scène dialoguée.",
+  "schemas": [
+    {
+      "id": "6f-07-formes-courtes",
+      "titre": "Schéma : fable, proverbe, devinette et théâtre",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma : la fable est un récit court suivi d’une morale, le proverbe est une phrase de sagesse populaire, la devinette est une question à énigme, et le texte de théâtre comprend répliques et didascalies\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Fable, proverbe, devinette et théâtre</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Fable</text><text x=\"100\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">récit court</text><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">+ morale</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">animaux qui parlent</text>\n  <rect x=\"200\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Proverbe</text><text x=\"280\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">phrase courte</text><text x=\"280\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de sagesse</text><text x=\"280\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sens figuré</text>\n  <rect x=\"380\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Devinette</text><text x=\"460\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">question à énigme</text><text x=\"460\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qu’on doit résoudre</text><text x=\"460\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">jeu de langage</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Théâtre</text><text x=\"630\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">texte à jouer</text><text x=\"630\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sans narrateur</text><text x=\"630\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">dialogue</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un texte de théâtre</text>\n  <rect x=\"20\" y=\"200\" width=\"330\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Répliques</text><text x=\"185\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">paroles des personnages</text><text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nom en majuscules + paroles</text>\n  <rect x=\"370\" y=\"200\" width=\"330\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Didascalies</text><text x=\"535\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">indications de jeu</text><text x=\"535\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">entre parenthèses, non prononcées</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La fable est un récit court avec des animaux et une morale."
+        },
+        {
+          "num": 2,
+          "label": "Le proverbe et la devinette sont des formes courtes qui jouent sur le sens figuré."
+        },
+        {
+          "num": 3,
+          "label": "Un texte de théâtre est fait de répliques et de didascalies."
+        }
+      ]
+    }
+  ]
+}

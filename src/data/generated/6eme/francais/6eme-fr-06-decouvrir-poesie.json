@@ -1,0 +1,490 @@
+{
+  "id": "6eme-fr-06-decouvrir-poesie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Découvrir la poésie",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer un poème en vers d’un texte en prose.",
+    "Identifier les vers, les strophes et les rimes.",
+    "Comprendre une comparaison et le sens figuré.",
+    "Dire un poème avec le rythme et les pauses."
+  ],
+  "prerequis": [
+    "Savoir lire à haute voix.",
+    "Connaître la différence entre une phrase et un paragraphe."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un poème est écrit en :",
+      "options": [
+        "vers",
+        "paragraphes seulement",
+        "lettres",
+        "tableaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un poème est écrit en vers."
+    },
+    {
+      "question": "Deux mots riment quand :",
+      "options": [
+        "ils ont le même son final",
+        "ils ont la même taille",
+        "ils sont courts",
+        "ils sont des verbes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils riment quand ils se terminent par le même son."
+    },
+    {
+      "question": "« Un cœur de pierre » veut dire :",
+      "options": [
+        "un cœur insensible",
+        "un cœur en pierre",
+        "une maladie",
+        "un objet"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le sens figuré : un cœur sans pitié."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Vers, strophes et rimes",
+      "introduction": [
+        "À l’école, tu as déjà récité un poème devant la classe. Les poèmes ne ressemblent pas aux autres textes : ils sont disposés en lignes courtes et sonnent comme une chanson. Au Sénégal, de grands poètes, comme Léopold Sédar Senghor, ont fait chanter la langue française avec des images venues de l’Afrique. Pour entrer dans la poésie, on commence par apprendre à regarder comment un poème est construit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Poème et prose, vers et strophes",
+          "contenu": [
+            "Un texte en **prose** s’écrit en lignes continues et se divise en paragraphes. Un **poème** est écrit en **vers**, c’est-à-dire en lignes courtes qui commencent chacune par une majuscule dans la poésie classique. Un vers est une ligne du poème, même s’il ne remplit pas toute la ligne. Les vers sont regroupés en **strophes**, séparées par un blanc. Une strophe est un peu comme un paragraphe de poème.",
+            "Les strophes ont un nom selon le nombre de vers : un **distique** (2 vers), un **tercet** (3), un **quatrain** (4), un **quintil** (5), un **sizain** (6). Les poèmes de l’école comptent souvent des quatrains. Pour connaître le nombre de vers d’une strophe, on compte les lignes. Dans la poésie moderne, les vers peuvent être de longueurs très différentes, et certains poèmes n’ont ni rimes ni strophes : on parle alors de **vers libres**.",
+            "Le poème parle aussi à l’oreille. Il joue sur les sons : la **rime** est le retour du même son à la fin de deux vers (« soleil » et « sommeil »), l’**assonance** est la répétition d’un même son voyelle (« la lune sur la dune »). Ces jeux de sons créent un **rythme**. Le poème est fait pour être dit autant que pour être lu : on l’écoute, on le répète, on le récite."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le vers et la phrase. Une phrase peut occuper deux ou trois vers ; un vers peut contenir plusieurs phrases. Ne confonds pas non plus la strophe (groupe de vers) et le vers (une ligne). Pour compter les vers, regarde les retours à la ligne, pas les points.",
+          "tableau": {
+            "titre": "Les noms des strophes",
+            "headers": [
+              "Nombre de vers",
+              "Nom",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "2",
+                "Distique",
+                "Deux vers qui riment"
+              ],
+              [
+                "3",
+                "Tercet",
+                "Trois vers"
+              ],
+              [
+                "4",
+                "Quatrain",
+                "Le plus courant à l’école"
+              ],
+              [
+                "5",
+                "Quintil",
+                "Cinq vers"
+              ],
+              [
+                "6",
+                "Sizain",
+                "Six vers"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les dispositions de rimes",
+          "contenu": [
+            "Dans un poème rimé, les rimes sont disposées de façon régulière. Pour les repérer, on note la dernière syllabe de chaque vers et on donne la **même lettre** (A, B…) aux vers qui riment ensemble. Les **rimes suivies** (ou plates) suivent le schéma **AABB** : les deux premiers vers riment ensemble, puis les deux suivants. Les **rimes croisées** suivent le schéma **ABAB** : les rimes alternent. Les **rimes embrassées** suivent le schéma **ABBA** : une rime en enveloppe une autre.",
+            "Voici un petit exemple : « Le soleil se lève sur la mer (A), / Les pirogues partent dans l’air (A), / Le vent chante dans les filets (B), / Les pêcheurs rentrent à jamais (B). » Les deux premiers vers riment en « -er » et « -air » : on les note A, A. Les deux suivants riment en « -ets » et « -ais » : on les note B, B. Le schéma est AABB, donc des rimes suivies.",
+            "Une rime est bonne quand les sons se ressemblent : « mer » et « air » se prononcent de façon voisine ; « chat » et « jour » ne riment pas. On vérifie à l’oreille, pas à l’orthographe : « sang » et « blanc » riment alors qu’ils ne s’écrivent pas de la même façon. Dans une strophe de quatre vers, il existe donc trois schémas courants à savoir reconnaître."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Repérer une disposition de rimes",
+              "enonce": "Quelle est la disposition des rimes : « Le jour se lève (A), la mer chante (B), la lumière est brève (A), la vague est lente (B) » ?",
+              "etapes": [
+                "On note la rime de chaque vers : lève (A), chante (B), brève (A), lente (B).",
+                "Les rimes alternent : A, B, A, B.",
+                "Ce schéma s’appelle ABAB."
+              ],
+              "conclusion": "Ce sont des rimes croisées (ABAB)."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-06-poesie"
+      ]
+    },
+    {
+      "titre": "Images poétiques et récitation",
+      "introduction": [
+        "Un poème ne se contente pas de décrire : il fait voir et sentir. Pour cela, le poète utilise des images, c’est-à-dire des mots qui parlent à l’imagination. Pour bien les comprendre, il faut savoir distinguer le sens propre du sens figuré."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Sens propre, sens figuré et comparaison",
+          "contenu": [
+            "Un mot a un **sens propre** quand il garde son sens habituel : « brûler du bois » est un sens propre. Il a un **sens figuré** quand il est employé avec un autre sens, imagé : « brûler de colère » ou « un cœur de pierre ». On comprend le sens figuré grâce au contexte. Le poète emploie beaucoup d’images pour dire ce que les mots ordinaires ne disent pas.",
+            "La **comparaison** rapproche deux éléments à l’aide d’un **outil de comparaison** : « comme », « tel », « pareil à », « semblable à », « on dirait ». Elle comporte un comparé (ce dont on parle), un comparant (ce à quoi on le compare) et un outil. Exemple : « La lune est comme une calebasse. » La lune est le comparé, la calebasse est le comparant et « comme » est l’outil. Elle permet de faire voir : la forme ronde et lumineuse de la lune.",
+            "On peut aussi comparer sans outil : c’est la **métaphore**. « Le baobab est un géant » dit que l’arbre est grand et fort sans employer « comme ». Les poètes sénégalais emploient souvent des images empruntées à la nature de leur pays : le fleuve, le baobab, le soleil, la savane. Pour comprendre une image, on se demande toujours : à quoi cela ressemble, et qu’est-ce que cela me fait ressentir ?"
+          ],
+          "tableau": {
+            "titre": "Comprendre une comparaison",
+            "headers": [
+              "Élément",
+              "Rôle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Comparé",
+                "Ce dont on parle",
+                "La lune"
+              ],
+              [
+                "Outil",
+                "Mot qui rapproche",
+                "comme"
+              ],
+              [
+                "Comparant",
+                "Ce à quoi on compare",
+                "une calebasse"
+              ],
+              [
+                "Sens de l’image",
+                "Ce que l’image fait voir",
+                "Une forme ronde et brillante"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Dire et réciter un poème",
+          "contenu": [
+            "Pour réciter un poème, on commence par bien le comprendre : on lit chaque strophe, on cherche le sens des mots difficiles et on repère les images. On apprend ensuite par petits morceaux : un vers, puis deux, puis une strophe. On le répète à haute voix, plusieurs fois, en marchant ou devant un miroir.",
+            "À l’oral, on respecte le **rythme** : on s’arrête un peu à la fin de chaque vers, plus longtemps à la fin d’une strophe, et on respecte la ponctuation. On varie le **ton** : doux pour une image tendre, ferme pour un passage solennel. On articule les rimes pour qu’elles s’entendent. On regarde le public et on garde un dos droit, une voix claire et un débit calme. Une récitation réussie fait ressentir le poème.",
+            "Pour écrire un petit poème, on choisit un thème (la mer, le marché, la pluie), on cherche trois ou quatre images (comparaisons), puis on écrit des vers courts. On peut se donner une contrainte de rimes (AABB). Après avoir écrit, on lit à haute voix et on corrige les vers qui sonnent mal. Un poème n’a pas besoin d’être long : quelques vers bien choisis suffisent."
+          ],
+          "attention": "Méthode et pièges fréquents : ne récite pas trop vite, un poème a besoin de pauses. Ne lis pas les points comme des fins de vers : respecte la ponctuation, pas seulement les retours à la ligne. Enfin, pour la comparaison, ne confonds pas le comparé et le comparant : le comparé est ce dont on parle."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compter vers et strophes",
+      "enonce": "Un poème comporte douze lignes séparées en trois groupes égaux par des blancs. Combien a-t-il de vers, de strophes et comment s’appelle chaque strophe ?",
+      "corrige_etapes": [
+        "Il a douze vers, car chaque ligne est un vers.",
+        "Les blancs séparent trois strophes de quatre vers chacune.",
+        "Une strophe de quatre vers s’appelle un quatrain."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Repérer les rimes",
+      "enonce": "Donne la disposition des rimes : « La nuit tombe sur la plage (A), les étoiles viennent (B), le vent dans le feuillage (A), chante sa chanson lointaine (B). »",
+      "corrige_etapes": [
+        "Les rimes sont plage (A), viennent (B), feuillage (A), lointaine (B).",
+        "Les rimes alternent : A, B, A, B.",
+        "C’est la disposition des rimes croisées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Sens propre ou figuré ?",
+      "enonce": "Dis si le sens est propre ou figuré : a) « Il a un cœur d’or. » b) « Il a soigné son cœur malade. » c) « Elle fond de joie. » d) « La neige fond au soleil. »",
+      "corrige_etapes": [
+        "a) Figuré : un cœur d’or signifie très généreux.",
+        "b) Propre : le cœur est l’organe du corps.",
+        "c) Figuré : « fond de joie » exprime une grande émotion ; d) propre : la neige fond réellement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser une comparaison",
+      "enonce": "Dans « Le baobab est comme un vieux sage », relève le comparé, l’outil et le comparant, et explique ce que l’image fait voir.",
+      "corrige_etapes": [
+        "Le comparé est « le baobab » ; l’outil est « comme » ; le comparant est « un vieux sage ».",
+        "L’image fait voir un arbre immense, ancien, calme, qui semble avoir beaucoup vécu.",
+        "Elle donne au baobab des qualités humaines : la sagesse et la patience."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Compléter un poème",
+      "enonce": "Complète le dernier vers pour obtenir des rimes suivies (AABB) : « Le soleil dort sur la plage, / Les oiseaux chantent dans les nuages, / Les enfants jouent près du fleuve, / ... »",
+      "corrige_etapes": [
+        "Les deux premiers vers riment (plage, nuages) : c’est la rime A. Le troisième vers finit par « fleuve » : le quatrième doit rimer avec lui (rime B).",
+        "Proposition : « Et la nuit tombe, calme et neuve. » Les mots « fleuve » et « neuve » ont le même son final.",
+        "On vérifie à l’oreille que les rimes sont bien suivies et que le vers a un rythme proche des autres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire un petit poème",
+      "enonce": "Sujet : écris un poème de quatre vers sur le marché de Dakar. Il doit comporter des rimes (suivies ou croisées), une comparaison avec « comme » et un mot au sens figuré. Indique la disposition des rimes.",
+      "corrige_etapes": [
+        "Modèle : « Le marché brille comme un grand feu (A), / Les couleurs dansent sous le ciel bleu (A), / Les vendeuses ont le cœur léger (B), / Et chantent pour mieux nous charmer (B). »",
+        "Disposition : AABB, des rimes suivies. La comparaison est « brille comme un grand feu ».",
+        "« Le cœur léger » est un sens figuré : il signifie joyeux. On vérifie le rythme à voix haute."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un poème est écrit en :",
+      "options": [
+        "vers",
+        "prose",
+        "tableaux",
+        "listes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un poème est en vers."
+    },
+    {
+      "question": "Une strophe de quatre vers est :",
+      "options": [
+        "un quatrain",
+        "un tercet",
+        "un distique",
+        "un sizain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quatre vers : quatrain."
+    },
+    {
+      "question": "Deux mots riment quand :",
+      "options": [
+        "ils ont le même son final",
+        "ils ont la même longueur",
+        "ils commencent pareil",
+        "ils sont des noms"
+      ],
+      "correctIndex": 0,
+      "explanation": "La rime est le retour du même son."
+    },
+    {
+      "question": "ABAB désigne des rimes :",
+      "options": [
+        "croisées",
+        "suivies",
+        "embrassées",
+        "libres"
+      ],
+      "correctIndex": 0,
+      "explanation": "ABAB : rimes croisées."
+    },
+    {
+      "question": "AABB désigne des rimes :",
+      "options": [
+        "suivies",
+        "croisées",
+        "embrassées",
+        "absentes"
+      ],
+      "correctIndex": 0,
+      "explanation": "AABB : rimes suivies."
+    },
+    {
+      "question": "ABBA désigne des rimes :",
+      "options": [
+        "embrassées",
+        "suivies",
+        "croisées",
+        "libres"
+      ],
+      "correctIndex": 0,
+      "explanation": "ABBA : rimes embrassées."
+    },
+    {
+      "question": "« Brûler de colère » est un sens :",
+      "options": [
+        "figuré",
+        "propre",
+        "exact",
+        "technique"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un sens figuré."
+    },
+    {
+      "question": "Un outil de comparaison est par exemple :",
+      "options": [
+        "comme",
+        "puis",
+        "donc",
+        "avec"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Comme » est l’outil le plus courant."
+    },
+    {
+      "question": "Dans « La lune est comme une calebasse », le comparant est :",
+      "options": [
+        "une calebasse",
+        "la lune",
+        "comme",
+        "est"
+      ],
+      "correctIndex": 0,
+      "explanation": "La calebasse est le comparant."
+    },
+    {
+      "question": "Des vers sans rime ni strophe régulière sont :",
+      "options": [
+        "des vers libres",
+        "des vers suivis",
+        "des tercets",
+        "de la prose"
+      ],
+      "correctIndex": 0,
+      "explanation": "On parle de vers libres."
+    },
+    {
+      "question": "Pour réciter un poème, on respecte :",
+      "options": [
+        "le rythme et les pauses",
+        "la vitesse maximale",
+        "le silence total",
+        "les ordres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le rythme et les pauses sont essentiels."
+    }
+  ],
+  "fiche_memo": [
+    "Un poème est en vers, regroupés en strophes.",
+    "Strophes : distique 2, tercet 3, quatrain 4, quintil 5, sizain 6.",
+    "Rimes : suivies AABB, croisées ABAB, embrassées ABBA.",
+    "Sens propre : le sens habituel ; sens figuré : un sens imagé.",
+    "Comparaison : comparé + outil (comme) + comparant.",
+    "Réciter : comprendre, apprendre, respecter rythme et pauses."
+  ],
+  "lexique": [
+    {
+      "terme": "Vers",
+      "definition": "Ligne d’un poème."
+    },
+    {
+      "terme": "Strophe",
+      "definition": "Groupe de vers séparé par un blanc."
+    },
+    {
+      "terme": "Rime",
+      "definition": "Retour du même son à la fin de deux vers."
+    },
+    {
+      "terme": "Sens figuré",
+      "definition": "Sens imagé d’un mot."
+    },
+    {
+      "terme": "Comparaison",
+      "definition": "Rapprochement de deux éléments avec un outil."
+    },
+    {
+      "terme": "Métaphore",
+      "definition": "Comparaison sans outil."
+    },
+    {
+      "terme": "Rythme",
+      "definition": "Cadence créée par les sons et les pauses."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un vers ?",
+      "back": "Une ligne de poème."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une strophe ?",
+      "back": "Un groupe de vers séparé par un blanc."
+    },
+    {
+      "tag": "Classement",
+      "front": "Rimes suivies ?",
+      "back": "AABB."
+    },
+    {
+      "tag": "Classement",
+      "front": "Rimes croisées ?",
+      "back": "ABAB."
+    },
+    {
+      "tag": "Classement",
+      "front": "Rimes embrassées ?",
+      "back": "ABBA."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que contient une comparaison ?",
+      "back": "Un comparé, un outil et un comparant."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Poésie, fables et théâtre",
+  "resume_court": "Distinguer un poème d’un texte en prose, identifier les vers, les strophes et les dispositions de rimes, comprendre les images poétiques (comparaison, sens figuré) et réciter un poème en respectant le rythme.",
+  "schemas": [
+    {
+      "id": "6f-06-poesie",
+      "titre": "Schéma : les rimes et les images du poème",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la poésie : un poème est formé de vers regroupés en strophes, trois dispositions de rimes : suivies AABB, croisées ABAB, embrassées ABBA, et la comparaison avec comme\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le poème : vers, strophes et rimes</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rimes suivies</text><text x=\"127\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">A A B B</text>\n  <text x=\"127\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le soleil / le sommeil</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">la mer / l’air</text><text x=\"127\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">deux vers qui riment de suite</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rimes croisées</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">A B A B</text>\n  <text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le jour / la mer</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">l’amour / l’air</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les rimes alternent</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rimes embrassées</text><text x=\"592\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">A B B A</text>\n  <text x=\"592\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le ciel / la nuit</text><text x=\"592\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le bruit / l’appel</text><text x=\"592\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">une rime en enveloppe l’autre</text>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une image poétique</text>\n  <rect x=\"20\" y=\"204\" width=\"330\" height=\"88\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparaison</text><text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">« La lune est comme une calebasse »</text><text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">outil de comparaison : comme, tel, pareil à</text>\n  <rect x=\"370\" y=\"204\" width=\"330\" height=\"88\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sens propre / sens figuré</text><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">brûler : un feu / une colère</text><text x=\"535\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le figuré fait entendre autre chose</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois dispositions de rimes : AABB suivies, ABAB croisées, ABBA embrassées."
+        },
+        {
+          "num": 2,
+          "label": "Une comparaison rapproche un comparé et un comparant avec un outil."
+        },
+        {
+          "num": 3,
+          "label": "Le sens figuré fait entendre un autre sens que le sens propre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "id": "6eme-fr-02-conte-merveilleux",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Le conte et le récit merveilleux",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Reconnaître les formules d’ouverture et de clôture et le merveilleux dans un conte.",
+    "Repérer les cinq étapes du schéma narratif.",
+    "Identifier le héros, la quête, l’adjuvant et l’opposant.",
+    "Dégager la morale d’un conte et en rédiger la fin."
+  ],
+  "prerequis": [
+    "Savoir lire un court récit.",
+    "Savoir distinguer un personnage principal d’un personnage secondaire."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle formule ouvre souvent un conte ?",
+      "options": [
+        "Il était une fois",
+        "Cher ami",
+        "Article premier",
+        "Allô"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il était une fois est la formule d’ouverture la plus connue."
+    },
+    {
+      "question": "Dans un conte, un animal qui parle est un élément :",
+      "options": [
+        "de réalité",
+        "merveilleux",
+        "scientifique",
+        "publicitaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un animal qui parle est un élément merveilleux."
+    },
+    {
+      "question": "Que raconte la fin d’un conte ?",
+      "options": [
+        "Le problème est résolu",
+        "On présente le héros",
+        "Le héros naît",
+        "Rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "À la fin du conte, la situation s’arrange et une morale apparaît souvent."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Reconnaître un conte",
+      "introduction": [
+        "Le soir, sous l’arbre à palabres d’un village du Saloum ou autour de la grand-mère à Dakar, on écoute des histoires où le lièvre Leuk déjoue l’hyène Bouki et où des animaux parlent comme des hommes. Ces histoires sont des contes. On les a racontés bien avant de les écrire : c’est une longue tradition orale que les écrivains ont ensuite recueillie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les caractéristiques du conte",
+          "contenu": [
+            "Le **conte** est un récit court, souvent d’origine orale, qui raconte une histoire imaginaire. Il commence presque toujours par une **formule d’ouverture** : « Il était une fois… », « Jadis, dans un village lointain… ». Cette formule annonce que l’histoire se passe dans un temps et un lieu indéterminés. Il se termine souvent par une **formule de clôture** : « Et c’est depuis ce jour que… », « Mon conte est fini, il est passé par ici… ». Entre les deux, le conteur fait vivre des personnages, des épreuves et des événements extraordinaires.",
+            "Dans beaucoup de contes, on trouve du **merveilleux** : des éléments surnaturels, comme des animaux qui parlent, des génies bienveillants, des calebasses magiques, un arbre qui exauce des vœux. Les personnages ne s’en étonnent pas : pour eux, c’est normal. Le conte ne cherche pas à être vrai, mais à émerveiller et à instruire. C’est pourquoi on dit qu’il comporte une **morale** : une leçon sur la vie, sur la ruse, le courage ou la générosité.",
+            "Le conte reste proche de l’oral. On y trouve des répétitions (un même événement se produit trois fois), des dialogues vifs, des chansons ou des refrains que l’auditoire reprend avec le conteur. Les personnages sont souvent simples : le courageux, le rusé, le méchant, le naïf. Leuk le lièvre représente l’intelligence qui triomphe de la force ; Bouki l’hyène représente la bêtise et la gourmandise."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le merveilleux et le fantastique. Dans le merveilleux, les personnages acceptent l’extraordinaire sans peur ni surprise ; dans le fantastique, un événement étrange fait peur. Ne confonds pas non plus la morale et le résumé : la morale est la leçon qu’on en tire, elle ne répète pas l’histoire.",
+          "tableau": {
+            "titre": "Les marques d’un conte",
+            "headers": [
+              "Marque",
+              "Ce que c’est",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Formule d’ouverture",
+                "Début qui situe l’histoire hors du temps",
+                "« Il était une fois… »"
+              ],
+              [
+                "Merveilleux",
+                "Éléments magiques acceptés comme normaux",
+                "Un lièvre qui parle, une calebasse magique"
+              ],
+              [
+                "Répétitions",
+                "Événements ou phrases qui reviennent",
+                "Trois épreuves successives"
+              ],
+              [
+                "Formule de clôture",
+                "Fin traditionnelle du conte",
+                "« Mon conte est fini. »"
+              ],
+              [
+                "Morale",
+                "Leçon que l’on retient de l’histoire",
+                "La ruse vaut mieux que la force"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un exemple : Leuk le lièvre et Bouki l’hyène",
+          "contenu": [
+            "Voici un petit résumé inspiré de la tradition sénégalaise. Il était une fois, au bord du fleuve Sénégal, un lièvre nommé Leuk et une hyène nommée Bouki. Un jour de grande sécheresse, Bouki, très affamée, décida de manger Leuk. Mais Leuk, plus malin, lui dit : « Si tu me manges maintenant, tu n’auras pas la grosse récolte de mil que je cache près du puits. »",
+            "Bouki, gourmande, suivit le lièvre jusqu’au puits. Leuk lui montra le reflet de la lune dans l’eau en disant : « Voici le plus gros fromage du village, descends dans le seau pour le prendre ! » Bouki monta dans le seau, descendit, et resta coincée au fond. Leuk s’éloigna en riant. La morale est claire : la ruse et l’intelligence l’emportent sur la force et la gourmandise.",
+            "Dans cette histoire, on repère les marques du conte : la formule « il était une fois », des animaux qui parlent, des personnages simples, un piège répété et une morale. On voit aussi comment l’histoire est construite : un manque (la faim), des tentatives, puis une solution. C’est cette construction que l’on appelle le schéma narratif."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Comprendre et écrire un conte",
+      "introduction": [
+        "Pour comprendre comment une histoire est construite, on repère ses étapes et le rôle de ses personnages. Cette méthode aide aussi à écrire : quand on connaît les étapes, on peut inventer la fin d’un conte sans se perdre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le schéma narratif et le schéma actantiel",
+          "contenu": [
+            "Le **schéma narratif** compte cinq étapes. La **situation initiale** présente les personnages, le lieu et le moment : « Il était une fois un lièvre malin. » L’**élément perturbateur** casse l’équilibre : un manque, un danger, une promesse. Les **péripéties** sont les épreuves que le héros traverse, avec des aides ou des obstacles. Le **dénouement** résout le problème. La **situation finale** montre le nouvel équilibre et donne la morale.",
+            "Le **schéma actantiel** explique les rôles des personnages. Le **héros** est celui qui agit. La **quête** est ce qu’il veut obtenir ou accomplir. L’**adjuvant** est celui qui l’aide (un animal, un objet magique, un ami). L’**opposant** est celui qui l’en empêche (un méchant, un obstacle). Dans notre exemple, le héros est Leuk, la quête est d’échapper à Bouki, l’opposant est Bouki et l’adjuvant est la ruse du lièvre, accompagnée du puits.",
+            "On peut reconnaître ces étapes en lisant : après la formule d’ouverture, on cherche l’événement qui change tout. Puis on compte les épreuves ; dans un conte, elles sont souvent au nombre de trois. Enfin, on repère le moment où tout s’arrange et la leçon qui suit. Une bonne façon de vérifier est de résumer chaque étape en une phrase courte."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas l’élément perturbateur et le dénouement. Le premier lance l’histoire, le second la termine. Ne confonds pas non plus l’adjuvant (qui aide) et l’opposant (qui gêne) : demande-toi toujours si le personnage aide le héros ou lui nuit.",
+          "tableau": {
+            "titre": "Les cinq étapes du schéma narratif",
+            "headers": [
+              "Étape",
+              "Rôle dans l’histoire",
+              "Exemple (Leuk et Bouki)"
+            ],
+            "rows": [
+              [
+                "Situation initiale",
+                "Présenter personnages et lieu",
+                "Un lièvre et une hyène au bord du fleuve"
+              ],
+              [
+                "Élément perturbateur",
+                "Rompre l’équilibre",
+                "Bouki affamée veut manger Leuk"
+              ],
+              [
+                "Péripéties",
+                "Épreuves et ruses",
+                "Leuk promet une récolte et conduit Bouki au puits"
+              ],
+              [
+                "Dénouement",
+                "Résoudre le problème",
+                "Bouki reste coincée dans le puits"
+              ],
+              [
+                "Situation finale",
+                "Nouvel équilibre et morale",
+                "Leuk est sauf : la ruse l’emporte sur la force"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Imaginer et écrire la fin d’un conte",
+          "contenu": [
+            "Pour écrire la fin d’un conte, on reprend d’abord les éléments donnés : qui est le héros, quelle est sa quête, quel obstacle reste à franchir. Puis on choisit un dénouement logique : le héros réussit grâce à son courage, sa ruse ou l’aide d’un adjuvant. On écrit ensuite la situation finale, qui montre que la vie est revenue à la normale, puis on termine par une formule de clôture et, si on le souhaite, une morale.",
+            "On écrit au **passé** : les actions principales au passé simple (« il bondit », « elle trouva »), le décor et les habitudes à l’imparfait (« la nuit était noire »). On utilise des connecteurs de temps : « d’abord », « puis », « soudain », « enfin ». On varie les phrases, on soigne la ponctuation du dialogue avec des tirets ou des guillemets, et l’on relit à haute voix pour vérifier que l’histoire s’écoute bien, comme un conte raconté le soir.",
+            "Voici un exemple de fin : « Alors Leuk, de loin, cria à Bouki : “Reste là, ami, la lune ne se mange pas !” Dès l’aube, les villageois retirèrent l’hyène du puits, qui promit de ne plus tromper personne. Et c’est depuis ce jour que le lièvre est respecté dans la savane. Mon conte est fini. » On y trouve un dénouement, une situation finale, une morale implicite et une formule de clôture."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Repérer les rôles",
+              "enonce": "Dans « Awa, la petite bergère, doit retrouver sa chèvre perdue. Un vieux baobab lui indique le chemin, mais un serpent lui barre la route », identifie les rôles.",
+              "etapes": [
+                "Le héros est celui qui agit : Awa. La quête est de retrouver la chèvre.",
+                "Celui qui aide est l’adjuvant : le baobab qui indique le chemin.",
+                "Celui qui gêne est l’opposant : le serpent."
+              ],
+              "conclusion": "Héros : Awa ; quête : retrouver la chèvre ; adjuvant : le baobab ; opposant : le serpent."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-02-conte"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repérer les marques du conte",
+      "enonce": "Relève dans ce début les marques du conte : « Il était une fois, dans un village du Saloum, un lièvre qui parlait aux oiseaux et possédait une calebasse magique. »",
+      "corrige_etapes": [
+        "La formule d’ouverture est « Il était une fois ».",
+        "Le merveilleux apparaît avec un lièvre qui parle aux oiseaux et une calebasse magique.",
+        "Le lieu est vague (un village du Saloum) et l’époque n’est pas précisée, comme dans un conte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classer les étapes",
+      "enonce": "Remets dans l’ordre les étapes du schéma narratif : dénouement, situation initiale, péripéties, situation finale, élément perturbateur.",
+      "corrige_etapes": [
+        "L’ordre est : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+        "La situation initiale présente, l’élément perturbateur change tout, les péripéties racontent les épreuves.",
+        "Le dénouement résout le problème et la situation finale montre le nouvel équilibre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les rôles des personnages",
+      "enonce": "Dans « Ibrahima veut rapporter de l’eau au village. Un génie lui offre un seau magique, mais une sorcière le poursuit », donne le héros, la quête, l’adjuvant et l’opposant.",
+      "corrige_etapes": [
+        "Le héros est Ibrahima et sa quête est de rapporter de l’eau au village.",
+        "L’adjuvant est le génie, qui lui offre un seau magique.",
+        "L’opposant est la sorcière, qui le poursuit pour l’en empêcher."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Dégager une morale",
+      "enonce": "Après avoir résumé Leuk et Bouki, formule la morale du conte en une phrase et explique en quoi elle s’applique à un élève de ton collège à Dakar.",
+      "corrige_etapes": [
+        "Morale possible : la ruse et l’intelligence valent mieux que la force et la gourmandise.",
+        "Un élève peut en tirer qu’il vaut mieux réfléchir avant d’agir plutôt que de se laisser tromper par l’envie.",
+        "La morale est une leçon générale : elle ne répète pas l’histoire, elle la dépasse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Compléter le schéma narratif",
+      "enonce": "Complète le schéma d’un conte : situation initiale : un pêcheur de Saint-Louis vit pauvre avec son fils ; élément perturbateur : le filet est déchiré ; péripéties : ... ; dénouement : ... ; situation finale : ...",
+      "corrige_etapes": [
+        "Péripéties possibles : le pêcheur rencontre un poisson parlant, passe trois épreuves et reçoit un filet magique.",
+        "Dénouement possible : le filet magique remplit les pirogues sans que personne ne soit lésé.",
+        "Situation finale : le pêcheur et son fils vivent heureux et partagent leurs poissons avec le village."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire la fin d’un conte",
+      "enonce": "Sujet de rédaction : Awa, une petite fille de Kaolack, doit apporter une calebasse d’eau à sa grand-mère malade. Un serpent lui barre le chemin et un vieux baobab lui parle. Rédige la fin du conte en quinze lignes, avec un dénouement, une situation finale, une morale et une formule de clôture.",
+      "corrige_etapes": [
+        "La fin met en scène le baobab (adjuvant) qui aide Awa à éloigner le serpent (opposant), puis la guérison de la grand-mère.",
+        "Les verbes de l’action sont au passé simple (elle courut, il disparut) et le décor à l’imparfait (la nuit tombait).",
+        "On vérifie la morale (la bonté est récompensée), la formule de clôture (« Mon conte est fini ») et la ponctuation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Il était une fois » est une formule :",
+      "options": [
+        "d’ouverture",
+        "de clôture",
+        "de politesse",
+        "de lettre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la formule d’ouverture du conte."
+    },
+    {
+      "question": "Le merveilleux désigne :",
+      "options": [
+        "Des éléments magiques acceptés comme normaux",
+        "Un événement qui fait peur",
+        "Un récit vrai",
+        "Un poème"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les personnages acceptent le merveilleux sans surprise."
+    },
+    {
+      "question": "Leuk le lièvre représente :",
+      "options": [
+        "La ruse et l’intelligence",
+        "La paresse",
+        "La force brutale",
+        "La peur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leuk est le rusé qui l’emporte par son intelligence."
+    },
+    {
+      "question": "Le schéma narratif comporte combien d’étapes ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Il en compte cinq."
+    },
+    {
+      "question": "L’étape qui casse l’équilibre du début est :",
+      "options": [
+        "La situation finale",
+        "L’élément perturbateur",
+        "Le dénouement",
+        "La morale"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’élément perturbateur lance l’histoire."
+    },
+    {
+      "question": "L’adjuvant est celui qui :",
+      "options": [
+        "Aide le héros",
+        "Gêne le héros",
+        "Écrit le conte",
+        "Raconte le conte"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’adjuvant aide le héros dans sa quête."
+    },
+    {
+      "question": "L’opposant est celui qui :",
+      "options": [
+        "Aide le héros",
+        "Empêche le héros de réussir",
+        "Termine le conte",
+        "Ouvre le conte"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’opposant est un obstacle pour le héros."
+    },
+    {
+      "question": "La morale d’un conte est :",
+      "options": [
+        "Une leçon que l’on en tire",
+        "Le titre",
+        "Le nom du héros",
+        "Le lieu"
+      ],
+      "correctIndex": 0,
+      "explanation": "La morale est la leçon de l’histoire."
+    },
+    {
+      "question": "Les actions principales d’un récit s’écrivent le plus souvent :",
+      "options": [
+        "au passé simple",
+        "au futur",
+        "au présent seulement",
+        "au conditionnel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le passé simple raconte les actions principales."
+    },
+    {
+      "question": "Le décor et les habitudes se mettent à :",
+      "options": [
+        "l’imparfait",
+        "l’impératif",
+        "le futur",
+        "le passé simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’imparfait décrit le décor et les actions longues."
+    },
+    {
+      "question": "« Mon conte est fini » est une formule :",
+      "options": [
+        "d’ouverture",
+        "de clôture",
+        "de lettre",
+        "de description"
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est une formule de clôture."
+    }
+  ],
+  "fiche_memo": [
+    "Conte : récit court, souvent oral, avec formule d’ouverture, merveilleux et morale.",
+    "Merveilleux : éléments magiques acceptés par les personnages.",
+    "Cinq étapes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+    "Rôles : héros, quête, adjuvant (aide), opposant (gêne).",
+    "La morale est une leçon, pas un résumé.",
+    "Passé simple pour les actions principales, imparfait pour le décor."
+  ],
+  "lexique": [
+    {
+      "terme": "Conte",
+      "definition": "Récit court, souvent oral, qui raconte une histoire imaginaire."
+    },
+    {
+      "terme": "Merveilleux",
+      "definition": "Ensemble d’éléments magiques acceptés comme normaux."
+    },
+    {
+      "terme": "Morale",
+      "definition": "Leçon que l’on tire d’une histoire."
+    },
+    {
+      "terme": "Péripétie",
+      "definition": "Événement qui fait avancer l’histoire, souvent une épreuve."
+    },
+    {
+      "terme": "Dénouement",
+      "definition": "Moment où le problème est résolu."
+    },
+    {
+      "terme": "Adjuvant",
+      "definition": "Personnage ou objet qui aide le héros."
+    },
+    {
+      "terme": "Opposant",
+      "definition": "Personnage ou obstacle qui s’oppose au héros."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le merveilleux ?",
+      "back": "Des éléments magiques que les personnages acceptent comme normaux."
+    },
+    {
+      "tag": "Structure",
+      "front": "Quelles sont les cinq étapes du schéma narratif ?",
+      "back": "Situation initiale, élément perturbateur, péripéties, dénouement, situation finale."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un adjuvant ?",
+      "back": "Celui qui aide le héros."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un opposant ?",
+      "back": "Celui qui gêne le héros."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quels temps pour raconter un conte ?",
+      "back": "Passé simple pour l’action, imparfait pour le décor."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la morale ?",
+      "back": "La leçon que l’on retient de l’histoire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Communiquer, lire et écrire",
+  "resume_court": "Reconnaître les caractéristiques d’un conte (formules d’ouverture et de clôture, oralité, merveilleux, morale), repérer les cinq étapes du schéma narratif et les rôles des personnages, puis écrire la fin d’un conte.",
+  "schemas": [
+    {
+      "id": "6f-02-conte",
+      "titre": "Schéma : les cinq étapes du conte et les rôles des personnages",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma narratif en cinq étapes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale, et schéma actantiel avec héros, quête, adjuvant et opposant\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le conte : cinq étapes et cinq rôles</text>\n  <rect x=\"14\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"78\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"78\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">initiale</text><text x=\"78\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Il était une fois</text>\n  <line x1=\"142\" y1=\"82\" x2=\"146\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"146,74 160,82 146,90\" fill=\"#0F172A\"/>\n  <rect x=\"160\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"224\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Élément</text><text x=\"224\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">perturbateur</text><text x=\"224\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un manque, un danger</text>\n  <line x1=\"288\" y1=\"82\" x2=\"292\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"292,74 306,82 292,90\" fill=\"#0F172A\"/>\n  <rect x=\"306\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"370\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Péripéties</text><text x=\"370\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">épreuves et aides</text><text x=\"370\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">magiques</text>\n  <line x1=\"434\" y1=\"82\" x2=\"438\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"438,74 452,82 438,90\" fill=\"#0F172A\"/>\n  <rect x=\"452\" y=\"40\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"516\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Dénouement</text><text x=\"516\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le problème</text><text x=\"516\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">est résolu</text>\n  <line x1=\"580\" y1=\"82\" x2=\"584\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"584,74 598,82 584,90\" fill=\"#0F172A\"/>\n  <rect x=\"598\" y=\"40\" width=\"108\" height=\"84\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"652\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"652\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">finale</text><text x=\"652\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">et morale</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les rôles des personnages (schéma actantiel)</text>\n  <rect x=\"20\" y=\"172\" width=\"160\" height=\"66\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le héros</text><text x=\"100\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">celui qui agit</text>\n  <rect x=\"200\" y=\"172\" width=\"160\" height=\"66\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">La quête</text><text x=\"280\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ce qu’il doit obtenir</text>\n  <rect x=\"380\" y=\"172\" width=\"160\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’adjuvant</text><text x=\"460\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">celui qui aide</text>\n  <rect x=\"560\" y=\"172\" width=\"140\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’opposant</text><text x=\"630\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">celui qui gêne</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Exemple : Leuk le lièvre (héros) veut traverser le fleuve (quête),</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">le pélican l’aide (adjuvant), Bouki l’hyène le piège (opposant).</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le conte suit cinq étapes, de la situation initiale à la situation finale."
+        },
+        {
+          "num": 2,
+          "label": "L’élément perturbateur lance l’histoire ; le dénouement la termine."
+        },
+        {
+          "num": 3,
+          "label": "Le héros mène une quête avec l’aide d’un adjuvant, face à un opposant."
+        }
+      ]
+    }
+  ]
+}

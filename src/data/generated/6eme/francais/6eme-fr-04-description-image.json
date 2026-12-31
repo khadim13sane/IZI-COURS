@@ -1,0 +1,486 @@
+{
+  "id": "6eme-fr-04-description-image",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Décrire un lieu, un personnage, une image",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Repérer un passage descriptif et comprendre son rôle.",
+    "Organiser une description du général au particulier et d’un plan à l’autre.",
+    "Rédiger un portrait physique et moral.",
+    "Lire et décrire une image."
+  ],
+  "prerequis": [
+    "Savoir reconnaître un nom et un adjectif.",
+    "Savoir écrire une phrase complète à l’imparfait."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Une description sert à :",
+      "options": [
+        "faire voir un lieu, une personne ou un objet",
+        "donner un ordre",
+        "raconter une suite d’événements",
+        "poser une question"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une description fait voir ce que l’on décrit."
+    },
+    {
+      "question": "Dans « une grande case », « grande » est :",
+      "options": [
+        "un adjectif",
+        "un verbe",
+        "un adverbe",
+        "un pronom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grande est un adjectif qui précise le nom case."
+    },
+    {
+      "question": "Pour décrire un paysage, on peut aller :",
+      "options": [
+        "du premier plan à l’arrière-plan",
+        "au hasard",
+        "de la fin au début",
+        "sans ordre"
+      ],
+      "correctIndex": 0,
+      "explanation": "On organise la description dans l’espace."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Organiser une description",
+      "introduction": [
+        "Tu arrives pour la première fois au marché de Sandaga à Dakar et tu veux raconter à un ami ce que tu y as vu. Si tu dis simplement « il y avait beaucoup de choses », il ne verra rien. Décrire, c’est faire voir par des mots : on choisit des détails précis et on les range dans un ordre que le lecteur peut suivre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Décrire un lieu ou un personnage",
+          "contenu": [
+            "Un passage **descriptif** arrête le récit pour faire voir un lieu, une personne ou un objet. Il est souvent écrit à l’**imparfait** et contient beaucoup d’adjectifs et de compléments. Il a un rôle précis : situer l’action, présenter un personnage, créer une ambiance. On le repère à des verbes d’état (était, semblait), à des indications de lieu et à des détails qui s’ajoutent les uns aux autres.",
+            "Pour décrire un **lieu**, on choisit un ordre. On peut aller du **général au particulier** : d’abord l’ensemble (« Le marché s’étendait sur toute la place »), puis des détails (« Au premier rang, des vendeuses vendaient des mangues »). On peut aussi parcourir l’espace : de gauche à droite, de haut en bas, du premier plan à l’arrière-plan. Ce choix doit être annoncé par des indicateurs comme « devant », « au centre », « au loin ».",
+            "Pour décrire un **personnage**, on fait un portrait. Le **portrait physique** donne l’âge, la taille, les cheveux, le visage, les vêtements, la démarche. Le **portrait moral** présente le caractère : courageux, timide, généreux. On peut les mélanger : « Le vieux pêcheur, grand et maigre, regardait la mer avec patience. » On évite de tout décrire d’un coup : on choisit les détails les plus parlants."
+          ],
+          "attention": "Méthode et pièges fréquents : ne liste pas les détails au hasard. Annonce toujours un ordre et garde-le jusqu’au bout. Évite aussi de répéter « il y a » : remplace-le par des verbes précis (se dresser, s’étendre, entourer). Et n’oublie pas qu’une description s’écrit le plus souvent à l’imparfait.",
+          "tableau": {
+            "titre": "Choisir un ordre de description",
+            "headers": [
+              "Ordre",
+              "Indicateurs utiles",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Du général au particulier",
+                "dans l’ensemble, en particulier",
+                "Le village, puis la case, puis la porte"
+              ],
+              [
+                "De l’avant vers l’arrière",
+                "devant, au centre, au loin",
+                "Les étals, la rue, la mer"
+              ],
+              [
+                "De gauche à droite",
+                "à gauche, à droite, au milieu",
+                "Un manguier, une case, un puits"
+              ],
+              [
+                "De haut en bas",
+                "en haut, en bas, sous",
+                "Le ciel, les toits, le sol"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Enrichir une description : les expansions du nom",
+          "contenu": [
+            "Pour que la description soit précise, on **enrichit les groupes nominaux**. Un groupe nominal peut recevoir plusieurs expansions. L’**adjectif qualificatif** précise le nom : « une case ronde ». Le **complément du nom** est introduit par une préposition (de, à, en) : « une case de paille ». La **proposition relative** commence par « qui », « que » ou « où » : « une case qui sent la fumée ».",
+            "Voici comment on enrichit. Phrase simple : « Une case se dressait. » Phrase enrichie : « Une grande case ronde, au toit de paille, se dressait près du baobab où jouaient les enfants. » On a ajouté deux adjectifs (grande, ronde), un complément du nom (au toit de paille) et une relative (où jouaient les enfants). La phrase est plus longue mais reste claire.",
+            "Il faut cependant garder la mesure. Trop d’expansions rendent la phrase lourde. Un bon moyen est de répartir les détails sur plusieurs phrases courtes. On peut aussi employer des comparaisons : « Ses mains étaient aussi rugueuses que l’écorce d’un baobab. » Une comparaison fait voir plus vite qu’une longue explication."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Enrichir une phrase",
+              "enonce": "Enrichis la phrase « Un marché s’étendait. » avec un adjectif, un complément du nom et une relative.",
+              "etapes": [
+                "On ajoute un adjectif : « Un grand marché ».",
+                "On ajoute un complément du nom : « un grand marché de poissons ».",
+                "On ajoute une relative : « qui sentait la mer »."
+              ],
+              "conclusion": "« Un grand marché de poissons, qui sentait la mer, s’étendait. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-04-description"
+      ]
+    },
+    {
+      "titre": "Écrire un portrait et lire une image",
+      "introduction": [
+        "Une description ne se limite pas aux textes : on décrit aussi une photographie, un tableau, une affiche. Lire une image demande autant de méthode que lire un texte, et ses résultats peuvent aider à écrire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Lire et décrire une image",
+          "contenu": [
+            "Pour décrire une image, on commence par la présenter : sa nature (photographie, dessin, tableau), son sujet et son titre. On observe ensuite son **cadrage** : l’image est-elle large ou resserrée sur un détail ? On repère les **plans** : le premier plan (ce qui est devant), le plan moyen et l’arrière-plan (le fond). On note enfin les **couleurs** et la **lumière** : couleurs chaudes ou froides, ombre ou soleil.",
+            "Prenons une photographie d’un pêcheur à Saint-Louis. Au premier plan, on voit un pêcheur courbé sur son filet. Au plan moyen, des pirogues colorées sont alignées sur le sable. À l’arrière-plan, on aperçoit la mer et un ciel orangé. Les couleurs chaudes (orange, rouge) donnent une impression de chaleur et de calme. L’éclairage vient de la gauche : le soleil est bas, c’est le soir.",
+            "Une bonne description d’image ne se contente pas de nommer : elle interprète avec prudence. On peut dire : « Le pêcheur semble fatigué mais fier. » On utilise des verbes comme « sembler » ou « paraître » pour garder une marge. Il faut toujours s’appuyer sur ce que l’on voit réellement. Un détail précis, comme « les mains abîmées par le sel », vaut mieux qu’une impression vague."
+          ],
+          "tableau": {
+            "titre": "Les critères d’analyse d’une image",
+            "headers": [
+              "Critère",
+              "Questions à poser",
+              "Exemple (pêcheur à Saint-Louis)"
+            ],
+            "rows": [
+              [
+                "Nature et sujet",
+                "Photo, dessin ? Que montre-t-elle ?",
+                "Une photographie d’un pêcheur"
+              ],
+              [
+                "Plans",
+                "Qu’y a-t-il devant, au centre, au fond ?",
+                "Pêcheur, pirogues, mer"
+              ],
+              [
+                "Couleurs",
+                "Chaudes ou froides ?",
+                "Orange et rouge : chaleur"
+              ],
+              [
+                "Lumière",
+                "D’où vient-elle ? Quel moment ?",
+                "Soleil bas : le soir"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Écrire un portrait",
+          "contenu": [
+            "Pour écrire un portrait, on prépare d’abord une fiche : nom, âge, physique, vêtements, caractère, une habitude ou un geste caractéristique. On choisit ensuite un ordre, par exemple du visage vers le corps, puis du physique vers le moral. On écrit à l’imparfait, avec des phrases variées et des expansions du nom. On termine par un détail qui résume le personnage.",
+            "Voici un exemple : « Mamadou, le vieux tisserand du village, avait un visage ridé et des yeux noirs très vifs. Il portait un boubou bleu délavé, qu’il ne quittait jamais. Ses mains agiles passaient de fil en fil avec une patience infinie. Il était généreux : chaque soir, il offrait du thé aux enfants qui venaient l’écouter. » Dans ce portrait, on trouve le physique, les vêtements, le geste et le caractère.",
+            "Un portrait réussi montre au lieu de dire. Au lieu d’écrire « il est gentil », on écrit « il offrait du thé aux enfants ». Cette méthode, qui s’appuie sur des faits, rend le personnage vivant. Elle s’emploie aussi pour décrire une ambiance : plutôt que « il fait chaud », on écrit « la sueur coulait sur les fronts et les ventilateurs tournaient sans relâche »."
+          ],
+          "attention": "Méthode et pièges fréquents : ne fais pas de portrait qui ne soit qu’une liste de qualités. Montre le caractère par un geste ou une habitude. Évite aussi les adjectifs vagues comme « beau », « gentil » ou « bien » : choisis des mots précis (élancé, généreux, impatient). Relis enfin ton portrait en vérifiant les accords des adjectifs."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Portrait physique ou moral ?",
+      "enonce": "Classe chaque détail en portrait physique ou moral : a) « de grands yeux noirs » ; b) « un caractère généreux » ; c) « il marchait avec lenteur » ; d) « elle était très courageuse ».",
+      "corrige_etapes": [
+        "a) Physique : les yeux décrivent le visage.",
+        "b) Moral : la générosité est un trait de caractère.",
+        "c) Physique : la démarche est une manière de se déplacer.",
+        "d) Moral : le courage est une qualité du caractère."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Repérer les expansions",
+      "enonce": "Dans « Une grande case ronde, au toit de paille, se dressait près du baobab où jouaient les enfants », relève l’adjectif, le complément du nom et la relative.",
+      "corrige_etapes": [
+        "Les adjectifs sont « grande » et « ronde ».",
+        "Le complément du nom est « au toit de paille » (il complète « case »).",
+        "La proposition relative est « où jouaient les enfants », qui complète « baobab »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Ordonner une description",
+      "enonce": "Remets dans l’ordre du premier plan à l’arrière-plan : a) la mer bleue s’étendait à l’horizon ; b) devant nous, une vendeuse triait ses mangues ; c) au milieu de la rue, des enfants jouaient.",
+      "corrige_etapes": [
+        "Ordre : b), c), a).",
+        "La vendeuse est au premier plan, les enfants au plan moyen et la mer à l’arrière-plan.",
+        "Les indicateurs « devant nous », « au milieu » et « à l’horizon » montrent l’ordre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Enrichir une phrase",
+      "enonce": "Enrichis chaque phrase avec un adjectif, un complément du nom ou une relative : a) « Un pêcheur réparait son filet. » b) « Une pirogue attendait. »",
+      "corrige_etapes": [
+        "a) « Un vieux pêcheur de Saint-Louis réparait son filet qui était déchiré. »",
+        "b) « Une pirogue colorée, aux rames de bois, attendait sur la plage. »",
+        "Les expansions apportent des détails précis sans rendre la phrase illisible."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Décrire une image",
+      "enonce": "Une photographie montre un marché de Dakar : au premier plan, une vendeuse de légumes ; au centre, une foule ; au fond, un grand bâtiment gris. Les couleurs sont vives. Rédige une description de cinq lignes.",
+      "corrige_etapes": [
+        "Modèle : « Cette photographie montre un marché animé de Dakar. Au premier plan, une vendeuse de légumes sourit derrière ses étals. Au centre, la foule se presse entre les passants. À l’arrière-plan, on aperçoit un grand bâtiment gris. Les couleurs vives donnent une impression de vie. »",
+        "On vérifie l’ordre des plans, l’imparfait ou le présent de description et les détails précis.",
+        "On utilise des indicateurs de lieu : au premier plan, au centre, à l’arrière-plan."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Décrire un lieu familier",
+      "enonce": "Sujet de rédaction : décris en douze lignes la cour de ton collège à la récréation. Suis un ordre (du premier plan à l’arrière-plan), utilise l’imparfait, au moins trois expansions du nom et un détail sur un personnage.",
+      "corrige_etapes": [
+        "La description annonce un ordre : d’abord ce qui est devant (le préau), puis la cour, enfin le mur du fond.",
+        "On emploie l’imparfait (les élèves jouaient, la cloche sonnait) et des expansions : adjectifs, compléments du nom, relatives.",
+        "On ajoute un portrait rapide : un élève qui court, un gardien qui surveille. On relit pour les accords et la ponctuation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une description sert à :",
+      "options": [
+        "Faire voir un lieu ou une personne",
+        "Donner un ordre",
+        "Poser une question",
+        "Résumer un texte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle fait voir par des mots."
+    },
+    {
+      "question": "Une description s’écrit souvent :",
+      "options": [
+        "À l’imparfait",
+        "Au futur",
+        "À l’impératif",
+        "Au passé simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’imparfait convient à la description."
+    },
+    {
+      "question": "Le portrait physique décrit :",
+      "options": [
+        "Le caractère",
+        "L’apparence",
+        "Le métier",
+        "Les goûts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il décrit l’apparence."
+    },
+    {
+      "question": "Le portrait moral décrit :",
+      "options": [
+        "Le caractère",
+        "Les vêtements",
+        "La taille",
+        "Les cheveux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il présente les qualités et les défauts."
+    },
+    {
+      "question": "« Au premier plan » est un indicateur de :",
+      "options": [
+        "lieu",
+        "temps",
+        "cause",
+        "but"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il situe dans l’espace."
+    },
+    {
+      "question": "Dans « une case de paille », « de paille » est :",
+      "options": [
+        "un complément du nom",
+        "un adjectif",
+        "un verbe",
+        "une relative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est introduit par la préposition de."
+    },
+    {
+      "question": "Dans « un arbre qui donne de l’ombre », la proposition relative est :",
+      "options": [
+        "qui donne de l’ombre",
+        "un arbre",
+        "de l’ombre",
+        "donne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle commence par qui."
+    },
+    {
+      "question": "Les couleurs chaudes sont par exemple :",
+      "options": [
+        "le rouge et l’orange",
+        "le bleu et le vert",
+        "le gris",
+        "le noir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le rouge et l’orange sont des couleurs chaudes."
+    },
+    {
+      "question": "Le plan le plus éloigné d’une image s’appelle :",
+      "options": [
+        "l’arrière-plan",
+        "le premier plan",
+        "le plan moyen",
+        "le cadrage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fond est l’arrière-plan."
+    },
+    {
+      "question": "Pour interpréter une image avec prudence, on emploie :",
+      "options": [
+        "sembler, paraître",
+        "toujours, jamais",
+        "devoir seulement",
+        "des ordres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ces verbes gardent une marge."
+    },
+    {
+      "question": "Une description réussie :",
+      "options": [
+        "Choisit un ordre et des détails précis",
+        "Liste au hasard",
+        "Répète il y a",
+        "Évite les adjectifs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un ordre et des détails précis."
+    }
+  ],
+  "fiche_memo": [
+    "Description : faire voir un lieu, une personne ou une image.",
+    "On choisit un ordre : général au particulier, ou du premier plan à l’arrière-plan.",
+    "Portrait physique (apparence) et portrait moral (caractère).",
+    "Expansions du nom : adjectif, complément du nom, proposition relative.",
+    "Lire une image : nature, plans, couleurs, lumière.",
+    "Montrer plutôt que dire : un détail précis vaut mieux qu’un adjectif vague."
+  ],
+  "lexique": [
+    {
+      "terme": "Description",
+      "definition": "Texte qui fait voir un lieu, une personne ou un objet."
+    },
+    {
+      "terme": "Portrait",
+      "definition": "Description d’une personne : physique et moral."
+    },
+    {
+      "terme": "Expansion du nom",
+      "definition": "Élément qui complète le nom (adjectif, complément, relative)."
+    },
+    {
+      "terme": "Cadrage",
+      "definition": "Manière dont une image est découpée."
+    },
+    {
+      "terme": "Premier plan",
+      "definition": "Ce qui est le plus proche dans une image."
+    },
+    {
+      "terme": "Arrière-plan",
+      "definition": "Ce qui est le plus éloigné dans une image."
+    },
+    {
+      "terme": "Comparaison",
+      "definition": "Rapprochement entre deux éléments avec « comme » ou « aussi… que »."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "À quoi sert une description ?",
+      "back": "À faire voir un lieu, une personne ou un objet."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment organiser un lieu ?",
+      "back": "Du général au particulier ou du premier plan à l’arrière-plan."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un portrait moral ?",
+      "back": "Une description du caractère."
+    },
+    {
+      "tag": "Classement",
+      "front": "Trois expansions du nom ?",
+      "back": "Adjectif, complément du nom, proposition relative."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que regarde-t-on dans une image ?",
+      "back": "Le cadrage, les plans, les couleurs, la lumière."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rendre un portrait vivant ?",
+      "back": "En montrant un geste ou une habitude."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Communiquer, lire et écrire",
+  "resume_court": "Repérer et organiser une description dans l’espace, écrire un portrait physique et moral, enrichir les groupes nominaux par des expansions et lire une image en observant les plans, les couleurs et la lumière.",
+  "schemas": [
+    {
+      "id": "6f-04-description",
+      "titre": "Schéma : organiser et enrichir une description",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la description : organiser un lieu du premier plan à l’arrière-plan, le portrait physique et moral, et les expansions du nom : adjectif, complément du nom, proposition relative\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire : organiser et enrichir</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"112\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Premier plan</text><text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ce qui est tout près</text><text x=\"127\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">les étals, les clients</text>\n  <line x1=\"235\" y1=\"96\" x2=\"238\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"238,88 252,96 238,104\" fill=\"#0F172A\"/>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"112\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Plan moyen</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ce qui est au centre</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">la rue, les maisons</text>\n  <line x1=\"467\" y1=\"96\" x2=\"470\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,88 484,96 470,104\" fill=\"#0F172A\"/>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"112\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Arrière-plan</text><text x=\"592\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ce qui est au loin</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">la mer, le ciel</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Enrichir un groupe nominal</text>\n  <rect x=\"20\" y=\"200\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adjectif</text><text x=\"127\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">une grande case</text><text x=\"127\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">précise le nom</text>\n  <rect x=\"252\" y=\"200\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complément du nom</text><text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">une case de paille</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">introduit par de, à, en</text>\n  <rect x=\"484\" y=\"200\" width=\"216\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Proposition relative</text><text x=\"592\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">une case qui sent le feu</text><text x=\"592\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commence par qui, que</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On décrit un lieu du premier plan à l’arrière-plan, avec des indicateurs de lieu."
+        },
+        {
+          "num": 2,
+          "label": "Le portrait associe le physique et le moral."
+        },
+        {
+          "num": 3,
+          "label": "Les expansions du nom sont l’adjectif, le complément du nom et la proposition relative."
+        }
+      ]
+    }
+  ]
+}

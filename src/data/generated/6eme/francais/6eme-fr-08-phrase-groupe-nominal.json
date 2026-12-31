@@ -1,0 +1,480 @@
+{
+  "id": "6eme-fr-08-phrase-groupe-nominal",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "La phrase simple et le groupe nominal",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer les quatre types de phrases et les formes affirmative et négative.",
+    "Repérer le groupe nominal sujet et le groupe verbal.",
+    "Identifier le nom, le déterminant, l’adjectif et le pronom personnel.",
+    "Remplacer un groupe nominal par un pronom pour éviter les répétitions."
+  ],
+  "prerequis": [
+    "Savoir reconnaître un verbe conjugué.",
+    "Savoir écrire une phrase avec majuscule et ponctuation."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La phrase « Quelle belle journée ! » est :",
+      "options": [
+        "exclamative",
+        "interrogative",
+        "injonctive",
+        "négative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle exprime une émotion : c’est une phrase exclamative."
+    },
+    {
+      "question": "Dans « Le petit chat dort », le sujet est :",
+      "options": [
+        "Le petit chat",
+        "dort",
+        "chat dort",
+        "petit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le groupe nominal sujet est « Le petit chat »."
+    },
+    {
+      "question": "Quel mot est un déterminant ?",
+      "options": [
+        "le",
+        "courir",
+        "rapide",
+        "vite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le est un déterminant, il accompagne un nom."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Types et formes de phrases",
+      "introduction": [
+        "Quand tu parles avec tes camarades, tu poses des questions, tu donnes des ordres, tu racontes, tu t’exclames. Chaque fois, tu emploies un type de phrase différent. Reconnaître le type de phrase aide à comprendre un texte et à écrire avec la ponctuation qui convient."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les quatre types de phrases",
+          "contenu": [
+            "Une **phrase** commence par une majuscule et se termine par un signe de ponctuation. On distingue quatre types. La phrase **déclarative** raconte ou informe : « Le marché ouvre à sept heures. » Elle se termine par un point. La phrase **interrogative** pose une question : « Quand le marché ouvre-t-il ? » Elle se termine par un point d’interrogation. La phrase **injonctive** (ou impérative) donne un ordre ou un conseil : « Viens au marché avec moi. » Elle se termine par un point ou un point d’exclamation. La phrase **exclamative** exprime une émotion : « Quel beau marché ! » Elle se termine par un point d’exclamation.",
+            "Chaque phrase peut aussi avoir deux **formes**. À la **forme affirmative**, on dit que quelque chose est vrai : « Awa aime le thé. » À la **forme négative**, on le nie avec deux mots qui encadrent le verbe : « Awa n’aime pas le thé. » Les deux mots de négation sont souvent **ne … pas**, mais on trouve aussi **ne … jamais**, **ne … plus**, **ne … rien**. À l’oral, on oublie parfois « ne », mais à l’écrit on doit l’écrire.",
+            "Pour reconnaître le type, on regarde d’abord la ponctuation, puis le sens et le verbe. L’injonctive emploie l’impératif, sans sujet exprimé : « Ferme la porte. » L’interrogative peut se faire de trois façons : avec « est-ce que » (« Est-ce que tu viens ? »), avec l’inversion du sujet (« Viens-tu ? ») ou avec l’intonation seule à l’oral. Une phrase peut combiner un type et une forme : « Ne cours pas dans la cour ! » est injonctive et négative."
+          ],
+          "attention": "Méthode et pièges fréquents : ne te fie pas au seul point d’exclamation, car une phrase injonctive peut aussi l’avoir. Regarde le sens : donne-t-on un ordre ou exprime-t-on une émotion ? Pense aussi à écrire les deux mots de la négation : « Je ne sais pas », jamais « je sais pas » à l’écrit.",
+          "tableau": {
+            "titre": "Les quatre types de phrases",
+            "headers": [
+              "Type",
+              "Rôle et ponctuation",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Déclarative",
+                "Raconter, informer ; point",
+                "Le car part à huit heures."
+              ],
+              [
+                "Interrogative",
+                "Poser une question ; point d’interrogation",
+                "À quelle heure le car part-il ?"
+              ],
+              [
+                "Injonctive",
+                "Ordre, conseil ; point ou point d’exclamation",
+                "Prends ton billet avant de monter."
+              ],
+              [
+                "Exclamative",
+                "Exprimer une émotion ; point d’exclamation",
+                "Quel long voyage !"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "La phrase simple : groupe nominal sujet et groupe verbal",
+          "contenu": [
+            "Une **phrase simple** contient un seul verbe conjugué. Elle se découpe en deux grands groupes : le **groupe nominal sujet** (GNS) et le **groupe verbal** (GV). Le GNS dit de qui ou de quoi on parle : « Le petit pêcheur ». Le GV dit ce que fait le sujet ou comment il est : « répare son filet ». Pour trouver le sujet, on pose la question « Qui est-ce qui ? » ou « Qu’est-ce qui ? » devant le verbe : « Qui est-ce qui répare son filet ? Le petit pêcheur. »",
+            "Un autre test est l’**encadrement** par « c’est … qui » : « C’est le petit pêcheur qui répare son filet. » Le sujet est le groupe encadré. Le sujet commande l’accord du verbe : « Les pêcheurs réparent leurs filets. » Il peut être un groupe nominal, mais aussi un pronom : « Ils réparent leurs filets. » Le verbe est le noyau du GV : il s’accorde avec le sujet en personne et en nombre.",
+            "On peut faire des phrases de plus en plus riches en ajoutant des compléments dans le GV ou des adjectifs dans le GNS. La phrase « Un pêcheur répare. » devient « Le vieux pêcheur de Saint-Louis répare soigneusement son grand filet bleu. » Mais la structure reste la même : un GNS et un GV, avec un seul verbe conjugué."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Découper une phrase",
+              "enonce": "Découpe en GNS et GV : « La petite Awa vend des mangues au marché. »",
+              "etapes": [
+                "On cherche le sujet : « Qui est-ce qui vend des mangues ? » La petite Awa.",
+                "On encadre : « C’est la petite Awa qui vend des mangues au marché. »",
+                "Le reste de la phrase est le groupe verbal : vend des mangues au marché."
+              ],
+              "conclusion": "GNS : « La petite Awa » ; GV : « vend des mangues au marché »."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-08-phrase"
+      ]
+    },
+    {
+      "titre": "Le groupe nominal et les pronoms personnels",
+      "introduction": [
+        "Le groupe nominal est l’un des éléments de phrase que l’on rencontre le plus souvent. Savoir le décomposer permet de bien accorder les mots et d’enrichir ses phrases."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Déterminant, nom et adjectif",
+          "contenu": [
+            "Un **groupe nominal** (GN) a pour noyau un **nom**. Il est le plus souvent accompagné d’un **déterminant** placé avant lui, et d’un ou plusieurs **adjectifs qualificatifs**. Exemple : « le courageux pêcheur » : le est le déterminant, pêcheur est le nom, courageux est l’adjectif. Le déterminant indique le genre et le nombre du nom : « un », « une », « des », « le », « la », « les », « ce », « mon », « leur ».",
+            "On distingue plusieurs déterminants : les **articles** (le, la, les, un, une, des), les **déterminants possessifs** (mon, ma, mes, ton, son, notre…) et les **déterminants démonstratifs** (ce, cette, ces). L’**adjectif qualificatif** donne une qualité du nom : « une longue route », « des mangues mûres ». Il s’accorde en genre et en nombre avec le nom : un grand baobab, une grande case, des grands arbres.",
+            "Le nom peut être **commun** (une ville, un fleuve) ou **propre** (Dakar, Awa, le Sénégal). Le nom propre porte une majuscule. Le nom commun se met souvent avec un déterminant. On peut l’enrichir par un adjectif avant ou après : « une belle ville », « une ville ancienne ». L’ordre peut changer le sens ou l’effet de la phrase, mais il faut toujours accorder correctement."
+          ],
+          "tableau": {
+            "titre": "Les constituants du groupe nominal",
+            "headers": [
+              "Constituant",
+              "Rôle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Déterminant",
+                "Précise le genre et le nombre",
+                "le, une, mon, ces"
+              ],
+              [
+                "Nom",
+                "Désigne un être, un lieu, une chose",
+                "pêcheur, Dakar, fleuve"
+              ],
+              [
+                "Adjectif qualificatif",
+                "Donne une qualité du nom",
+                "courageux, longue, mûres"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les pronoms personnels et la reprise du nom",
+          "contenu": [
+            "Un **pronom personnel** remplace un groupe nominal pour éviter de le répéter. Les pronoms sujets sont : je, tu, il, elle, on, nous, vous, ils, elles. Exemple : « Awa vend des mangues. Elle les vend au marché. » Ici, « elle » remplace « Awa » et « les » remplace « des mangues ». On évite ainsi de répéter « Awa » et « mangues ». Le pronom s’accorde avec le nom qu’il remplace en genre et en nombre.",
+            "On emploie le pronom de la **1re personne** (je, nous) quand on parle de soi, de la **2e personne** (tu, vous) quand on s’adresse à quelqu’un, de la **3e personne** (il, elle, ils, elles) quand on parle d’une autre personne ou d’une chose. Le pronom « on » a un sens souvent proche de « nous » ou « les gens », mais il s’accorde à la 3e personne du singulier : « On mange au marché. »",
+            "Dans un texte, on alterne le nom et le pronom pour éviter les répétitions et garder la clarté. Il faut toujours vérifier que l’on sait qui est désigné par le pronom : si on écrit « Awa et sa mère parlent. Elle sourit. », on ne sait pas laquelle sourit. Dans ce cas, on répète le nom ou on précise. C’est ainsi qu’on écrit un texte à la fois simple et clair."
+          ],
+          "attention": "Méthode et pièges fréquents : accorde toujours l’adjectif avec le nom (des mangues mûres, pas mûre) et le verbe avec le sujet. Ne remplace pas un nom par un pronom si l’on ne comprend plus de qui on parle. Enfin, n’oublie pas la majuscule du nom propre : Dakar, Awa."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Types et formes",
+      "enonce": "Donne le type et la forme de chaque phrase : a) « Le marché n’ouvre pas le dimanche. » b) « Quand ouvre-t-il ? » c) « Viens avec moi ! » d) « Quel marché animé ! »",
+      "corrige_etapes": [
+        "a) Déclarative, forme négative (ne … pas).",
+        "b) Interrogative, forme affirmative.",
+        "c) Injonctive, forme affirmative ; d) exclamative, forme affirmative."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Trouver le sujet",
+      "enonce": "Souligne le groupe nominal sujet : a) « Les vendeuses de Sandaga crient leurs prix. » b) « Un petit garçon court dans la rue. »",
+      "corrige_etapes": [
+        "a) Le GNS est « Les vendeuses de Sandaga » : on répond à « Qui est-ce qui crie ? ».",
+        "b) Le GNS est « Un petit garçon » : on répond à « Qui est-ce qui court ? ».",
+        "Le test de l’encadrement le confirme : « C’est … qui »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Analyser un GN",
+      "enonce": "Dans « ces vieux baobabs immenses », donne le déterminant, le nom et les adjectifs.",
+      "corrige_etapes": [
+        "Le déterminant est « ces », un déterminant démonstratif.",
+        "Le nom est « baobabs ».",
+        "Les adjectifs qualificatifs sont « vieux » et « immenses » ; ils s’accordent avec baobabs (masculin pluriel)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Passer à la forme négative",
+      "enonce": "Mets à la forme négative : a) « Awa aime le poisson. » b) « Nous allons au marché. » c) « Tu comprends cet exercice. »",
+      "corrige_etapes": [
+        "a) « Awa n’aime pas le poisson. » : ne devient n’ devant une voyelle.",
+        "b) « Nous n’allons pas au marché. »",
+        "c) « Tu ne comprends pas cet exercice. » Les deux mots de négation encadrent le verbe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Éviter les répétitions",
+      "enonce": "Remplace les répétitions par des pronoms : « Moussa prend le car. Moussa montre son billet au contrôleur. Le contrôleur remercie Moussa. »",
+      "corrige_etapes": [
+        "« Moussa prend le car. Il montre son billet au contrôleur. Celui-ci le remercie. »",
+        "Le pronom « il » remplace Moussa et « le » remplace Moussa complément.",
+        "Le texte est plus fluide, et on comprend toujours qui fait quoi."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire un texte varié",
+      "enonce": "Sujet : rédige un court texte de huit lignes sur un marché de Thiès. Il doit contenir une phrase de chaque type (déclarative, interrogative, injonctive, exclamative), une phrase négative, trois groupes nominaux enrichis par un adjectif et des pronoms pour éviter les répétitions.",
+      "corrige_etapes": [
+        "Modèle : « Le marché de Thiès est très animé. Les vendeuses exposent leurs mangues. Que vendent-elles ? Elles proposent de grosses papayes. Viens goûter ! Quel délicieux fruit ! Je n’en ai jamais mangé de meilleur. »",
+        "On vérifie les quatre types de phrases, la négative, les adjectifs accordés (très animé, grosses papayes, délicieux fruit) et les pronoms.",
+        "On relit pour la ponctuation et l’orthographe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Ferme la porte. » est une phrase :",
+      "options": [
+        "injonctive",
+        "interrogative",
+        "exclamative",
+        "déclarative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle donne un ordre."
+    },
+    {
+      "question": "« Viens-tu ? » est une phrase :",
+      "options": [
+        "interrogative",
+        "injonctive",
+        "déclarative",
+        "exclamative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle pose une question."
+    },
+    {
+      "question": "Les deux mots de la négation sont :",
+      "options": [
+        "ne … pas",
+        "et … ou",
+        "mais … car",
+        "si … alors"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ne … pas encadre le verbe."
+    },
+    {
+      "question": "Le groupe nominal sujet répond à la question :",
+      "options": [
+        "Qui est-ce qui ?",
+        "Où ?",
+        "Quand ?",
+        "Comment ?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qui est-ce qui ? ou Qu’est-ce qui ?"
+    },
+    {
+      "question": "Dans « le grand arbre », l’adjectif est :",
+      "options": [
+        "grand",
+        "le",
+        "arbre",
+        "le grand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grand est l’adjectif qualificatif."
+    },
+    {
+      "question": "Dans « mes cahiers », le déterminant est :",
+      "options": [
+        "mes",
+        "cahiers",
+        "aucun",
+        "cahier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mes est un déterminant possessif."
+    },
+    {
+      "question": "Un nom propre s’écrit :",
+      "options": [
+        "avec une majuscule",
+        "toujours en minuscule",
+        "en italique",
+        "en gras"
+      ],
+      "correctIndex": 0,
+      "explanation": "On écrit Dakar avec une majuscule."
+    },
+    {
+      "question": "Dans « Elle chante », « elle » est :",
+      "options": [
+        "un pronom personnel",
+        "un nom",
+        "un adjectif",
+        "un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle remplace un groupe nominal."
+    },
+    {
+      "question": "Le pronom « on » s’accorde avec le verbe à :",
+      "options": [
+        "la 3e personne du singulier",
+        "la 1re du pluriel",
+        "la 2e du pluriel",
+        "l’infinitif"
+      ],
+      "correctIndex": 0,
+      "explanation": "On mange : 3e personne du singulier."
+    },
+    {
+      "question": "Le groupe verbal contient :",
+      "options": [
+        "le verbe et ses compléments",
+        "le sujet seul",
+        "le déterminant seulement",
+        "la ponctuation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il contient le verbe et ses compléments."
+    },
+    {
+      "question": "Pour éviter une répétition, on emploie :",
+      "options": [
+        "un pronom",
+        "un point",
+        "une virgule",
+        "un tiret"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un pronom remplace un groupe nominal."
+    }
+  ],
+  "fiche_memo": [
+    "Quatre types : déclarative, interrogative, injonctive, exclamative.",
+    "Deux formes : affirmative et négative (ne … pas).",
+    "Phrase simple : groupe nominal sujet + groupe verbal.",
+    "GN : déterminant + nom + adjectif(s).",
+    "Le pronom personnel remplace un groupe nominal.",
+    "On accorde le verbe avec le sujet et l’adjectif avec le nom."
+  ],
+  "lexique": [
+    {
+      "terme": "Phrase",
+      "definition": "Suite de mots qui commence par une majuscule et finit par un signe de ponctuation."
+    },
+    {
+      "terme": "Sujet",
+      "definition": "Groupe de mots qui commande l’accord du verbe."
+    },
+    {
+      "terme": "Groupe verbal",
+      "definition": "Verbe et ses compléments."
+    },
+    {
+      "terme": "Déterminant",
+      "definition": "Mot qui accompagne le nom et précise genre et nombre."
+    },
+    {
+      "terme": "Adjectif qualificatif",
+      "definition": "Mot qui donne une qualité du nom."
+    },
+    {
+      "terme": "Nom propre",
+      "definition": "Nom d’une personne ou d’un lieu, avec une majuscule."
+    },
+    {
+      "terme": "Pronom personnel",
+      "definition": "Mot qui remplace un groupe nominal."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Classement",
+      "front": "Quels sont les quatre types de phrases ?",
+      "back": "Déclarative, interrogative, injonctive, exclamative."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment forme-t-on la négation ?",
+      "back": "Avec ne … pas autour du verbe."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver le sujet ?",
+      "back": "Avec « Qui est-ce qui ? » ou l’encadrement « c’est … qui »."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un groupe nominal ?",
+      "back": "Un nom avec son déterminant et ses adjectifs."
+    },
+    {
+      "tag": "Définition",
+      "front": "À quoi sert un pronom personnel ?",
+      "back": "À remplacer un groupe nominal."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que fait l’adjectif avec le nom ?",
+      "back": "Il s’accorde en genre et en nombre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Distinguer les types et les formes de phrases, repérer le groupe nominal sujet et le groupe verbal, identifier le nom, les déterminants, les adjectifs qualificatifs et les pronoms personnels, et éviter les répétitions.",
+  "schemas": [
+    {
+      "id": "6f-08-phrase",
+      "titre": "Schéma : types de phrases, GNS et GV, constituants du GN",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la phrase simple : les quatre types de phrases déclarative, interrogative, injonctive, exclamative, et la phrase décomposée en groupe nominal sujet et groupe verbal, avec le groupe nominal formé d’un déterminant, d’un nom et d’un adjectif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La phrase et le groupe nominal</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déclarative</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">raconte, informe</text><text x=\"100\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Il pleut. (.)</text>\n  <rect x=\"200\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Interrogative</text><text x=\"280\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pose une question</text><text x=\"280\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Pleut-il ? (?)</text>\n  <rect x=\"380\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Injonctive</text><text x=\"460\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ordre, conseil</text><text x=\"460\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Sors vite. (. ou !)</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exclamative</text><text x=\"630\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">émotion</text><text x=\"630\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Quel orage ! (!)</text>\n  <text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Phrase simple = GN sujet + GV</text>\n  <rect x=\"20\" y=\"176\" width=\"330\" height=\"54\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Groupe nominal sujet (GNS)</text><text x=\"185\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Le petit pêcheur</text>\n  <rect x=\"370\" y=\"176\" width=\"330\" height=\"54\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Groupe verbal (GV)</text><text x=\"535\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">répare son filet</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un groupe nominal</text>\n  <rect x=\"130\" y=\"270\" width=\"130\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le (déterminant)</text>\n  <rect x=\"280\" y=\"270\" width=\"130\" height=\"34\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"345\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêcheur (nom)</text>\n  <rect x=\"430\" y=\"270\" width=\"160\" height=\"34\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"510\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">courageux (adjectif)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Quatre types de phrases : déclarative, interrogative, injonctive, exclamative."
+        },
+        {
+          "num": 2,
+          "label": "La phrase simple se découpe en un groupe nominal sujet et un groupe verbal."
+        },
+        {
+          "num": 3,
+          "label": "Un groupe nominal contient un déterminant, un nom et un adjectif."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "id": "6eme-fr-05-lettre-personnelle",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "La lettre personnelle",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Connaître les éléments obligatoires d’une lettre personnelle.",
+    "Adapter la formule d’appel et la prise de congé au destinataire.",
+    "Organiser le corps de la lettre en paragraphes.",
+    "Écrire l’adresse sur une enveloppe."
+  ],
+  "prerequis": [
+    "Connaître les registres de langue.",
+    "Savoir écrire plusieurs phrases à la suite."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où place-t-on la date dans une lettre ?",
+      "options": [
+        "En haut à droite",
+        "En bas à gauche",
+        "Au milieu",
+        "Sur l’enveloppe seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le lieu et la date se placent en haut, à droite."
+    },
+    {
+      "question": "Quelle formule d’appel convient pour un ami ?",
+      "options": [
+        "Cher Ibrahima,",
+        "Monsieur le Directeur,",
+        "Madame l’Inspectrice,",
+        "Messieurs,"
+      ],
+      "correctIndex": 0,
+      "explanation": "On écrit « Cher… » à un ami."
+    },
+    {
+      "question": "Sur une enveloppe, l’adresse du destinataire se place :",
+      "options": [
+        "au centre ou à droite",
+        "tout en haut à gauche",
+        "au dos seulement",
+        "n’importe où"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’adresse du destinataire est au centre ou à droite."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les éléments d’une lettre personnelle",
+      "introduction": [
+        "Ton cousin vient de s’installer à Ziguinchor et tu veux lui donner de tes nouvelles. Tu peux lui envoyer un message sur un téléphone, mais une lettre écrite à la main montre plus d’attention. La lettre personnelle suit des règles précises de disposition et de politesse : les connaître permet d’écrire sans hésiter."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les éléments obligatoires",
+          "contenu": [
+            "Une lettre personnelle comporte six éléments. En haut à droite, on écrit le **lieu et la date** : « Dakar, le 12 mai 2026. » À gauche, un peu plus bas, on écrit la **formule d’appel**, qui s’adresse au destinataire : « Cher Moussa, » ou « Chère tante, ». Vient ensuite le **corps de la lettre**, qui contient le message. On le termine par une **prise de congé** (formule de politesse) : « Je t’embrasse très fort. » Enfin on écrit sa **signature**, en bas à droite, souvent le seul prénom.",
+            "On laisse des **marges** et on **saute des lignes** entre les éléments. Chaque paragraphe commence par un petit **retrait** (alinéa). Le corps de la lettre ne commence pas par « je », mais plutôt par un mot aimable ou une question. Après la formule d’appel, on met une virgule et on commence la première phrase par une majuscule à la ligne suivante.",
+            "Voici un exemple d’en-tête et de fin : « Dakar, le 12 mai. Cher Moussa, J’espère que tu vas bien. [corps] Écris-moi vite. Je t’embrasse. Fatou. » On remarque que la lettre garde le ton de la conversation : phrases simples, registre courant ou familier selon le lien avec le destinataire, mais toujours correctes."
+          ],
+          "attention": "Méthode et pièges fréquents : n’oublie pas le lieu avant la date et la virgule après la formule d’appel. Ne commence pas ta lettre par « Je » et ne termine pas par un simple « Au revoir ». Pense à signer, car une lettre sans signature est incomplète.",
+          "tableau": {
+            "titre": "Les éléments d’une lettre personnelle",
+            "headers": [
+              "Élément",
+              "Place sur la page",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Lieu et date",
+                "En haut à droite",
+                "Dakar, le 12 mai 2026"
+              ],
+              [
+                "Formule d’appel",
+                "À gauche, plus bas",
+                "Cher Moussa,"
+              ],
+              [
+                "Corps de la lettre",
+                "Au centre, en paragraphes",
+                "Je t’écris pour te donner des nouvelles…"
+              ],
+              [
+                "Prise de congé",
+                "Après le corps",
+                "Je t’embrasse très fort."
+              ],
+              [
+                "Signature",
+                "En bas à droite",
+                "Fatou"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Adapter les formules au destinataire",
+          "contenu": [
+            "Les formules changent selon la personne. À un **ami** ou un cousin, on écrit « Cher Ibrahima, » et l’on termine par « Je t’embrasse », « À bientôt » ou « Ton ami Moussa ». À un **parent** ou à un grand-père, on emploie « Chère grand-mère, » et « Je t’embrasse affectueusement ». À un **professeur** ou à une personne que l’on respecte, on écrit « Madame, » ou « Monsieur, » et l’on termine par « Je vous prie d’agréer, Madame, l’expression de mon respect ».",
+            "Le **registre** suit le destinataire. Avec un ami, le registre familier ou courant est possible, mais on garde un français correct. Avec un adulte que l’on respecte, on emploie le vouvoiement et un registre courant ou soutenu : « Je vous remercie de votre accueil. » On adapte aussi le contenu : on peut raconter une blague à un cousin, pas à un directeur.",
+            "Pour choisir, on se pose deux questions : quelle est ma relation avec le destinataire ? Quel ton convient ? Si la lettre est destinée à la fois à l’école et à la famille, on garde un ton respectueux. Dans tous les cas, on relit pour s’assurer que la formule d’appel et la prise de congé sont cohérentes entre elles : « Cher ami » avec « Je t’embrasse » ; « Monsieur » avec « Veuillez agréer »."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir les formules",
+              "enonce": "Donne une formule d’appel et une prise de congé pour une lettre : a) à ta grand-mère à Louga ; b) à ton professeur de français.",
+              "etapes": [
+                "Pour la grand-mère : on écrit « Chère grand-mère, » et l’on termine par « Je t’embrasse affectueusement ».",
+                "Pour le professeur : « Madame, » et « Je vous prie d’agréer l’expression de mon respect ».",
+                "On vérifie le tutoiement (grand-mère) et le vouvoiement (professeur)."
+              ],
+              "conclusion": "a) Chère grand-mère, … Je t’embrasse affectueusement. b) Madame, … Je vous prie d’agréer l’expression de mon respect."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6f-05-lettre"
+      ]
+    },
+    {
+      "titre": "Rédiger la lettre et l’enveloppe",
+      "introduction": [
+        "Une fois les éléments connus, il faut écrire le message lui-même et l’envoyer. Le corps de la lettre doit être clair et ordonné, et l’enveloppe doit permettre au facteur de trouver le bon destinataire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Organiser le corps de la lettre",
+          "contenu": [
+            "Le corps d’une lettre personnelle s’organise en **paragraphes**. Le premier paragraphe donne des nouvelles et répond à la dernière lettre : « Merci pour ta lettre, j’étais heureuse de te lire. » Le deuxième raconte quelque chose : un événement, un voyage, un souvenir. Le troisième pose des questions et parle d’un projet : « Viendras-tu pour les vacances ? » On peut ajouter une courte conclusion avant la prise de congé.",
+            "On écrit à la **première personne** pour parler de soi (« je ») et à la **deuxième** pour s’adresser au destinataire (« tu » ou « vous »). Les temps sont variés : le présent pour parler de la situation actuelle, le passé composé pour raconter ce qui s’est passé, le futur ou le présent pour parler des projets. Les connecteurs aident à enchaîner : « d’abord », « ensuite », « aussi », « enfin ».",
+            "Voici un exemple de corps de lettre : « Je suis bien arrivée à Saint-Louis. Le voyage en car a duré cinq heures, mais j’ai regardé les paysages du Ferlo. Hier, avec ma tante, nous sommes allées voir les pirogues sur la plage. J’espère que tu pourras venir pendant les vacances. Dis bonjour à tout le monde de ma part. » On voit des nouvelles, un récit, une invitation, une formule aimable. Chaque phrase est complète et la ponctuation est correcte."
+          ],
+          "attention": "Méthode et pièges fréquents : ne fais pas un seul gros paragraphe, aère ta lettre. N’abrège pas les mots comme dans un SMS (« bjr », « tkt ») et vérifie le tutoiement ou le vouvoiement tout au long de la lettre. Relis avant de recopier au propre."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Rédiger l’adresse sur l’enveloppe",
+          "contenu": [
+            "L’enveloppe porte deux adresses. En haut à gauche, on écrit l’adresse de l’**expéditeur** : nom, adresse, ville, par exemple « Moussa Sow, BP 123, Dakar ». Au centre ou plus à droite, on écrit l’adresse du **destinataire** : le nom précédé de « Monsieur », « Madame » ou « Mademoiselle », puis le quartier ou la boîte postale, puis la ville. On peut ajouter le pays pour une lettre à l’étranger.",
+            "On écrit lisiblement, en lettres bien formées, et on aligne les lignes à gauche. On colle le timbre en haut à droite. Une adresse mal écrite peut empêcher la lettre d’arriver. Au Sénégal, l’adresse peut comporter une boîte postale (BP) ou un quartier ; l’important est de donner assez de précisions pour que le facteur retrouve la personne.",
+            "Voici un exemple : en haut à gauche, « Moussa Sow, BP 123, Dakar » ; au centre, « Mademoiselle Awa Diop, Quartier Escale, Saint-Louis ». Avant de fermer, on relit la lettre une dernière fois, on la plie et on la glisse dans l’enveloppe. L’expéditeur permet au facteur de renvoyer la lettre en cas d’erreur."
+          ],
+          "tableau": {
+            "titre": "L’enveloppe",
+            "headers": [
+              "Élément",
+              "Place",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Expéditeur",
+                "En haut à gauche",
+                "Moussa Sow, BP 123, Dakar"
+              ],
+              [
+                "Destinataire",
+                "Au centre ou à droite",
+                "Mademoiselle Awa Diop, Quartier Escale, Saint-Louis"
+              ],
+              [
+                "Timbre",
+                "En haut à droite",
+                "Un timbre postal"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Remettre en ordre",
+      "enonce": "Remets dans l’ordre les éléments d’une lettre : signature, corps de la lettre, lieu et date, prise de congé, formule d’appel.",
+      "corrige_etapes": [
+        "L’ordre est : lieu et date, formule d’appel, corps de la lettre, prise de congé, signature.",
+        "Le lieu et la date sont en haut à droite et la signature est en bas à droite.",
+        "On vérifie aussi la virgule après la formule d’appel et le retrait des paragraphes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choisir les formules",
+      "enonce": "Pour chaque destinataire, propose une formule d’appel : a) ta meilleure amie ; b) ta tante ; c) le directeur de ton collège.",
+      "corrige_etapes": [
+        "a) « Chère Awa, » : le prénom précédé de « Chère ».",
+        "b) « Chère tante, » : on emploie le lien de parenté.",
+        "c) « Monsieur le Directeur, » : un titre respectueux, avec vouvoiement dans la lettre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Tutoiement ou vouvoiement",
+      "enonce": "Dis s’il faut tutoyer ou vouvoyer : a) un cousin de Thiès ; b) une inspectrice de l’éducation ; c) un grand-père très respecté.",
+      "corrige_etapes": [
+        "a) Tutoiement : un cousin est un proche du même âge.",
+        "b) Vouvoiement : l’inspectrice est une autorité.",
+        "c) Selon la tradition de la famille, on peut tutoyer ou vouvoyer ; l’essentiel est de rester respectueux et cohérent dans toute la lettre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Rédiger une enveloppe",
+      "enonce": "Rédige l’enveloppe d’une lettre écrite par Ibrahima Ndiaye, BP 45, Kaolack, à Madame Aminata Fall, Rue 12, Médina, Dakar.",
+      "corrige_etapes": [
+        "En haut à gauche, l’expéditeur : « Ibrahima Ndiaye, BP 45, Kaolack ».",
+        "Au centre ou à droite, le destinataire : « Madame Aminata Fall, Rue 12, Médina, Dakar ».",
+        "On colle un timbre en haut à droite et l’on écrit lisiblement, ligne après ligne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger une lettre",
+      "enonce": "Corrige ce début : « Salut, je suis Moussa. J’ai rien fait cette semaine, tkt. Tchao. » Il s’adresse à ton professeur de français.",
+      "corrige_etapes": [
+        "La formule « Salut » est familière : on écrit « Madame, ».",
+        "« J’ai rien fait » devient « Je n’ai rien fait » et « tkt » doit disparaître.",
+        "La prise de congé « Tchao » est remplacée par « Je vous prie d’agréer l’expression de mon respect »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire une lettre complète",
+      "enonce": "Sujet de rédaction : tu écris à un ami qui a déménagé à Ziguinchor. Rédige une lettre d’une quinzaine de lignes : donne des nouvelles de ton collège à Dakar, raconte une fête de quartier et invite-le pour les vacances. Respecte la disposition d’une lettre et rédige l’enveloppe.",
+      "corrige_etapes": [
+        "La lettre comporte lieu et date, formule d’appel, au moins trois paragraphes, prise de congé et signature.",
+        "On utilise le tutoiement, le passé composé pour raconter la fête et le futur ou le présent pour l’invitation.",
+        "L’enveloppe porte l’expéditeur en haut à gauche et le destinataire au centre ; on vérifie la ponctuation et les accords."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où place-t-on le lieu et la date ?",
+      "options": [
+        "En haut à droite",
+        "En bas à gauche",
+        "Au milieu",
+        "À la fin"
+      ],
+      "correctIndex": 0,
+      "explanation": "En haut à droite."
+    },
+    {
+      "question": "« Cher Ibrahima, » est :",
+      "options": [
+        "une formule d’appel",
+        "une signature",
+        "une prise de congé",
+        "une adresse"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une formule d’appel."
+    },
+    {
+      "question": "« Je t’embrasse » est :",
+      "options": [
+        "une prise de congé",
+        "une formule d’appel",
+        "une date",
+        "un titre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une formule de fin."
+    },
+    {
+      "question": "Après la formule d’appel, on met :",
+      "options": [
+        "Une virgule",
+        "Un point d’interrogation",
+        "Aucun signe",
+        "Un tiret"
+      ],
+      "correctIndex": 0,
+      "explanation": "On met une virgule."
+    },
+    {
+      "question": "La signature se place :",
+      "options": [
+        "En bas à droite",
+        "En haut à gauche",
+        "Au début",
+        "Sur l’enveloppe"
+      ],
+      "correctIndex": 0,
+      "explanation": "En bas à droite."
+    },
+    {
+      "question": "Pour écrire à un directeur, on emploie :",
+      "options": [
+        "le vouvoiement",
+        "le tutoiement",
+        "des abréviations",
+        "un SMS"
+      ],
+      "correctIndex": 0,
+      "explanation": "On vouvoie une autorité."
+    },
+    {
+      "question": "L’expéditeur est :",
+      "options": [
+        "Celui qui envoie la lettre",
+        "Celui qui la reçoit",
+        "Le facteur",
+        "Le timbre"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’expéditeur envoie la lettre."
+    },
+    {
+      "question": "Le destinataire est :",
+      "options": [
+        "Celui qui reçoit la lettre",
+        "Celui qui l’envoie",
+        "Le facteur",
+        "Le directeur toujours"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le destinataire reçoit la lettre."
+    },
+    {
+      "question": "L’adresse de l’expéditeur se place :",
+      "options": [
+        "En haut à gauche de l’enveloppe",
+        "Au centre",
+        "Sur le timbre",
+        "Au dos"
+      ],
+      "correctIndex": 0,
+      "explanation": "En haut à gauche."
+    },
+    {
+      "question": "Un paragraphe commence par :",
+      "options": [
+        "Un alinéa",
+        "Un tiret",
+        "Une majuscule seulement",
+        "Une virgule"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un retrait de ligne marque le paragraphe."
+    },
+    {
+      "question": "Dans une lettre, on évite :",
+      "options": [
+        "Les abréviations de SMS",
+        "La ponctuation",
+        "Les majuscules",
+        "Les paragraphes"
+      ],
+      "correctIndex": 0,
+      "explanation": "On écrit des phrases complètes."
+    }
+  ],
+  "fiche_memo": [
+    "Éléments : lieu et date, formule d’appel, corps, prise de congé, signature.",
+    "Le lieu et la date sont en haut à droite ; la signature en bas à droite.",
+    "Formules adaptées au destinataire : ami, parent, adulte respecté.",
+    "Corps : nouvelles, récit, projets, en paragraphes.",
+    "Enveloppe : expéditeur en haut à gauche, destinataire au centre.",
+    "Pas d’abréviations de SMS ; tutoiement ou vouvoiement cohérent."
+  ],
+  "lexique": [
+    {
+      "terme": "Expéditeur",
+      "definition": "Personne qui envoie la lettre."
+    },
+    {
+      "terme": "Destinataire",
+      "definition": "Personne qui reçoit la lettre."
+    },
+    {
+      "terme": "Formule d’appel",
+      "definition": "Mots qui s’adressent au destinataire au début."
+    },
+    {
+      "terme": "Prise de congé",
+      "definition": "Formule de politesse qui termine la lettre."
+    },
+    {
+      "terme": "Signature",
+      "definition": "Nom de l’expéditeur écrit à la fin."
+    },
+    {
+      "terme": "Alinéa",
+      "definition": "Retrait au début d’un paragraphe."
+    },
+    {
+      "terme": "Boîte postale",
+      "definition": "Numéro de boîte où l’on reçoit le courrier."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Disposition",
+      "front": "Où place-t-on la date ?",
+      "back": "En haut à droite, avec le lieu."
+    },
+    {
+      "tag": "Formule",
+      "front": "Une formule d’appel pour un ami ?",
+      "back": "Cher… ou Chère…, suivi d’une virgule."
+    },
+    {
+      "tag": "Formule",
+      "front": "Une prise de congé pour un ami ?",
+      "back": "Je t’embrasse, à bientôt."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment écrire à un directeur ?",
+      "back": "Avec le vouvoiement et un registre courant ou soutenu."
+    },
+    {
+      "tag": "Disposition",
+      "front": "Où écrire l’expéditeur sur l’enveloppe ?",
+      "back": "En haut à gauche."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment organiser le corps ?",
+      "back": "En paragraphes : nouvelles, récit, projets."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Communiquer, lire et écrire",
+  "resume_court": "Connaître la disposition d’une lettre personnelle (lieu et date, formule d’appel, corps, prise de congé, signature), adapter les formules au destinataire, organiser le corps en paragraphes et rédiger l’enveloppe.",
+  "schemas": [
+    {
+      "id": "6f-05-lettre",
+      "titre": "Schéma : la disposition d’une lettre et d’une enveloppe",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Disposition d’une lettre personnelle : lieu et date en haut à droite, formule d’appel, corps de la lettre en paragraphes, formule de politesse, signature, et enveloppe avec adresse du destinataire et de l’expéditeur\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La lettre personnelle et son enveloppe</text>\n  <rect x=\"20\" y=\"38\" width=\"390\" height=\"276\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"250\" y=\"48\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"325\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dakar, le 12 mai</text>\n  <rect x=\"32\" y=\"90\" width=\"140\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"102\" y=\"109\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chère Awa,</text>\n  <rect x=\"32\" y=\"128\" width=\"366\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"215\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Corps de la lettre</text><text x=\"215\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphe 1 : nouvelles</text><text x=\"215\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphe 2 : récit, questions</text><text x=\"215\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphe 3 : projets, invitation</text>\n  <rect x=\"32\" y=\"234\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"152\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je t’embrasse très fort.</text>\n  <rect x=\"290\" y=\"276\" width=\"108\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"344\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Moussa</text>\n  <rect x=\"440\" y=\"60\" width=\"260\" height=\"170\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"570\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Enveloppe</text>\n  <text x=\"510\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Moussa Sow</text><text x=\"510\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">BP 123, Dakar</text>\n  <text x=\"620\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Mademoiselle Awa Diop</text><text x=\"620\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Quartier Escale</text><text x=\"620\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint-Louis</text>\n  <text x=\"570\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Expéditeur en haut à gauche,</text><text x=\"570\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">destinataire à droite, plus bas</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le lieu et la date sont en haut à droite, la formule d’appel à gauche."
+        },
+        {
+          "num": 2,
+          "label": "Le corps de la lettre est organisé en paragraphes, suivi de la prise de congé et de la signature."
+        },
+        {
+          "num": 3,
+          "label": "Sur l’enveloppe : l’expéditeur en haut à gauche, le destinataire au centre ou à droite."
+        }
+      ]
+    }
+  ]
+}
