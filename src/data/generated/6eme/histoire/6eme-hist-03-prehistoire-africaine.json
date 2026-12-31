@@ -1,0 +1,481 @@
+{
+  "id": "6eme-hist-03-prehistoire-africaine",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 3,
+  "titre_chapitre": "La préhistoire africaine : Paléolithique et Néolithique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Citer des sites et des fossiles qui font de l’Afrique le berceau de l’humanité.",
+    "Décrire les outils du Paléolithique africain (galet aménagé, biface).",
+    "Décrire la vie dans le Sahara vert au Néolithique et l’art rupestre.",
+    "Expliquer l’assèchement du Sahara et les déplacements de populations."
+  ],
+  "prerequis": [
+    "Connaître les divisions de la préhistoire.",
+    "Situer l’Afrique, le Sahara et le Sahel sur une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où ont été trouvés les plus anciens ossements d’hominidés ?",
+      "options": [
+        "en Afrique",
+        "en Amérique",
+        "en Océanie",
+        "en Antarctique"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Afrique est le berceau de l’humanité."
+    },
+    {
+      "question": "Quel outil est taillé sur ses deux faces ?",
+      "options": [
+        "le biface",
+        "la houe polie",
+        "le chadouf",
+        "la hache de fer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le biface est caractéristique de l’Acheuléen."
+    },
+    {
+      "question": "Le Sahara a-t-il toujours été un désert ?",
+      "options": [
+        "non, il a été vert",
+        "oui, depuis toujours",
+        "il était une mer gelée",
+        "il était une forêt de sapins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il y avait des rivières et des pâturages."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’Afrique, berceau de l’humanité",
+      "introduction": [
+        "Les plus anciens ossements d’hominidés et les plus anciens outils connus ont tous été découverts en **Afrique**. C’est donc sur ce continent que l’aventure humaine a commencé, il y a plusieurs millions d’années."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les grandes découvertes de fossiles",
+          "contenu": [
+            "En 2001, dans le désert du Djourab, au **Tchad**, une équipe franco-tchadienne découvre un crâne vieux d’environ **sept millions d’années** : **Toumaï**, l’un des plus anciens hominidés connus. En 1974, à **Hadar**, en **Éthiopie**, on découvre le squelette de **Lucy**, une australopithèque qui vivait il y a environ **3,2 millions d’années** et marchait déjà debout. À **Olduvai**, en **Tanzanie**, les chercheurs retrouvent des restes d’**Homo habilis** et de nombreux outils de pierre. Dans la **vallée de l’Omo**, en Éthiopie, on découvre des ossements d’**Homo sapiens** parmi les plus anciens du monde, vieux d’environ deux cent mille ans.",
+            "Ces découvertes montrent que l’**origine de l’humanité est africaine**. Les premiers hommes sont ensuite sortis d’Afrique pour peupler l’Asie, l’Europe, puis les autres continents. Aujourd’hui, tous les êtres humains appartiennent à la même espèce, Homo sapiens, et ont donc des ancêtres africains communs."
+          ],
+          "tableau": {
+            "titre": "Quelques sites de la préhistoire africaine",
+            "headers": [
+              "Site",
+              "Pays",
+              "Découverte"
+            ],
+            "rows": [
+              [
+                "Djourab",
+                "Tchad",
+                "Toumaï, environ 7 millions d’années"
+              ],
+              [
+                "Hadar",
+                "Éthiopie",
+                "Lucy, environ 3,2 millions d’années"
+              ],
+              [
+                "Olduvai",
+                "Tanzanie",
+                "Homo habilis et premiers outils"
+              ],
+              [
+                "Vallée de l’Omo",
+                "Éthiopie",
+                "Homo sapiens très ancien"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les outils du Paléolithique africain",
+          "contenu": [
+            "Les archéologues classent les outils selon leur forme et leur ancienneté. L’**Oldowayen**, du nom d’Olduvai, est la plus ancienne industrie : le **galet aménagé** est un galet dont on a détaché quelques éclats pour obtenir un bord tranchant. Il a plus de **1,8 million d’années**. L’**Acheuléen** apparaît ensuite : le **biface** est un outil taillé sur ses **deux faces**, en forme d’amande, qui sert à découper la viande, à racler les peaux ou à travailler le bois.",
+            "Pour les dater, les archéologues observent les **couches de terrain** appelées **strates** : plus une couche est profonde, plus elle est ancienne, sauf bouleversement. Ils s’aident aussi de méthodes physiques comme le carbone 14 pour les restes organiques récents. Cette démarche évite d’inventer des récits : on raconte seulement ce que les traces permettent de prouver.",
+            "Les hommes du Paléolithique africain vivent par petits groupes de quelques dizaines de personnes. Ils se déplacent le long des lacs et des rivières, chassent des antilopes, des buffles ou des éléphants, et récoltent fruits, racines et miel. Il y a environ soixante-dix mille ans, des groupes d’Homo sapiens quittent l’Afrique par le nord-est et peuplent peu à peu le reste de la Terre : tous les hommes actuels descendent ainsi d’ancêtres africains."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas que Lucy est « le premier homme » ou « notre ancêtre direct ». Lucy est une australopithèque, un hominidé très ancien, qui nous renseigne sur la marche debout. Ne confonds pas non plus l’Oldowayen (galet aménagé, le plus ancien) et l’Acheuléen (biface, plus récent)."
+        }
+      ],
+      "schema_ids": [
+        "6h-03-prehistoire-afrique"
+      ]
+    },
+    {
+      "titre": "Le Néolithique africain et le Sahara vert",
+      "introduction": [
+        "Il y a dix mille ans, le Sahara n’était pas un désert de sable. Le climat était plus humide et la région offrait de l’eau et de l’herbe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Vivre dans le Sahara vert",
+          "contenu": [
+            "Entre environ $9\\,000$ et $3\\,000$ av. J.-C., le Sahara est parcouru de **rivières**, de **lacs** et de pâturages. Des populations y pratiquent la **pêche**, la **chasse** et surtout l’**élevage des bovins**, des moutons et des chèvres. Elles fabriquent de la **poterie** décorée, polissent la pierre et, plus au sud, commencent à cultiver des céréales comme le **mil** et le **sorgho**.",
+            "Ces hommes ont laissé un art remarquable. Sur les parois rocheuses du **Tassili n’Ajjer** (Algérie) et de l’**Ennedi** (Tchad), ils ont gravé et peint des scènes de chasse, des troupeaux, des danses, des pirogues, des girafes et des éléphants. Ces **peintures rupestres** sont des **sources matérielles** précieuses : elles prouvent qu’il y avait de l’eau et des animaux de savane là où il n’y a plus aujourd’hui que du sable."
+          ],
+          "tableau": {
+            "titre": "Apports du Néolithique en Afrique",
+            "headers": [
+              "Apport",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Élevage",
+                "troupeaux de bovins du Sahara vert"
+              ],
+              [
+                "Agriculture",
+                "mil et sorgho"
+              ],
+              [
+                "Poterie",
+                "vases décorés pour conserver grains et eau"
+              ],
+              [
+                "Pêche",
+                "harpons en os, pirogues"
+              ],
+              [
+                "Art",
+                "peintures et gravures rupestres du Tassili"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’assèchement du Sahara et les migrations",
+          "contenu": [
+            "À partir d’environ $5\\,000$ ans, le climat change : les pluies reculent, les rivières se tarissent, la végétation disparaît et le **désert avance**. Les populations ne peuvent plus vivre de l’élevage dans le Sahara. Elles se **déplacent** vers des régions où l’eau est restée disponible : vers la **vallée du Nil** à l’est, vers le **Sahel** et vers les bords des grands fleuves, comme le **Niger** et le **fleuve Sénégal** à l’ouest.",
+            "Ces migrations expliquent en partie le peuplement de l’**Afrique de l’Ouest**. Les terres inondées de la vallée du fleuve Sénégal, fertilisées par la crue, permettent la culture et l’élevage. Des villages s’y installent, puis des sociétés plus complexes se forment, qui connaîtront la métallurgie du fer. Cette histoire montre que les êtres humains s’adaptent aux changements du climat en se déplaçant et en inventant de nouvelles techniques.",
+            "Cet héritage est encore visible. Aujourd’hui, au Sénégal, des éleveurs peuls conduisent leurs troupeaux dans le Ferlo et le long du fleuve, et les paysans cultivent le mil dans le Sine et le Baol, comme leurs lointains ancêtres. La poterie, le tissage et l’élevage traditionnel perpétuent des savoir-faire apparus au Néolithique. Étudier la préhistoire africaine, c’est donc aussi comprendre d’où viennent les paysages et les métiers que l’on connaît autour de soi, jusque dans les marchés de Dakar."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Pourquoi des girafes dans le désert ?",
+              "enonce": "On trouve des dessins de girafes et de pirogues dans le Sahara. Comment l’expliquer ?",
+              "etapes": [
+                "Les girafes vivent dans la savane et les pirogues naviguent sur l’eau.",
+                "Ces dessins ont été faits par des hommes qui vivaient dans ces lieux quand ils étaient verts et humides."
+              ],
+              "conclusion": "Le Sahara était vert au Néolithique : il y avait de l’eau et des animaux de savane, avant l’assèchement du climat."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Un outil très ancien",
+      "enonce": "On retrouve en Afrique de l’Est un outil en pierre taillé sur ses deux faces, vieux de plus d’un million d’années. Quel est cet outil et de quelle industrie date-t-il ?",
+      "corrige_etapes": [
+        "Cet outil est un biface : une pierre taillée sur ses deux faces, en forme d’amande.",
+        "Il appartient à l’Acheuléen, une industrie du Paléolithique africain.",
+        "Le galet aménagé de l’Oldowayen est plus ancien et plus simple, car il n’a que quelques éclats."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Girafes et pirogues dans le désert",
+      "enonce": "Explique pourquoi on trouve des dessins de girafes et de pirogues dans le désert du Sahara.",
+      "corrige_etapes": [
+        "Ces dessins ont été réalisés par des hommes du Néolithique, quand le Sahara était vert, avec des rivières et des pâturages.",
+        "Les girafes vivent dans la savane et les pirogues servent à naviguer sur l’eau : ces animaux et ces objets existaient alors dans la région.",
+        "Aujourd’hui, le climat est désertique : ces peintures prouvent que le climat a changé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Apports du Néolithique",
+      "enonce": "Cite trois apports du Néolithique en Afrique.",
+      "corrige_etapes": [
+        "L’élevage de bovins, de moutons et de chèvres, qui fournit lait, viande et peaux.",
+        "L’agriculture, avec la culture de céréales comme le mil et le sorgho, qui assure des récoltes.",
+        "La poterie, qui permet de conserver les grains et l’eau, et aussi l’art rupestre qui garde la trace de la vie quotidienne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le Sahara vert",
+      "enonce": "Au Néolithique, le Sahara est encore vert : on y trouve des rivières, du bétail, des poissons et des peintures sur les rochers. 1) Cite deux activités des hommes du Sahara néolithique. 2) Quel changement transforme peu à peu la région ? 3) Pourquoi des populations partent-elles vers le Sahel et le fleuve Sénégal ?",
+      "corrige_etapes": [
+        "1) Les hommes pratiquent l’élevage et la pêche, et réalisent aussi des peintures rupestres et de la poterie.",
+        "2) Le climat devient plus sec : les rivières disparaissent et le désert avance.",
+        "3) Ils cherchent de l’eau et des terres fertiles pour leurs troupeaux et leurs cultures ; le fleuve Sénégal et sa vallée offrent de l’eau et des terres inondées chaque année."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Lire une frise de l’évolution",
+      "enonce": "Range ces découvertes de la plus ancienne à la plus récente : Lucy (environ 3,2 millions d’années), Toumaï (environ 7 millions), Homo sapiens de l’Omo (environ 200 000 ans), galets aménagés d’Olduvai (plus de 1,8 million). Explique ce que cela prouve sur l’origine de l’humanité.",
+      "corrige_etapes": [
+        "L’ordre est : Toumaï (7 millions), Lucy (3,2 millions), galets aménagés d’Olduvai (1,8 million), Homo sapiens de l’Omo (200 000 ans).",
+        "Toutes ces découvertes sont africaines et s’échelonnent sur des millions d’années.",
+        "Elles prouvent que l’humanité est née en Afrique et que l’Afrique est le berceau de l’humanité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Du Paléolithique au Néolithique africain",
+      "enonce": "Sujet : présente la préhistoire africaine. a) Pourquoi l’Afrique est-elle appelée le berceau de l’humanité ? b) Décris deux outils du Paléolithique africain. c) Décris la vie des hommes du Sahara vert. d) Explique l’assèchement du Sahara et ses conséquences pour le peuplement de l’Afrique de l’Ouest.",
+      "corrige_etapes": [
+        "a) Les plus anciens fossiles d’hominidés, comme Toumaï et Lucy, et les plus anciens outils ont été trouvés en Afrique.",
+        "b) Le galet aménagé est un galet dont on a détaché quelques éclats ; le biface est une pierre taillée sur ses deux faces.",
+        "c) Dans le Sahara vert, les hommes élèvent des troupeaux, pêchent, fabriquent de la poterie et peignent sur les rochers.",
+        "d) Le désert avance à partir de 3 000 av. J.-C. environ ; les populations migrent vers le Nil, le Sahel et les fleuves comme le fleuve Sénégal, ce qui contribue au peuplement de l’Afrique de l’Ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Toumaï a été découvert :",
+      "options": [
+        "au Tchad",
+        "au Sénégal",
+        "au Maroc",
+        "en Tanzanie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le désert du Djourab."
+    },
+    {
+      "question": "Lucy est une :",
+      "options": [
+        "australopithèque",
+        "Homo sapiens",
+        "Homo erectus",
+        "reine égyptienne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Découverte à Hadar, en Éthiopie."
+    },
+    {
+      "question": "Olduvai se trouve en :",
+      "options": [
+        "Tanzanie",
+        "Sénégal",
+        "Égypte",
+        "Algérie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Site d’Homo habilis et de premiers outils."
+    },
+    {
+      "question": "L’outil de l’Oldowayen est :",
+      "options": [
+        "le galet aménagé",
+        "le biface",
+        "la hache en fer",
+        "l’aiguille en bronze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plus ancien."
+    },
+    {
+      "question": "Le biface est taillé :",
+      "options": [
+        "sur deux faces",
+        "sur une seule face",
+        "en fer",
+        "en bois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Outil de l’Acheuléen."
+    },
+    {
+      "question": "Le Tassili n’Ajjer est célèbre pour :",
+      "options": [
+        "ses peintures rupestres",
+        "ses pyramides",
+        "ses mines d’or",
+        "ses ports"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Algérie."
+    },
+    {
+      "question": "Au Néolithique, le Sahara est :",
+      "options": [
+        "vert, avec des rivières",
+        "déjà un désert de sable",
+        "couvert de glace",
+        "sous la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jusqu’à environ 3 000 av. J.-C."
+    },
+    {
+      "question": "Les céréales cultivées au Sahel sont :",
+      "options": [
+        "le mil et le sorgho",
+        "le riz uniquement",
+        "le blé et l’avoine",
+        "le soja"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cultivées depuis des millénaires."
+    },
+    {
+      "question": "Quand le Sahara s’assèche, les populations :",
+      "options": [
+        "migrent vers le Nil, le Sahel et les fleuves",
+        "restent sans eau",
+        "disparaissent toutes",
+        "partent vers la mer sans retour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles cherchent de l’eau."
+    },
+    {
+      "question": "Les peintures rupestres sont des sources :",
+      "options": [
+        "matérielles",
+        "orales",
+        "écrites",
+        "sonores"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles prouvent la vie du Sahara vert."
+    },
+    {
+      "question": "L’Afrique est appelée le berceau de l’humanité car :",
+      "options": [
+        "les plus anciens ossements d’hominidés y ont été trouvés",
+        "c’est le plus grand continent",
+        "on y parle le plus de langues",
+        "il y fait chaud"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toumaï, Lucy, Omo…"
+    }
+  ],
+  "fiche_memo": [
+    "Afrique : berceau de l’humanité (Toumaï, Lucy, Olduvai, Omo).",
+    "Outils : galet aménagé (Oldowayen), biface (Acheuléen).",
+    "Sahara vert (9 000 à 3 000 av. J.-C.) : rivières, élevage, pêche, poterie, art rupestre.",
+    "Art rupestre : Tassili n’Ajjer, Ennedi.",
+    "Assèchement : le désert avance, les populations migrent vers le Nil, le Sahel, les fleuves.",
+    "Apports du Néolithique africain : élevage, agriculture, poterie."
+  ],
+  "lexique": [
+    {
+      "terme": "Hominidé",
+      "definition": "Famille des êtres proches de l’homme actuel."
+    },
+    {
+      "terme": "Biface",
+      "definition": "Outil de pierre taillé sur ses deux faces."
+    },
+    {
+      "terme": "Galet aménagé",
+      "definition": "Galet dont on a détaché quelques éclats pour obtenir un bord tranchant."
+    },
+    {
+      "terme": "Art rupestre",
+      "definition": "Peintures et gravures sur les rochers."
+    },
+    {
+      "terme": "Strate",
+      "definition": "Couche de terrain."
+    },
+    {
+      "terme": "Sahel",
+      "definition": "Bande de terres semi-arides au sud du Sahara."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement d’une population vers une autre région."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Liste",
+      "front": "Grandes découvertes africaines ?",
+      "back": "Toumaï, Lucy, Olduvai, vallée de l’Omo."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un biface ?",
+      "back": "Un outil de pierre taillé sur ses deux faces."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’Oldowayen ?",
+      "back": "La plus ancienne industrie de pierre, avec le galet aménagé."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi des girafes dans le Sahara ?",
+      "back": "Parce que le Sahara était vert et humide."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi migrer vers le fleuve Sénégal ?",
+      "back": "Pour trouver de l’eau et des terres fertiles."
+    },
+    {
+      "tag": "Liste",
+      "front": "Apports du Néolithique africain ?",
+      "back": "Élevage, agriculture, poterie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Les civilisations préhistoriques",
+  "resume_court": "Montrer pourquoi l’Afrique est le berceau de l’humanité (Toumaï, Lucy, Olduvai, Omo), décrire les outils du Paléolithique africain, puis présenter le Sahara vert du Néolithique, son art rupestre et les migrations qui suivent son assèchement.",
+  "schemas": [
+    {
+      "id": "6h-03-prehistoire-afrique",
+      "titre": "Schéma : la préhistoire africaine et le Sahara vert",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la préhistoire africaine : les grands sites de fossiles (Toumaï au Tchad, Lucy à Hadar en Éthiopie, Olduvai en Tanzanie, vallée de l’Omo), les outils (galet aménagé de l’Oldowayen, biface de l’Acheuléen), puis le Sahara vert du Néolithique, son assèchement et les migrations vers le Sahel et les vallées des fleuves\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Afrique, berceau de l’humanité puis Sahara vert</text>\n  <rect x=\"20\" y=\"36\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Toumaï (Tchad)</text><text x=\"100\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 7 millions</text><text x=\"100\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’années</text>\n  <rect x=\"194\" y=\"36\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"274\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Lucy (Hadar, Éthiopie)</text><text x=\"274\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 3,2 millions</text><text x=\"274\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’années</text>\n  <rect x=\"368\" y=\"36\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"448\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Olduvai (Tanzanie)</text><text x=\"448\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Homo habilis, outils</text><text x=\"448\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de 1,8 million d’ans</text>\n  <rect x=\"542\" y=\"36\" width=\"158\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"621\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vallée de l’Omo</text><text x=\"621\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Homo sapiens</text><text x=\"621\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 200 000 ans</text>\n  <rect x=\"20\" y=\"128\" width=\"330\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Oldowayen : galet aménagé</text><text x=\"185\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quelques éclats sur un galet</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">outil simple, tranchant</text>\n  <line x1=\"352\" y1=\"161\" x2=\"366\" y2=\"161\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,153 380,161 366,169\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"128\" width=\"318\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"541\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Acheuléen : biface</text><text x=\"541\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pierre taillée sur deux faces</text><text x=\"541\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">outil polyvalent, plus de 1 million d’ans</text>\n  <text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Néolithique : le Sahara change de visage</text>\n  <rect x=\"20\" y=\"234\" width=\"215\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sahara vert</text><text x=\"127\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rivières, lacs, pâturages</text><text x=\"127\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">élevage, pêche, art rupestre</text><text x=\"127\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">de 9 000 à 3 000 av. J.-C.</text>\n  <line x1=\"237\" y1=\"273\" x2=\"248\" y2=\"273\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,265 262,273 248,281\" fill=\"#0F172A\"/>\n  <rect x=\"264\" y=\"234\" width=\"190\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"359\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Assèchement</text><text x=\"359\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le climat devient aride</text><text x=\"359\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le désert avance</text>\n  <line x1=\"456\" y1=\"273\" x2=\"467\" y2=\"273\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"467,265 481,273 467,281\" fill=\"#0F172A\"/>\n  <rect x=\"483\" y=\"234\" width=\"217\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"591\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Migrations vers le sud</text><text x=\"591\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahel, Nil, Niger,</text><text x=\"591\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fleuve Sénégal</text><text x=\"591\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">eau et terres fertiles</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les plus anciens fossiles d’hominidés viennent d’Afrique : Toumaï, Lucy, Olduvai, l’Omo."
+        },
+        {
+          "num": 2,
+          "label": "Le galet aménagé précède le biface."
+        },
+        {
+          "num": 3,
+          "label": "Le Sahara vert s’assèche : les populations migrent vers le Sahel et les vallées des fleuves."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "id": "6eme-hist-04-prehistoire-senegal",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Préhistoire et protohistoire au Sénégal",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer des sites préhistoriques et protohistoriques du Sénégal.",
+    "Décrire les vestiges laissés par ces sociétés.",
+    "Déduire de ces vestiges l’organisation des sociétés anciennes.",
+    "Expliquer pourquoi et comment protéger le patrimoine archéologique."
+  ],
+  "prerequis": [
+    "Connaître les périodes de la préhistoire.",
+    "Savoir ce qu’est une source matérielle."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où se trouvent les cercles de pierres de Sine Ngayène ?",
+      "options": [
+        "au Sénégal",
+        "en Égypte",
+        "en France",
+        "au Brésil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la région du Sine-Saloum."
+    },
+    {
+      "question": "Que sont des amas coquilliers ?",
+      "options": [
+        "des tas de coquillages laissés par les hommes",
+        "des monnaies",
+        "des tombes en or",
+        "des routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils rassemblent des coquilles consommées pendant des siècles."
+    },
+    {
+      "question": "Quel métal est travaillé par les sociétés protohistoriques ?",
+      "options": [
+        "le fer",
+        "le plastique",
+        "l’aluminium",
+        "le verre"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’âge des métaux."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un territoire habité depuis la préhistoire",
+      "introduction": [
+        "Le Sénégal n’a pas commencé avec les royaumes que l’on connaît : bien avant eux, des groupes d’hommes ont vécu sur ces terres. Les archéologues en retrouvent des traces dans le sol, du littoral jusqu’à l’intérieur du pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les sites de la préhistoire",
+          "contenu": [
+            "Des outils en **pierre taillée** du Paléolithique et en **pierre polie** du Néolithique ont été découverts dans plusieurs régions. Dans la **presqu’île du Cap-Vert**, à **Dakar**, les sites de **Fann**, de **Bel-Air** et de la **pointe des Almadies** ont livré des galets taillés, des haches et des éclats. À **Tiémassas**, près de **Mbour**, des ateliers néolithiques montrent que les hommes polissaient des haches et fabriquaient des outils. Dans la **vallée de la Falémé**, à l’est, on a retrouvé des outils très anciens qui prouvent que les groupes de chasseurs-cueilleurs fréquentaient ces rivières.",
+            "Ces outils nous apprennent que les hommes du Sénégal préhistorique vivaient près de l’**eau** et des **ressources** : ils chassaient, pêchaient, ramassaient des fruits et fabriquaient eux-mêmes leurs outils. Avec le Néolithique, ils commencent à polir la pierre, à fabriquer de la poterie et à cultiver des céréales comme le mil. Le Sénégal fait ainsi partie du grand mouvement de peuplement de l’Afrique de l’Ouest."
+          ],
+          "tableau": {
+            "titre": "Sites préhistoriques du Sénégal",
+            "headers": [
+              "Site",
+              "Région",
+              "Vestiges"
+            ],
+            "rows": [
+              [
+                "Fann, Bel-Air, Almadies",
+                "presqu’île du Cap-Vert (Dakar)",
+                "outils de pierre taillée et polie"
+              ],
+              [
+                "Tiémassas",
+                "près de Mbour",
+                "ateliers néolithiques, haches polies"
+              ],
+              [
+                "Vallée de la Falémé",
+                "est du pays",
+                "outils anciens près de la rivière"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les amas coquilliers du Saloum",
+          "contenu": [
+            "Dans le **delta du Saloum**, sur la côte, des **amas coquilliers** forment de véritables collines de coquilles d’huîtres et de coques. Ce sont des tas de **déchets de repas** laissés par les populations qui récoltaient des coquillages et pêchaient pendant des siècles. Les archéologues y retrouvent aussi des **poteries**, des **perles**, des **os** et parfois des **tombes**. À **Joal-Fadiouth**, on peut encore voir une île faite de coquillages, où des habitants ont construit leurs maisons.",
+            "Ces amas sont de précieuses **sources matérielles** : en comptant les couches de coquilles, on suit l’évolution de l’alimentation et des techniques, de la pêche aux poteries. Le delta du Saloum est inscrit au **patrimoine mondial de l’UNESCO**."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-04-senegal"
+      ]
+    },
+    {
+      "titre": "La protohistoire : fer, mégalithes et tumulus",
+      "introduction": [
+        "Au Sénégal, la **protohistoire** correspond à une époque où l’écriture locale n’existe pas encore, mais où les sociétés maîtrisent la **métallurgie du fer** et construisent de grands monuments funéraires."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les cercles de pierres de Sénégambie",
+          "contenu": [
+            "Dans la région du **Sine-Saloum**, des **cercles de pierres** de **latérite** forment l’un des plus grands ensembles mégalithiques d’Afrique. Les sites de **Sine Ngayène** et de **Wanar**, au Sénégal, et ceux de Wassu et de Kerbatch, en Gambie, ont été classés au **patrimoine mondial de l’UNESCO** sous le nom de **cercles mégalithiques de Sénégambie**. Chaque cercle est composé de pierres dressées, les **monolithes**, hautes de deux mètres ou plus, taillées dans la latérite et disposées en rond autour de **tombes**.",
+            "Les archéologues pensent que ces monuments ont été érigés il y a plus de mille ans, par des sociétés qui enterraient leurs morts importants avec des objets, des perles, des bijoux ou des armes. Pour tailler, transporter et dresser des pierres aussi lourdes, il faut une **main-d’œuvre nombreuse**, des chefs pour la commander et des artisans spécialisés."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Tumulus, fer et sociétés hiérarchisées",
+          "contenu": [
+            "Les **tumulus** sont de grandes buttes de terre qui recouvrent des tombes. Près de **Saint-Louis**, le site de **Rao** a livré des objets de métal et des bijoux, ce qui montre que les défunts de haut rang étaient enterrés avec leurs richesses. Les poteries décorées, les perles et les outils en **fer** trouvés dans les tombes prouvent l’existence d’**artisans** : forgerons, potiers, bijoutiers. Le travail du fer est attesté dans plusieurs régions du Sénégal, notamment à l’est, où le minerai est abondant.",
+            "Ces vestiges nous disent que ces sociétés étaient déjà **organisées et hiérarchisées** : des chefs commandaient, des artisans fabriquaient, des paysans nourrissaient la communauté, et des **rites funéraires** précis honoraient les morts. Elles croyaient à une vie après la mort, puisqu’elles déposaient des objets dans les tombes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas que ces monuments sont « sans explication » ou construits par des géants. Ils sont l’œuvre de sociétés africaines organisées. Et ne confonds pas un amas coquillier (un tas de déchets de repas) avec un monument : il ne sert pas de tombe mais renseigne sur l’alimentation.",
+          "tableau": {
+            "titre": "Ce que révèlent les vestiges protohistoriques",
+            "headers": [
+              "Vestige",
+              "Ce qu’il prouve"
+            ],
+            "rows": [
+              [
+                "Cercles de pierres",
+                "chefs, main-d’œuvre nombreuse, rites funéraires"
+              ],
+              [
+                "Objets en fer",
+                "métallurgie et artisans spécialisés"
+              ],
+              [
+                "Perles et bijoux",
+                "goût pour la parure, échanges de matières"
+              ],
+              [
+                "Poteries décorées",
+                "artisanat et art"
+              ],
+              [
+                "Tumulus",
+                "tombes de personnages importants"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Protéger le patrimoine archéologique",
+      "introduction": [
+        "Un site archéologique est comme un livre dont on ne peut lire les pages qu’une seule fois : quand les couches sont détruites, l’information est perdue pour toujours."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les menaces et les moyens de protection",
+          "contenu": [
+            "Les sites sont menacés par le **pillage** des tombes à la recherche de bijoux, par l’exploitation des **carrières** et l’extension des **champs** et des villes, par l’**érosion** et parfois par le simple oubli. Un objet sorti de son contexte perd presque toute sa valeur historique, car on ne sait plus où ni avec quoi il a été trouvé.",
+            "Pour protéger le patrimoine, l’État et l’**UNESCO** classent les sites les plus remarquables, des **gardiens** les surveillent, des **musées** comme le Musée des Civilisations noires à Dakar conservent les objets, et les écoles apprennent aux élèves à respecter les vestiges. Chaque citoyen peut agir : ne rien ramasser sur un site, signaler toute découverte aux autorités, et expliquer à sa famille pourquoi ces pierres sont précieuses."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Dater un monument",
+              "enonce": "Un monument a été érigé il y a $1\\,200$ ans. En quelle année environ a-t-il été construit ?",
+              "etapes": [
+                "On soustrait la durée de l’année actuelle : $2026 - 1\\,200 = 826$."
+              ],
+              "conclusion": "Il a été construit vers l’an $826$, au IXe siècle après J.-C."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Cite trois sites",
+      "enonce": "Cite trois sites préhistoriques ou protohistoriques du Sénégal et la région où ils se trouvent.",
+      "corrige_etapes": [
+        "Fann, Bel-Air et les Almadies se trouvent dans la presqu’île du Cap-Vert, à Dakar, et ont livré des outils de pierre.",
+        "Tiémassas, près de Mbour, est un site néolithique d’ateliers de pierre polie ; Sine Ngayène et Wanar, dans le Sine-Saloum, sont des sites de cercles de pierres.",
+        "On peut aussi citer les amas coquilliers du delta du Saloum et la vallée de la Falémé, à l’est."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Une société organisée",
+      "enonce": "Pourquoi les cercles mégalithiques de Sine Ngayène montrent-ils une société bien organisée ?",
+      "corrige_etapes": [
+        "Pour tailler, transporter et dresser des monolithes de latérite très lourds, il faut une main-d’œuvre nombreuse et coordonnée.",
+        "Il faut aussi des chefs pour commander et des artisans habiles pour tailler la pierre.",
+        "Les tombes montrent enfin que la société avait des rites funéraires précis et des personnages importants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Protéger les sites",
+      "enonce": "Pourquoi faut-il protéger les sites archéologiques comme les amas coquilliers et les mégalithes ?",
+      "corrige_etapes": [
+        "Ils sont des sources uniques pour connaître la vie de nos ancêtres avant l’écriture : s’ils sont détruits, l’information disparaît.",
+        "Le pillage et les travaux détruisent les couches du sol, qui ne se reconstituent pas.",
+        "Ces sites font partie du patrimoine du Sénégal et de l’humanité, que l’on doit transmettre aux générations futures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Dater et interpréter un monument",
+      "enonce": "Un cercle de pierres a été dressé il y a environ $1\\,200$ ans. 1) En quelle année environ a-t-il été construit ? 2) À quel siècle appartient cette date ? 3) Que peut-on déduire de la présence de perles et d’objets en fer dans la tombe ?",
+      "corrige_etapes": [
+        "1) $2026 - 1\\,200 = 826$ : le monument date de l’an 826 environ.",
+        "2) $8 + 1 = 9$ : l’an 826 appartient au IXe siècle.",
+        "3) Les perles et les objets en fer montrent la présence d’artisans spécialisés et de personnages importants enterrés avec leurs biens, donc d’une société hiérarchisée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les amas coquilliers du Saloum",
+      "enonce": "Des archéologues fouillent un amas coquillier du delta du Saloum. Ils trouvent des coquilles d’huîtres, des arêtes de poissons, des fragments de poterie et quelques perles. 1) Quelle activité des hommes montrent les coquilles et les arêtes ? 2) Que prouvent les poteries et les perles ? 3) Pourquoi une fouille doit-elle être faite par des spécialistes ?",
+      "corrige_etapes": [
+        "1) Les coquilles et les arêtes montrent que les hommes pratiquaient la pêche et la récolte de coquillages pour se nourrir.",
+        "2) Les poteries et les perles prouvent l’existence d’un artisanat et d’objets de parure, donc d’une société déjà bien installée.",
+        "3) Une fouille détruit les couches du sol : seuls des spécialistes savent noter la position de chaque objet et les conserver sans les abîmer."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La préhistoire du Sénégal",
+      "enonce": "Sujet : présente la préhistoire et la protohistoire du Sénégal. a) Cite deux sites préhistoriques et dis ce qu’on y a trouvé. b) Décris les cercles de pierres de Sénégambie. c) Que révèlent ces vestiges sur les sociétés anciennes ? d) Propose deux mesures pour protéger ce patrimoine.",
+      "corrige_etapes": [
+        "a) À Fann et Bel-Air, dans la presqu’île du Cap-Vert, on a trouvé des outils de pierre taillée ; à Tiémassas, près de Mbour, des ateliers de haches en pierre polie.",
+        "b) Ce sont des cercles de monolithes de latérite, hauts de deux mètres ou plus, dressés autour de tombes à Sine Ngayène et Wanar, classés par l’UNESCO.",
+        "c) Ils révèlent des sociétés hiérarchisées, avec des chefs, des artisans (fer, poterie, perles) et des rites funéraires.",
+        "d) Classer et surveiller les sites, interdire le pillage, conserver les objets dans les musées et sensibiliser les élèves."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Fann et Bel-Air se trouvent :",
+      "options": [
+        "dans la presqu’île du Cap-Vert",
+        "à Ziguinchor",
+        "à Kédougou",
+        "à Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Dakar."
+    },
+    {
+      "question": "Tiémassas est près de :",
+      "options": [
+        "Mbour",
+        "Saint-Louis",
+        "Kolda",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Site néolithique."
+    },
+    {
+      "question": "Les amas coquilliers sont :",
+      "options": [
+        "des tas de coquilles laissés par les hommes",
+        "des palais",
+        "des routes",
+        "des mines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le delta du Saloum."
+    },
+    {
+      "question": "Les cercles mégalithiques de Sénégambie sont classés par :",
+      "options": [
+        "l’UNESCO",
+        "la FIFA",
+        "l’ONU seule pour le football",
+        "aucune organisation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Patrimoine mondial."
+    },
+    {
+      "question": "Les pierres des cercles sont en :",
+      "options": [
+        "latérite",
+        "marbre",
+        "verre",
+        "bois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pierre rougeâtre du pays."
+    },
+    {
+      "question": "Sine Ngayène et Wanar sont des sites de :",
+      "options": [
+        "cercles de pierres",
+        "ports",
+        "mines de sel",
+        "forêts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Sine-Saloum."
+    },
+    {
+      "question": "Les tumulus sont :",
+      "options": [
+        "des buttes de terre qui couvrent des tombes",
+        "des puits",
+        "des maisons",
+        "des routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme à Rao."
+    },
+    {
+      "question": "Les objets en fer prouvent :",
+      "options": [
+        "la métallurgie et des artisans",
+        "l’absence de société",
+        "la chasse seule",
+        "l’écriture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Protohistoire."
+    },
+    {
+      "question": "Le pillage d’un site :",
+      "options": [
+        "détruit des informations irremplaçables",
+        "aide les archéologues",
+        "protège les objets",
+        "est autorisé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut protéger le patrimoine."
+    },
+    {
+      "question": "Un monument érigé il y a 1 200 ans date de :",
+      "options": [
+        "l’an 826 environ",
+        "l’an 1 200",
+        "l’an 3 226",
+        "l’an 2026"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2026 - 1\\,200 = 826$."
+    },
+    {
+      "question": "La Falémé est :",
+      "options": [
+        "une vallée à l’est du Sénégal",
+        "une île de l’océan",
+        "une montagne",
+        "un lac salé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a livré des outils anciens."
+    }
+  ],
+  "fiche_memo": [
+    "Préhistoire au Sénégal : Fann, Bel-Air, Almadies (Cap-Vert), Tiémassas, vallée de la Falémé.",
+    "Protohistoire : amas coquilliers du Saloum, cercles mégalithiques de Sine Ngayène et de Wanar, tumulus de Rao.",
+    "Les vestiges prouvent des sociétés organisées : chefs, artisans, rites funéraires.",
+    "Les cercles de pierres de Sénégambie sont inscrits au patrimoine mondial de l’UNESCO.",
+    "Menaces : pillage, carrières, érosion, oubli.",
+    "Protéger : classer, surveiller, conserver au musée, sensibiliser."
+  ],
+  "lexique": [
+    {
+      "terme": "Mégalithe",
+      "definition": "Grande pierre dressée par l’homme."
+    },
+    {
+      "terme": "Latérite",
+      "definition": "Roche rougeâtre très répandue en Afrique tropicale."
+    },
+    {
+      "terme": "Amas coquillier",
+      "definition": "Tas de coquilles laissé par des populations."
+    },
+    {
+      "terme": "Tumulus",
+      "definition": "Butte de terre recouvrant une tombe."
+    },
+    {
+      "terme": "Patrimoine",
+      "definition": "Biens culturels hérités des ancêtres."
+    },
+    {
+      "terme": "Pillage",
+      "definition": "Vol d’objets sur un site archéologique."
+    },
+    {
+      "terme": "UNESCO",
+      "definition": "Organisation de l’ONU qui protège le patrimoine mondial."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Liste",
+      "front": "Sites préhistoriques du Sénégal ?",
+      "back": "Fann, Bel-Air, Tiémassas, Falémé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un amas coquillier ?",
+      "back": "Un tas de coquilles laissé par des pêcheurs."
+    },
+    {
+      "tag": "Liste",
+      "front": "Sites de cercles de pierres ?",
+      "back": "Sine Ngayène et Wanar."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que prouvent des cercles de pierres ?",
+      "back": "Une société organisée avec chefs et rites funéraires."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi protéger un site ?",
+      "back": "Pour ne pas perdre des sources uniques du passé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un tumulus ?",
+      "back": "Une butte de terre qui recouvre une tombe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Les civilisations préhistoriques",
+  "resume_court": "Situer les principaux sites préhistoriques et protohistoriques du Sénégal (Cap-Vert, Tiémassas, Falémé, amas coquilliers du Saloum, mégalithes de Sine Ngayène et de Wanar), interpréter ce que révèlent leurs vestiges et expliquer pourquoi il faut protéger ce patrimoine.",
+  "schemas": [
+    {
+      "id": "6h-04-senegal",
+      "titre": "Schéma : sites préhistoriques et protohistoriques du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de localisation des principaux sites préhistoriques et protohistoriques du Sénégal : Rao près de Saint-Louis, presqu’île du Cap-Vert à Dakar, Tiémassas près de Mbour, amas coquilliers du delta du Saloum, cercles de pierres de Sine Ngayène et de Wanar, vallée de la Falémé à l’est ; schéma non à l’échelle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sénégal depuis la préhistoire : sites principaux</text>\n  <rect x=\"20\" y=\"38\" width=\"420\" height=\"290\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"230\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Schéma non à l’échelle (ouest à gauche, est à droite)</text>\n  <path d=\"M20 330 L440 330\" stroke=\"#3B82F6\" stroke-width=\"0\"/>\n  <circle cx=\"90\" cy=\"88\" r=\"8\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rao (tumulus)</text>\n  <circle cx=\"58\" cy=\"150\" r=\"8\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"118\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cap-Vert, Dakar</text>\n  <circle cx=\"82\" cy=\"182\" r=\"8\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"142\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tiémassas</text>\n  <circle cx=\"96\" cy=\"226\" r=\"8\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"160\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Delta du Saloum</text>\n  <circle cx=\"230\" cy=\"216\" r=\"8\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"305\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine Ngayène, Wanar</text>\n  <circle cx=\"388\" cy=\"196\" r=\"8\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"388\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Falémé</text>\n  <text x=\"230\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">rouge : Paléolithique et Néolithique ; vert : protohistoire</text>\n  <rect x=\"460\" y=\"40\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"580\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Préhistoire au Sénégal</text><text x=\"580\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">outils de pierre taillée</text><text x=\"580\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et polie</text>\n  <rect x=\"460\" y=\"122\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"580\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Protohistoire</text><text x=\"580\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer, perles, poteries,</text><text x=\"580\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mégalithes, tumulus</text>\n  <rect x=\"460\" y=\"204\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"580\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ce que disent les vestiges</text><text x=\"580\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sociétés organisées,</text><text x=\"580\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">artisans, rites funéraires</text>\n  <rect x=\"460\" y=\"286\" width=\"240\" height=\"42\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"580\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Patrimoine mondial de l’UNESCO</text><text x=\"580\" y=\"319\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à protéger du pillage</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les sites de la préhistoire se trouvent au Cap-Vert, à Tiémassas et dans la vallée de la Falémé."
+        },
+        {
+          "num": 2,
+          "label": "La protohistoire laisse des amas coquilliers, des cercles de pierres et des tumulus."
+        },
+        {
+          "num": 3,
+          "label": "Ces vestiges révèlent des sociétés organisées, à protéger du pillage."
+        }
+      ]
+    }
+  ]
+}

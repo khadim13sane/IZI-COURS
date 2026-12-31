@@ -1,0 +1,482 @@
+{
+  "id": "6eme-hist-06-egypte-pharaonique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 6,
+  "titre_chapitre": "L’Égypte pharaonique : le pays, les hommes, les grandes périodes",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi l’Égypte est appelée « don du Nil ».",
+    "Situer la Haute-Égypte et la Basse-Égypte sur le cours du fleuve.",
+    "Distinguer l’Ancien, le Moyen et le Nouvel Empire.",
+    "Placer les grands repères sur une frise chronologique."
+  ],
+  "prerequis": [
+    "Savoir lire une frise chronologique.",
+    "Connaître la notion de civilisation fluviale."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui a écrit que l’Égypte est « un don du Nil » ?",
+      "options": [
+        "Hérodote",
+        "Lucy",
+        "Narmer",
+        "Alexandre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hérodote est un historien grec du Ve siècle avant J.-C."
+    },
+    {
+      "question": "Où se trouve la Basse-Égypte ?",
+      "options": [
+        "dans le delta, au nord",
+        "à la source du fleuve, au sud",
+        "dans le désert",
+        "sur la mer Rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Nil coule du sud vers le nord : la Basse-Égypte est en aval."
+    },
+    {
+      "question": "Comment s’appelle le souverain égyptien ?",
+      "options": [
+        "le pharaon",
+        "le consul",
+        "le sultan",
+        "le griot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pharaon signifie « grande maison »."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un pays né du fleuve",
+      "introduction": [
+        "L’Égypte est un pays presque entièrement désertique. Pourtant, il y a plus de cinq mille ans, une des plus grandes civilisations de l’Antiquité s’y est développée. Cette réussite s’explique par un seul élément : le **Nil**, long de plus de 6 000 km, qui traverse le désert du sud au nord avant de se jeter dans la mer Méditerranée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le Nil, « don du Nil »",
+          "contenu": [
+            "Au Ve siècle avant J.-C., l’historien grec **Hérodote** visite l’Égypte et écrit que le pays est un « **don du Nil** ». Il a raison : sans le fleuve, il n’y aurait que du sable. Chaque année, de juillet à octobre, le Nil **déborde** : c’est la **crue**. En se retirant, l’eau laisse sur les champs une couche de **limon**, une boue noire très fertile. Les Égyptiens appelaient leur pays **Kemet**, « la terre noire », par opposition au désert rouge, **Deshret**.",
+            "Les paysans organisent leur année en **trois saisons** : l’**inondation** (Akhet), les **semailles** et la croissance (Peret), puis la **récolte** (Chemou). Pour mieux profiter de l’eau, ils creusent des **canaux**, construisent des **digues** et utilisent le **chadouf**, un levier muni d’un seau qui permet de puiser l’eau du fleuve. Ils cultivent le blé, l’orge, le lin et le papyrus, et font un surplus de **récoltes** qu’on stocke dans des greniers.",
+            "Cette organisation ressemble à celle de la vallée du fleuve Sénégal. Près de Podor, de Matam ou de Saint-Louis, les paysans pratiquent la culture de **décrue**, appelée **walo** : ils sèment le sorgho, le maïs ou le niébé sur les terres que la crue du fleuve vient de quitter. Comme en Égypte, un fleuve qui déborde et un limon fertile permettent de nourrir beaucoup de gens."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas l’amont et l’aval. Le Nil coule du sud vers le nord ; la Haute-Égypte, située en amont, est donc au sud, et la Basse-Égypte, en aval, est au nord. Retiens aussi que le mot « pharaon » désigne le roi, pas le pays.",
+          "tableau": {
+            "titre": "Les trois saisons égyptiennes",
+            "headers": [
+              "Saison",
+              "Période",
+              "Ce que font les paysans"
+            ],
+            "rows": [
+              [
+                "Akhet (inondation)",
+                "juillet à octobre",
+                "le Nil déborde et dépose le limon ; les champs sont sous l’eau"
+              ],
+              [
+                "Peret (semailles)",
+                "novembre à février",
+                "on sème le blé et l’orge sur les terres fertilisées"
+              ],
+              [
+                "Chemou (récolte)",
+                "mars à juin",
+                "on moissonne, on bat le grain et on remplit les greniers"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Haute-Égypte, Basse-Égypte et unification",
+          "contenu": [
+            "Le pays comprend deux régions. La **Haute-Égypte** est la longue vallée étroite du sud, entre deux déserts. La **Basse-Égypte** est le **delta**, large éventail de bras du fleuve au nord, près de la Méditerranée. Longtemps, ces deux royaumes sont séparés et rivaux.",
+            "Vers **3100 avant J.-C.**, un roi du sud, **Narmer** (appelé aussi **Ménès**), réunit les deux royaumes et fonde le premier État égyptien. Le roi porte alors une double couronne, symbole des deux pays. Cette unification est un repère essentiel : de 3100 à aujourd’hui, il s’est écoulé environ $2026 + 3100 = 5\\,126$ ans."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-06-egypte"
+      ]
+    },
+    {
+      "titre": "Les grandes périodes de l’histoire pharaonique",
+      "introduction": [
+        "L’histoire de l’Égypte ancienne dure près de trois mille ans. Les historiens la divisent en **périodes**, séparées par des moments de troubles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ancien, Moyen et Nouvel Empire",
+          "contenu": [
+            "L’**Ancien Empire** (vers 2700-2200 avant J.-C.) est l’âge des **pyramides**. Les pharaons, considérés comme des dieux vivants, font bâtir des tombeaux gigantesques, dont les pyramides de **Gizeh**, construites pour Khéops, Khéphren et Mykérinos. Des milliers d’ouvriers y travaillent, encadrés par des **scribes** et des architectes.",
+            "La société égyptienne forme une **pyramide sociale**. Au sommet se trouve le pharaon, aidé par le **vizir** et les prêtres. Viennent ensuite les scribes, les artisans et les commerçants, puis, en très grand nombre, les **paysans**, qui cultivent la terre et participent aux grands travaux pendant la crue, quand les champs sont inondés. Les esclaves, souvent des prisonniers de guerre, occupent le bas de l’échelle. Cette organisation permet à l’État de prélever des **impôts** en grains et de remplir les greniers royaux.",
+            "Après une période de désordre, le **Moyen Empire** (vers 2050-1700 avant J.-C.) rétablit l’unité : on creuse des canaux, on étend les terres cultivées et le commerce se développe. Puis l’Égypte est envahie par les **Hyksôs**, venus d’Asie. Le **Nouvel Empire** (vers 1550-1070 avant J.-C.) chasse les envahisseurs et fonde un grand empire. Les pharaons **Hatchepsout**, **Thoutmosis III** et **Ramsès II** mènent des expéditions, font construire des temples comme Karnak et Abou Simbel et enrichissent le pays."
+          ],
+          "tableau": {
+            "titre": "Les grandes périodes",
+            "headers": [
+              "Période",
+              "Dates approximatives",
+              "Repères"
+            ],
+            "rows": [
+              [
+                "Unification",
+                "vers 3100 av. J.-C.",
+                "Narmer réunit Haute et Basse-Égypte"
+              ],
+              [
+                "Ancien Empire",
+                "2700 – 2200 av. J.-C.",
+                "pyramides de Gizeh"
+              ],
+              [
+                "Moyen Empire",
+                "2050 – 1700 av. J.-C.",
+                "canaux, commerce, invasion des Hyksôs"
+              ],
+              [
+                "Nouvel Empire",
+                "1550 – 1070 av. J.-C.",
+                "Hatchepsout, Thoutmosis III, Ramsès II"
+              ],
+              [
+                "Fin de l’indépendance",
+                "332 – 30 av. J.-C.",
+                "Alexandre, puis Cléopâtre et Rome"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "La fin de l’Égypte pharaonique",
+          "contenu": [
+            "Après le Nouvel Empire, l’Égypte s’affaiblit, subit des invasions (Libyens, Nubiens, Assyriens, Perses) et perd son indépendance. En **332 avant J.-C.**, le roi macédonien **Alexandre le Grand** la conquiert. Après sa mort, ses généraux, les **Ptolémées**, gouvernent le pays depuis Alexandrie, ville célèbre pour sa grande bibliothèque et son phare. La dernière reine, **Cléopâtre VII**, est vaincue par Rome. En **30 avant J.-C.**, l’Égypte devient une province romaine.",
+            "Même après la fin des pharaons, la civilisation égyptienne a laissé un héritage immense : l’écriture hiéroglyphique, l’architecture monumentale, la médecine, l’astronomie et un calendrier de 365 jours qui inspire encore le nôtre. Les historiens africains, comme le Sénégalais **Cheikh Anta Diop**, ont montré que l’Égypte ancienne est une civilisation africaine, et son œuvre est enseignée à l’université de Dakar qui porte son nom."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’une période",
+              "enonce": "Combien d’années dure l’Ancien Empire, de 2700 à 2200 avant J.-C. ?",
+              "etapes": [
+                "Pour les dates avant J.-C., on soustrait la plus petite à la plus grande : $2700 - 2200$.",
+                "Le calcul donne $500$ ans."
+              ],
+              "conclusion": "L’Ancien Empire dure environ 500 ans."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le don du Nil",
+      "enonce": "Explique en trois phrases pourquoi Hérodote affirme que l’Égypte est un « don du Nil ».",
+      "corrige_etapes": [
+        "L’Égypte est un pays de désert où il pleut très peu, donc sans le Nil il n’y aurait pas d’agriculture.",
+        "Chaque année, la crue dépose du limon fertile sur les champs, ce qui permet de cultiver du blé, de l’orge et du lin.",
+        "Le fleuve fournit aussi l’eau, le poisson, le papyrus et une voie de circulation : tout le pays vit grâce à lui."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Haute et Basse-Égypte",
+      "enonce": "Où se trouvent la Haute-Égypte et la Basse-Égypte ? Pourquoi la Haute-Égypte est-elle au sud ?",
+      "corrige_etapes": [
+        "La Haute-Égypte est la vallée étroite du sud ; la Basse-Égypte est le delta du nord, près de la Méditerranée.",
+        "Le Nil coule du sud vers le nord : la Haute-Égypte est en amont, près de la source, et la Basse-Égypte est en aval.",
+        "Le nom ne dépend donc pas de la carte, mais de l’altitude et du sens du courant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durées",
+      "enonce": "a) Combien d’années séparent 3100 avant J.-C. de l’an 2026 ? b) Combien de temps dure le Nouvel Empire (1550 à 1070 avant J.-C.) ?",
+      "corrige_etapes": [
+        "a) On additionne, car on traverse l’an 1 : $3100 + 2026 = 5\\,126$ ans.",
+        "b) On soustrait : $1550 - 1070 = 480$ ans.",
+        "On n’additionne que lorsque les deux dates sont de part et d’autre de la naissance de Jésus-Christ."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Walo et crue du Nil",
+      "enonce": "Compare l’agriculture de crue en Égypte et la culture de décrue (walo) dans la vallée du fleuve Sénégal : donne deux ressemblances et une différence.",
+      "corrige_etapes": [
+        "Première ressemblance : dans les deux cas, un fleuve déborde chaque année et dépose un limon fertile.",
+        "Deuxième ressemblance : les paysans sèment après la crue, sur les terres que l’eau vient de quitter, par exemple du sorgho à Podor.",
+        "Une différence : les Égyptiens ont bâti un État très centralisé avec des canaux et des greniers royaux, alors que la culture de walo reposait sur des villages et des familles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Classer les événements",
+      "enonce": "Range ces événements du plus ancien au plus récent : conquête d’Alexandre ; règne de Ramsès II ; unification par Narmer ; construction des pyramides de Gizeh ; Égypte province romaine.",
+      "corrige_etapes": [
+        "Unification par Narmer, vers 3100 avant J.-C.",
+        "Pyramides de Gizeh (Ancien Empire, vers 2600), puis règne de Ramsès II (Nouvel Empire, vers 1250).",
+        "Conquête d’Alexandre en 332 avant J.-C., puis Égypte province romaine en 30 avant J.-C."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’Égypte, une civilisation africaine",
+      "enonce": "Sujet : a) Pourquoi appelle-t-on l’Égypte un « don du Nil » ? b) Cite les trois grandes périodes de l’histoire pharaonique avec leurs dates. c) Quel événement marque la fin de l’indépendance en 332 avant J.-C. ? d) Pourquoi dit-on que l’Égypte est une civilisation africaine ?",
+      "corrige_etapes": [
+        "a) Le Nil apporte l’eau et le limon qui rendent possible l’agriculture dans un pays de désert.",
+        "b) Ancien Empire (2700-2200), Moyen Empire (2050-1700), Nouvel Empire (1550-1070 avant J.-C.).",
+        "c) En 332 avant J.-C., Alexandre le Grand conquiert l’Égypte.",
+        "d) L’Égypte se trouve en Afrique, sur le Nil, et ses habitants sont africains ; Cheikh Anta Diop a montré que sa civilisation appartient à l’histoire de l’Afrique noire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le Nil coule :",
+      "options": [
+        "du sud vers le nord",
+        "du nord vers le sud",
+        "de l’est vers l’ouest",
+        "en cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se jette dans la Méditerranée."
+    },
+    {
+      "question": "Le limon est :",
+      "options": [
+        "une boue fertile déposée par la crue",
+        "du sable du désert",
+        "une pierre",
+        "un outil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fertilise les champs."
+    },
+    {
+      "question": "Le roi d’Égypte s’appelle :",
+      "options": [
+        "le pharaon",
+        "le consul",
+        "l’empereur",
+        "le sultan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pharaon signifie « grande maison »."
+    },
+    {
+      "question": "Narmer unifie l’Égypte vers :",
+      "options": [
+        "3100 avant J.-C.",
+        "476",
+        "1960",
+        "1000 après J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Date de l’unification."
+    },
+    {
+      "question": "Les pyramides de Gizeh datent :",
+      "options": [
+        "de l’Ancien Empire",
+        "du Nouvel Empire",
+        "de l’époque romaine",
+        "du Moyen Âge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 2600 avant J.-C."
+    },
+    {
+      "question": "Un scribe est :",
+      "options": [
+        "un homme qui sait lire et écrire",
+        "un soldat",
+        "un paysan",
+        "un prêtre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il tient les comptes de l’État."
+    },
+    {
+      "question": "Ramsès II appartient :",
+      "options": [
+        "au Nouvel Empire",
+        "à l’Ancien Empire",
+        "à l’époque romaine",
+        "à la préhistoire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il règne vers 1250 avant J.-C."
+    },
+    {
+      "question": "La Basse-Égypte se situe :",
+      "options": [
+        "dans le delta",
+        "à la source du Nil",
+        "en Nubie",
+        "sur la mer Rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au nord, en aval."
+    },
+    {
+      "question": "Qui conquiert l’Égypte en 332 avant J.-C. ?",
+      "options": [
+        "Alexandre le Grand",
+        "Jules César",
+        "Hérodote",
+        "Hannibal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Roi de Macédoine."
+    },
+    {
+      "question": "L’Égypte devient romaine en :",
+      "options": [
+        "30 avant J.-C.",
+        "332 avant J.-C.",
+        "476",
+        "2000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Après la défaite de Cléopâtre."
+    },
+    {
+      "question": "La culture de décrue dans la vallée du fleuve Sénégal s’appelle :",
+      "options": [
+        "le walo",
+        "le chadouf",
+        "le limon",
+        "l’Akhet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle suit le retrait de la crue."
+    }
+  ],
+  "fiche_memo": [
+    "L’Égypte est un « don du Nil » : crue, limon, trois saisons.",
+    "Haute-Égypte au sud (amont), Basse-Égypte au nord (delta).",
+    "Narmer unifie le pays vers 3100 avant J.-C.",
+    "Ancien Empire : pyramides ; Moyen Empire : unité retrouvée ; Nouvel Empire : grandes conquêtes.",
+    "332 avant J.-C. : Alexandre ; 30 avant J.-C. : Rome.",
+    "Le fleuve Sénégal offre un parallèle : crue et culture de walo."
+  ],
+  "lexique": [
+    {
+      "terme": "Crue",
+      "definition": "Montée annuelle des eaux d’un fleuve."
+    },
+    {
+      "terme": "Limon",
+      "definition": "Boue fertile déposée par la crue."
+    },
+    {
+      "terme": "Pharaon",
+      "definition": "Roi d’Égypte, considéré comme un dieu vivant."
+    },
+    {
+      "terme": "Delta",
+      "definition": "Zone où un fleuve se divise en plusieurs bras avant la mer."
+    },
+    {
+      "terme": "Chadouf",
+      "definition": "Levier muni d’un seau pour puiser l’eau."
+    },
+    {
+      "terme": "Scribe",
+      "definition": "Homme qui sait écrire et tient les comptes."
+    },
+    {
+      "terme": "Pyramide",
+      "definition": "Tombeau monumental d’un pharaon."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie « don du Nil » ?",
+      "back": "Sans le Nil, l’Égypte serait un désert."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Narmer unifie-t-il l’Égypte ?",
+      "back": "Vers 3100 avant J.-C."
+    },
+    {
+      "tag": "Liste",
+      "front": "Les trois saisons égyptiennes ?",
+      "back": "Akhet, Peret, Chemou."
+    },
+    {
+      "tag": "Liste",
+      "front": "Les trois grands empires ?",
+      "back": "Ancien, Moyen et Nouvel Empire."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Alexandre conquiert-il l’Égypte ?",
+      "back": "En 332 avant J.-C."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le walo ?",
+      "back": "La culture de décrue du fleuve Sénégal."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les civilisations antiques africaines",
+  "resume_court": "Découvrir l’Égypte antique, « don du Nil » : le fleuve et ses crues, la Haute et la Basse-Égypte, l’unification vers 3100 avant J.-C. et les grandes périodes de l’histoire pharaonique, de l’Ancien Empire à la conquête romaine.",
+  "schemas": [
+    {
+      "id": "6h-06-egypte",
+      "titre": "Frise de l’Égypte pharaonique et cycle du Nil",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise chronologique de l’Égypte pharaonique : unification vers 3100 avant J.-C., Ancien Empire (pyramides), Moyen Empire, Nouvel Empire, conquête d’Alexandre en 332 et Rome en 30 avant J.-C. ; en dessous, le cycle du Nil : inondation, semailles, récolte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Égypte pharaonique : trois grands empires</text>\n  <line x1=\"30\" y1=\"110\" x2=\"690\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"60\" y=\"50\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ancien Empire</text><text x=\"130\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2700 – 2200</text>\n  <rect x=\"250\" y=\"50\" width=\"130\" height=\"44\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"315\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Moyen Empire</text><text x=\"315\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2050 – 1700</text>\n  <rect x=\"430\" y=\"50\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"500\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nouvel Empire</text><text x=\"500\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1550 – 1070</text>\n  <line x1=\"40\" y1=\"104\" x2=\"40\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3100</text><text x=\"40\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Narmer</text>\n  <line x1=\"130\" y1=\"104\" x2=\"130\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"130\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">pyramides</text>\n  <line x1=\"620\" y1=\"104\" x2=\"620\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"620\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">332 Alexandre</text>\n  <line x1=\"680\" y1=\"104\" x2=\"680\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"672\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">30 Rome</text>\n  <text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le cycle du Nil : un calendrier de trois saisons</text>\n  <rect x=\"40\" y=\"195\" width=\"200\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"140\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Akhet : inondation</text><text x=\"140\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juillet à octobre</text><text x=\"140\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le limon fertilise</text>\n  <line x1=\"242\" y1=\"235\" x2=\"244\" y2=\"235\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,227 258,235 244,243\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"195\" width=\"200\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Peret : semailles</text><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">novembre à février</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">blé et orge poussent</text>\n  <line x1=\"462\" y1=\"235\" x2=\"464\" y2=\"235\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"464,227 478,235 464,243\" fill=\"#0F172A\"/>\n  <rect x=\"480\" y=\"195\" width=\"200\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"580\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Chemou : récolte</text><text x=\"580\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mars à juin</text><text x=\"580\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moisson et stockage</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les trois grands empires se succèdent entre 3100 et 30 avant J.-C."
+        },
+        {
+          "num": 2,
+          "label": "Le Nil rythme l’année en trois saisons : inondation, semailles, récolte."
+        },
+        {
+          "num": 3,
+          "label": "Les dates avant J.-C. se lisent à l’envers : plus le nombre est grand, plus on remonte loin."
+        }
+      ]
+    }
+  ]
+}

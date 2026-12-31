@@ -1,0 +1,459 @@
+{
+  "id": "6eme-hist-05-visite-sites-musees",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Visite de sites préhistoriques et de musées (activité complémentaire)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Préparer une visite avec des questions précises.",
+    "Remplir une fiche d’objet à partir d’une étiquette de musée.",
+    "Respecter les règles de conduite sur un site et dans un musée.",
+    "Rédiger un compte rendu de visite structuré."
+  ],
+  "prerequis": [
+    "Connaître les périodes de la préhistoire.",
+    "Savoir décrire un objet."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que doit-on faire avant une visite ?",
+      "options": [
+        "préparer des questions",
+        "courir dans les salles",
+        "ramasser des objets",
+        "prendre un goûter dans la salle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une visite se prépare."
+    },
+    {
+      "question": "Peut-on ramasser un objet sur un site archéologique ?",
+      "options": [
+        "non, jamais sans autorisation",
+        "oui, c’est un souvenir",
+        "oui, s’il est joli",
+        "oui, si personne ne regarde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un objet déplacé perd son sens historique."
+    },
+    {
+      "question": "Que lit-on sur une étiquette de musée ?",
+      "options": [
+        "la nature, la provenance et la date de l’objet",
+        "le prix d’achat",
+        "le nom du visiteur",
+        "la météo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont des informations scientifiques."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Préparer et vivre la visite",
+      "introduction": [
+        "Un musée ou un site archéologique est une **source** exceptionnelle : on y voit les objets réels que les hommes ont fabriqués il y a des milliers d’années. Mais une visite ne s’improvise pas. Pour apprendre quelque chose, il faut savoir **ce que l’on cherche** et **comment l’observer**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Où aller et comment se préparer ?",
+          "contenu": [
+            "Au Sénégal, plusieurs lieux permettent de découvrir le passé. À Dakar, le **Musée des Civilisations noires** présente des objets et des œuvres de toute l’Afrique ; le **Musée Théodore-Monod d’art africain** de l’IFAN conserve des objets d’Afrique de l’Ouest ; un musée régional ou un petit musée d’école peut aussi suffire. Sur le terrain, on peut visiter les **cercles de pierres** de Sine Ngayène ou de Wanar, l’île de coquillages de **Joal-Fadiouth** ou le site de **Tiémassas**.",
+            "Avant la visite, le professeur et les élèves fixent un **thème** (par exemple « les outils de la préhistoire »). Chaque élève écrit **trois questions** précises. Une bonne question commence par un mot interrogatif : « À quoi servait cet outil ? », « Où a-t-il été trouvé ? », « De quelle matière est-il fait ? ». On prépare aussi le **matériel** : un carnet, un crayon, éventuellement un appareil photo si le musée l’autorise. On se renseigne sur les **horaires** et sur le **règlement**.",
+            "Une visite de terrain demande une préparation supplémentaire. Pour aller de Dakar à Joal-Fadiouth ou au Sine-Saloum, il faut prévoir le **transport**, l’**autorisation** du directeur, l’accompagnement d’un adulte et une **tenue adaptée** : chapeau, eau, chaussures fermées. On prévient aussi un **guide local** : à Fadiouth, ce sont souvent des habitants qui connaissent l’histoire de l’île de coquillages et savent la raconter. Quand le déplacement est trop long, un musée proche ou une **visite virtuelle** permet de commencer le travail."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Observer, noter et remplir une fiche d’objet",
+          "contenu": [
+            "Dans une salle de musée, chaque objet est accompagné d’une **étiquette** (ou cartel) qui indique son **nom**, sa **matière**, sa **provenance**, sa **date** ou sa **période** et parfois son **usage**. Devant un objet, on procède par étapes : on le **regarde** longuement, on le **décrit** (forme, taille, couleur, décor), on **lit** l’étiquette, on **note** les informations dans un tableau appelé **fiche d’objet**, et on pose ses questions au guide.",
+            "Prenons l’exemple d’une poterie en terre cuite étiquetée « Saloum, protohistoire » : sa nature est un vase, sa matière la terre cuite, sa provenance le delta du Saloum et son époque la protohistoire. On peut en déduire que les hommes qui l’ont fabriquée connaissaient la **cuisson de l’argile**, qu’ils avaient des **artisans** habiles et qu’ils conservaient ou cuisaient des aliments. Un **décor** simple montre un souci d’esthétique."
+          ],
+          "attention": "Méthode et pièges fréquents : distingue ce que tu observes (la forme, la matière, le décor) de ce que tu déduis (à quoi cela servait). Une déduction doit toujours s’appuyer sur un indice. Ne copie pas l’étiquette mot pour mot : reformule avec tes propres mots.",
+          "tableau": {
+            "titre": "Fiche d’objet à remplir",
+            "headers": [
+              "Rubrique",
+              "Question à se poser",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Nature",
+                "Qu’est-ce que c’est ?",
+                "une poterie"
+              ],
+              [
+                "Matière",
+                "En quoi est-ce fait ?",
+                "terre cuite"
+              ],
+              [
+                "Provenance",
+                "Où l’a-t-on trouvé ?",
+                "delta du Saloum"
+              ],
+              [
+                "Époque",
+                "De quand date-t-il ?",
+                "protohistoire"
+              ],
+              [
+                "Usage",
+                "À quoi servait-il ?",
+                "conserver ou cuire des aliments"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-05-visite"
+      ]
+    },
+    {
+      "titre": "Respecter le patrimoine et rédiger le compte rendu",
+      "introduction": [
+        "Les objets d’un musée ou d’un site sont fragiles et irremplaçables. La visite est aussi une leçon de **civisme**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Règles de bonne conduite",
+          "contenu": [
+            "Dans un musée comme sur un site, on observe **en silence** ou à voix basse pour ne pas gêner les autres visiteurs. On **ne touche pas** les objets sans autorisation, car la sueur et les frottements abîment les matières anciennes. On ne **ramasse** et on ne **déplace** jamais un vestige : un objet sorti de son lieu d’origine perd son contexte et ne renseigne plus les archéologues. On écoute le **guide** ou le **conservateur**, on ne mange pas dans les salles et on ne laisse aucun déchet.",
+            "Sur un site de pleine nature, comme les cercles de pierres de Wanar ou de Sine Ngayène, d’autres précautions s’ajoutent : on reste sur les **sentiers**, on ne grimpe pas sur les pierres dressées, on ne creuse jamais et on ne prélève ni tesson ni coquillage. Les fouilles sont réservées aux **archéologues** autorisés, car chaque centimètre de terre est une page d’archive qu’on ne peut lire qu’une seule fois. Si un élève trouve un objet qui lui semble ancien, il **prévient** le guide ou le professeur, qui alertera les services du patrimoine.",
+            "Ces règles s’expliquent par un principe simple : le **patrimoine** appartient à tous, aux générations d’aujourd’hui comme à celles de demain. Quand un élève de Dakar ou de Kaolack respecte un site, il protège la mémoire de tout le pays."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Rédiger le compte rendu",
+          "contenu": [
+            "Après la visite, on rédige un **compte rendu**, un texte qui raconte et explique ce qu’on a vu. Il suit quatre parties. L’**introduction** donne le lieu, la date et le but de la visite. La **description** présente les objets ou les monuments observés, avec leurs caractéristiques. L’**interprétation** explique ce qu’ils nous apprennent sur la vie des hommes d’autrefois. La **conclusion** donne ton avis et ce que tu retiens.",
+            "On utilise le **passé** pour raconter la visite et le **présent** pour décrire un objet ou une vérité générale. On emploie des **mots de liaison** (d’abord, ensuite, enfin, par conséquent) et on soigne la **présentation** : titre, paragraphes, dessin légendé si possible."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Un modèle de compte rendu en quatre lignes",
+              "enonce": "Rédige en quatre lignes le compte rendu d’une visite d’un musée à Dakar.",
+              "etapes": [
+                "Introduction : « Le jeudi 15 mars, ma classe a visité le Musée des Civilisations noires à Dakar. »",
+                "Description : « Nous avons observé des outils de pierre et une poterie en terre cuite du Saloum. »",
+                "Interprétation : « Ces objets montrent que les hommes savaient tailler la pierre et cuire l’argile. »",
+                "Conclusion : « J’ai compris que les objets sont des témoins de la vie de nos ancêtres. »"
+              ],
+              "conclusion": "Chaque phrase correspond à une partie du compte rendu : introduction, description, interprétation, conclusion."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Poser des questions",
+      "enonce": "Propose trois questions à poser au guide devant une vitrine contenant des poteries anciennes.",
+      "corrige_etapes": [
+        "« De quelle époque datent ces poteries et comment le sait-on ? » pour connaître la datation.",
+        "« Où ont-elles été trouvées, dans une tombe ou dans un village ? » pour connaître la provenance.",
+        "« À quoi servaient-elles : conserver de l’eau, cuire des aliments ou offrir aux morts ? » pour comprendre l’usage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Règles de conduite",
+      "enonce": "Cite deux règles de bonne conduite dans un musée ou sur un site archéologique et explique-les.",
+      "corrige_etapes": [
+        "Ne pas toucher les objets sans autorisation, car les mains abîment les matières anciennes.",
+        "Ne jamais ramasser ni déplacer un vestige, car un objet sorti de son contexte ne renseigne plus les archéologues.",
+        "On peut ajouter observer en silence et écouter le guide, pour respecter les autres visiteurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Fiche d’objet",
+      "enonce": "Dans un musée de Dakar, tu observes une poterie en terre cuite étiquetée « Saloum, protohistoire ». Recopie et complète la fiche : nature de l’objet, matière, provenance, époque estimée.",
+      "corrige_etapes": [
+        "Nature de l’objet : une poterie (un vase) ; matière : la terre cuite.",
+        "Provenance : le delta du Saloum, au Sénégal ; époque estimée : la protohistoire, l’âge des métaux.",
+        "Ces informations viennent directement de l’étiquette, qui est une source écrite sur l’objet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Interpréter la poterie",
+      "enonce": "Que peut-on déduire de la poterie du Saloum sur la vie des hommes qui l’ont fabriquée ? Donne trois déductions et le raisonnement qui les justifie.",
+      "corrige_etapes": [
+        "Ils connaissaient la cuisson de l’argile, car la poterie est en terre cuite.",
+        "Ils avaient des artisans habiles et un souci d’esthétique, car l’objet est décoré.",
+        "Ils conservaient ou cuisaient leurs aliments, ce qui montre une vie sédentaire organisée. Chaque déduction s’appuie sur un indice précis observé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Compte rendu à compléter",
+      "enonce": "Associe chaque phrase à la partie du compte rendu : a) « Ma classe a visité le musée jeudi dernier. » b) « J’ai appris que les hommes cuisaient l’argile. » c) « Nous avons vu un galet taillé et une poterie. » d) « Ces objets montrent qu’ils étaient habiles. »",
+      "corrige_etapes": [
+        "a) Introduction : elle situe la visite dans le temps et le lieu.",
+        "c) Description : elle présente les objets observés ; d) Interprétation : elle explique ce que ces objets montrent.",
+        "b) Conclusion : elle donne ce que l’on retient de la visite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Compte rendu d’une visite",
+      "enonce": "Sujet : ta classe visite le Musée des Civilisations noires de Dakar. a) Écris trois questions que tu prépares. b) Décris comment tu remplis une fiche pour un outil en pierre. c) Rédige un compte rendu de quatre lignes. d) Pourquoi doit-on respecter les règles du musée ?",
+      "corrige_etapes": [
+        "a) Par exemple : de quelle période date cet outil, d’où vient-il, à quoi servait-il.",
+        "b) On regarde l’outil, on le décrit, on lit l’étiquette, puis on note sa nature, sa matière (pierre), sa provenance, son époque et son usage.",
+        "c) Un compte rendu comprend une introduction, une description, une interprétation et une conclusion.",
+        "d) Ces règles protègent des objets fragiles et irremplaçables, qui appartiennent au patrimoine de tous."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Avant une visite, on :",
+      "options": [
+        "prépare des questions",
+        "range ses affaires",
+        "mange en salle",
+        "joue au ballon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le thème et les questions orientent l’observation."
+    },
+    {
+      "question": "Une étiquette de musée indique :",
+      "options": [
+        "nature, provenance et date de l’objet",
+        "le prix d’entrée",
+        "la météo",
+        "le nom du gardien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Informations scientifiques."
+    },
+    {
+      "question": "Dans un musée, on :",
+      "options": [
+        "ne touche pas les objets sans autorisation",
+        "ramasse un souvenir",
+        "court",
+        "crie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour les protéger."
+    },
+    {
+      "question": "Un compte rendu comprend :",
+      "options": [
+        "quatre parties",
+        "une seule phrase",
+        "seulement un dessin",
+        "aucune partie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Introduction, description, interprétation, conclusion."
+    },
+    {
+      "question": "Où trouve-t-on des cercles de pierres au Sénégal ?",
+      "options": [
+        "à Sine Ngayène et Wanar",
+        "à Gorée",
+        "à Podor",
+        "à Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Sine-Saloum."
+    },
+    {
+      "question": "Le Musée des Civilisations noires se trouve à :",
+      "options": [
+        "Dakar",
+        "Kolda",
+        "Matam",
+        "Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la capitale."
+    },
+    {
+      "question": "Pourquoi ne pas ramasser un vestige ?",
+      "options": [
+        "il perd son contexte historique",
+        "il est trop lourd",
+        "il coûte cher",
+        "c’est amusant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il ne renseigne plus les archéologues."
+    },
+    {
+      "question": "La fiche d’objet sert à :",
+      "options": [
+        "noter nature, matière, provenance, époque, usage",
+        "dessiner une carte",
+        "compter les visiteurs",
+        "jouer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle organise l’observation."
+    },
+    {
+      "question": "Dans l’interprétation, on :",
+      "options": [
+        "explique ce que montre l’objet",
+        "dit seulement la date",
+        "copie l’étiquette",
+        "critique le musée"
+      ],
+      "correctIndex": 0,
+      "explanation": "On déduit à partir d’indices."
+    },
+    {
+      "question": "La conclusion d’un compte rendu donne :",
+      "options": [
+        "ce que l’on retient",
+        "la liste des courses",
+        "le nom des visiteurs",
+        "le règlement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un bilan personnel."
+    },
+    {
+      "question": "Le patrimoine appartient :",
+      "options": [
+        "à tous",
+        "à un seul visiteur",
+        "seulement au guide",
+        "à personne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se transmet aux générations futures."
+    }
+  ],
+  "fiche_memo": [
+    "Une visite se prépare (thème, questions), se vit attentivement (notes, fiche d’objet) et se résume (compte rendu).",
+    "Fiche d’objet : nature, matière, provenance, époque, usage.",
+    "Règles : ne pas toucher, ne pas ramasser, observer en silence, écouter le guide.",
+    "Compte rendu : introduction, description, interprétation, conclusion.",
+    "Lieux au Sénégal : Musée des Civilisations noires, Musée Théodore-Monod, Sine Ngayène, Wanar, Joal-Fadiouth.",
+    "Le patrimoine est à tous : il se protège et se transmet."
+  ],
+  "lexique": [
+    {
+      "terme": "Musée",
+      "definition": "Lieu qui conserve et expose des objets du passé."
+    },
+    {
+      "terme": "Conservateur",
+      "definition": "Responsable des collections d’un musée."
+    },
+    {
+      "terme": "Cartel",
+      "definition": "Petite étiquette qui présente un objet exposé."
+    },
+    {
+      "terme": "Fiche d’objet",
+      "definition": "Tableau où l’on note les caractéristiques d’un objet."
+    },
+    {
+      "terme": "Patrimoine",
+      "definition": "Biens culturels hérités des ancêtres."
+    },
+    {
+      "terme": "Compte rendu",
+      "definition": "Texte qui raconte et explique une visite."
+    },
+    {
+      "terme": "Vestige",
+      "definition": "Trace ou objet qui reste d’une époque passée."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment préparer une visite ?",
+      "back": "Choisir un thème et écrire des questions précises."
+    },
+    {
+      "tag": "Liste",
+      "front": "Rubriques d’une fiche d’objet ?",
+      "back": "Nature, matière, provenance, époque, usage."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelles règles sur un site ?",
+      "back": "Ne pas toucher, ne pas ramasser, écouter le guide."
+    },
+    {
+      "tag": "Liste",
+      "front": "Parties du compte rendu ?",
+      "back": "Introduction, description, interprétation, conclusion."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un vestige ?",
+      "back": "Une trace qui reste d’une époque passée."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le patrimoine ?",
+      "back": "Les biens culturels hérités des ancêtres."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Les civilisations préhistoriques",
+  "resume_court": "Apprendre à préparer une visite de musée ou de site archéologique, à observer et noter avec une fiche d’objet, à respecter les règles de conduite et à rédiger un compte rendu structuré en quatre parties.",
+  "schemas": [
+    {
+      "id": "6h-05-visite",
+      "titre": "Schéma : réussir une visite de musée ou de site",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la visite d’un site ou d’un musée : avant (préparer des questions et le matériel), pendant (observer, noter, remplir la fiche d’objet, respecter les règles), après (rédiger le compte rendu en introduction, description, interprétation et conclusion) ; exemple de fiche d’objet pour une poterie du Saloum\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Réussir une visite : avant, pendant, après</text>\n  <rect x=\"20\" y=\"38\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Avant : préparer</text><text x=\"127\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">choisir le thème</text><text x=\"127\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écrire 3 questions</text><text x=\"127\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">carnet, crayon, appareil</text>\n  <line x1=\"237\" y1=\"84\" x2=\"248\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,76 262,84 248,92\" fill=\"#0F172A\"/>\n  <rect x=\"264\" y=\"38\" width=\"192\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pendant : observer</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lire l’étiquette</text><text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noter, dessiner</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">poser des questions</text>\n  <line x1=\"458\" y1=\"84\" x2=\"469\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"469,76 483,84 469,92\" fill=\"#0F172A\"/>\n  <rect x=\"485\" y=\"38\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Après : rédiger</text><text x=\"592\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">compte rendu en 4 parties</text><text x=\"592\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">introduction, description</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">interprétation, conclusion</text>\n  <text x=\"200\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fiche d’objet (exemple)</text>\n  <rect x=\"20\" y=\"170\" width=\"360\" height=\"130\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"20\" y1=\"196\" x2=\"380\" y2=\"196\" stroke=\"#0F172A\"/><line x1=\"20\" y1=\"222\" x2=\"380\" y2=\"222\" stroke=\"#0F172A\"/><line x1=\"20\" y1=\"248\" x2=\"380\" y2=\"248\" stroke=\"#0F172A\"/><line x1=\"20\" y1=\"274\" x2=\"380\" y2=\"274\" stroke=\"#0F172A\"/><line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"300\" stroke=\"#0F172A\"/>\n  <text x=\"85\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Nature</text><text x=\"265\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">poterie (vase)</text>\n  <text x=\"85\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Matière</text><text x=\"265\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terre cuite</text>\n  <text x=\"85\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Provenance</text><text x=\"265\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">delta du Saloum</text>\n  <text x=\"85\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Époque</text><text x=\"265\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protohistoire</text>\n  <text x=\"85\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Usage</text><text x=\"265\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conserver ou cuire</text>\n  <rect x=\"400\" y=\"170\" width=\"300\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"550\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Règles de bonne conduite</text><text x=\"550\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ne rien toucher sans autorisation</text><text x=\"550\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ne rien ramasser ni déplacer</text><text x=\"550\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parler à voix basse</text><text x=\"550\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écouter le guide et le conservateur</text><text x=\"550\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le patrimoine est à tous</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Une visite se prépare, se vit attentivement, puis se résume dans un compte rendu."
+        },
+        {
+          "num": 2,
+          "label": "La fiche d’objet regroupe nature, matière, provenance, époque et usage."
+        },
+        {
+          "num": 3,
+          "label": "Le patrimoine se respecte : on ne touche pas, on ne ramasse pas."
+        }
+      ]
+    }
+  ]
+}

@@ -160655,6 +160655,2873 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-hist-01-intro-histoire",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Introduction à l’étude de l’histoire",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Définir l’histoire et expliquer son utilité.",
+      "Distinguer les sources écrites, orales et matérielles.",
+      "Calculer le siècle d’une date et la durée entre deux dates.",
+      "Lire une frise chronologique et distinguer fait et hypothèse."
+    ],
+    "prerequis": [
+      "Savoir compter et soustraire des nombres jusqu’à 2 026.",
+      "Connaître les nombres romains de I à XXI."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu’étudie l’histoire ?",
+        "options": [
+          "le passé des sociétés humaines",
+          "les roches de la Terre",
+          "les plantes",
+          "les étoiles"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’histoire étudie le passé des sociétés humaines."
+      },
+      {
+        "question": "Combien d’années y a-t-il dans un siècle ?",
+        "options": [
+          "100",
+          "10",
+          "1 000",
+          "50"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un siècle compte cent ans."
+      },
+      {
+        "question": "Quelle date est la plus ancienne ?",
+        "options": [
+          "3 000 av. J.-C.",
+          "500 av. J.-C.",
+          "l’an 1",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avant J.-C., plus le nombre est grand, plus la date est ancienne."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’histoire et ses sources",
+        "introduction": [
+          "Pourquoi le baobab de ton village est-il appelé « le baobab de la palabre » ? D’où vient le nom de ta ville ? Pour répondre à ces questions, il faut interroger le passé. C’est le travail de l’**historien**, qui enquête comme un détective à partir de **traces**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Qu’est-ce que l’histoire ?",
+            "contenu": [
+              "L’**histoire** est la science qui étudie le **passé des sociétés humaines** à partir des **traces** qu’elles ont laissées. Elle cherche à répondre à des questions précises : que s’est-il passé ? où ? quand ? pourquoi ? avec quelles conséquences ? L’historien ne se contente pas de raconter : il **vérifie**, il **compare** plusieurs témoignages et il **explique**.",
+              "L’histoire est utile. Elle nous aide à **comprendre le présent** : pourquoi parle-t-on wolof, pulaar, sérère ou diola au Sénégal ? pourquoi la ville de Saint-Louis a-t-elle été la première capitale ? Elle nous permet de **garder la mémoire** de nos ancêtres, de **transmettre un héritage** (monuments, traditions) et de former des citoyens capables de réfléchir avant de juger."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les trois sortes de sources",
+            "contenu": [
+              "Une **source** est un document ou un objet qui renseigne sur le passé. On en distingue trois types. Les **sources écrites** sont les textes : livres, lettres, registres d’état civil, journaux, actes officiels, inscriptions sur la pierre. Les **sources orales** sont les récits transmis de bouche à oreille : épopées, contes, proverbes, généalogies, que conservent en Afrique les **griots** et les anciens du village. Les **sources matérielles**, ou archéologiques, sont les objets et les constructions : outils de pierre, poteries, tombes, ossements, monuments.",
+              "L’**archéologue** fouille le sol avec méthode : il note la position de chaque objet, dessine et photographie, puis fait **dater** les restes. Pour les restes de plantes, d’os ou de charbon, on utilise la méthode du **carbone 14**, qui mesure l’âge de la matière vivante ancienne. Chaque source a ses limites : un griot transmet un récit parfois embelli au fil des générations, un texte est écrit par quelqu’un qui a son point de vue, et un objet ne dit rien s’il est sorti de son contexte."
+            ],
+            "attention": "Méthode et pièges fréquents : pour classer une source, demande-toi comment elle nous est parvenue : par écrit, par la parole ou sous forme d’objet. Une photographie est une source visuelle qui prolonge les sources écrites. Ne dis pas qu’une source orale est « moins vraie » qu’un texte : elle doit simplement être croisée avec d’autres sources, comme toute source.",
+            "tableau": {
+              "titre": "Les sources de l’histoire",
+              "headers": [
+                "Type",
+                "Exemples",
+                "Avantage"
+              ],
+              "rows": [
+                [
+                  "Écrites",
+                  "registre d’état civil, lettre de 1920, livre",
+                  "précises, datées"
+                ],
+                [
+                  "Orales",
+                  "récit d’un griot, généalogie d’une famille",
+                  "gardent la mémoire où l’écriture est rare"
+                ],
+                [
+                  "Matérielles",
+                  "pointe de flèche, poterie, cercle de pierres du Sine",
+                  "seules traces de la préhistoire"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-01-sources-frise"
+        ]
+      },
+      {
+        "titre": "Se repérer dans le temps",
+        "introduction": [
+          "Une histoire sans dates serait un récit sans repères. Pour ne pas se tromper d’époque, l’historien **classe** les événements dans l’ordre du temps : c’est la **chronologie**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Siècles, millénaires et calcul de durées",
+            "contenu": [
+              "Un **siècle** dure $100$ ans et un **millénaire** $1\\,000$ ans. On numérote les siècles en chiffres romains. Le **XXIe siècle** va de l’an 2001 à l’an 2100. Pour trouver le siècle d’une année, on prend le nombre de centaines et on ajoute $1$, sauf si l’année finit par $00$. L’année $1895$ est dans le $18 + 1 = 19$, donc le **XIXe siècle** : c’est la date de la création de l’**Afrique-Occidentale française** (AOF). L’année $1960$, celle de l’indépendance du Sénégal, est au **XXe siècle**. L’année $476$ est au $4 + 1 = 5$, soit le **Ve siècle**. L’année $1800$ est le **dernier** an du XVIIIe siècle, car elle finit par $00$.",
+              "Pour calculer une **durée**, on soustrait la date la plus ancienne de la plus récente : entre $1960$ et $2026$, il s’est écoulé $2026 - 1960 = 66$ ans. Pour les dates **avant Jésus-Christ** (av. J.-C.), il n’y a pas d’an $0$ : on passe de $1$ av. J.-C. à $1$ après J.-C. Pour calculer la durée entre $3\\,000$ av. J.-C. et $2026$, on **additionne** : $3\\,000 + 2\\,026 = 5\\,026$ ans."
+            ],
+            "tableau": {
+              "titre": "Retrouver le siècle d’une année",
+              "headers": [
+                "Année",
+                "Calcul",
+                "Siècle"
+              ],
+              "rows": [
+                [
+                  "476",
+                  "$4 + 1 = 5$",
+                  "Ve siècle"
+                ],
+                [
+                  "1492",
+                  "$14 + 1 = 15$",
+                  "XVe siècle"
+                ],
+                [
+                  "1895",
+                  "$18 + 1 = 19$",
+                  "XIXe siècle"
+                ],
+                [
+                  "1960",
+                  "$19 + 1 = 20$",
+                  "XXe siècle"
+                ],
+                [
+                  "1800",
+                  "finit par 00 : $18$",
+                  "XVIIIe siècle"
+                ],
+                [
+                  "2026",
+                  "$20 + 1 = 21$",
+                  "XXIe siècle"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "La frise chronologique, fait et hypothèse",
+            "contenu": [
+              "Sur une **frise chronologique**, le temps s’écoule de **gauche à droite**. On choisit une **échelle** : par exemple, un centimètre pour mille ans. Avant Jésus-Christ, les dates **diminuent** en avançant vers l’an $1$ : $3\\,000$ av. J.-C. est **plus ancien** que $500$ av. J.-C. Après J.-C., les dates **augmentent**. L’an $1$ est le repère entre les deux. La **préhistoire** s’achève avec l’invention de l’**écriture**, vers $3\\,000$ av. J.-C., et l’histoire commence.",
+              "L’historien distingue le **fait établi**, prouvé par des archives ou des fouilles datées, de la **légende** et de l’**hypothèse**. Dire que l’AOF a été créée en 1895 est un fait. Affirmer que tel village a été fondé par un seul chasseur venu du nord est une tradition orale qu’il faut recouper avec d’autres sources avant de l’accepter. Une **hypothèse** est une explication possible, qui reste à vérifier.",
+              "Pour ranger les événements, les historiens découpent le temps en grandes **périodes**. La **préhistoire** s’étend des premiers hommes jusqu’à l’écriture. L’**Antiquité** va d’environ $3\\,000$ av. J.-C. à la chute de Rome en $476$ ; c’est la période que tu vas explorer cette année, de l’Égypte pharaonique à Rome. Le **Moyen Âge** court de $476$ à $1492$, les **Temps modernes** de $1492$ à $1789$, et l’**époque contemporaine** de $1789$ à nos jours. Ces repères viennent de l’histoire européenne : en Afrique, les historiens utilisent aussi d’autres coupures, comme les grands empires du Sahel ou la colonisation."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le chiffre du siècle et ses années. Le XIXe siècle correspond aux années 1801 à 1900, pas aux années 1900. Et avant Jésus-Christ, on compte à l’envers : 500 av. J.-C. est plus récent que 3 000 av. J.-C.",
+            "methode": {
+              "titre": "Placer une date sur une frise",
+              "etapes": [
+                "Repérer l’unité de la frise (années, siècles).",
+                "Vérifier si la date est avant ou après J.-C.",
+                "Placer la date en comptant à partir de l’an 1.",
+                "Écrire l’événement sous le trait, lisiblement."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Classer des sources",
+                "enonce": "Classe ces trois sources en écrites, orales ou matérielles : un registre d’état civil d’une commune ; le récit d’un griot sur l’histoire d’un village ; un cercle de pierres dressées dans le Sine.",
+                "etapes": [
+                  "Le registre d’état civil est un document écrit : c’est une source écrite.",
+                  "Le récit du griot est transmis par la parole : c’est une source orale.",
+                  "Le cercle de pierres est un monument : c’est une source matérielle."
+                ],
+                "conclusion": "Registre : écrite ; récit du griot : orale ; cercle de pierres : matérielle."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer des sources",
+        "enonce": "Classe en sources écrites, orales ou matérielles : une lettre de 1920, une pointe de flèche en silex, le récit d’un ancien sur la fondation d’un village, un registre de naissance.",
+        "corrige_etapes": [
+          "La lettre de 1920 et le registre de naissance sont des sources écrites, car ce sont des textes.",
+          "Le récit de l’ancien sur la fondation du village est une source orale, transmise par la parole.",
+          "La pointe de flèche en silex est une source matérielle, car c’est un objet retrouvé par les archéologues."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Trouver le siècle",
+        "enonce": "À quel siècle appartiennent les années 476, 1492, 1800 et 2026 ? Écris le résultat en chiffres romains.",
+        "corrige_etapes": [
+          "476 : $4 + 1 = 5$, donc Ve siècle ; 1492 : $14 + 1 = 15$, donc XVe siècle.",
+          "1800 finit par 00 : c’est le dernier an du XVIIIe siècle.",
+          "2026 : $20 + 1 = 21$, donc XXIe siècle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Utilité de l’histoire",
+        "enonce": "Explique en deux phrases pourquoi il est utile d’étudier l’histoire, en donnant un exemple lié au Sénégal.",
+        "corrige_etapes": [
+          "L’histoire permet de comprendre le présent en connaissant ce qui s’est passé avant, et de garder la mémoire des ancêtres.",
+          "Par exemple, connaître l’histoire de Saint-Louis ou de Gorée aide à comprendre pourquoi ces villes ont un patrimoine particulier et pourquoi il faut le protéger.",
+          "Elle apprend aussi à vérifier les informations avant de les croire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Siècles et durées",
+        "enonce": "1) Donne le siècle de 1895 (création de l’AOF) et de 1960 (indépendance du Sénégal). 2) Calcule le nombre d’années entre 1960 et 2026. 3) Entre l’invention de l’écriture (vers 3 000 av. J.-C.) et 2026, combien d’années se sont écoulées ?",
+        "corrige_etapes": [
+          "1) 1895 est au XIXe siècle et 1960 au XXe siècle.",
+          "2) $2026 - 1960 = 66$ ans.",
+          "3) Avant et après J.-C., on additionne : $3\\,000 + 2\\,026 = 5\\,026$ ans environ."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Fait, légende ou hypothèse",
+        "enonce": "Pour chaque affirmation, dis s’il s’agit d’un fait établi ou d’une tradition à vérifier : a) le Sénégal est devenu indépendant en 1960 ; b) « un vieux griot affirme que le village a été fondé il y a mille ans par un seul homme » ; c) des cercles de pierres existent à Sine Ngayène.",
+        "corrige_etapes": [
+          "a) C’est un fait établi, prouvé par des textes officiels datés.",
+          "b) C’est une tradition orale : il faut la recouper avec d’autres sources, comme des fouilles ou des documents, avant de la tenir pour vraie.",
+          "c) C’est un fait établi, car ces monuments existent et peuvent être observés par les archéologues."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les sources d’un village du Sine",
+        "enonce": "Sujet : des élèves d’un collège de Fatick enquêtent sur l’histoire de leur village. Ils recueillent le récit d’un ancien, un registre de l’école daté de 1952 et des fragments de poterie trouvés dans un champ. a) Classe ces trois sources. b) Quelle source permet de remonter le plus loin dans le temps ? c) Pourquoi doit-on recouper les sources ? d) Place sur une frise 1952 et 2026 et calcule la durée qui les sépare.",
+        "corrige_etapes": [
+          "a) Le récit de l’ancien est une source orale ; le registre de 1952 est une source écrite ; les fragments de poterie sont une source matérielle.",
+          "b) Les poteries peuvent remonter très loin, parfois à la préhistoire, car elles n’ont pas besoin d’écriture pour être étudiées.",
+          "c) Chaque source a ses limites ; en les comparant, on vérifie les faits et on évite d’accepter une légende comme une certitude.",
+          "d) 1952 est au XXe siècle, 2026 au XXIe ; $2026 - 1952 = 74$ ans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L’histoire étudie :",
+        "options": [
+          "le passé des sociétés humaines",
+          "la forme des roches",
+          "la vie des plantes",
+          "les étoiles"
+        ],
+        "correctIndex": 0,
+        "explanation": "À partir des traces laissées."
+      },
+      {
+        "question": "Un registre d’état civil est une source :",
+        "options": [
+          "écrite",
+          "orale",
+          "matérielle",
+          "visuelle seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un document écrit."
+      },
+      {
+        "question": "Le récit d’un griot est une source :",
+        "options": [
+          "orale",
+          "écrite",
+          "matérielle",
+          "inutile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transmis par la parole."
+      },
+      {
+        "question": "Une poterie ancienne est une source :",
+        "options": [
+          "matérielle",
+          "orale",
+          "écrite",
+          "orale et écrite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Étudiée par l’archéologue."
+      },
+      {
+        "question": "Un siècle dure :",
+        "options": [
+          "100 ans",
+          "10 ans",
+          "1 000 ans",
+          "50 ans"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un millénaire dure 1 000 ans."
+      },
+      {
+        "question": "L’année 1895 appartient au :",
+        "options": [
+          "XIXe siècle",
+          "XVIIIe siècle",
+          "XXe siècle",
+          "XVe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "$18 + 1 = 19$."
+      },
+      {
+        "question": "L’année 1960 appartient au :",
+        "options": [
+          "XXe siècle",
+          "XIXe siècle",
+          "XXIe siècle",
+          "XVIIIe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "$19 + 1 = 20$."
+      },
+      {
+        "question": "Quelle date est la plus ancienne ?",
+        "options": [
+          "3 000 av. J.-C.",
+          "500 av. J.-C.",
+          "an 1",
+          "476"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avant J.-C., on compte à rebours."
+      },
+      {
+        "question": "La préhistoire se termine avec :",
+        "options": [
+          "l’invention de l’écriture",
+          "la naissance de J.-C.",
+          "la chute de Rome",
+          "l’indépendance du Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 3 000 av. J.-C."
+      },
+      {
+        "question": "Une hypothèse est :",
+        "options": [
+          "une explication possible à vérifier",
+          "un fait prouvé",
+          "une date",
+          "un objet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle reste à confirmer."
+      },
+      {
+        "question": "Durée entre 1960 et 2026 :",
+        "options": [
+          "66 ans",
+          "76 ans",
+          "56 ans",
+          "6 ans"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2026 - 1960 = 66$."
+      }
+    ],
+    "fiche_memo": [
+      "Histoire : science du passé des sociétés humaines à partir de traces.",
+      "Trois sources : écrites, orales, matérielles ; on les croise pour vérifier.",
+      "Un siècle = 100 ans, un millénaire = 1 000 ans.",
+      "Siècle d’une année : centaines + 1, sauf si l’année finit par 00.",
+      "Frise : le temps va de gauche à droite ; avant J.-C., les dates diminuent vers l’an 1.",
+      "Fait établi, légende ou hypothèse : l’historien les distingue et recoupe les sources."
+    ],
+    "lexique": [
+      {
+        "terme": "Histoire",
+        "definition": "Science qui étudie le passé des sociétés humaines."
+      },
+      {
+        "terme": "Source",
+        "definition": "Document ou objet qui renseigne sur le passé."
+      },
+      {
+        "terme": "Archéologue",
+        "definition": "Spécialiste qui fouille le sol pour étudier les vestiges du passé."
+      },
+      {
+        "terme": "Chronologie",
+        "definition": "Classement des événements dans l’ordre du temps."
+      },
+      {
+        "terme": "Siècle",
+        "definition": "Période de cent ans."
+      },
+      {
+        "terme": "Millénaire",
+        "definition": "Période de mille ans."
+      },
+      {
+        "terme": "Frise chronologique",
+        "definition": "Ligne qui place des dates et des événements dans l’ordre du temps."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’histoire ?",
+        "back": "La science qui étudie le passé des sociétés humaines."
+      },
+      {
+        "tag": "Liste",
+        "front": "Les trois sortes de sources ?",
+        "back": "Écrites, orales, matérielles."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver le siècle d’une année ?",
+        "back": "Centaines plus 1, sauf si l’année finit par 00."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une frise chronologique ?",
+        "back": "Une ligne qui range les dates dans l’ordre du temps."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux dates avant et après J.-C. ?",
+        "back": "On additionne les deux nombres."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une hypothèse ?",
+        "back": "Une explication possible qui reste à vérifier."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Les civilisations préhistoriques",
+    "resume_court": "Définir l’histoire, distinguer les sources écrites, orales et matérielles, se repérer dans le temps (siècles, millénaires, avant et après Jésus-Christ), lire une frise chronologique et distinguer un fait établi d’une légende ou d’une hypothèse.",
+    "schemas": [
+      {
+        "id": "6h-01-sources-frise",
+        "titre": "Schéma : les sources de l’histoire et une frise chronologique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’introduction à l’histoire : les trois sortes de sources (écrites, orales, matérielles) et une frise chronologique qui place l’invention de l’écriture vers 3000 avant J.-C., l’an 1, l’année 476, la création de l’AOF en 1895, l’indépendance du Sénégal en 1960 et l’année 2026\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’historien travaille avec des sources et une chronologie</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sources écrites</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livres, lettres, registres</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">archives, inscriptions</text><text x=\"127\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">depuis l’invention de l’écriture</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sources orales</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récits des griots</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">contes, proverbes, généalogies</text><text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">transmis de bouche à oreille</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sources matérielles</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">outils, poteries, tombes</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">monuments, ossements</text><text x=\"592\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">étudiés par l’archéologue</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Frise chronologique (le temps va de gauche à droite)</text>\n  <line x1=\"40\" y1=\"250\" x2=\"690\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"690,243 704,250 690,257\" fill=\"#0F172A\"/>\n  <line x1=\"40\" y1=\"238\" x2=\"40\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3000 av. J.-C.</text><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">écriture</text>\n  <line x1=\"422\" y1=\"238\" x2=\"422\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"422\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">an 1</text><text x=\"422\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">naissance de J.-C.</text>\n  <line x1=\"482\" y1=\"250\" x2=\"482\" y2=\"262\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"482\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">476</text><text x=\"476\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chute de Rome</text>\n  <line x1=\"663\" y1=\"238\" x2=\"663\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"663\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1895</text><text x=\"633\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">AOF</text>\n  <line x1=\"671\" y1=\"250\" x2=\"671\" y2=\"262\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"671\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1960</text><text x=\"666\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">indépendance</text>\n  <line x1=\"680\" y1=\"238\" x2=\"680\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"680\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2026</text>\n  <text x=\"200\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Préhistoire : avant l’écriture</text>\n  <text x=\"560\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" ></text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois sortes de sources : écrites, orales, matérielles."
+          },
+          {
+            "num": 2,
+            "label": "Le temps se lit de gauche à droite ; l’an 1 sépare l’avant et l’après Jésus-Christ."
+          },
+          {
+            "num": 3,
+            "label": "L’invention de l’écriture, vers 3000 av. J.-C., marque la fin de la préhistoire."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-02-prehistoire-divisions",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 2,
+    "titre_chapitre": "La préhistoire : les grandes divisions",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Définir la préhistoire et ses grandes divisions.",
+      "Décrire le mode de vie des hommes du Paléolithique.",
+      "Expliquer les transformations du Néolithique et la sédentarisation.",
+      "Situer la protohistoire et l’âge des métaux."
+    ],
+    "prerequis": [
+      "Savoir lire une frise chronologique.",
+      "Distinguer sources écrites et sources matérielles."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La préhistoire s’arrête avec :",
+        "options": [
+          "l’invention de l’écriture",
+          "la naissance de J.-C.",
+          "la chute de Rome",
+          "l’indépendance du Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 3 000 av. J.-C."
+      },
+      {
+        "question": "Quelle période est la plus ancienne ?",
+        "options": [
+          "le Paléolithique",
+          "le Néolithique",
+          "l’âge du fer",
+          "le XXe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Paléolithique est la période la plus longue et la plus ancienne."
+      },
+      {
+        "question": "Que signifie « sédentaire » ?",
+        "options": [
+          "vivre toute l’année au même endroit",
+          "voyager sans cesse",
+          "chasser seulement",
+          "vivre dans l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le contraire de nomade."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La préhistoire, avant l’écriture",
+        "introduction": [
+          "Imagine une période de plusieurs millions d’années où personne n’a écrit une seule ligne. Comment la connaît-on ? Grâce aux **objets** que les hommes ont laissés : outils, ossements, poteries, tombes. Cette très longue période s’appelle la **préhistoire**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition et évolution de l’Homme",
+            "contenu": [
+              "La **préhistoire** commence avec l’apparition des **premiers hommes** (ou hominidés) et se termine avec l’invention de l’**écriture**, vers $3\\,000$ ans avant Jésus-Christ. Elle représente **plus de $99\\ \\%$** de l’histoire de l’humanité. Comme il n’y a pas de textes, ce sont les **archéologues** qui étudient les traces, avec l’aide des **paléontologues**, spécialistes des fossiles, qui étudient les ossements des hommes anciens.",
+              "L’être humain a une longue histoire. Les **australopithèques**, comme la célèbre **Lucy** découverte en Éthiopie, vivaient il y a environ trois millions d’années et marchaient déjà debout. **Homo habilis** fabrique les premiers outils de pierre. **Homo erectus**, « l’homme debout », maîtrise le **feu** et quitte l’Afrique. Enfin, **Homo sapiens**, l’homme moderne, apparaît en Afrique il y a environ $300\\,000$ ans : c’est notre espèce."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le Paléolithique : l’âge de la pierre taillée",
+            "contenu": [
+              "Le **Paléolithique** (« pierre ancienne ») est la plus longue période de la préhistoire : elle dure plus de deux millions d’années. Les hommes taillent la pierre en **éclatant** des galets ou du silex pour fabriquer des outils : galets aménagés, **bifaces**, grattoirs, pointes. Plus tard apparaissent aussi des outils en os et en bois. Ils vivent de **chasse**, de **pêche** et de **cueillette** (fruits, racines, graines, miel) : on les appelle des **chasseurs-cueilleurs**.",
+              "Ces groupes sont **nomades** : ils se déplacent pour suivre le gibier et les saisons, s’abritent dans des **grottes**, sous des rochers ou dans des campements légers faits de branches et de peaux. La **maîtrise du feu** est un progrès décisif : elle sert à se chauffer, à cuire les aliments, à éclairer la nuit et à éloigner les fauves.",
+              "Pour tailler la pierre, le tailleur frappe un caillou, le **nucléus**, avec un autre caillou appelé **percuteur**. Des éclats se détachent, dont les bords sont coupants. Cette technique demande de l’adresse et de la patience : un biface demande de nombreux coups précis. Les outils de pierre sont les principaux objets que les archéologues retrouvent, car le bois, les peaux et les fibres se détruisent avec le temps alors que la pierre se conserve. C’est pourquoi on dit que cette période est l’âge de la pierre, même si les hommes utilisaient aussi d’autres matériaux."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-02-divisions"
+        ]
+      },
+      {
+        "titre": "Du Paléolithique à la protohistoire",
+        "introduction": [
+          "Il y a environ douze mille ans, le climat se réchauffe. Les hommes changent peu à peu leur manière de vivre : c’est le début d’une grande transformation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le Mésolithique et le Néolithique",
+            "contenu": [
+              "Le **Mésolithique** (« pierre du milieu ») est une période de **transition**, vers $10\\,000$ av. J.-C. Le climat devient plus chaud, la faune change. Les hommes inventent l’**arc**, pratiquent la pêche et se déplacent moins qu’avant.",
+              "Le **Néolithique** (« pierre nouvelle ») est marqué par la **pierre polie** : on frotte la pierre pour fabriquer des haches, des herminettes et des houes plus efficaces. Surtout, l’homme invente l’**agriculture** et l’**élevage** : il cultive des céréales (le mil et le sorgho en Afrique de l’Ouest, le blé et l’orge au Proche-Orient) et il domestique des animaux (chèvre, mouton, bœuf). Il devient **producteur** de sa nourriture. Il fabrique aussi la **poterie** pour conserver les grains et l’eau, et le **tissage** pour se vêtir.",
+              "Avec les récoltes, les groupes n’ont plus besoin de se déplacer sans cesse : ils deviennent **sédentaires**, c’est-à-dire qu’ils vivent toute l’année au même endroit, dans des **villages** de maisons en terre ou en branchages. La population augmente, les tâches se répartissent (agriculteurs, potiers, éleveurs) et des **chefs** apparaissent.",
+              "Ces transformations ne se font pas en un jour : elles s’étalent sur des milliers d’années, et leur rythme varie selon les régions. Au Sénégal, des outils en pierre taillée et polie ont été retrouvés dans la presqu’île du Cap-Vert, à **Dakar** même (Fann, Bel-Air), à Tiémassas près de Mbour et dans la vallée de la Falémé : le territoire est donc habité depuis très longtemps, comme tu le verras dans le chapitre 4."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas que les hommes du Néolithique « ont arrêté de chasser ». Ils chassent et pêchent encore, mais l’agriculture et l’élevage deviennent l’essentiel. Les changements sont lents et ne se produisent pas partout en même temps : le Néolithique commence plus tôt au Proche-Orient qu’en Afrique de l’Ouest.",
+            "tableau": {
+              "titre": "Paléolithique et Néolithique",
+              "headers": [
+                "Critère",
+                "Paléolithique",
+                "Néolithique"
+              ],
+              "rows": [
+                [
+                  "Outils",
+                  "pierre taillée",
+                  "pierre polie, poterie"
+                ],
+                [
+                  "Nourriture",
+                  "chasse, pêche, cueillette",
+                  "agriculture et élevage"
+                ],
+                [
+                  "Habitat",
+                  "grottes, campements",
+                  "villages"
+                ],
+                [
+                  "Mode de vie",
+                  "nomade",
+                  "sédentaire"
+                ],
+                [
+                  "L’Homme est",
+                  "prédateur",
+                  "producteur"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "La protohistoire et l’âge des métaux",
+            "contenu": [
+              "La **protohistoire** est la période de transition entre la préhistoire et l’histoire : l’écriture existe déjà dans certaines régions du monde, mais pas encore dans d’autres. Elle est marquée par la **métallurgie** : l’homme apprend à extraire des minerais et à fondre le **cuivre**, puis le **bronze** (alliage de cuivre et d’étain), et enfin le **fer**, plus dur et plus abondant. On parle d’**âge du cuivre**, de **bronze** et du **fer**.",
+              "Le travail du métal demande des **artisans spécialisés** : mineurs, fondeurs, forgerons. Les outils et les armes en fer permettent de défricher plus de terres et de mieux se défendre. Les sociétés deviennent plus **hiérarchisées** et des chefs puissants dirigent de petits royaumes. En Afrique de l’Ouest, comme au Sénégal, le travail du fer devient très important : les forgerons y jouent un rôle respecté dans la société."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Classer trois objets du Sénégal",
+                "enonce": "Des archéologues découvrent un galet taillé servant d’outil, une poterie décorée et un outil en fer. Associe chaque objet à une période et range-les dans l’ordre chronologique.",
+                "etapes": [
+                  "Le galet taillé est un outil du Paléolithique (pierre taillée).",
+                  "La poterie décorée appartient au Néolithique, qui invente la poterie.",
+                  "L’outil en fer relève de la protohistoire, l’âge des métaux."
+                ],
+                "conclusion": "Ordre du plus ancien au plus récent : galet taillé (Paléolithique), poterie (Néolithique), outil en fer (protohistoire)."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ordre chronologique",
+        "enonce": "Classe du plus ancien au plus récent : l’âge des métaux, le Paléolithique, le Néolithique.",
+        "corrige_etapes": [
+          "Le Paléolithique est la période la plus ancienne, celle de la pierre taillée et du nomadisme.",
+          "Vient ensuite le Néolithique, avec la pierre polie, l’agriculture et les villages.",
+          "Enfin l’âge des métaux, ou protohistoire, avec le cuivre, le bronze et le fer. L’ordre est donc : Paléolithique, Néolithique, âge des métaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Mode de vie",
+        "enonce": "Explique la différence entre le mode de vie des hommes du Paléolithique et celui des hommes du Néolithique.",
+        "corrige_etapes": [
+          "Au Paléolithique, les hommes sont nomades : ils vivent de chasse, de pêche et de cueillette et se déplacent pour suivre le gibier.",
+          "Au Néolithique, ils cultivent des céréales et élèvent des animaux : ils produisent leur nourriture et vivent en villages.",
+          "Le passage du nomadisme à la sédentarité transforme donc profondément la société."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Que signifie av. J.-C. ?",
+        "enonce": "Que signifie « av. J.-C. » sur une frise chronologique ? Donne un exemple de la préhistoire.",
+        "corrige_etapes": [
+          "« Av. J.-C. » signifie avant Jésus-Christ : ce sont des dates qui précèdent l’an 1.",
+          "Avant J.-C., les nombres diminuent quand le temps avance : 3 000 av. J.-C. est plus ancien que 500 av. J.-C.",
+          "Par exemple, l’invention de l’écriture a lieu vers 3 000 av. J.-C., ce qui marque la fin de la préhistoire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Trois objets du Sénégal",
+        "enonce": "Des archéologues trouvent sur des sites du Sénégal un galet taillé servant d’outil, une poterie décorée et un outil en fer. 1) Associe chaque objet à une période. 2) Donne l’ordre chronologique. 3) L’écriture apparaît vers 3 000 av. J.-C. : combien d’années nous en séparent ? Pourquoi ces objets sont-ils étudiables sans texte ?",
+        "corrige_etapes": [
+          "1) Galet taillé : Paléolithique ; poterie décorée : Néolithique ; outil en fer : protohistoire (âge des métaux).",
+          "2) L’ordre est : galet taillé, poterie, outil en fer.",
+          "3) $3\\,000 + 2\\,026 = 5\\,026$ ans environ. Ces objets sont des sources matérielles : on les étudie par leur forme, leur matière et leur datation, sans avoir besoin de textes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi devenir sédentaire ?",
+        "enonce": "Explique en quelques phrases pourquoi l’agriculture a conduit les hommes à devenir sédentaires, et cite trois conséquences de ce changement.",
+        "corrige_etapes": [
+          "Pour cultiver, il faut semer, surveiller les champs et attendre la récolte : les hommes doivent rester au même endroit pendant des mois.",
+          "Conséquences : apparition des villages, augmentation de la population grâce à une nourriture plus régulière, et naissance de métiers comme potier ou tisserand.",
+          "L’homme stocke aussi les grains dans des greniers et des poteries, ce qui permet de passer la saison sèche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du Paléolithique à la protohistoire",
+        "enonce": "Sujet : présente les grandes divisions de la préhistoire. a) Définis la préhistoire. b) Cite les périodes dans l’ordre en donnant un caractère de chacune. c) Explique pourquoi l’invention de l’écriture est une limite. d) Pourquoi le Néolithique est-il appelé une révolution ?",
+        "corrige_etapes": [
+          "a) La préhistoire va de l’apparition des premiers hommes à l’invention de l’écriture, vers 3 000 av. J.-C.",
+          "b) Paléolithique : pierre taillée et nomadisme ; Mésolithique : transition et arc ; Néolithique : pierre polie, agriculture et villages ; protohistoire : métaux.",
+          "c) Avec l’écriture, on peut étudier les sociétés à partir de textes : c’est le début de l’histoire.",
+          "d) Parce que l’agriculture, l’élevage et la sédentarisation transforment tous les aspects de la vie : nourriture, habitat, société."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La préhistoire commence avec :",
+        "options": [
+          "les premiers hommes",
+          "l’écriture",
+          "Rome",
+          "les pharaons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et s’achève avec l’écriture."
+      },
+      {
+        "question": "Le Paléolithique est l’âge de :",
+        "options": [
+          "la pierre taillée",
+          "la pierre polie",
+          "l’écriture",
+          "l’imprimerie"
+        ],
+        "correctIndex": 0,
+        "explanation": "La période la plus longue."
+      },
+      {
+        "question": "Les hommes du Paléolithique sont :",
+        "options": [
+          "nomades",
+          "sédentaires",
+          "agriculteurs",
+          "commerçants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils suivent le gibier."
+      },
+      {
+        "question": "Le feu sert à :",
+        "options": [
+          "se chauffer, cuire et se protéger",
+          "écrire",
+          "tailler le fer",
+          "labourer"
+        ],
+        "correctIndex": 0,
+        "explanation": "La maîtrise du feu est un progrès décisif."
+      },
+      {
+        "question": "Le Néolithique est caractérisé par :",
+        "options": [
+          "l’agriculture et l’élevage",
+          "la chasse seule",
+          "l’écriture",
+          "l’acier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et par la pierre polie."
+      },
+      {
+        "question": "Un village néolithique est :",
+        "options": [
+          "sédentaire",
+          "nomade",
+          "sans habitants",
+          "sous terre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y vit toute l’année."
+      },
+      {
+        "question": "Lucy est :",
+        "options": [
+          "une australopithèque",
+          "un Homo sapiens",
+          "un pharaon",
+          "une reine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Découverte en Éthiopie."
+      },
+      {
+        "question": "Homo sapiens apparaît en :",
+        "options": [
+          "Afrique",
+          "Amérique",
+          "Australie",
+          "Antarctique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il y a environ 300 000 ans."
+      },
+      {
+        "question": "Le bronze est un alliage de :",
+        "options": [
+          "cuivre et d’étain",
+          "fer et d’or",
+          "argent et de plomb",
+          "bois et de pierre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Âge du bronze."
+      },
+      {
+        "question": "La protohistoire correspond à :",
+        "options": [
+          "l’âge des métaux",
+          "l’âge de la pierre taillée",
+          "l’invention de l’imprimerie",
+          "la Révolution française"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuivre, bronze, fer."
+      },
+      {
+        "question": "L’écriture est inventée vers :",
+        "options": [
+          "3 000 av. J.-C.",
+          "500 ap. J.-C.",
+          "1 000 000 av. J.-C.",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fin de la préhistoire."
+      }
+    ],
+    "fiche_memo": [
+      "Préhistoire : des premiers hommes à l’écriture (vers 3 000 av. J.-C.).",
+      "Paléolithique : pierre taillée, nomadisme, chasse et cueillette, maîtrise du feu.",
+      "Mésolithique : transition, arc, pêche.",
+      "Néolithique : pierre polie, agriculture, élevage, poterie, villages (sédentarisation).",
+      "Protohistoire : métallurgie du cuivre, du bronze puis du fer.",
+      "Homo sapiens, notre espèce, apparaît en Afrique il y a environ 300 000 ans."
+    ],
+    "lexique": [
+      {
+        "terme": "Préhistoire",
+        "definition": "Période avant l’invention de l’écriture."
+      },
+      {
+        "terme": "Paléolithique",
+        "definition": "Âge de la pierre taillée."
+      },
+      {
+        "terme": "Néolithique",
+        "definition": "Âge de la pierre polie, de l’agriculture et de l’élevage."
+      },
+      {
+        "terme": "Nomade",
+        "definition": "Qui se déplace sans cesse pour se nourrir."
+      },
+      {
+        "terme": "Sédentaire",
+        "definition": "Qui vit toute l’année au même endroit."
+      },
+      {
+        "terme": "Protohistoire",
+        "definition": "Période de l’âge des métaux, entre préhistoire et histoire."
+      },
+      {
+        "terme": "Métallurgie",
+        "definition": "Travail des métaux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la préhistoire ?",
+        "back": "La période qui va des premiers hommes à l’écriture."
+      },
+      {
+        "tag": "Liste",
+        "front": "Périodes de la préhistoire ?",
+        "back": "Paléolithique, Mésolithique, Néolithique, protohistoire."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie nomade ?",
+        "back": "Qui se déplace sans cesse pour trouver sa nourriture."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie sédentaire ?",
+        "back": "Qui vit toute l’année au même endroit."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Qu’apporte le Néolithique ?",
+        "back": "Agriculture, élevage, poterie, villages."
+      },
+      {
+        "tag": "Liste",
+        "front": "Métaux de la protohistoire ?",
+        "back": "Cuivre, bronze, fer."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Les civilisations préhistoriques",
+    "resume_court": "Situer la préhistoire entre l’apparition des premiers hommes et l’invention de l’écriture, distinguer le Paléolithique, le Mésolithique, le Néolithique et la protohistoire, et comparer le mode de vie nomade des chasseurs-cueilleurs et celui des premiers villageois.",
+    "schemas": [
+      {
+        "id": "6h-02-divisions",
+        "titre": "Schéma : les grandes divisions de la préhistoire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des grandes divisions de la préhistoire : l’évolution des hominidés (australopithèque, Homo habilis, Homo erectus, Homo sapiens), puis le Paléolithique (pierre taillée, nomades), le Mésolithique, le Néolithique (pierre polie, agriculture, élevage, villages) et la protohistoire (métaux), avant l’écriture vers 3000 avant J.-C.\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De l’apparition de l’Homme à l’écriture</text>\n  <rect x=\"20\" y=\"36\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Australopithèque</text><text x=\"95\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lucy, environ</text><text x=\"95\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3 millions d’années</text>\n  <line x1=\"172\" y1=\"68\" x2=\"184\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"184,60 198,68 184,76\" fill=\"#0F172A\"/>\n  <rect x=\"200\" y=\"36\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"275\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Homo habilis</text><text x=\"275\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premiers outils</text><text x=\"275\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de pierre taillée</text>\n  <line x1=\"352\" y1=\"68\" x2=\"364\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"364,60 378,68 364,76\" fill=\"#0F172A\"/>\n  <rect x=\"380\" y=\"36\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"455\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Homo erectus</text><text x=\"455\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maîtrise du feu</text><text x=\"455\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">voyage hors d’Afrique</text>\n  <line x1=\"532\" y1=\"68\" x2=\"544\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"544,60 558,68 544,76\" fill=\"#0F172A\"/>\n  <rect x=\"560\" y=\"36\" width=\"140\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"630\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Homo sapiens</text><text x=\"630\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 300 000 ans</text><text x=\"630\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">né en Afrique</text>\n  <rect x=\"20\" y=\"128\" width=\"195\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"117\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Paléolithique</text><text x=\"117\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pierre taillée</text><text x=\"117\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nomades : chasse, cueillette</text><text x=\"117\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">feu, abris, campements</text><text x=\"117\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">plus de 99 % de la préhistoire</text>\n  <line x1=\"217\" y1=\"187\" x2=\"218\" y2=\"187\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"218,179 232,187 218,195\" fill=\"#0F172A\"/>\n  <rect x=\"234\" y=\"128\" width=\"150\" height=\"118\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"309\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mésolithique</text><text x=\"309\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transition</text><text x=\"309\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">climat plus chaud</text><text x=\"309\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arc, pêche, cueillette</text>\n  <line x1=\"386\" y1=\"187\" x2=\"387\" y2=\"187\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"387,179 401,187 387,195\" fill=\"#0F172A\"/>\n  <rect x=\"403\" y=\"128\" width=\"150\" height=\"118\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"478\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Néolithique</text><text x=\"478\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pierre polie</text><text x=\"478\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture, élevage</text><text x=\"478\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">poterie, villages</text><text x=\"478\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">sédentarisation</text>\n  <line x1=\"555\" y1=\"187\" x2=\"556\" y2=\"187\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"556,179 570,187 556,195\" fill=\"#0F172A\"/>\n  <rect x=\"572\" y=\"128\" width=\"128\" height=\"118\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"636\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Protohistoire</text><text x=\"636\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cuivre, bronze, fer</text><text x=\"636\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">artisans spécialisés</text><text x=\"636\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premiers États</text>\n  <line x1=\"20\" y1=\"278\" x2=\"690\" y2=\"278\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"690,271 704,278 690,285\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">premiers outils</text><text x=\"400\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">vers 10 000 av. J.-C.</text><text x=\"640\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">3 000 av. J.-C.</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Préhistoire : avant l’écriture (pas de textes, on étudie des objets)</text>\n  <text x=\"360\" y=\"326\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Histoire : après l’écriture</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les hominidés évoluent jusqu’à Homo sapiens, né en Afrique."
+          },
+          {
+            "num": 2,
+            "label": "Paléolithique : pierre taillée et nomadisme ; Néolithique : pierre polie, agriculture, villages."
+          },
+          {
+            "num": 3,
+            "label": "La protohistoire est l’âge des métaux ; l’écriture marque la fin de la préhistoire."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-03-prehistoire-africaine",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 3,
+    "titre_chapitre": "La préhistoire africaine : Paléolithique et Néolithique",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Citer des sites et des fossiles qui font de l’Afrique le berceau de l’humanité.",
+      "Décrire les outils du Paléolithique africain (galet aménagé, biface).",
+      "Décrire la vie dans le Sahara vert au Néolithique et l’art rupestre.",
+      "Expliquer l’assèchement du Sahara et les déplacements de populations."
+    ],
+    "prerequis": [
+      "Connaître les divisions de la préhistoire.",
+      "Situer l’Afrique, le Sahara et le Sahel sur une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où ont été trouvés les plus anciens ossements d’hominidés ?",
+        "options": [
+          "en Afrique",
+          "en Amérique",
+          "en Océanie",
+          "en Antarctique"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Afrique est le berceau de l’humanité."
+      },
+      {
+        "question": "Quel outil est taillé sur ses deux faces ?",
+        "options": [
+          "le biface",
+          "la houe polie",
+          "le chadouf",
+          "la hache de fer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le biface est caractéristique de l’Acheuléen."
+      },
+      {
+        "question": "Le Sahara a-t-il toujours été un désert ?",
+        "options": [
+          "non, il a été vert",
+          "oui, depuis toujours",
+          "il était une mer gelée",
+          "il était une forêt de sapins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il y avait des rivières et des pâturages."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’Afrique, berceau de l’humanité",
+        "introduction": [
+          "Les plus anciens ossements d’hominidés et les plus anciens outils connus ont tous été découverts en **Afrique**. C’est donc sur ce continent que l’aventure humaine a commencé, il y a plusieurs millions d’années."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les grandes découvertes de fossiles",
+            "contenu": [
+              "En 2001, dans le désert du Djourab, au **Tchad**, une équipe franco-tchadienne découvre un crâne vieux d’environ **sept millions d’années** : **Toumaï**, l’un des plus anciens hominidés connus. En 1974, à **Hadar**, en **Éthiopie**, on découvre le squelette de **Lucy**, une australopithèque qui vivait il y a environ **3,2 millions d’années** et marchait déjà debout. À **Olduvai**, en **Tanzanie**, les chercheurs retrouvent des restes d’**Homo habilis** et de nombreux outils de pierre. Dans la **vallée de l’Omo**, en Éthiopie, on découvre des ossements d’**Homo sapiens** parmi les plus anciens du monde, vieux d’environ deux cent mille ans.",
+              "Ces découvertes montrent que l’**origine de l’humanité est africaine**. Les premiers hommes sont ensuite sortis d’Afrique pour peupler l’Asie, l’Europe, puis les autres continents. Aujourd’hui, tous les êtres humains appartiennent à la même espèce, Homo sapiens, et ont donc des ancêtres africains communs."
+            ],
+            "tableau": {
+              "titre": "Quelques sites de la préhistoire africaine",
+              "headers": [
+                "Site",
+                "Pays",
+                "Découverte"
+              ],
+              "rows": [
+                [
+                  "Djourab",
+                  "Tchad",
+                  "Toumaï, environ 7 millions d’années"
+                ],
+                [
+                  "Hadar",
+                  "Éthiopie",
+                  "Lucy, environ 3,2 millions d’années"
+                ],
+                [
+                  "Olduvai",
+                  "Tanzanie",
+                  "Homo habilis et premiers outils"
+                ],
+                [
+                  "Vallée de l’Omo",
+                  "Éthiopie",
+                  "Homo sapiens très ancien"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les outils du Paléolithique africain",
+            "contenu": [
+              "Les archéologues classent les outils selon leur forme et leur ancienneté. L’**Oldowayen**, du nom d’Olduvai, est la plus ancienne industrie : le **galet aménagé** est un galet dont on a détaché quelques éclats pour obtenir un bord tranchant. Il a plus de **1,8 million d’années**. L’**Acheuléen** apparaît ensuite : le **biface** est un outil taillé sur ses **deux faces**, en forme d’amande, qui sert à découper la viande, à racler les peaux ou à travailler le bois.",
+              "Pour les dater, les archéologues observent les **couches de terrain** appelées **strates** : plus une couche est profonde, plus elle est ancienne, sauf bouleversement. Ils s’aident aussi de méthodes physiques comme le carbone 14 pour les restes organiques récents. Cette démarche évite d’inventer des récits : on raconte seulement ce que les traces permettent de prouver.",
+              "Les hommes du Paléolithique africain vivent par petits groupes de quelques dizaines de personnes. Ils se déplacent le long des lacs et des rivières, chassent des antilopes, des buffles ou des éléphants, et récoltent fruits, racines et miel. Il y a environ soixante-dix mille ans, des groupes d’Homo sapiens quittent l’Afrique par le nord-est et peuplent peu à peu le reste de la Terre : tous les hommes actuels descendent ainsi d’ancêtres africains."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas que Lucy est « le premier homme » ou « notre ancêtre direct ». Lucy est une australopithèque, un hominidé très ancien, qui nous renseigne sur la marche debout. Ne confonds pas non plus l’Oldowayen (galet aménagé, le plus ancien) et l’Acheuléen (biface, plus récent)."
+          }
+        ],
+        "schema_ids": [
+          "6h-03-prehistoire-afrique"
+        ]
+      },
+      {
+        "titre": "Le Néolithique africain et le Sahara vert",
+        "introduction": [
+          "Il y a dix mille ans, le Sahara n’était pas un désert de sable. Le climat était plus humide et la région offrait de l’eau et de l’herbe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Vivre dans le Sahara vert",
+            "contenu": [
+              "Entre environ $9\\,000$ et $3\\,000$ av. J.-C., le Sahara est parcouru de **rivières**, de **lacs** et de pâturages. Des populations y pratiquent la **pêche**, la **chasse** et surtout l’**élevage des bovins**, des moutons et des chèvres. Elles fabriquent de la **poterie** décorée, polissent la pierre et, plus au sud, commencent à cultiver des céréales comme le **mil** et le **sorgho**.",
+              "Ces hommes ont laissé un art remarquable. Sur les parois rocheuses du **Tassili n’Ajjer** (Algérie) et de l’**Ennedi** (Tchad), ils ont gravé et peint des scènes de chasse, des troupeaux, des danses, des pirogues, des girafes et des éléphants. Ces **peintures rupestres** sont des **sources matérielles** précieuses : elles prouvent qu’il y avait de l’eau et des animaux de savane là où il n’y a plus aujourd’hui que du sable."
+            ],
+            "tableau": {
+              "titre": "Apports du Néolithique en Afrique",
+              "headers": [
+                "Apport",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Élevage",
+                  "troupeaux de bovins du Sahara vert"
+                ],
+                [
+                  "Agriculture",
+                  "mil et sorgho"
+                ],
+                [
+                  "Poterie",
+                  "vases décorés pour conserver grains et eau"
+                ],
+                [
+                  "Pêche",
+                  "harpons en os, pirogues"
+                ],
+                [
+                  "Art",
+                  "peintures et gravures rupestres du Tassili"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’assèchement du Sahara et les migrations",
+            "contenu": [
+              "À partir d’environ $5\\,000$ ans, le climat change : les pluies reculent, les rivières se tarissent, la végétation disparaît et le **désert avance**. Les populations ne peuvent plus vivre de l’élevage dans le Sahara. Elles se **déplacent** vers des régions où l’eau est restée disponible : vers la **vallée du Nil** à l’est, vers le **Sahel** et vers les bords des grands fleuves, comme le **Niger** et le **fleuve Sénégal** à l’ouest.",
+              "Ces migrations expliquent en partie le peuplement de l’**Afrique de l’Ouest**. Les terres inondées de la vallée du fleuve Sénégal, fertilisées par la crue, permettent la culture et l’élevage. Des villages s’y installent, puis des sociétés plus complexes se forment, qui connaîtront la métallurgie du fer. Cette histoire montre que les êtres humains s’adaptent aux changements du climat en se déplaçant et en inventant de nouvelles techniques.",
+              "Cet héritage est encore visible. Aujourd’hui, au Sénégal, des éleveurs peuls conduisent leurs troupeaux dans le Ferlo et le long du fleuve, et les paysans cultivent le mil dans le Sine et le Baol, comme leurs lointains ancêtres. La poterie, le tissage et l’élevage traditionnel perpétuent des savoir-faire apparus au Néolithique. Étudier la préhistoire africaine, c’est donc aussi comprendre d’où viennent les paysages et les métiers que l’on connaît autour de soi, jusque dans les marchés de Dakar."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Pourquoi des girafes dans le désert ?",
+                "enonce": "On trouve des dessins de girafes et de pirogues dans le Sahara. Comment l’expliquer ?",
+                "etapes": [
+                  "Les girafes vivent dans la savane et les pirogues naviguent sur l’eau.",
+                  "Ces dessins ont été faits par des hommes qui vivaient dans ces lieux quand ils étaient verts et humides."
+                ],
+                "conclusion": "Le Sahara était vert au Néolithique : il y avait de l’eau et des animaux de savane, avant l’assèchement du climat."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Un outil très ancien",
+        "enonce": "On retrouve en Afrique de l’Est un outil en pierre taillé sur ses deux faces, vieux de plus d’un million d’années. Quel est cet outil et de quelle industrie date-t-il ?",
+        "corrige_etapes": [
+          "Cet outil est un biface : une pierre taillée sur ses deux faces, en forme d’amande.",
+          "Il appartient à l’Acheuléen, une industrie du Paléolithique africain.",
+          "Le galet aménagé de l’Oldowayen est plus ancien et plus simple, car il n’a que quelques éclats."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Girafes et pirogues dans le désert",
+        "enonce": "Explique pourquoi on trouve des dessins de girafes et de pirogues dans le désert du Sahara.",
+        "corrige_etapes": [
+          "Ces dessins ont été réalisés par des hommes du Néolithique, quand le Sahara était vert, avec des rivières et des pâturages.",
+          "Les girafes vivent dans la savane et les pirogues servent à naviguer sur l’eau : ces animaux et ces objets existaient alors dans la région.",
+          "Aujourd’hui, le climat est désertique : ces peintures prouvent que le climat a changé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Apports du Néolithique",
+        "enonce": "Cite trois apports du Néolithique en Afrique.",
+        "corrige_etapes": [
+          "L’élevage de bovins, de moutons et de chèvres, qui fournit lait, viande et peaux.",
+          "L’agriculture, avec la culture de céréales comme le mil et le sorgho, qui assure des récoltes.",
+          "La poterie, qui permet de conserver les grains et l’eau, et aussi l’art rupestre qui garde la trace de la vie quotidienne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le Sahara vert",
+        "enonce": "Au Néolithique, le Sahara est encore vert : on y trouve des rivières, du bétail, des poissons et des peintures sur les rochers. 1) Cite deux activités des hommes du Sahara néolithique. 2) Quel changement transforme peu à peu la région ? 3) Pourquoi des populations partent-elles vers le Sahel et le fleuve Sénégal ?",
+        "corrige_etapes": [
+          "1) Les hommes pratiquent l’élevage et la pêche, et réalisent aussi des peintures rupestres et de la poterie.",
+          "2) Le climat devient plus sec : les rivières disparaissent et le désert avance.",
+          "3) Ils cherchent de l’eau et des terres fertiles pour leurs troupeaux et leurs cultures ; le fleuve Sénégal et sa vallée offrent de l’eau et des terres inondées chaque année."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Lire une frise de l’évolution",
+        "enonce": "Range ces découvertes de la plus ancienne à la plus récente : Lucy (environ 3,2 millions d’années), Toumaï (environ 7 millions), Homo sapiens de l’Omo (environ 200 000 ans), galets aménagés d’Olduvai (plus de 1,8 million). Explique ce que cela prouve sur l’origine de l’humanité.",
+        "corrige_etapes": [
+          "L’ordre est : Toumaï (7 millions), Lucy (3,2 millions), galets aménagés d’Olduvai (1,8 million), Homo sapiens de l’Omo (200 000 ans).",
+          "Toutes ces découvertes sont africaines et s’échelonnent sur des millions d’années.",
+          "Elles prouvent que l’humanité est née en Afrique et que l’Afrique est le berceau de l’humanité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du Paléolithique au Néolithique africain",
+        "enonce": "Sujet : présente la préhistoire africaine. a) Pourquoi l’Afrique est-elle appelée le berceau de l’humanité ? b) Décris deux outils du Paléolithique africain. c) Décris la vie des hommes du Sahara vert. d) Explique l’assèchement du Sahara et ses conséquences pour le peuplement de l’Afrique de l’Ouest.",
+        "corrige_etapes": [
+          "a) Les plus anciens fossiles d’hominidés, comme Toumaï et Lucy, et les plus anciens outils ont été trouvés en Afrique.",
+          "b) Le galet aménagé est un galet dont on a détaché quelques éclats ; le biface est une pierre taillée sur ses deux faces.",
+          "c) Dans le Sahara vert, les hommes élèvent des troupeaux, pêchent, fabriquent de la poterie et peignent sur les rochers.",
+          "d) Le désert avance à partir de 3 000 av. J.-C. environ ; les populations migrent vers le Nil, le Sahel et les fleuves comme le fleuve Sénégal, ce qui contribue au peuplement de l’Afrique de l’Ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Toumaï a été découvert :",
+        "options": [
+          "au Tchad",
+          "au Sénégal",
+          "au Maroc",
+          "en Tanzanie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le désert du Djourab."
+      },
+      {
+        "question": "Lucy est une :",
+        "options": [
+          "australopithèque",
+          "Homo sapiens",
+          "Homo erectus",
+          "reine égyptienne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Découverte à Hadar, en Éthiopie."
+      },
+      {
+        "question": "Olduvai se trouve en :",
+        "options": [
+          "Tanzanie",
+          "Sénégal",
+          "Égypte",
+          "Algérie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Site d’Homo habilis et de premiers outils."
+      },
+      {
+        "question": "L’outil de l’Oldowayen est :",
+        "options": [
+          "le galet aménagé",
+          "le biface",
+          "la hache en fer",
+          "l’aiguille en bronze"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plus ancien."
+      },
+      {
+        "question": "Le biface est taillé :",
+        "options": [
+          "sur deux faces",
+          "sur une seule face",
+          "en fer",
+          "en bois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Outil de l’Acheuléen."
+      },
+      {
+        "question": "Le Tassili n’Ajjer est célèbre pour :",
+        "options": [
+          "ses peintures rupestres",
+          "ses pyramides",
+          "ses mines d’or",
+          "ses ports"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Algérie."
+      },
+      {
+        "question": "Au Néolithique, le Sahara est :",
+        "options": [
+          "vert, avec des rivières",
+          "déjà un désert de sable",
+          "couvert de glace",
+          "sous la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jusqu’à environ 3 000 av. J.-C."
+      },
+      {
+        "question": "Les céréales cultivées au Sahel sont :",
+        "options": [
+          "le mil et le sorgho",
+          "le riz uniquement",
+          "le blé et l’avoine",
+          "le soja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cultivées depuis des millénaires."
+      },
+      {
+        "question": "Quand le Sahara s’assèche, les populations :",
+        "options": [
+          "migrent vers le Nil, le Sahel et les fleuves",
+          "restent sans eau",
+          "disparaissent toutes",
+          "partent vers la mer sans retour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles cherchent de l’eau."
+      },
+      {
+        "question": "Les peintures rupestres sont des sources :",
+        "options": [
+          "matérielles",
+          "orales",
+          "écrites",
+          "sonores"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles prouvent la vie du Sahara vert."
+      },
+      {
+        "question": "L’Afrique est appelée le berceau de l’humanité car :",
+        "options": [
+          "les plus anciens ossements d’hominidés y ont été trouvés",
+          "c’est le plus grand continent",
+          "on y parle le plus de langues",
+          "il y fait chaud"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toumaï, Lucy, Omo…"
+      }
+    ],
+    "fiche_memo": [
+      "Afrique : berceau de l’humanité (Toumaï, Lucy, Olduvai, Omo).",
+      "Outils : galet aménagé (Oldowayen), biface (Acheuléen).",
+      "Sahara vert (9 000 à 3 000 av. J.-C.) : rivières, élevage, pêche, poterie, art rupestre.",
+      "Art rupestre : Tassili n’Ajjer, Ennedi.",
+      "Assèchement : le désert avance, les populations migrent vers le Nil, le Sahel, les fleuves.",
+      "Apports du Néolithique africain : élevage, agriculture, poterie."
+    ],
+    "lexique": [
+      {
+        "terme": "Hominidé",
+        "definition": "Famille des êtres proches de l’homme actuel."
+      },
+      {
+        "terme": "Biface",
+        "definition": "Outil de pierre taillé sur ses deux faces."
+      },
+      {
+        "terme": "Galet aménagé",
+        "definition": "Galet dont on a détaché quelques éclats pour obtenir un bord tranchant."
+      },
+      {
+        "terme": "Art rupestre",
+        "definition": "Peintures et gravures sur les rochers."
+      },
+      {
+        "terme": "Strate",
+        "definition": "Couche de terrain."
+      },
+      {
+        "terme": "Sahel",
+        "definition": "Bande de terres semi-arides au sud du Sahara."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement d’une population vers une autre région."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Liste",
+        "front": "Grandes découvertes africaines ?",
+        "back": "Toumaï, Lucy, Olduvai, vallée de l’Omo."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un biface ?",
+        "back": "Un outil de pierre taillé sur ses deux faces."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’Oldowayen ?",
+        "back": "La plus ancienne industrie de pierre, avec le galet aménagé."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi des girafes dans le Sahara ?",
+        "back": "Parce que le Sahara était vert et humide."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi migrer vers le fleuve Sénégal ?",
+        "back": "Pour trouver de l’eau et des terres fertiles."
+      },
+      {
+        "tag": "Liste",
+        "front": "Apports du Néolithique africain ?",
+        "back": "Élevage, agriculture, poterie."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Les civilisations préhistoriques",
+    "resume_court": "Montrer pourquoi l’Afrique est le berceau de l’humanité (Toumaï, Lucy, Olduvai, Omo), décrire les outils du Paléolithique africain, puis présenter le Sahara vert du Néolithique, son art rupestre et les migrations qui suivent son assèchement.",
+    "schemas": [
+      {
+        "id": "6h-03-prehistoire-afrique",
+        "titre": "Schéma : la préhistoire africaine et le Sahara vert",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la préhistoire africaine : les grands sites de fossiles (Toumaï au Tchad, Lucy à Hadar en Éthiopie, Olduvai en Tanzanie, vallée de l’Omo), les outils (galet aménagé de l’Oldowayen, biface de l’Acheuléen), puis le Sahara vert du Néolithique, son assèchement et les migrations vers le Sahel et les vallées des fleuves\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Afrique, berceau de l’humanité puis Sahara vert</text>\n  <rect x=\"20\" y=\"36\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Toumaï (Tchad)</text><text x=\"100\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 7 millions</text><text x=\"100\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’années</text>\n  <rect x=\"194\" y=\"36\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"274\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Lucy (Hadar, Éthiopie)</text><text x=\"274\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 3,2 millions</text><text x=\"274\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’années</text>\n  <rect x=\"368\" y=\"36\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"448\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Olduvai (Tanzanie)</text><text x=\"448\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Homo habilis, outils</text><text x=\"448\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de 1,8 million d’ans</text>\n  <rect x=\"542\" y=\"36\" width=\"158\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"621\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vallée de l’Omo</text><text x=\"621\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Homo sapiens</text><text x=\"621\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 200 000 ans</text>\n  <rect x=\"20\" y=\"128\" width=\"330\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Oldowayen : galet aménagé</text><text x=\"185\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quelques éclats sur un galet</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">outil simple, tranchant</text>\n  <line x1=\"352\" y1=\"161\" x2=\"366\" y2=\"161\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,153 380,161 366,169\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"128\" width=\"318\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"541\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Acheuléen : biface</text><text x=\"541\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pierre taillée sur deux faces</text><text x=\"541\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">outil polyvalent, plus de 1 million d’ans</text>\n  <text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Néolithique : le Sahara change de visage</text>\n  <rect x=\"20\" y=\"234\" width=\"215\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sahara vert</text><text x=\"127\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rivières, lacs, pâturages</text><text x=\"127\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">élevage, pêche, art rupestre</text><text x=\"127\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">de 9 000 à 3 000 av. J.-C.</text>\n  <line x1=\"237\" y1=\"273\" x2=\"248\" y2=\"273\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,265 262,273 248,281\" fill=\"#0F172A\"/>\n  <rect x=\"264\" y=\"234\" width=\"190\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"359\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Assèchement</text><text x=\"359\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le climat devient aride</text><text x=\"359\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le désert avance</text>\n  <line x1=\"456\" y1=\"273\" x2=\"467\" y2=\"273\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"467,265 481,273 467,281\" fill=\"#0F172A\"/>\n  <rect x=\"483\" y=\"234\" width=\"217\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"591\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Migrations vers le sud</text><text x=\"591\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahel, Nil, Niger,</text><text x=\"591\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fleuve Sénégal</text><text x=\"591\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">eau et terres fertiles</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les plus anciens fossiles d’hominidés viennent d’Afrique : Toumaï, Lucy, Olduvai, l’Omo."
+          },
+          {
+            "num": 2,
+            "label": "Le galet aménagé précède le biface."
+          },
+          {
+            "num": 3,
+            "label": "Le Sahara vert s’assèche : les populations migrent vers le Sahel et les vallées des fleuves."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-04-prehistoire-senegal",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Préhistoire et protohistoire au Sénégal",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer des sites préhistoriques et protohistoriques du Sénégal.",
+      "Décrire les vestiges laissés par ces sociétés.",
+      "Déduire de ces vestiges l’organisation des sociétés anciennes.",
+      "Expliquer pourquoi et comment protéger le patrimoine archéologique."
+    ],
+    "prerequis": [
+      "Connaître les périodes de la préhistoire.",
+      "Savoir ce qu’est une source matérielle."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où se trouvent les cercles de pierres de Sine Ngayène ?",
+        "options": [
+          "au Sénégal",
+          "en Égypte",
+          "en France",
+          "au Brésil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la région du Sine-Saloum."
+      },
+      {
+        "question": "Que sont des amas coquilliers ?",
+        "options": [
+          "des tas de coquillages laissés par les hommes",
+          "des monnaies",
+          "des tombes en or",
+          "des routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils rassemblent des coquilles consommées pendant des siècles."
+      },
+      {
+        "question": "Quel métal est travaillé par les sociétés protohistoriques ?",
+        "options": [
+          "le fer",
+          "le plastique",
+          "l’aluminium",
+          "le verre"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’âge des métaux."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un territoire habité depuis la préhistoire",
+        "introduction": [
+          "Le Sénégal n’a pas commencé avec les royaumes que l’on connaît : bien avant eux, des groupes d’hommes ont vécu sur ces terres. Les archéologues en retrouvent des traces dans le sol, du littoral jusqu’à l’intérieur du pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les sites de la préhistoire",
+            "contenu": [
+              "Des outils en **pierre taillée** du Paléolithique et en **pierre polie** du Néolithique ont été découverts dans plusieurs régions. Dans la **presqu’île du Cap-Vert**, à **Dakar**, les sites de **Fann**, de **Bel-Air** et de la **pointe des Almadies** ont livré des galets taillés, des haches et des éclats. À **Tiémassas**, près de **Mbour**, des ateliers néolithiques montrent que les hommes polissaient des haches et fabriquaient des outils. Dans la **vallée de la Falémé**, à l’est, on a retrouvé des outils très anciens qui prouvent que les groupes de chasseurs-cueilleurs fréquentaient ces rivières.",
+              "Ces outils nous apprennent que les hommes du Sénégal préhistorique vivaient près de l’**eau** et des **ressources** : ils chassaient, pêchaient, ramassaient des fruits et fabriquaient eux-mêmes leurs outils. Avec le Néolithique, ils commencent à polir la pierre, à fabriquer de la poterie et à cultiver des céréales comme le mil. Le Sénégal fait ainsi partie du grand mouvement de peuplement de l’Afrique de l’Ouest."
+            ],
+            "tableau": {
+              "titre": "Sites préhistoriques du Sénégal",
+              "headers": [
+                "Site",
+                "Région",
+                "Vestiges"
+              ],
+              "rows": [
+                [
+                  "Fann, Bel-Air, Almadies",
+                  "presqu’île du Cap-Vert (Dakar)",
+                  "outils de pierre taillée et polie"
+                ],
+                [
+                  "Tiémassas",
+                  "près de Mbour",
+                  "ateliers néolithiques, haches polies"
+                ],
+                [
+                  "Vallée de la Falémé",
+                  "est du pays",
+                  "outils anciens près de la rivière"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les amas coquilliers du Saloum",
+            "contenu": [
+              "Dans le **delta du Saloum**, sur la côte, des **amas coquilliers** forment de véritables collines de coquilles d’huîtres et de coques. Ce sont des tas de **déchets de repas** laissés par les populations qui récoltaient des coquillages et pêchaient pendant des siècles. Les archéologues y retrouvent aussi des **poteries**, des **perles**, des **os** et parfois des **tombes**. À **Joal-Fadiouth**, on peut encore voir une île faite de coquillages, où des habitants ont construit leurs maisons.",
+              "Ces amas sont de précieuses **sources matérielles** : en comptant les couches de coquilles, on suit l’évolution de l’alimentation et des techniques, de la pêche aux poteries. Le delta du Saloum est inscrit au **patrimoine mondial de l’UNESCO**."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-04-senegal"
+        ]
+      },
+      {
+        "titre": "La protohistoire : fer, mégalithes et tumulus",
+        "introduction": [
+          "Au Sénégal, la **protohistoire** correspond à une époque où l’écriture locale n’existe pas encore, mais où les sociétés maîtrisent la **métallurgie du fer** et construisent de grands monuments funéraires."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les cercles de pierres de Sénégambie",
+            "contenu": [
+              "Dans la région du **Sine-Saloum**, des **cercles de pierres** de **latérite** forment l’un des plus grands ensembles mégalithiques d’Afrique. Les sites de **Sine Ngayène** et de **Wanar**, au Sénégal, et ceux de Wassu et de Kerbatch, en Gambie, ont été classés au **patrimoine mondial de l’UNESCO** sous le nom de **cercles mégalithiques de Sénégambie**. Chaque cercle est composé de pierres dressées, les **monolithes**, hautes de deux mètres ou plus, taillées dans la latérite et disposées en rond autour de **tombes**.",
+              "Les archéologues pensent que ces monuments ont été érigés il y a plus de mille ans, par des sociétés qui enterraient leurs morts importants avec des objets, des perles, des bijoux ou des armes. Pour tailler, transporter et dresser des pierres aussi lourdes, il faut une **main-d’œuvre nombreuse**, des chefs pour la commander et des artisans spécialisés."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Tumulus, fer et sociétés hiérarchisées",
+            "contenu": [
+              "Les **tumulus** sont de grandes buttes de terre qui recouvrent des tombes. Près de **Saint-Louis**, le site de **Rao** a livré des objets de métal et des bijoux, ce qui montre que les défunts de haut rang étaient enterrés avec leurs richesses. Les poteries décorées, les perles et les outils en **fer** trouvés dans les tombes prouvent l’existence d’**artisans** : forgerons, potiers, bijoutiers. Le travail du fer est attesté dans plusieurs régions du Sénégal, notamment à l’est, où le minerai est abondant.",
+              "Ces vestiges nous disent que ces sociétés étaient déjà **organisées et hiérarchisées** : des chefs commandaient, des artisans fabriquaient, des paysans nourrissaient la communauté, et des **rites funéraires** précis honoraient les morts. Elles croyaient à une vie après la mort, puisqu’elles déposaient des objets dans les tombes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas que ces monuments sont « sans explication » ou construits par des géants. Ils sont l’œuvre de sociétés africaines organisées. Et ne confonds pas un amas coquillier (un tas de déchets de repas) avec un monument : il ne sert pas de tombe mais renseigne sur l’alimentation.",
+            "tableau": {
+              "titre": "Ce que révèlent les vestiges protohistoriques",
+              "headers": [
+                "Vestige",
+                "Ce qu’il prouve"
+              ],
+              "rows": [
+                [
+                  "Cercles de pierres",
+                  "chefs, main-d’œuvre nombreuse, rites funéraires"
+                ],
+                [
+                  "Objets en fer",
+                  "métallurgie et artisans spécialisés"
+                ],
+                [
+                  "Perles et bijoux",
+                  "goût pour la parure, échanges de matières"
+                ],
+                [
+                  "Poteries décorées",
+                  "artisanat et art"
+                ],
+                [
+                  "Tumulus",
+                  "tombes de personnages importants"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Protéger le patrimoine archéologique",
+        "introduction": [
+          "Un site archéologique est comme un livre dont on ne peut lire les pages qu’une seule fois : quand les couches sont détruites, l’information est perdue pour toujours."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les menaces et les moyens de protection",
+            "contenu": [
+              "Les sites sont menacés par le **pillage** des tombes à la recherche de bijoux, par l’exploitation des **carrières** et l’extension des **champs** et des villes, par l’**érosion** et parfois par le simple oubli. Un objet sorti de son contexte perd presque toute sa valeur historique, car on ne sait plus où ni avec quoi il a été trouvé.",
+              "Pour protéger le patrimoine, l’État et l’**UNESCO** classent les sites les plus remarquables, des **gardiens** les surveillent, des **musées** comme le Musée des Civilisations noires à Dakar conservent les objets, et les écoles apprennent aux élèves à respecter les vestiges. Chaque citoyen peut agir : ne rien ramasser sur un site, signaler toute découverte aux autorités, et expliquer à sa famille pourquoi ces pierres sont précieuses."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Dater un monument",
+                "enonce": "Un monument a été érigé il y a $1\\,200$ ans. En quelle année environ a-t-il été construit ?",
+                "etapes": [
+                  "On soustrait la durée de l’année actuelle : $2026 - 1\\,200 = 826$."
+                ],
+                "conclusion": "Il a été construit vers l’an $826$, au IXe siècle après J.-C."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Cite trois sites",
+        "enonce": "Cite trois sites préhistoriques ou protohistoriques du Sénégal et la région où ils se trouvent.",
+        "corrige_etapes": [
+          "Fann, Bel-Air et les Almadies se trouvent dans la presqu’île du Cap-Vert, à Dakar, et ont livré des outils de pierre.",
+          "Tiémassas, près de Mbour, est un site néolithique d’ateliers de pierre polie ; Sine Ngayène et Wanar, dans le Sine-Saloum, sont des sites de cercles de pierres.",
+          "On peut aussi citer les amas coquilliers du delta du Saloum et la vallée de la Falémé, à l’est."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Une société organisée",
+        "enonce": "Pourquoi les cercles mégalithiques de Sine Ngayène montrent-ils une société bien organisée ?",
+        "corrige_etapes": [
+          "Pour tailler, transporter et dresser des monolithes de latérite très lourds, il faut une main-d’œuvre nombreuse et coordonnée.",
+          "Il faut aussi des chefs pour commander et des artisans habiles pour tailler la pierre.",
+          "Les tombes montrent enfin que la société avait des rites funéraires précis et des personnages importants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Protéger les sites",
+        "enonce": "Pourquoi faut-il protéger les sites archéologiques comme les amas coquilliers et les mégalithes ?",
+        "corrige_etapes": [
+          "Ils sont des sources uniques pour connaître la vie de nos ancêtres avant l’écriture : s’ils sont détruits, l’information disparaît.",
+          "Le pillage et les travaux détruisent les couches du sol, qui ne se reconstituent pas.",
+          "Ces sites font partie du patrimoine du Sénégal et de l’humanité, que l’on doit transmettre aux générations futures."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Dater et interpréter un monument",
+        "enonce": "Un cercle de pierres a été dressé il y a environ $1\\,200$ ans. 1) En quelle année environ a-t-il été construit ? 2) À quel siècle appartient cette date ? 3) Que peut-on déduire de la présence de perles et d’objets en fer dans la tombe ?",
+        "corrige_etapes": [
+          "1) $2026 - 1\\,200 = 826$ : le monument date de l’an 826 environ.",
+          "2) $8 + 1 = 9$ : l’an 826 appartient au IXe siècle.",
+          "3) Les perles et les objets en fer montrent la présence d’artisans spécialisés et de personnages importants enterrés avec leurs biens, donc d’une société hiérarchisée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les amas coquilliers du Saloum",
+        "enonce": "Des archéologues fouillent un amas coquillier du delta du Saloum. Ils trouvent des coquilles d’huîtres, des arêtes de poissons, des fragments de poterie et quelques perles. 1) Quelle activité des hommes montrent les coquilles et les arêtes ? 2) Que prouvent les poteries et les perles ? 3) Pourquoi une fouille doit-elle être faite par des spécialistes ?",
+        "corrige_etapes": [
+          "1) Les coquilles et les arêtes montrent que les hommes pratiquaient la pêche et la récolte de coquillages pour se nourrir.",
+          "2) Les poteries et les perles prouvent l’existence d’un artisanat et d’objets de parure, donc d’une société déjà bien installée.",
+          "3) Une fouille détruit les couches du sol : seuls des spécialistes savent noter la position de chaque objet et les conserver sans les abîmer."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La préhistoire du Sénégal",
+        "enonce": "Sujet : présente la préhistoire et la protohistoire du Sénégal. a) Cite deux sites préhistoriques et dis ce qu’on y a trouvé. b) Décris les cercles de pierres de Sénégambie. c) Que révèlent ces vestiges sur les sociétés anciennes ? d) Propose deux mesures pour protéger ce patrimoine.",
+        "corrige_etapes": [
+          "a) À Fann et Bel-Air, dans la presqu’île du Cap-Vert, on a trouvé des outils de pierre taillée ; à Tiémassas, près de Mbour, des ateliers de haches en pierre polie.",
+          "b) Ce sont des cercles de monolithes de latérite, hauts de deux mètres ou plus, dressés autour de tombes à Sine Ngayène et Wanar, classés par l’UNESCO.",
+          "c) Ils révèlent des sociétés hiérarchisées, avec des chefs, des artisans (fer, poterie, perles) et des rites funéraires.",
+          "d) Classer et surveiller les sites, interdire le pillage, conserver les objets dans les musées et sensibiliser les élèves."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Fann et Bel-Air se trouvent :",
+        "options": [
+          "dans la presqu’île du Cap-Vert",
+          "à Ziguinchor",
+          "à Kédougou",
+          "à Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Dakar."
+      },
+      {
+        "question": "Tiémassas est près de :",
+        "options": [
+          "Mbour",
+          "Saint-Louis",
+          "Kolda",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Site néolithique."
+      },
+      {
+        "question": "Les amas coquilliers sont :",
+        "options": [
+          "des tas de coquilles laissés par les hommes",
+          "des palais",
+          "des routes",
+          "des mines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le delta du Saloum."
+      },
+      {
+        "question": "Les cercles mégalithiques de Sénégambie sont classés par :",
+        "options": [
+          "l’UNESCO",
+          "la FIFA",
+          "l’ONU seule pour le football",
+          "aucune organisation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Patrimoine mondial."
+      },
+      {
+        "question": "Les pierres des cercles sont en :",
+        "options": [
+          "latérite",
+          "marbre",
+          "verre",
+          "bois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pierre rougeâtre du pays."
+      },
+      {
+        "question": "Sine Ngayène et Wanar sont des sites de :",
+        "options": [
+          "cercles de pierres",
+          "ports",
+          "mines de sel",
+          "forêts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Sine-Saloum."
+      },
+      {
+        "question": "Les tumulus sont :",
+        "options": [
+          "des buttes de terre qui couvrent des tombes",
+          "des puits",
+          "des maisons",
+          "des routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme à Rao."
+      },
+      {
+        "question": "Les objets en fer prouvent :",
+        "options": [
+          "la métallurgie et des artisans",
+          "l’absence de société",
+          "la chasse seule",
+          "l’écriture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protohistoire."
+      },
+      {
+        "question": "Le pillage d’un site :",
+        "options": [
+          "détruit des informations irremplaçables",
+          "aide les archéologues",
+          "protège les objets",
+          "est autorisé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut protéger le patrimoine."
+      },
+      {
+        "question": "Un monument érigé il y a 1 200 ans date de :",
+        "options": [
+          "l’an 826 environ",
+          "l’an 1 200",
+          "l’an 3 226",
+          "l’an 2026"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2026 - 1\\,200 = 826$."
+      },
+      {
+        "question": "La Falémé est :",
+        "options": [
+          "une vallée à l’est du Sénégal",
+          "une île de l’océan",
+          "une montagne",
+          "un lac salé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a livré des outils anciens."
+      }
+    ],
+    "fiche_memo": [
+      "Préhistoire au Sénégal : Fann, Bel-Air, Almadies (Cap-Vert), Tiémassas, vallée de la Falémé.",
+      "Protohistoire : amas coquilliers du Saloum, cercles mégalithiques de Sine Ngayène et de Wanar, tumulus de Rao.",
+      "Les vestiges prouvent des sociétés organisées : chefs, artisans, rites funéraires.",
+      "Les cercles de pierres de Sénégambie sont inscrits au patrimoine mondial de l’UNESCO.",
+      "Menaces : pillage, carrières, érosion, oubli.",
+      "Protéger : classer, surveiller, conserver au musée, sensibiliser."
+    ],
+    "lexique": [
+      {
+        "terme": "Mégalithe",
+        "definition": "Grande pierre dressée par l’homme."
+      },
+      {
+        "terme": "Latérite",
+        "definition": "Roche rougeâtre très répandue en Afrique tropicale."
+      },
+      {
+        "terme": "Amas coquillier",
+        "definition": "Tas de coquilles laissé par des populations."
+      },
+      {
+        "terme": "Tumulus",
+        "definition": "Butte de terre recouvrant une tombe."
+      },
+      {
+        "terme": "Patrimoine",
+        "definition": "Biens culturels hérités des ancêtres."
+      },
+      {
+        "terme": "Pillage",
+        "definition": "Vol d’objets sur un site archéologique."
+      },
+      {
+        "terme": "UNESCO",
+        "definition": "Organisation de l’ONU qui protège le patrimoine mondial."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Liste",
+        "front": "Sites préhistoriques du Sénégal ?",
+        "back": "Fann, Bel-Air, Tiémassas, Falémé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un amas coquillier ?",
+        "back": "Un tas de coquilles laissé par des pêcheurs."
+      },
+      {
+        "tag": "Liste",
+        "front": "Sites de cercles de pierres ?",
+        "back": "Sine Ngayène et Wanar."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que prouvent des cercles de pierres ?",
+        "back": "Une société organisée avec chefs et rites funéraires."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi protéger un site ?",
+        "back": "Pour ne pas perdre des sources uniques du passé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un tumulus ?",
+        "back": "Une butte de terre qui recouvre une tombe."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Les civilisations préhistoriques",
+    "resume_court": "Situer les principaux sites préhistoriques et protohistoriques du Sénégal (Cap-Vert, Tiémassas, Falémé, amas coquilliers du Saloum, mégalithes de Sine Ngayène et de Wanar), interpréter ce que révèlent leurs vestiges et expliquer pourquoi il faut protéger ce patrimoine.",
+    "schemas": [
+      {
+        "id": "6h-04-senegal",
+        "titre": "Schéma : sites préhistoriques et protohistoriques du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de localisation des principaux sites préhistoriques et protohistoriques du Sénégal : Rao près de Saint-Louis, presqu’île du Cap-Vert à Dakar, Tiémassas près de Mbour, amas coquilliers du delta du Saloum, cercles de pierres de Sine Ngayène et de Wanar, vallée de la Falémé à l’est ; schéma non à l’échelle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sénégal depuis la préhistoire : sites principaux</text>\n  <rect x=\"20\" y=\"38\" width=\"420\" height=\"290\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"230\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Schéma non à l’échelle (ouest à gauche, est à droite)</text>\n  <path d=\"M20 330 L440 330\" stroke=\"#3B82F6\" stroke-width=\"0\"/>\n  <circle cx=\"90\" cy=\"88\" r=\"8\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rao (tumulus)</text>\n  <circle cx=\"58\" cy=\"150\" r=\"8\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"118\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cap-Vert, Dakar</text>\n  <circle cx=\"82\" cy=\"182\" r=\"8\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"142\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tiémassas</text>\n  <circle cx=\"96\" cy=\"226\" r=\"8\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"160\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Delta du Saloum</text>\n  <circle cx=\"230\" cy=\"216\" r=\"8\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"305\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine Ngayène, Wanar</text>\n  <circle cx=\"388\" cy=\"196\" r=\"8\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"388\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Falémé</text>\n  <text x=\"230\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">rouge : Paléolithique et Néolithique ; vert : protohistoire</text>\n  <rect x=\"460\" y=\"40\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"580\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Préhistoire au Sénégal</text><text x=\"580\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">outils de pierre taillée</text><text x=\"580\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et polie</text>\n  <rect x=\"460\" y=\"122\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"580\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Protohistoire</text><text x=\"580\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer, perles, poteries,</text><text x=\"580\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mégalithes, tumulus</text>\n  <rect x=\"460\" y=\"204\" width=\"240\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"580\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ce que disent les vestiges</text><text x=\"580\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sociétés organisées,</text><text x=\"580\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">artisans, rites funéraires</text>\n  <rect x=\"460\" y=\"286\" width=\"240\" height=\"42\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"580\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Patrimoine mondial de l’UNESCO</text><text x=\"580\" y=\"319\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à protéger du pillage</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les sites de la préhistoire se trouvent au Cap-Vert, à Tiémassas et dans la vallée de la Falémé."
+          },
+          {
+            "num": 2,
+            "label": "La protohistoire laisse des amas coquilliers, des cercles de pierres et des tumulus."
+          },
+          {
+            "num": 3,
+            "label": "Ces vestiges révèlent des sociétés organisées, à protéger du pillage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-05-visite-sites-musees",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Visite de sites préhistoriques et de musées (activité complémentaire)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Préparer une visite avec des questions précises.",
+      "Remplir une fiche d’objet à partir d’une étiquette de musée.",
+      "Respecter les règles de conduite sur un site et dans un musée.",
+      "Rédiger un compte rendu de visite structuré."
+    ],
+    "prerequis": [
+      "Connaître les périodes de la préhistoire.",
+      "Savoir décrire un objet."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que doit-on faire avant une visite ?",
+        "options": [
+          "préparer des questions",
+          "courir dans les salles",
+          "ramasser des objets",
+          "prendre un goûter dans la salle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une visite se prépare."
+      },
+      {
+        "question": "Peut-on ramasser un objet sur un site archéologique ?",
+        "options": [
+          "non, jamais sans autorisation",
+          "oui, c’est un souvenir",
+          "oui, s’il est joli",
+          "oui, si personne ne regarde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un objet déplacé perd son sens historique."
+      },
+      {
+        "question": "Que lit-on sur une étiquette de musée ?",
+        "options": [
+          "la nature, la provenance et la date de l’objet",
+          "le prix d’achat",
+          "le nom du visiteur",
+          "la météo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont des informations scientifiques."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Préparer et vivre la visite",
+        "introduction": [
+          "Un musée ou un site archéologique est une **source** exceptionnelle : on y voit les objets réels que les hommes ont fabriqués il y a des milliers d’années. Mais une visite ne s’improvise pas. Pour apprendre quelque chose, il faut savoir **ce que l’on cherche** et **comment l’observer**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Où aller et comment se préparer ?",
+            "contenu": [
+              "Au Sénégal, plusieurs lieux permettent de découvrir le passé. À Dakar, le **Musée des Civilisations noires** présente des objets et des œuvres de toute l’Afrique ; le **Musée Théodore-Monod d’art africain** de l’IFAN conserve des objets d’Afrique de l’Ouest ; un musée régional ou un petit musée d’école peut aussi suffire. Sur le terrain, on peut visiter les **cercles de pierres** de Sine Ngayène ou de Wanar, l’île de coquillages de **Joal-Fadiouth** ou le site de **Tiémassas**.",
+              "Avant la visite, le professeur et les élèves fixent un **thème** (par exemple « les outils de la préhistoire »). Chaque élève écrit **trois questions** précises. Une bonne question commence par un mot interrogatif : « À quoi servait cet outil ? », « Où a-t-il été trouvé ? », « De quelle matière est-il fait ? ». On prépare aussi le **matériel** : un carnet, un crayon, éventuellement un appareil photo si le musée l’autorise. On se renseigne sur les **horaires** et sur le **règlement**.",
+              "Une visite de terrain demande une préparation supplémentaire. Pour aller de Dakar à Joal-Fadiouth ou au Sine-Saloum, il faut prévoir le **transport**, l’**autorisation** du directeur, l’accompagnement d’un adulte et une **tenue adaptée** : chapeau, eau, chaussures fermées. On prévient aussi un **guide local** : à Fadiouth, ce sont souvent des habitants qui connaissent l’histoire de l’île de coquillages et savent la raconter. Quand le déplacement est trop long, un musée proche ou une **visite virtuelle** permet de commencer le travail."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Observer, noter et remplir une fiche d’objet",
+            "contenu": [
+              "Dans une salle de musée, chaque objet est accompagné d’une **étiquette** (ou cartel) qui indique son **nom**, sa **matière**, sa **provenance**, sa **date** ou sa **période** et parfois son **usage**. Devant un objet, on procède par étapes : on le **regarde** longuement, on le **décrit** (forme, taille, couleur, décor), on **lit** l’étiquette, on **note** les informations dans un tableau appelé **fiche d’objet**, et on pose ses questions au guide.",
+              "Prenons l’exemple d’une poterie en terre cuite étiquetée « Saloum, protohistoire » : sa nature est un vase, sa matière la terre cuite, sa provenance le delta du Saloum et son époque la protohistoire. On peut en déduire que les hommes qui l’ont fabriquée connaissaient la **cuisson de l’argile**, qu’ils avaient des **artisans** habiles et qu’ils conservaient ou cuisaient des aliments. Un **décor** simple montre un souci d’esthétique."
+            ],
+            "attention": "Méthode et pièges fréquents : distingue ce que tu observes (la forme, la matière, le décor) de ce que tu déduis (à quoi cela servait). Une déduction doit toujours s’appuyer sur un indice. Ne copie pas l’étiquette mot pour mot : reformule avec tes propres mots.",
+            "tableau": {
+              "titre": "Fiche d’objet à remplir",
+              "headers": [
+                "Rubrique",
+                "Question à se poser",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Nature",
+                  "Qu’est-ce que c’est ?",
+                  "une poterie"
+                ],
+                [
+                  "Matière",
+                  "En quoi est-ce fait ?",
+                  "terre cuite"
+                ],
+                [
+                  "Provenance",
+                  "Où l’a-t-on trouvé ?",
+                  "delta du Saloum"
+                ],
+                [
+                  "Époque",
+                  "De quand date-t-il ?",
+                  "protohistoire"
+                ],
+                [
+                  "Usage",
+                  "À quoi servait-il ?",
+                  "conserver ou cuire des aliments"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-05-visite"
+        ]
+      },
+      {
+        "titre": "Respecter le patrimoine et rédiger le compte rendu",
+        "introduction": [
+          "Les objets d’un musée ou d’un site sont fragiles et irremplaçables. La visite est aussi une leçon de **civisme**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Règles de bonne conduite",
+            "contenu": [
+              "Dans un musée comme sur un site, on observe **en silence** ou à voix basse pour ne pas gêner les autres visiteurs. On **ne touche pas** les objets sans autorisation, car la sueur et les frottements abîment les matières anciennes. On ne **ramasse** et on ne **déplace** jamais un vestige : un objet sorti de son lieu d’origine perd son contexte et ne renseigne plus les archéologues. On écoute le **guide** ou le **conservateur**, on ne mange pas dans les salles et on ne laisse aucun déchet.",
+              "Sur un site de pleine nature, comme les cercles de pierres de Wanar ou de Sine Ngayène, d’autres précautions s’ajoutent : on reste sur les **sentiers**, on ne grimpe pas sur les pierres dressées, on ne creuse jamais et on ne prélève ni tesson ni coquillage. Les fouilles sont réservées aux **archéologues** autorisés, car chaque centimètre de terre est une page d’archive qu’on ne peut lire qu’une seule fois. Si un élève trouve un objet qui lui semble ancien, il **prévient** le guide ou le professeur, qui alertera les services du patrimoine.",
+              "Ces règles s’expliquent par un principe simple : le **patrimoine** appartient à tous, aux générations d’aujourd’hui comme à celles de demain. Quand un élève de Dakar ou de Kaolack respecte un site, il protège la mémoire de tout le pays."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Rédiger le compte rendu",
+            "contenu": [
+              "Après la visite, on rédige un **compte rendu**, un texte qui raconte et explique ce qu’on a vu. Il suit quatre parties. L’**introduction** donne le lieu, la date et le but de la visite. La **description** présente les objets ou les monuments observés, avec leurs caractéristiques. L’**interprétation** explique ce qu’ils nous apprennent sur la vie des hommes d’autrefois. La **conclusion** donne ton avis et ce que tu retiens.",
+              "On utilise le **passé** pour raconter la visite et le **présent** pour décrire un objet ou une vérité générale. On emploie des **mots de liaison** (d’abord, ensuite, enfin, par conséquent) et on soigne la **présentation** : titre, paragraphes, dessin légendé si possible."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Un modèle de compte rendu en quatre lignes",
+                "enonce": "Rédige en quatre lignes le compte rendu d’une visite d’un musée à Dakar.",
+                "etapes": [
+                  "Introduction : « Le jeudi 15 mars, ma classe a visité le Musée des Civilisations noires à Dakar. »",
+                  "Description : « Nous avons observé des outils de pierre et une poterie en terre cuite du Saloum. »",
+                  "Interprétation : « Ces objets montrent que les hommes savaient tailler la pierre et cuire l’argile. »",
+                  "Conclusion : « J’ai compris que les objets sont des témoins de la vie de nos ancêtres. »"
+                ],
+                "conclusion": "Chaque phrase correspond à une partie du compte rendu : introduction, description, interprétation, conclusion."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Poser des questions",
+        "enonce": "Propose trois questions à poser au guide devant une vitrine contenant des poteries anciennes.",
+        "corrige_etapes": [
+          "« De quelle époque datent ces poteries et comment le sait-on ? » pour connaître la datation.",
+          "« Où ont-elles été trouvées, dans une tombe ou dans un village ? » pour connaître la provenance.",
+          "« À quoi servaient-elles : conserver de l’eau, cuire des aliments ou offrir aux morts ? » pour comprendre l’usage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Règles de conduite",
+        "enonce": "Cite deux règles de bonne conduite dans un musée ou sur un site archéologique et explique-les.",
+        "corrige_etapes": [
+          "Ne pas toucher les objets sans autorisation, car les mains abîment les matières anciennes.",
+          "Ne jamais ramasser ni déplacer un vestige, car un objet sorti de son contexte ne renseigne plus les archéologues.",
+          "On peut ajouter observer en silence et écouter le guide, pour respecter les autres visiteurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Fiche d’objet",
+        "enonce": "Dans un musée de Dakar, tu observes une poterie en terre cuite étiquetée « Saloum, protohistoire ». Recopie et complète la fiche : nature de l’objet, matière, provenance, époque estimée.",
+        "corrige_etapes": [
+          "Nature de l’objet : une poterie (un vase) ; matière : la terre cuite.",
+          "Provenance : le delta du Saloum, au Sénégal ; époque estimée : la protohistoire, l’âge des métaux.",
+          "Ces informations viennent directement de l’étiquette, qui est une source écrite sur l’objet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Interpréter la poterie",
+        "enonce": "Que peut-on déduire de la poterie du Saloum sur la vie des hommes qui l’ont fabriquée ? Donne trois déductions et le raisonnement qui les justifie.",
+        "corrige_etapes": [
+          "Ils connaissaient la cuisson de l’argile, car la poterie est en terre cuite.",
+          "Ils avaient des artisans habiles et un souci d’esthétique, car l’objet est décoré.",
+          "Ils conservaient ou cuisaient leurs aliments, ce qui montre une vie sédentaire organisée. Chaque déduction s’appuie sur un indice précis observé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Compte rendu à compléter",
+        "enonce": "Associe chaque phrase à la partie du compte rendu : a) « Ma classe a visité le musée jeudi dernier. » b) « J’ai appris que les hommes cuisaient l’argile. » c) « Nous avons vu un galet taillé et une poterie. » d) « Ces objets montrent qu’ils étaient habiles. »",
+        "corrige_etapes": [
+          "a) Introduction : elle situe la visite dans le temps et le lieu.",
+          "c) Description : elle présente les objets observés ; d) Interprétation : elle explique ce que ces objets montrent.",
+          "b) Conclusion : elle donne ce que l’on retient de la visite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Compte rendu d’une visite",
+        "enonce": "Sujet : ta classe visite le Musée des Civilisations noires de Dakar. a) Écris trois questions que tu prépares. b) Décris comment tu remplis une fiche pour un outil en pierre. c) Rédige un compte rendu de quatre lignes. d) Pourquoi doit-on respecter les règles du musée ?",
+        "corrige_etapes": [
+          "a) Par exemple : de quelle période date cet outil, d’où vient-il, à quoi servait-il.",
+          "b) On regarde l’outil, on le décrit, on lit l’étiquette, puis on note sa nature, sa matière (pierre), sa provenance, son époque et son usage.",
+          "c) Un compte rendu comprend une introduction, une description, une interprétation et une conclusion.",
+          "d) Ces règles protègent des objets fragiles et irremplaçables, qui appartiennent au patrimoine de tous."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Avant une visite, on :",
+        "options": [
+          "prépare des questions",
+          "range ses affaires",
+          "mange en salle",
+          "joue au ballon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le thème et les questions orientent l’observation."
+      },
+      {
+        "question": "Une étiquette de musée indique :",
+        "options": [
+          "nature, provenance et date de l’objet",
+          "le prix d’entrée",
+          "la météo",
+          "le nom du gardien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Informations scientifiques."
+      },
+      {
+        "question": "Dans un musée, on :",
+        "options": [
+          "ne touche pas les objets sans autorisation",
+          "ramasse un souvenir",
+          "court",
+          "crie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour les protéger."
+      },
+      {
+        "question": "Un compte rendu comprend :",
+        "options": [
+          "quatre parties",
+          "une seule phrase",
+          "seulement un dessin",
+          "aucune partie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Introduction, description, interprétation, conclusion."
+      },
+      {
+        "question": "Où trouve-t-on des cercles de pierres au Sénégal ?",
+        "options": [
+          "à Sine Ngayène et Wanar",
+          "à Gorée",
+          "à Podor",
+          "à Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Sine-Saloum."
+      },
+      {
+        "question": "Le Musée des Civilisations noires se trouve à :",
+        "options": [
+          "Dakar",
+          "Kolda",
+          "Matam",
+          "Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la capitale."
+      },
+      {
+        "question": "Pourquoi ne pas ramasser un vestige ?",
+        "options": [
+          "il perd son contexte historique",
+          "il est trop lourd",
+          "il coûte cher",
+          "c’est amusant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il ne renseigne plus les archéologues."
+      },
+      {
+        "question": "La fiche d’objet sert à :",
+        "options": [
+          "noter nature, matière, provenance, époque, usage",
+          "dessiner une carte",
+          "compter les visiteurs",
+          "jouer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle organise l’observation."
+      },
+      {
+        "question": "Dans l’interprétation, on :",
+        "options": [
+          "explique ce que montre l’objet",
+          "dit seulement la date",
+          "copie l’étiquette",
+          "critique le musée"
+        ],
+        "correctIndex": 0,
+        "explanation": "On déduit à partir d’indices."
+      },
+      {
+        "question": "La conclusion d’un compte rendu donne :",
+        "options": [
+          "ce que l’on retient",
+          "la liste des courses",
+          "le nom des visiteurs",
+          "le règlement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un bilan personnel."
+      },
+      {
+        "question": "Le patrimoine appartient :",
+        "options": [
+          "à tous",
+          "à un seul visiteur",
+          "seulement au guide",
+          "à personne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se transmet aux générations futures."
+      }
+    ],
+    "fiche_memo": [
+      "Une visite se prépare (thème, questions), se vit attentivement (notes, fiche d’objet) et se résume (compte rendu).",
+      "Fiche d’objet : nature, matière, provenance, époque, usage.",
+      "Règles : ne pas toucher, ne pas ramasser, observer en silence, écouter le guide.",
+      "Compte rendu : introduction, description, interprétation, conclusion.",
+      "Lieux au Sénégal : Musée des Civilisations noires, Musée Théodore-Monod, Sine Ngayène, Wanar, Joal-Fadiouth.",
+      "Le patrimoine est à tous : il se protège et se transmet."
+    ],
+    "lexique": [
+      {
+        "terme": "Musée",
+        "definition": "Lieu qui conserve et expose des objets du passé."
+      },
+      {
+        "terme": "Conservateur",
+        "definition": "Responsable des collections d’un musée."
+      },
+      {
+        "terme": "Cartel",
+        "definition": "Petite étiquette qui présente un objet exposé."
+      },
+      {
+        "terme": "Fiche d’objet",
+        "definition": "Tableau où l’on note les caractéristiques d’un objet."
+      },
+      {
+        "terme": "Patrimoine",
+        "definition": "Biens culturels hérités des ancêtres."
+      },
+      {
+        "terme": "Compte rendu",
+        "definition": "Texte qui raconte et explique une visite."
+      },
+      {
+        "terme": "Vestige",
+        "definition": "Trace ou objet qui reste d’une époque passée."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment préparer une visite ?",
+        "back": "Choisir un thème et écrire des questions précises."
+      },
+      {
+        "tag": "Liste",
+        "front": "Rubriques d’une fiche d’objet ?",
+        "back": "Nature, matière, provenance, époque, usage."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quelles règles sur un site ?",
+        "back": "Ne pas toucher, ne pas ramasser, écouter le guide."
+      },
+      {
+        "tag": "Liste",
+        "front": "Parties du compte rendu ?",
+        "back": "Introduction, description, interprétation, conclusion."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un vestige ?",
+        "back": "Une trace qui reste d’une époque passée."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le patrimoine ?",
+        "back": "Les biens culturels hérités des ancêtres."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Les civilisations préhistoriques",
+    "resume_court": "Apprendre à préparer une visite de musée ou de site archéologique, à observer et noter avec une fiche d’objet, à respecter les règles de conduite et à rédiger un compte rendu structuré en quatre parties.",
+    "schemas": [
+      {
+        "id": "6h-05-visite",
+        "titre": "Schéma : réussir une visite de musée ou de site",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la visite d’un site ou d’un musée : avant (préparer des questions et le matériel), pendant (observer, noter, remplir la fiche d’objet, respecter les règles), après (rédiger le compte rendu en introduction, description, interprétation et conclusion) ; exemple de fiche d’objet pour une poterie du Saloum\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Réussir une visite : avant, pendant, après</text>\n  <rect x=\"20\" y=\"38\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Avant : préparer</text><text x=\"127\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">choisir le thème</text><text x=\"127\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écrire 3 questions</text><text x=\"127\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">carnet, crayon, appareil</text>\n  <line x1=\"237\" y1=\"84\" x2=\"248\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,76 262,84 248,92\" fill=\"#0F172A\"/>\n  <rect x=\"264\" y=\"38\" width=\"192\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pendant : observer</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lire l’étiquette</text><text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noter, dessiner</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">poser des questions</text>\n  <line x1=\"458\" y1=\"84\" x2=\"469\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"469,76 483,84 469,92\" fill=\"#0F172A\"/>\n  <rect x=\"485\" y=\"38\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Après : rédiger</text><text x=\"592\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">compte rendu en 4 parties</text><text x=\"592\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">introduction, description</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">interprétation, conclusion</text>\n  <text x=\"200\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fiche d’objet (exemple)</text>\n  <rect x=\"20\" y=\"170\" width=\"360\" height=\"130\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"20\" y1=\"196\" x2=\"380\" y2=\"196\" stroke=\"#0F172A\"/><line x1=\"20\" y1=\"222\" x2=\"380\" y2=\"222\" stroke=\"#0F172A\"/><line x1=\"20\" y1=\"248\" x2=\"380\" y2=\"248\" stroke=\"#0F172A\"/><line x1=\"20\" y1=\"274\" x2=\"380\" y2=\"274\" stroke=\"#0F172A\"/><line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"300\" stroke=\"#0F172A\"/>\n  <text x=\"85\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Nature</text><text x=\"265\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">poterie (vase)</text>\n  <text x=\"85\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Matière</text><text x=\"265\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">terre cuite</text>\n  <text x=\"85\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Provenance</text><text x=\"265\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">delta du Saloum</text>\n  <text x=\"85\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Époque</text><text x=\"265\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protohistoire</text>\n  <text x=\"85\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Usage</text><text x=\"265\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conserver ou cuire</text>\n  <rect x=\"400\" y=\"170\" width=\"300\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"550\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Règles de bonne conduite</text><text x=\"550\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ne rien toucher sans autorisation</text><text x=\"550\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ne rien ramasser ni déplacer</text><text x=\"550\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parler à voix basse</text><text x=\"550\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écouter le guide et le conservateur</text><text x=\"550\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le patrimoine est à tous</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une visite se prépare, se vit attentivement, puis se résume dans un compte rendu."
+          },
+          {
+            "num": 2,
+            "label": "La fiche d’objet regroupe nature, matière, provenance, époque et usage."
+          },
+          {
+            "num": 3,
+            "label": "Le patrimoine se respecte : on ne touche pas, on ne ramasse pas."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-06-egypte-pharaonique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 6,
+    "titre_chapitre": "L’Égypte pharaonique : le pays, les hommes, les grandes périodes",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi l’Égypte est appelée « don du Nil ».",
+      "Situer la Haute-Égypte et la Basse-Égypte sur le cours du fleuve.",
+      "Distinguer l’Ancien, le Moyen et le Nouvel Empire.",
+      "Placer les grands repères sur une frise chronologique."
+    ],
+    "prerequis": [
+      "Savoir lire une frise chronologique.",
+      "Connaître la notion de civilisation fluviale."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui a écrit que l’Égypte est « un don du Nil » ?",
+        "options": [
+          "Hérodote",
+          "Lucy",
+          "Narmer",
+          "Alexandre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hérodote est un historien grec du Ve siècle avant J.-C."
+      },
+      {
+        "question": "Où se trouve la Basse-Égypte ?",
+        "options": [
+          "dans le delta, au nord",
+          "à la source du fleuve, au sud",
+          "dans le désert",
+          "sur la mer Rouge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Nil coule du sud vers le nord : la Basse-Égypte est en aval."
+      },
+      {
+        "question": "Comment s’appelle le souverain égyptien ?",
+        "options": [
+          "le pharaon",
+          "le consul",
+          "le sultan",
+          "le griot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pharaon signifie « grande maison »."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un pays né du fleuve",
+        "introduction": [
+          "L’Égypte est un pays presque entièrement désertique. Pourtant, il y a plus de cinq mille ans, une des plus grandes civilisations de l’Antiquité s’y est développée. Cette réussite s’explique par un seul élément : le **Nil**, long de plus de 6 000 km, qui traverse le désert du sud au nord avant de se jeter dans la mer Méditerranée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le Nil, « don du Nil »",
+            "contenu": [
+              "Au Ve siècle avant J.-C., l’historien grec **Hérodote** visite l’Égypte et écrit que le pays est un « **don du Nil** ». Il a raison : sans le fleuve, il n’y aurait que du sable. Chaque année, de juillet à octobre, le Nil **déborde** : c’est la **crue**. En se retirant, l’eau laisse sur les champs une couche de **limon**, une boue noire très fertile. Les Égyptiens appelaient leur pays **Kemet**, « la terre noire », par opposition au désert rouge, **Deshret**.",
+              "Les paysans organisent leur année en **trois saisons** : l’**inondation** (Akhet), les **semailles** et la croissance (Peret), puis la **récolte** (Chemou). Pour mieux profiter de l’eau, ils creusent des **canaux**, construisent des **digues** et utilisent le **chadouf**, un levier muni d’un seau qui permet de puiser l’eau du fleuve. Ils cultivent le blé, l’orge, le lin et le papyrus, et font un surplus de **récoltes** qu’on stocke dans des greniers.",
+              "Cette organisation ressemble à celle de la vallée du fleuve Sénégal. Près de Podor, de Matam ou de Saint-Louis, les paysans pratiquent la culture de **décrue**, appelée **walo** : ils sèment le sorgho, le maïs ou le niébé sur les terres que la crue du fleuve vient de quitter. Comme en Égypte, un fleuve qui déborde et un limon fertile permettent de nourrir beaucoup de gens."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas l’amont et l’aval. Le Nil coule du sud vers le nord ; la Haute-Égypte, située en amont, est donc au sud, et la Basse-Égypte, en aval, est au nord. Retiens aussi que le mot « pharaon » désigne le roi, pas le pays.",
+            "tableau": {
+              "titre": "Les trois saisons égyptiennes",
+              "headers": [
+                "Saison",
+                "Période",
+                "Ce que font les paysans"
+              ],
+              "rows": [
+                [
+                  "Akhet (inondation)",
+                  "juillet à octobre",
+                  "le Nil déborde et dépose le limon ; les champs sont sous l’eau"
+                ],
+                [
+                  "Peret (semailles)",
+                  "novembre à février",
+                  "on sème le blé et l’orge sur les terres fertilisées"
+                ],
+                [
+                  "Chemou (récolte)",
+                  "mars à juin",
+                  "on moissonne, on bat le grain et on remplit les greniers"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Haute-Égypte, Basse-Égypte et unification",
+            "contenu": [
+              "Le pays comprend deux régions. La **Haute-Égypte** est la longue vallée étroite du sud, entre deux déserts. La **Basse-Égypte** est le **delta**, large éventail de bras du fleuve au nord, près de la Méditerranée. Longtemps, ces deux royaumes sont séparés et rivaux.",
+              "Vers **3100 avant J.-C.**, un roi du sud, **Narmer** (appelé aussi **Ménès**), réunit les deux royaumes et fonde le premier État égyptien. Le roi porte alors une double couronne, symbole des deux pays. Cette unification est un repère essentiel : de 3100 à aujourd’hui, il s’est écoulé environ $2026 + 3100 = 5\\,126$ ans."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-06-egypte"
+        ]
+      },
+      {
+        "titre": "Les grandes périodes de l’histoire pharaonique",
+        "introduction": [
+          "L’histoire de l’Égypte ancienne dure près de trois mille ans. Les historiens la divisent en **périodes**, séparées par des moments de troubles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ancien, Moyen et Nouvel Empire",
+            "contenu": [
+              "L’**Ancien Empire** (vers 2700-2200 avant J.-C.) est l’âge des **pyramides**. Les pharaons, considérés comme des dieux vivants, font bâtir des tombeaux gigantesques, dont les pyramides de **Gizeh**, construites pour Khéops, Khéphren et Mykérinos. Des milliers d’ouvriers y travaillent, encadrés par des **scribes** et des architectes.",
+              "La société égyptienne forme une **pyramide sociale**. Au sommet se trouve le pharaon, aidé par le **vizir** et les prêtres. Viennent ensuite les scribes, les artisans et les commerçants, puis, en très grand nombre, les **paysans**, qui cultivent la terre et participent aux grands travaux pendant la crue, quand les champs sont inondés. Les esclaves, souvent des prisonniers de guerre, occupent le bas de l’échelle. Cette organisation permet à l’État de prélever des **impôts** en grains et de remplir les greniers royaux.",
+              "Après une période de désordre, le **Moyen Empire** (vers 2050-1700 avant J.-C.) rétablit l’unité : on creuse des canaux, on étend les terres cultivées et le commerce se développe. Puis l’Égypte est envahie par les **Hyksôs**, venus d’Asie. Le **Nouvel Empire** (vers 1550-1070 avant J.-C.) chasse les envahisseurs et fonde un grand empire. Les pharaons **Hatchepsout**, **Thoutmosis III** et **Ramsès II** mènent des expéditions, font construire des temples comme Karnak et Abou Simbel et enrichissent le pays."
+            ],
+            "tableau": {
+              "titre": "Les grandes périodes",
+              "headers": [
+                "Période",
+                "Dates approximatives",
+                "Repères"
+              ],
+              "rows": [
+                [
+                  "Unification",
+                  "vers 3100 av. J.-C.",
+                  "Narmer réunit Haute et Basse-Égypte"
+                ],
+                [
+                  "Ancien Empire",
+                  "2700 – 2200 av. J.-C.",
+                  "pyramides de Gizeh"
+                ],
+                [
+                  "Moyen Empire",
+                  "2050 – 1700 av. J.-C.",
+                  "canaux, commerce, invasion des Hyksôs"
+                ],
+                [
+                  "Nouvel Empire",
+                  "1550 – 1070 av. J.-C.",
+                  "Hatchepsout, Thoutmosis III, Ramsès II"
+                ],
+                [
+                  "Fin de l’indépendance",
+                  "332 – 30 av. J.-C.",
+                  "Alexandre, puis Cléopâtre et Rome"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "La fin de l’Égypte pharaonique",
+            "contenu": [
+              "Après le Nouvel Empire, l’Égypte s’affaiblit, subit des invasions (Libyens, Nubiens, Assyriens, Perses) et perd son indépendance. En **332 avant J.-C.**, le roi macédonien **Alexandre le Grand** la conquiert. Après sa mort, ses généraux, les **Ptolémées**, gouvernent le pays depuis Alexandrie, ville célèbre pour sa grande bibliothèque et son phare. La dernière reine, **Cléopâtre VII**, est vaincue par Rome. En **30 avant J.-C.**, l’Égypte devient une province romaine.",
+              "Même après la fin des pharaons, la civilisation égyptienne a laissé un héritage immense : l’écriture hiéroglyphique, l’architecture monumentale, la médecine, l’astronomie et un calendrier de 365 jours qui inspire encore le nôtre. Les historiens africains, comme le Sénégalais **Cheikh Anta Diop**, ont montré que l’Égypte ancienne est une civilisation africaine, et son œuvre est enseignée à l’université de Dakar qui porte son nom."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’une période",
+                "enonce": "Combien d’années dure l’Ancien Empire, de 2700 à 2200 avant J.-C. ?",
+                "etapes": [
+                  "Pour les dates avant J.-C., on soustrait la plus petite à la plus grande : $2700 - 2200$.",
+                  "Le calcul donne $500$ ans."
+                ],
+                "conclusion": "L’Ancien Empire dure environ 500 ans."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Le don du Nil",
+        "enonce": "Explique en trois phrases pourquoi Hérodote affirme que l’Égypte est un « don du Nil ».",
+        "corrige_etapes": [
+          "L’Égypte est un pays de désert où il pleut très peu, donc sans le Nil il n’y aurait pas d’agriculture.",
+          "Chaque année, la crue dépose du limon fertile sur les champs, ce qui permet de cultiver du blé, de l’orge et du lin.",
+          "Le fleuve fournit aussi l’eau, le poisson, le papyrus et une voie de circulation : tout le pays vit grâce à lui."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Haute et Basse-Égypte",
+        "enonce": "Où se trouvent la Haute-Égypte et la Basse-Égypte ? Pourquoi la Haute-Égypte est-elle au sud ?",
+        "corrige_etapes": [
+          "La Haute-Égypte est la vallée étroite du sud ; la Basse-Égypte est le delta du nord, près de la Méditerranée.",
+          "Le Nil coule du sud vers le nord : la Haute-Égypte est en amont, près de la source, et la Basse-Égypte est en aval.",
+          "Le nom ne dépend donc pas de la carte, mais de l’altitude et du sens du courant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durées",
+        "enonce": "a) Combien d’années séparent 3100 avant J.-C. de l’an 2026 ? b) Combien de temps dure le Nouvel Empire (1550 à 1070 avant J.-C.) ?",
+        "corrige_etapes": [
+          "a) On additionne, car on traverse l’an 1 : $3100 + 2026 = 5\\,126$ ans.",
+          "b) On soustrait : $1550 - 1070 = 480$ ans.",
+          "On n’additionne que lorsque les deux dates sont de part et d’autre de la naissance de Jésus-Christ."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Walo et crue du Nil",
+        "enonce": "Compare l’agriculture de crue en Égypte et la culture de décrue (walo) dans la vallée du fleuve Sénégal : donne deux ressemblances et une différence.",
+        "corrige_etapes": [
+          "Première ressemblance : dans les deux cas, un fleuve déborde chaque année et dépose un limon fertile.",
+          "Deuxième ressemblance : les paysans sèment après la crue, sur les terres que l’eau vient de quitter, par exemple du sorgho à Podor.",
+          "Une différence : les Égyptiens ont bâti un État très centralisé avec des canaux et des greniers royaux, alors que la culture de walo reposait sur des villages et des familles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Classer les événements",
+        "enonce": "Range ces événements du plus ancien au plus récent : conquête d’Alexandre ; règne de Ramsès II ; unification par Narmer ; construction des pyramides de Gizeh ; Égypte province romaine.",
+        "corrige_etapes": [
+          "Unification par Narmer, vers 3100 avant J.-C.",
+          "Pyramides de Gizeh (Ancien Empire, vers 2600), puis règne de Ramsès II (Nouvel Empire, vers 1250).",
+          "Conquête d’Alexandre en 332 avant J.-C., puis Égypte province romaine en 30 avant J.-C."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’Égypte, une civilisation africaine",
+        "enonce": "Sujet : a) Pourquoi appelle-t-on l’Égypte un « don du Nil » ? b) Cite les trois grandes périodes de l’histoire pharaonique avec leurs dates. c) Quel événement marque la fin de l’indépendance en 332 avant J.-C. ? d) Pourquoi dit-on que l’Égypte est une civilisation africaine ?",
+        "corrige_etapes": [
+          "a) Le Nil apporte l’eau et le limon qui rendent possible l’agriculture dans un pays de désert.",
+          "b) Ancien Empire (2700-2200), Moyen Empire (2050-1700), Nouvel Empire (1550-1070 avant J.-C.).",
+          "c) En 332 avant J.-C., Alexandre le Grand conquiert l’Égypte.",
+          "d) L’Égypte se trouve en Afrique, sur le Nil, et ses habitants sont africains ; Cheikh Anta Diop a montré que sa civilisation appartient à l’histoire de l’Afrique noire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le Nil coule :",
+        "options": [
+          "du sud vers le nord",
+          "du nord vers le sud",
+          "de l’est vers l’ouest",
+          "en cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se jette dans la Méditerranée."
+      },
+      {
+        "question": "Le limon est :",
+        "options": [
+          "une boue fertile déposée par la crue",
+          "du sable du désert",
+          "une pierre",
+          "un outil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fertilise les champs."
+      },
+      {
+        "question": "Le roi d’Égypte s’appelle :",
+        "options": [
+          "le pharaon",
+          "le consul",
+          "l’empereur",
+          "le sultan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pharaon signifie « grande maison »."
+      },
+      {
+        "question": "Narmer unifie l’Égypte vers :",
+        "options": [
+          "3100 avant J.-C.",
+          "476",
+          "1960",
+          "1000 après J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Date de l’unification."
+      },
+      {
+        "question": "Les pyramides de Gizeh datent :",
+        "options": [
+          "de l’Ancien Empire",
+          "du Nouvel Empire",
+          "de l’époque romaine",
+          "du Moyen Âge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 2600 avant J.-C."
+      },
+      {
+        "question": "Un scribe est :",
+        "options": [
+          "un homme qui sait lire et écrire",
+          "un soldat",
+          "un paysan",
+          "un prêtre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il tient les comptes de l’État."
+      },
+      {
+        "question": "Ramsès II appartient :",
+        "options": [
+          "au Nouvel Empire",
+          "à l’Ancien Empire",
+          "à l’époque romaine",
+          "à la préhistoire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il règne vers 1250 avant J.-C."
+      },
+      {
+        "question": "La Basse-Égypte se situe :",
+        "options": [
+          "dans le delta",
+          "à la source du Nil",
+          "en Nubie",
+          "sur la mer Rouge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au nord, en aval."
+      },
+      {
+        "question": "Qui conquiert l’Égypte en 332 avant J.-C. ?",
+        "options": [
+          "Alexandre le Grand",
+          "Jules César",
+          "Hérodote",
+          "Hannibal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Roi de Macédoine."
+      },
+      {
+        "question": "L’Égypte devient romaine en :",
+        "options": [
+          "30 avant J.-C.",
+          "332 avant J.-C.",
+          "476",
+          "2000"
+        ],
+        "correctIndex": 0,
+        "explanation": "Après la défaite de Cléopâtre."
+      },
+      {
+        "question": "La culture de décrue dans la vallée du fleuve Sénégal s’appelle :",
+        "options": [
+          "le walo",
+          "le chadouf",
+          "le limon",
+          "l’Akhet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle suit le retrait de la crue."
+      }
+    ],
+    "fiche_memo": [
+      "L’Égypte est un « don du Nil » : crue, limon, trois saisons.",
+      "Haute-Égypte au sud (amont), Basse-Égypte au nord (delta).",
+      "Narmer unifie le pays vers 3100 avant J.-C.",
+      "Ancien Empire : pyramides ; Moyen Empire : unité retrouvée ; Nouvel Empire : grandes conquêtes.",
+      "332 avant J.-C. : Alexandre ; 30 avant J.-C. : Rome.",
+      "Le fleuve Sénégal offre un parallèle : crue et culture de walo."
+    ],
+    "lexique": [
+      {
+        "terme": "Crue",
+        "definition": "Montée annuelle des eaux d’un fleuve."
+      },
+      {
+        "terme": "Limon",
+        "definition": "Boue fertile déposée par la crue."
+      },
+      {
+        "terme": "Pharaon",
+        "definition": "Roi d’Égypte, considéré comme un dieu vivant."
+      },
+      {
+        "terme": "Delta",
+        "definition": "Zone où un fleuve se divise en plusieurs bras avant la mer."
+      },
+      {
+        "terme": "Chadouf",
+        "definition": "Levier muni d’un seau pour puiser l’eau."
+      },
+      {
+        "terme": "Scribe",
+        "definition": "Homme qui sait écrire et tient les comptes."
+      },
+      {
+        "terme": "Pyramide",
+        "definition": "Tombeau monumental d’un pharaon."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie « don du Nil » ?",
+        "back": "Sans le Nil, l’Égypte serait un désert."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Narmer unifie-t-il l’Égypte ?",
+        "back": "Vers 3100 avant J.-C."
+      },
+      {
+        "tag": "Liste",
+        "front": "Les trois saisons égyptiennes ?",
+        "back": "Akhet, Peret, Chemou."
+      },
+      {
+        "tag": "Liste",
+        "front": "Les trois grands empires ?",
+        "back": "Ancien, Moyen et Nouvel Empire."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Alexandre conquiert-il l’Égypte ?",
+        "back": "En 332 avant J.-C."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le walo ?",
+        "back": "La culture de décrue du fleuve Sénégal."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Découvrir l’Égypte antique, « don du Nil » : le fleuve et ses crues, la Haute et la Basse-Égypte, l’unification vers 3100 avant J.-C. et les grandes périodes de l’histoire pharaonique, de l’Ancien Empire à la conquête romaine.",
+    "schemas": [
+      {
+        "id": "6h-06-egypte",
+        "titre": "Frise de l’Égypte pharaonique et cycle du Nil",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise chronologique de l’Égypte pharaonique : unification vers 3100 avant J.-C., Ancien Empire (pyramides), Moyen Empire, Nouvel Empire, conquête d’Alexandre en 332 et Rome en 30 avant J.-C. ; en dessous, le cycle du Nil : inondation, semailles, récolte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Égypte pharaonique : trois grands empires</text>\n  <line x1=\"30\" y1=\"110\" x2=\"690\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"60\" y=\"50\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ancien Empire</text><text x=\"130\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2700 – 2200</text>\n  <rect x=\"250\" y=\"50\" width=\"130\" height=\"44\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"315\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Moyen Empire</text><text x=\"315\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2050 – 1700</text>\n  <rect x=\"430\" y=\"50\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"500\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nouvel Empire</text><text x=\"500\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1550 – 1070</text>\n  <line x1=\"40\" y1=\"104\" x2=\"40\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3100</text><text x=\"40\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Narmer</text>\n  <line x1=\"130\" y1=\"104\" x2=\"130\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"130\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">pyramides</text>\n  <line x1=\"620\" y1=\"104\" x2=\"620\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"620\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">332 Alexandre</text>\n  <line x1=\"680\" y1=\"104\" x2=\"680\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"672\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">30 Rome</text>\n  <text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le cycle du Nil : un calendrier de trois saisons</text>\n  <rect x=\"40\" y=\"195\" width=\"200\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"140\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Akhet : inondation</text><text x=\"140\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juillet à octobre</text><text x=\"140\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le limon fertilise</text>\n  <line x1=\"242\" y1=\"235\" x2=\"244\" y2=\"235\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,227 258,235 244,243\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"195\" width=\"200\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Peret : semailles</text><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">novembre à février</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">blé et orge poussent</text>\n  <line x1=\"462\" y1=\"235\" x2=\"464\" y2=\"235\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"464,227 478,235 464,243\" fill=\"#0F172A\"/>\n  <rect x=\"480\" y=\"195\" width=\"200\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"580\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Chemou : récolte</text><text x=\"580\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mars à juin</text><text x=\"580\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moisson et stockage</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les trois grands empires se succèdent entre 3100 et 30 avant J.-C."
+          },
+          {
+            "num": 2,
+            "label": "Le Nil rythme l’année en trois saisons : inondation, semailles, récolte."
+          },
+          {
+            "num": 3,
+            "label": "Les dates avant J.-C. se lisent à l’envers : plus le nombre est grand, plus on remonte loin."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

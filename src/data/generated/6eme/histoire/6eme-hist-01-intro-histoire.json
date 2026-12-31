@@ -1,0 +1,497 @@
+{
+  "id": "6eme-hist-01-intro-histoire",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Introduction à l’étude de l’histoire",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Définir l’histoire et expliquer son utilité.",
+    "Distinguer les sources écrites, orales et matérielles.",
+    "Calculer le siècle d’une date et la durée entre deux dates.",
+    "Lire une frise chronologique et distinguer fait et hypothèse."
+  ],
+  "prerequis": [
+    "Savoir compter et soustraire des nombres jusqu’à 2 026.",
+    "Connaître les nombres romains de I à XXI."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’étudie l’histoire ?",
+      "options": [
+        "le passé des sociétés humaines",
+        "les roches de la Terre",
+        "les plantes",
+        "les étoiles"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’histoire étudie le passé des sociétés humaines."
+    },
+    {
+      "question": "Combien d’années y a-t-il dans un siècle ?",
+      "options": [
+        "100",
+        "10",
+        "1 000",
+        "50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un siècle compte cent ans."
+    },
+    {
+      "question": "Quelle date est la plus ancienne ?",
+      "options": [
+        "3 000 av. J.-C.",
+        "500 av. J.-C.",
+        "l’an 1",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avant J.-C., plus le nombre est grand, plus la date est ancienne."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’histoire et ses sources",
+      "introduction": [
+        "Pourquoi le baobab de ton village est-il appelé « le baobab de la palabre » ? D’où vient le nom de ta ville ? Pour répondre à ces questions, il faut interroger le passé. C’est le travail de l’**historien**, qui enquête comme un détective à partir de **traces**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Qu’est-ce que l’histoire ?",
+          "contenu": [
+            "L’**histoire** est la science qui étudie le **passé des sociétés humaines** à partir des **traces** qu’elles ont laissées. Elle cherche à répondre à des questions précises : que s’est-il passé ? où ? quand ? pourquoi ? avec quelles conséquences ? L’historien ne se contente pas de raconter : il **vérifie**, il **compare** plusieurs témoignages et il **explique**.",
+            "L’histoire est utile. Elle nous aide à **comprendre le présent** : pourquoi parle-t-on wolof, pulaar, sérère ou diola au Sénégal ? pourquoi la ville de Saint-Louis a-t-elle été la première capitale ? Elle nous permet de **garder la mémoire** de nos ancêtres, de **transmettre un héritage** (monuments, traditions) et de former des citoyens capables de réfléchir avant de juger."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les trois sortes de sources",
+          "contenu": [
+            "Une **source** est un document ou un objet qui renseigne sur le passé. On en distingue trois types. Les **sources écrites** sont les textes : livres, lettres, registres d’état civil, journaux, actes officiels, inscriptions sur la pierre. Les **sources orales** sont les récits transmis de bouche à oreille : épopées, contes, proverbes, généalogies, que conservent en Afrique les **griots** et les anciens du village. Les **sources matérielles**, ou archéologiques, sont les objets et les constructions : outils de pierre, poteries, tombes, ossements, monuments.",
+            "L’**archéologue** fouille le sol avec méthode : il note la position de chaque objet, dessine et photographie, puis fait **dater** les restes. Pour les restes de plantes, d’os ou de charbon, on utilise la méthode du **carbone 14**, qui mesure l’âge de la matière vivante ancienne. Chaque source a ses limites : un griot transmet un récit parfois embelli au fil des générations, un texte est écrit par quelqu’un qui a son point de vue, et un objet ne dit rien s’il est sorti de son contexte."
+          ],
+          "attention": "Méthode et pièges fréquents : pour classer une source, demande-toi comment elle nous est parvenue : par écrit, par la parole ou sous forme d’objet. Une photographie est une source visuelle qui prolonge les sources écrites. Ne dis pas qu’une source orale est « moins vraie » qu’un texte : elle doit simplement être croisée avec d’autres sources, comme toute source.",
+          "tableau": {
+            "titre": "Les sources de l’histoire",
+            "headers": [
+              "Type",
+              "Exemples",
+              "Avantage"
+            ],
+            "rows": [
+              [
+                "Écrites",
+                "registre d’état civil, lettre de 1920, livre",
+                "précises, datées"
+              ],
+              [
+                "Orales",
+                "récit d’un griot, généalogie d’une famille",
+                "gardent la mémoire où l’écriture est rare"
+              ],
+              [
+                "Matérielles",
+                "pointe de flèche, poterie, cercle de pierres du Sine",
+                "seules traces de la préhistoire"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-01-sources-frise"
+      ]
+    },
+    {
+      "titre": "Se repérer dans le temps",
+      "introduction": [
+        "Une histoire sans dates serait un récit sans repères. Pour ne pas se tromper d’époque, l’historien **classe** les événements dans l’ordre du temps : c’est la **chronologie**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Siècles, millénaires et calcul de durées",
+          "contenu": [
+            "Un **siècle** dure $100$ ans et un **millénaire** $1\\,000$ ans. On numérote les siècles en chiffres romains. Le **XXIe siècle** va de l’an 2001 à l’an 2100. Pour trouver le siècle d’une année, on prend le nombre de centaines et on ajoute $1$, sauf si l’année finit par $00$. L’année $1895$ est dans le $18 + 1 = 19$, donc le **XIXe siècle** : c’est la date de la création de l’**Afrique-Occidentale française** (AOF). L’année $1960$, celle de l’indépendance du Sénégal, est au **XXe siècle**. L’année $476$ est au $4 + 1 = 5$, soit le **Ve siècle**. L’année $1800$ est le **dernier** an du XVIIIe siècle, car elle finit par $00$.",
+            "Pour calculer une **durée**, on soustrait la date la plus ancienne de la plus récente : entre $1960$ et $2026$, il s’est écoulé $2026 - 1960 = 66$ ans. Pour les dates **avant Jésus-Christ** (av. J.-C.), il n’y a pas d’an $0$ : on passe de $1$ av. J.-C. à $1$ après J.-C. Pour calculer la durée entre $3\\,000$ av. J.-C. et $2026$, on **additionne** : $3\\,000 + 2\\,026 = 5\\,026$ ans."
+          ],
+          "tableau": {
+            "titre": "Retrouver le siècle d’une année",
+            "headers": [
+              "Année",
+              "Calcul",
+              "Siècle"
+            ],
+            "rows": [
+              [
+                "476",
+                "$4 + 1 = 5$",
+                "Ve siècle"
+              ],
+              [
+                "1492",
+                "$14 + 1 = 15$",
+                "XVe siècle"
+              ],
+              [
+                "1895",
+                "$18 + 1 = 19$",
+                "XIXe siècle"
+              ],
+              [
+                "1960",
+                "$19 + 1 = 20$",
+                "XXe siècle"
+              ],
+              [
+                "1800",
+                "finit par 00 : $18$",
+                "XVIIIe siècle"
+              ],
+              [
+                "2026",
+                "$20 + 1 = 21$",
+                "XXIe siècle"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "La frise chronologique, fait et hypothèse",
+          "contenu": [
+            "Sur une **frise chronologique**, le temps s’écoule de **gauche à droite**. On choisit une **échelle** : par exemple, un centimètre pour mille ans. Avant Jésus-Christ, les dates **diminuent** en avançant vers l’an $1$ : $3\\,000$ av. J.-C. est **plus ancien** que $500$ av. J.-C. Après J.-C., les dates **augmentent**. L’an $1$ est le repère entre les deux. La **préhistoire** s’achève avec l’invention de l’**écriture**, vers $3\\,000$ av. J.-C., et l’histoire commence.",
+            "L’historien distingue le **fait établi**, prouvé par des archives ou des fouilles datées, de la **légende** et de l’**hypothèse**. Dire que l’AOF a été créée en 1895 est un fait. Affirmer que tel village a été fondé par un seul chasseur venu du nord est une tradition orale qu’il faut recouper avec d’autres sources avant de l’accepter. Une **hypothèse** est une explication possible, qui reste à vérifier.",
+            "Pour ranger les événements, les historiens découpent le temps en grandes **périodes**. La **préhistoire** s’étend des premiers hommes jusqu’à l’écriture. L’**Antiquité** va d’environ $3\\,000$ av. J.-C. à la chute de Rome en $476$ ; c’est la période que tu vas explorer cette année, de l’Égypte pharaonique à Rome. Le **Moyen Âge** court de $476$ à $1492$, les **Temps modernes** de $1492$ à $1789$, et l’**époque contemporaine** de $1789$ à nos jours. Ces repères viennent de l’histoire européenne : en Afrique, les historiens utilisent aussi d’autres coupures, comme les grands empires du Sahel ou la colonisation."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le chiffre du siècle et ses années. Le XIXe siècle correspond aux années 1801 à 1900, pas aux années 1900. Et avant Jésus-Christ, on compte à l’envers : 500 av. J.-C. est plus récent que 3 000 av. J.-C.",
+          "methode": {
+            "titre": "Placer une date sur une frise",
+            "etapes": [
+              "Repérer l’unité de la frise (années, siècles).",
+              "Vérifier si la date est avant ou après J.-C.",
+              "Placer la date en comptant à partir de l’an 1.",
+              "Écrire l’événement sous le trait, lisiblement."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Classer des sources",
+              "enonce": "Classe ces trois sources en écrites, orales ou matérielles : un registre d’état civil d’une commune ; le récit d’un griot sur l’histoire d’un village ; un cercle de pierres dressées dans le Sine.",
+              "etapes": [
+                "Le registre d’état civil est un document écrit : c’est une source écrite.",
+                "Le récit du griot est transmis par la parole : c’est une source orale.",
+                "Le cercle de pierres est un monument : c’est une source matérielle."
+              ],
+              "conclusion": "Registre : écrite ; récit du griot : orale ; cercle de pierres : matérielle."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer des sources",
+      "enonce": "Classe en sources écrites, orales ou matérielles : une lettre de 1920, une pointe de flèche en silex, le récit d’un ancien sur la fondation d’un village, un registre de naissance.",
+      "corrige_etapes": [
+        "La lettre de 1920 et le registre de naissance sont des sources écrites, car ce sont des textes.",
+        "Le récit de l’ancien sur la fondation du village est une source orale, transmise par la parole.",
+        "La pointe de flèche en silex est une source matérielle, car c’est un objet retrouvé par les archéologues."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Trouver le siècle",
+      "enonce": "À quel siècle appartiennent les années 476, 1492, 1800 et 2026 ? Écris le résultat en chiffres romains.",
+      "corrige_etapes": [
+        "476 : $4 + 1 = 5$, donc Ve siècle ; 1492 : $14 + 1 = 15$, donc XVe siècle.",
+        "1800 finit par 00 : c’est le dernier an du XVIIIe siècle.",
+        "2026 : $20 + 1 = 21$, donc XXIe siècle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Utilité de l’histoire",
+      "enonce": "Explique en deux phrases pourquoi il est utile d’étudier l’histoire, en donnant un exemple lié au Sénégal.",
+      "corrige_etapes": [
+        "L’histoire permet de comprendre le présent en connaissant ce qui s’est passé avant, et de garder la mémoire des ancêtres.",
+        "Par exemple, connaître l’histoire de Saint-Louis ou de Gorée aide à comprendre pourquoi ces villes ont un patrimoine particulier et pourquoi il faut le protéger.",
+        "Elle apprend aussi à vérifier les informations avant de les croire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Siècles et durées",
+      "enonce": "1) Donne le siècle de 1895 (création de l’AOF) et de 1960 (indépendance du Sénégal). 2) Calcule le nombre d’années entre 1960 et 2026. 3) Entre l’invention de l’écriture (vers 3 000 av. J.-C.) et 2026, combien d’années se sont écoulées ?",
+      "corrige_etapes": [
+        "1) 1895 est au XIXe siècle et 1960 au XXe siècle.",
+        "2) $2026 - 1960 = 66$ ans.",
+        "3) Avant et après J.-C., on additionne : $3\\,000 + 2\\,026 = 5\\,026$ ans environ."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Fait, légende ou hypothèse",
+      "enonce": "Pour chaque affirmation, dis s’il s’agit d’un fait établi ou d’une tradition à vérifier : a) le Sénégal est devenu indépendant en 1960 ; b) « un vieux griot affirme que le village a été fondé il y a mille ans par un seul homme » ; c) des cercles de pierres existent à Sine Ngayène.",
+      "corrige_etapes": [
+        "a) C’est un fait établi, prouvé par des textes officiels datés.",
+        "b) C’est une tradition orale : il faut la recouper avec d’autres sources, comme des fouilles ou des documents, avant de la tenir pour vraie.",
+        "c) C’est un fait établi, car ces monuments existent et peuvent être observés par les archéologues."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les sources d’un village du Sine",
+      "enonce": "Sujet : des élèves d’un collège de Fatick enquêtent sur l’histoire de leur village. Ils recueillent le récit d’un ancien, un registre de l’école daté de 1952 et des fragments de poterie trouvés dans un champ. a) Classe ces trois sources. b) Quelle source permet de remonter le plus loin dans le temps ? c) Pourquoi doit-on recouper les sources ? d) Place sur une frise 1952 et 2026 et calcule la durée qui les sépare.",
+      "corrige_etapes": [
+        "a) Le récit de l’ancien est une source orale ; le registre de 1952 est une source écrite ; les fragments de poterie sont une source matérielle.",
+        "b) Les poteries peuvent remonter très loin, parfois à la préhistoire, car elles n’ont pas besoin d’écriture pour être étudiées.",
+        "c) Chaque source a ses limites ; en les comparant, on vérifie les faits et on évite d’accepter une légende comme une certitude.",
+        "d) 1952 est au XXe siècle, 2026 au XXIe ; $2026 - 1952 = 74$ ans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L’histoire étudie :",
+      "options": [
+        "le passé des sociétés humaines",
+        "la forme des roches",
+        "la vie des plantes",
+        "les étoiles"
+      ],
+      "correctIndex": 0,
+      "explanation": "À partir des traces laissées."
+    },
+    {
+      "question": "Un registre d’état civil est une source :",
+      "options": [
+        "écrite",
+        "orale",
+        "matérielle",
+        "visuelle seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un document écrit."
+    },
+    {
+      "question": "Le récit d’un griot est une source :",
+      "options": [
+        "orale",
+        "écrite",
+        "matérielle",
+        "inutile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transmis par la parole."
+    },
+    {
+      "question": "Une poterie ancienne est une source :",
+      "options": [
+        "matérielle",
+        "orale",
+        "écrite",
+        "orale et écrite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Étudiée par l’archéologue."
+    },
+    {
+      "question": "Un siècle dure :",
+      "options": [
+        "100 ans",
+        "10 ans",
+        "1 000 ans",
+        "50 ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un millénaire dure 1 000 ans."
+    },
+    {
+      "question": "L’année 1895 appartient au :",
+      "options": [
+        "XIXe siècle",
+        "XVIIIe siècle",
+        "XXe siècle",
+        "XVe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "$18 + 1 = 19$."
+    },
+    {
+      "question": "L’année 1960 appartient au :",
+      "options": [
+        "XXe siècle",
+        "XIXe siècle",
+        "XXIe siècle",
+        "XVIIIe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "$19 + 1 = 20$."
+    },
+    {
+      "question": "Quelle date est la plus ancienne ?",
+      "options": [
+        "3 000 av. J.-C.",
+        "500 av. J.-C.",
+        "an 1",
+        "476"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avant J.-C., on compte à rebours."
+    },
+    {
+      "question": "La préhistoire se termine avec :",
+      "options": [
+        "l’invention de l’écriture",
+        "la naissance de J.-C.",
+        "la chute de Rome",
+        "l’indépendance du Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 3 000 av. J.-C."
+    },
+    {
+      "question": "Une hypothèse est :",
+      "options": [
+        "une explication possible à vérifier",
+        "un fait prouvé",
+        "une date",
+        "un objet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle reste à confirmer."
+    },
+    {
+      "question": "Durée entre 1960 et 2026 :",
+      "options": [
+        "66 ans",
+        "76 ans",
+        "56 ans",
+        "6 ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2026 - 1960 = 66$."
+    }
+  ],
+  "fiche_memo": [
+    "Histoire : science du passé des sociétés humaines à partir de traces.",
+    "Trois sources : écrites, orales, matérielles ; on les croise pour vérifier.",
+    "Un siècle = 100 ans, un millénaire = 1 000 ans.",
+    "Siècle d’une année : centaines + 1, sauf si l’année finit par 00.",
+    "Frise : le temps va de gauche à droite ; avant J.-C., les dates diminuent vers l’an 1.",
+    "Fait établi, légende ou hypothèse : l’historien les distingue et recoupe les sources."
+  ],
+  "lexique": [
+    {
+      "terme": "Histoire",
+      "definition": "Science qui étudie le passé des sociétés humaines."
+    },
+    {
+      "terme": "Source",
+      "definition": "Document ou objet qui renseigne sur le passé."
+    },
+    {
+      "terme": "Archéologue",
+      "definition": "Spécialiste qui fouille le sol pour étudier les vestiges du passé."
+    },
+    {
+      "terme": "Chronologie",
+      "definition": "Classement des événements dans l’ordre du temps."
+    },
+    {
+      "terme": "Siècle",
+      "definition": "Période de cent ans."
+    },
+    {
+      "terme": "Millénaire",
+      "definition": "Période de mille ans."
+    },
+    {
+      "terme": "Frise chronologique",
+      "definition": "Ligne qui place des dates et des événements dans l’ordre du temps."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’histoire ?",
+      "back": "La science qui étudie le passé des sociétés humaines."
+    },
+    {
+      "tag": "Liste",
+      "front": "Les trois sortes de sources ?",
+      "back": "Écrites, orales, matérielles."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver le siècle d’une année ?",
+      "back": "Centaines plus 1, sauf si l’année finit par 00."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une frise chronologique ?",
+      "back": "Une ligne qui range les dates dans l’ordre du temps."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux dates avant et après J.-C. ?",
+      "back": "On additionne les deux nombres."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une hypothèse ?",
+      "back": "Une explication possible qui reste à vérifier."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Les civilisations préhistoriques",
+  "resume_court": "Définir l’histoire, distinguer les sources écrites, orales et matérielles, se repérer dans le temps (siècles, millénaires, avant et après Jésus-Christ), lire une frise chronologique et distinguer un fait établi d’une légende ou d’une hypothèse.",
+  "schemas": [
+    {
+      "id": "6h-01-sources-frise",
+      "titre": "Schéma : les sources de l’histoire et une frise chronologique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’introduction à l’histoire : les trois sortes de sources (écrites, orales, matérielles) et une frise chronologique qui place l’invention de l’écriture vers 3000 avant J.-C., l’an 1, l’année 476, la création de l’AOF en 1895, l’indépendance du Sénégal en 1960 et l’année 2026\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’historien travaille avec des sources et une chronologie</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sources écrites</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">livres, lettres, registres</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">archives, inscriptions</text><text x=\"127\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">depuis l’invention de l’écriture</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sources orales</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récits des griots</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">contes, proverbes, généalogies</text><text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">transmis de bouche à oreille</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sources matérielles</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">outils, poteries, tombes</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">monuments, ossements</text><text x=\"592\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">étudiés par l’archéologue</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Frise chronologique (le temps va de gauche à droite)</text>\n  <line x1=\"40\" y1=\"250\" x2=\"690\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"690,243 704,250 690,257\" fill=\"#0F172A\"/>\n  <line x1=\"40\" y1=\"238\" x2=\"40\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3000 av. J.-C.</text><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">écriture</text>\n  <line x1=\"422\" y1=\"238\" x2=\"422\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"422\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">an 1</text><text x=\"422\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">naissance de J.-C.</text>\n  <line x1=\"482\" y1=\"250\" x2=\"482\" y2=\"262\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"482\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">476</text><text x=\"476\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">chute de Rome</text>\n  <line x1=\"663\" y1=\"238\" x2=\"663\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"663\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1895</text><text x=\"633\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">AOF</text>\n  <line x1=\"671\" y1=\"250\" x2=\"671\" y2=\"262\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"671\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1960</text><text x=\"666\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">indépendance</text>\n  <line x1=\"680\" y1=\"238\" x2=\"680\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"680\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2026</text>\n  <text x=\"200\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Préhistoire : avant l’écriture</text>\n  <text x=\"560\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" ></text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois sortes de sources : écrites, orales, matérielles."
+        },
+        {
+          "num": 2,
+          "label": "Le temps se lit de gauche à droite ; l’an 1 sépare l’avant et l’après Jésus-Christ."
+        },
+        {
+          "num": 3,
+          "label": "L’invention de l’écriture, vers 3000 av. J.-C., marque la fin de la préhistoire."
+        }
+      ]
+    }
+  ]
+}
