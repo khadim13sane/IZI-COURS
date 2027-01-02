@@ -8,6 +8,11 @@ export function renderPublicFooter({ ctaHref = '#/classe/3eme', extraLinksHtml =
       <div class="public-footer-inner">
         <a href="${ctaHref}" class="public-footer-cta">Commencer gratuitement</a>
         <nav class="public-footer-links" aria-label="Pied de page">
+          <a href="/cours/">Plan des cours</a>
+          <a href="#/recherche?cat=quiz">Quiz</a>
+          <a href="#/recherche?tag=orientation">Orientation</a>
+          <a href="#/prof">Espace Prof</a>
+          <a href="#/suivi">Suivi</a>
           <a href="#/faq">FAQ</a>
           <a href="mailto:${CONTACT_EMAIL}">Contact</a>
           ${extraLinksHtml}

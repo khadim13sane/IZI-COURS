@@ -2960,7 +2960,7 @@
   background: #c4492a; color: #fff; font-weight: 700; text-decoration: none;
 }
 .public-footer-cta:hover { background: #d4532f; }
-.public-footer-links { display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
+.public-footer-links { display: flex; gap: 10px 20px; flex-wrap: wrap; justify-content: center; }
 .public-footer-links a, .public-footer-mail a { color: var(--ld-navy-inverse, #D8D2EE); text-decoration: none; }
 .public-footer-links a:hover, .public-footer-mail a:hover { text-decoration: underline; }
 .public-footer-mail, .public-footer-copy { margin: 0; font-size: 0.9rem; }
