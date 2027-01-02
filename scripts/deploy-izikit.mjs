@@ -7,7 +7,7 @@
 //   node scripts/deploy-izikit.mjs --allow-migrations   autorise un déploiement quand frontend/prisma a changé
 //
 // Prérequis : être connecté au CLI Vercel (`npx vercel login`) ; le jeton est lu dans le fichier du CLI
-// et n'est jamais affiché. Les migrations Prisma ne sont jamais appliquées par ce script.
+// (renouvelé au lancement par `vercel whoami`) et n'est jamais affiché. Les migrations Prisma ne sont jamais appliquées par ce script.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -37,6 +37,12 @@ const file = authFile();
 if (!file) {
   console.error('Jeton Vercel introuvable : lancez `npx vercel login`.');
   process.exit(1);
+}
+// Le jeton du CLI dure environ un jour ; toute commande du CLI le renouvelle avec le refreshToken.
+try {
+  execFileSync('npx', ['--no-install', 'vercel', 'whoami'], { stdio: 'ignore', timeout: 60000 });
+} catch {
+  console.error('Renouvellement du jeton impossible : lancez `npx vercel login`.');
 }
 const token = JSON.parse(fs.readFileSync(file, 'utf8')).token;
 
