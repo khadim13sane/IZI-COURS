@@ -194509,7 +194509,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 4,
         "type": "Approfondissement",
         "titre": "Intercaler",
-        "enonce": "1) Donner un nombre entre $2{,}4$ et $2{,}5$. 2) Donner trois nombres entre $0{,}7$ et $0{,}71$. 3) Existe-t-il un décimal juste après $2{,}4$ ? Justifier.",
+        "enonce": "1) Donner un nombre entre $2{,}4$ et $2{,}5$. 2) Donner trois nombres entre $0{,}7$ et $0{,}71$. 3) Existe-t-il un décimal qui suit immédiatement $2{,}4$, sans aucun autre décimal entre les deux ? Justifier.",
         "corrige_etapes": [
           "1) $2{,}45$ convient : $2{,}40 < 2{,}45 < 2{,}50$.",
           "2) On écrit $0{,}700$ et $0{,}710$ : $0{,}703$, $0{,}705$ et $0{,}709$ conviennent.",
