@@ -1,4 +1,5 @@
 import { ANNALES_PAPERS } from '../data/annales.js';
+import { canAccessAnnale, filterClasses } from '../lib/classAccess.js';
 import { BAC_SERIES_LIST, normalizeSubjectKey, isOfficialAnnale } from '../data/annales/helpers.js';
 import {
   renderAnnalesReader,
@@ -24,7 +25,7 @@ function papersFor(classId, subjectId) {
   if (!exam) return [];
   const key = normalizeSubjectKey(subjectId);
   return ANNALES_PAPERS.filter(
-    (p) => p.exam === exam && (!subjectId || normalizeSubjectKey(p.subjectSlug || p.subjectId) === key)
+    (p) => canAccessAnnale(p) && p.exam === exam && (!subjectId || normalizeSubjectKey(p.subjectSlug || p.subjectId) === key)
   );
 }
 
@@ -106,9 +107,9 @@ function subjectRow(cls, subj, idx) {
 
 export function renderAnnalesHubView(store, classId = '') {
   clearAnnaleExamTimer();
-  const classes = (classId ? [classId] : Object.keys(EXAM_BY_CLASS))
-    .map((id) => store.getClassById(id))
-    .filter(Boolean);
+  const classes = filterClasses(
+    (classId ? [classId] : Object.keys(EXAM_BY_CLASS)).map((id) => store.getClassById(id)).filter(Boolean)
+  );
   const single = classId ? classes[0] : null;
   const title = single
     ? `Annales du ${EXAM_BY_CLASS[single.id] === 'BFEM' ? 'BFEM' : 'Baccalauréat'} — ${single.name}`

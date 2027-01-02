@@ -1,6 +1,7 @@
 import { renderIcon } from './icons.js';
 import { escapeHtml } from '../utils/dom.js';
 import { openAuthModal } from './authModal.js';
+import { isClassLocked } from '../lib/classAccess.js';
 
 export const ONBOARDING_CLASS_OPTIONS = [
   { id: '6eme', classId: '6eme', seriesId: '', label: '6ème', shortLabel: '6ème', cycle: 'Collège' },
@@ -41,6 +42,8 @@ const OBJECTIVE_OPTIONS = [
 ];
 
 export function shouldShowOnboarding(store) {
+  // La classe d'un compte élève est fixée à l'inscription : rien à choisir ici.
+  if (isClassLocked()) return false;
   if (typeof window !== 'undefined' && window.__darajiForceOnboarding) {
     return true;
   }

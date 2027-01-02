@@ -2,7 +2,9 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { escapeHtml } from '../utils/dom.js';
 
 export function renderSearchView(store, params = {}) {
-  const { classes, subjects } = store.getState();
+  const { subjects } = store.getState();
+  const classes = store.getVisibleClasses();
+  const activeClass = store.getClassById(store.getState().profile?.classId) || classes[0];
   const categories = store.getCategories();
 
   const q = params.q || '';
@@ -47,7 +49,7 @@ export function renderSearchView(store, params = {}) {
             <div class="form-field">
               <label for="filter-class">Classe</label>
               <select id="filter-class" name="class" class="select">
-                <option value="">Toutes les classes</option>
+                <option value="">${classes.length > 1 ? 'Toutes les classes' : escapeHtml(classes[0]?.name || 'Toutes les classes')}</option>
                 ${classes
                   .map((c) => `<option value="${escapeHtml(c.id)}" ${c.id === classId ? 'selected' : ''}>${escapeHtml(c.name)}</option>`)
                   .join('')}
@@ -110,8 +112,8 @@ export function renderSearchView(store, params = {}) {
               </div>`
             : `<div class="card">
                 <h2>Aucun document ne correspond à ces critères</h2>
-                <p class="muted">Essaie d’élargir tes filtres ou explore le parcours complet 3ème · Mathématiques.</p>
-                <a href="#/classe/3eme/mathematiques" class="btn btn-primary" style="align-self:flex-start;">Aller vers 3ème · Mathématiques</a>
+                <p class="muted">Essaie d’élargir tes filtres ou explore le parcours complet ${escapeHtml(activeClass?.name || '3ème')} · Mathématiques.</p>
+                <a href="#/classe/${encodeURIComponent(activeClass?.id || '3eme')}/mathematiques" class="btn btn-primary" style="align-self:flex-start;">Aller vers ${escapeHtml(activeClass?.name || '3ème')} · Mathématiques</a>
               </div>`
         }
       </section>

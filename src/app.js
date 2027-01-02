@@ -6,7 +6,7 @@ import { stopLessonAudio } from './components/lessonAudioPlayer.js';
 import { renderBottomNav } from './components/bottomNav.js';
 import { renderClassSidebarShell, bindClassSidebar } from './components/classSidebar.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
-import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
+import { renderOnboardingModal, bindOnboardingModal, ONBOARDING_CLASS_OPTIONS } from './components/onboardingModal.js';
 import { renderAuthModal, bindAuthModal, authPageUrl } from './components/authModal.js';
 import { getSiteSettings, loadSiteSettings } from './lib/siteSettings.js';
 import {
@@ -15,6 +15,8 @@ import {
   openPassPaywallModal
 } from './components/passPaywallModal.js';
 import { hasActivePass } from './lib/passAccess.js';
+import { getLockedClassId, getLockedSeriesId, guardRoute, lockedNotice } from './lib/classAccess.js';
+import { ANNALES_PAPERS } from './data/annales.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
 import { renderDashboardView, bindDashboardView } from './views/dashboardView.js';
@@ -79,6 +81,34 @@ function parseHash() {
   const segments = path.split('/').filter(Boolean).map(decodeURIComponent);
   const params = Object.fromEntries(new URLSearchParams(queryPart || ''));
   return { path, segments, params };
+}
+
+/**
+ * Un élève connecté dont le compte porte une classe n'a qu'elle : le profil local
+ * (modifiable sur l'appareil) est aligné sur la classe du serveur, ce qui ferme aussi
+ * tous les liens qui retombent sur `profile.classId`.
+ */
+function enforceLockedProfile() {
+  const locked = getLockedClassId();
+  if (!locked) return;
+  const profile = store.getState().profile || {};
+  const series = getLockedSeriesId();
+  if (profile.classId === locked && (profile.seriesId || '') === series) return;
+  const option = ONBOARDING_CLASS_OPTIONS.find((o) => o.classId === locked && o.seriesId === series);
+  store.updateProfile({
+    classId: locked,
+    seriesId: series,
+    seriesLabel: option?.shortLabel || store.getClassById(locked)?.name || locked
+  });
+}
+
+/** Message à afficher une fois arrivé sur la classe de l'élève, après un accès refusé. */
+let pendingLockNotice = '';
+
+/** Annale (id ou ancien id) pour la garde de route. */
+function findAnnaleForGuard(id) {
+  const resolved = resolveAnnaleId(id);
+  return ANNALES_PAPERS.find((p) => p.id === resolved);
 }
 
 function renderAdminBar() {
@@ -154,7 +184,29 @@ function renderApp() {
   if (!root) return;
   document.body.classList.toggle('has-admin-bar', isAdminMode());
 
+  enforceLockedProfile();
   const { path, segments, params } = parseHash();
+
+  // Cloisonnement par classe : un élève connecté ne sort pas de sa classe, même en tapant l'adresse.
+  const lockedId = getLockedClassId();
+  if (lockedId) {
+    const annalesHub = segments[0] === 'annales' && !segments[1];
+    const blocked = annalesHub
+      ? `#/classe/${encodeURIComponent(lockedId)}/annales`
+      : guardRoute(segments, {
+          resolveLesson: (id) => store.getLessonByIdRaw(id),
+          resolveAnnale: findAnnaleForGuard
+        });
+    // Ancien lien de l'annuaire d'annales (?exam=BAC…) : simple renvoi vers les annales de sa classe, sans message.
+    if (blocked && blocked !== window.location.hash) {
+      if (!annalesHub) {
+        pendingLockNotice = lockedNotice(store.getClassById(lockedId)?.name || lockedId);
+      }
+      window.location.replace(blocked);
+      return;
+    }
+  }
+
   updateDocumentSeo(segments, (id) => store.getLessonById(id));
   currentLessonId = segments[0] === 'lecon' ? segments[1] : null;
   currentClassId = segments[0] === 'classe' ? segments[1] : null;
@@ -405,6 +457,10 @@ function renderApp() {
 
   renderMaintenanceOverlay();
   window.scrollTo({ top: 0, behavior: 'instant' });
+  if (pendingLockNotice) {
+    showToast(pendingLockNotice, 8000);
+    pendingLockNotice = '';
+  }
 }
 
 window.addEventListener('beforeinstallprompt', (e) => {

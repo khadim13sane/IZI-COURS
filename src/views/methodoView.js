@@ -4,6 +4,7 @@ import {
   CORRECTED_DISSERTATIONS,
   QUOTES_BANK
 } from '../data/methodoData.js';
+import { getLockedClassId, canAccessClass } from '../lib/classAccess.js';
 import { ANNALES_DISSERTATIONS } from '../data/annalesDissertations.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
@@ -675,6 +676,13 @@ export function renderMethodoView(store, params = {}) {
     activeClassId = profileClass || '3eme';
   }
 
+  // Élève connecté : sa classe seulement, quel que soit le paramètre de l'adresse.
+  const lockedClass = getLockedClassId();
+  if (lockedClass && activeClassId !== lockedClass) {
+    activeAnnaleId = '';
+    activeClassId = lockedClass;
+  }
+
   const hasAnnales = activeClassId === '3eme' || activeClassId === 'terminale';
 
   if (params.tab && ['guides', 'dissertations', 'quotes', 'annales'].includes(params.tab)) {
@@ -726,7 +734,7 @@ export function renderMethodoView(store, params = {}) {
 
         <div class="cluster" id="methodo-class-tabs" role="group" aria-label="Choisir le niveau de classe" style="margin-bottom:1rem;">
           <span class="muted" style="font-size:0.85rem;font-weight:700;">Niveau :</span>
-          ${METHODO_CLASSES.map(
+          ${METHODO_CLASSES.filter((c) => canAccessClass(c.id)).map(
             (c) => `
             <button
               type="button"

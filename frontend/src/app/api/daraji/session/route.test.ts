@@ -48,8 +48,20 @@ describe('GET /api/daraji/session', () => {
     prismaMock.subscription.findFirst.mockResolvedValue(null);
 
     const body = await (await GET(req())).json();
-    expect(body.user).toEqual(USER);
+    expect(body.user).toEqual({ ...USER, classId: null, seriesId: null, kind: null });
     expect(body.pass).toBeNull();
+  });
+
+  it('returns the class registered on the account', async () => {
+    mockAuth.mockResolvedValue({ user: { sub: 'u1', email: USER.email } });
+    prismaMock.user.findUnique.mockResolvedValue({
+      ...USER,
+      studentProfile: { classId: 'terminale', seriesId: 'S2', kind: 'student' },
+    } as never);
+    prismaMock.subscription.findFirst.mockResolvedValue(null);
+
+    const body = await (await GET(req())).json();
+    expect(body.user).toMatchObject({ classId: 'terminale', seriesId: 'S2', kind: 'student' });
   });
 
   it('uses the first word of the Google name when firstName is empty', async () => {
@@ -63,7 +75,7 @@ describe('GET /api/daraji/session', () => {
     prismaMock.subscription.findFirst.mockResolvedValue(null);
 
     const body = await (await GET(req())).json();
-    expect(body.user).toEqual({ ...USER, firstName: 'Khadim', lastName: null });
+    expect(body.user).toMatchObject({ ...USER, firstName: 'Khadim', lastName: null });
   });
 
   it('only asks for ACTIVE subscriptions whose period has not ended', async () => {
@@ -223,7 +235,7 @@ describe('GET /api/daraji/session', () => {
       const res = await GET(req());
       expect(res.status).toBe(200);
       const body = await res.json();
-      expect(body.user).toEqual(USER);
+      expect(body.user).toMatchObject(USER);
       expect(body.pass).toBeNull();
     });
 

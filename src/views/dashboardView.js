@@ -7,6 +7,7 @@ import { dashIcon } from '../components/dashIcons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
+import { visibleAnnales } from '../lib/classAccess.js';
 import { isCloudPassActive, getPassRenewalInfo, formatPassDate, getCurrentUser } from '../lib/cloud.js';
 import { isAdminBypassActive } from './adminView.js';
 import { getExamCountdownInfo } from './homeView.js';
@@ -111,7 +112,7 @@ export function renderDashboardView(store) {
   const fullName = realFullName(profile) || firstName || 'Élève';
 
   const examName = countdown?.examName === 'BAC' ? 'Baccalauréat' : 'BFEM';
-  const years = ANNALES_PAPERS.filter((p) => p.exam === examName)
+  const years = visibleAnnales(ANNALES_PAPERS).filter((p) => p.exam === examName)
     .map((p) => Number(p.year))
     .filter(Number.isFinite);
   const annalesRange = years.length ? `${Math.min(...years)} à ${Math.max(...years)}` : '';

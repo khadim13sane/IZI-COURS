@@ -6,7 +6,8 @@ import { escapeHtml } from '../utils/dom.js';
 let trackerClassFilter = '';
 
 export function renderTrackerView(store) {
-  const { classes, mockExams = [] } = store.getState();
+  const { mockExams = [] } = store.getState();
+  const classes = store.getVisibleClasses();
 
   const filteredCatalog = trackerClassFilter
     ? CURRICULUM_SOURCES_CATALOG.filter((row) => row.classId === trackerClassFilter)

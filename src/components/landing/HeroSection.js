@@ -1,3 +1,4 @@
+import { canAccessClass, isClassLocked } from '../../lib/classAccess.js';
 import { renderLandingIcon } from './ui.js';
 import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../../data/curriculum.js';
 
@@ -42,6 +43,7 @@ function levelOfClass(classId) {
 
 function classOptionsHtml(levelKey, selectedId) {
   return LEVELS[levelKey].classIds
+    .filter((id) => canAccessClass(id))
     .map((id) => `<option value="${id}"${id === selectedId ? ' selected' : ''}>${CLASS_LABELS[id] || id}</option>`)
     .join('');
 }
@@ -94,6 +96,7 @@ export function renderHeroSection(store) {
 
         <div class="ld-hx-toggle" role="tablist" aria-label="Choisir ton cycle">
           ${Object.entries(LEVELS)
+            .filter(([key]) => !isClassLocked() || key === levelKey)
             .map(
               ([key, lvl]) => `
             <button type="button" role="tab" class="ld-hx-toggle-btn${key === levelKey ? ' is-active' : ''}" data-hx-level="${key}" aria-selected="${key === levelKey}">${lvl.label}</button>`

@@ -43,6 +43,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
             lastName: true,
             name: true,
             role: true,
+            studentProfile: { select: { classId: true, seriesId: true, kind: true } },
           },
         })
       : null;
@@ -54,7 +55,15 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     }
 
     // Comptes Google : seul `name` (nom complet) est enregistré ; on en tire le prénom.
-    const { name, ...user } = row;
+    const { name, studentProfile, ...identity } = row;
+    // Classe enregistrée sur le compte : c'est elle qui limite l'accès de l'élève
+    // (null tant que le compte n'a pas de profil : choix libre à l'onboarding).
+    const user = {
+      ...identity,
+      classId: studentProfile?.classId ?? null,
+      seriesId: studentProfile?.seriesId ?? null,
+      kind: studentProfile?.kind ?? null,
+    };
     if (!user.firstName && name) user.firstName = name.trim().split(/\s+/)[0] || null;
 
     const activeQuery = {

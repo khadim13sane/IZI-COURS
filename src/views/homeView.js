@@ -7,6 +7,7 @@ import { renderPassBanner, bindPassBanner } from '../components/passBanner.js';
 import { renderAnnouncementSlot, bindAnnouncements } from '../components/announcementBanner.js';
 import { isAdminMode } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
+import { visibleAnnales } from '../lib/classAccess.js';
 import { getCachedCloudFeatured } from '../lib/cloud.js';
 
 
@@ -56,7 +57,8 @@ function buildFeaturedCardsForClass(store, classId, rawFeatured) {
 
   if (cards.length < 3) {
     const examType = classId === 'terminale' || classId === 'tle' || classId === '1ere' ? 'Baccalauréat' : 'BFEM';
-    const annale = ANNALES_PAPERS.find((p) => p.exam === examType) || ANNALES_PAPERS[0];
+    const papers = visibleAnnales(ANNALES_PAPERS);
+    const annale = papers.find((p) => p.exam === examType) || papers[0];
     if (annale) {
       cards.push({
         id: `fallback-annale-${annale.id}`,
@@ -109,7 +111,8 @@ export function getExamCountdownInfo(classId) {
 
 export function renderHomeView(store) {
   const state = store.getState();
-  const { classes, subjects, featured, offlineIds, profile } = state;
+  const { subjects, featured, offlineIds, profile } = state;
+  const classes = store.getVisibleClasses();
   const activeClass = store.getClassById(profile?.classId || '3eme') || classes[0];
   const activeSubjects = (activeClass?.subjects || [])
     .map((sid) => store.getSubjectById(sid))
@@ -286,7 +289,7 @@ export function renderHomeView(store) {
             <h2>Choisis ta classe</h2>
             <p class="muted">Accède aux matières et aux ressources disponibles pour ton niveau.</p>
           </div>
-          <a href="#/classe/3eme" class="btn btn-soft btn-sm">Ouvrir la classe de 3ème</a>
+          <a href="#/classe/${encodeURIComponent(activeClass?.id || '3eme')}" class="btn btn-soft btn-sm">Ouvrir la classe de ${escapeHtml(activeClass?.name || '3ème')}</a>
         </div>
 
         <div class="grid grid-4">

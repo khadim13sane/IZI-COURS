@@ -5,6 +5,7 @@ import {
   RESOURCE_CATEGORIES
 } from '../data/curriculum.js';
 import { INITIAL_LESSONS } from '../data/lessons.js';
+import { canAccessLesson, filterClasses } from '../lib/classAccess.js';
 
 const STORAGE_KEY = 'daraji_app_state_v1';
 
@@ -188,8 +189,20 @@ class DarajiStore {
     return RESOURCE_CATEGORIES.find((cat) => cat.id === id);
   }
 
-  getLessonById(id) {
+  /** Leçon d'un identifiant, sans le cloisonnement par classe (gardes de route, SEO). */
+  getLessonByIdRaw(id) {
     return this.state.lessons.find((l) => l.id === id);
+  }
+
+  /** Leçon d'un identifiant ; introuvable si elle sort de la classe de l'élève connecté. */
+  getLessonById(id) {
+    const lesson = this.getLessonByIdRaw(id);
+    return lesson && canAccessLesson(lesson) ? lesson : undefined;
+  }
+
+  /** Classes visibles : toutes, ou la seule classe d'un élève connecté. */
+  getVisibleClasses() {
+    return filterClasses(this.state.classes);
   }
 
   lessonHasCategory(lesson, categoryId) {
@@ -209,6 +222,7 @@ class DarajiStore {
   getLessonsByFilter({ classId, subjectId, categoryId, query, tag } = {}) {
     const q = (query || '').trim().toLowerCase();
     return this.state.lessons.filter((lesson) => {
+      if (!canAccessLesson(lesson)) return false;
       if (classId && lesson.classId !== classId) return false;
       if (subjectId && lesson.subjectId !== subjectId) return false;
       if (categoryId && !this.lessonHasCategory(lesson, categoryId)) return false;
@@ -246,6 +260,7 @@ class DarajiStore {
   getChapters(classId, subjectId) {
     return this.state.lessons.filter(
       (l) =>
+        canAccessLesson(l) &&
         this.isChapter(l) &&
         (!classId || l.classId === classId) &&
         (!subjectId || l.subjectId === subjectId)
@@ -259,6 +274,7 @@ class DarajiStore {
   countResources(classId, subjectId, categoryId) {
     return this.state.lessons.filter(
       (l) =>
+        canAccessLesson(l) &&
         (!classId || l.classId === classId) &&
         (!subjectId || l.subjectId === subjectId) &&
         (!categoryId || this.lessonHasCategory(l, categoryId))

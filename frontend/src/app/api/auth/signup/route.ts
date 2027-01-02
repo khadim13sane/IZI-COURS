@@ -25,6 +25,7 @@ import { isPwned } from '@/lib/server/auth/hibp';
 import { dummyBcryptCompare } from '@/lib/server/auth/dummy-bcrypt';
 import { enqueueOutbox } from '@/lib/server/outbox';
 import { scheduleEmailDelivery } from '@/lib/server/email-delivery';
+import { resolveClassChoice } from '@/lib/server/daraji/class-options';
 
 const PASSWORD_MIN = Number(process.env.AUTH_PASSWORD_MIN_LENGTH ?? 10);
 const VERIFICATION_TTL_MS = Number(process.env.AUTH_VERIFICATION_TTL_MIN ?? 15) * 60 * 1000;
@@ -34,6 +35,9 @@ const Body = z.object({
   password: z.string().min(1),
   firstName: z.string().trim().min(1).max(80).optional(),
   lastName: z.string().trim().min(1).max(80).optional(),
+  // Classe obligatoire : elle verrouille ensuite l'accès de l'élève à ses ressources.
+  classId: z.string().trim().min(1).max(20),
+  seriesId: z.string().trim().max(10).optional(),
 });
 
 const limiter = createEmailLimiter(redis ? { redis } : {}, {
@@ -63,6 +67,20 @@ export async function POST(req: NextRequest): Promise<Response> {
       return res;
     }
     const { email, password, firstName, lastName } = parsed.data;
+
+    // Classe (et série en Terminale) : refus net si le choix est incohérent.
+    const choice = resolveClassChoice(parsed.data.classId, parsed.data.seriesId);
+    if (!choice) {
+      const res = NextResponse.json(
+        {
+          error: 'VALIDATION_FAILED',
+          issues: [{ path: 'classId', message: 'Choisis ta classe (et ta série en Terminale).' }],
+        },
+        { status: 400 },
+      );
+      res.headers.set('x-request-id', ctx.requestId);
+      return res;
+    }
 
     // 2. Password policy gates BEFORE looking up user (D-22 — keep the no-user
     //    and existing-user branches symmetric below).
@@ -164,6 +182,15 @@ export async function POST(req: NextRequest): Promise<Response> {
           name: firstName || lastName ? [firstName, lastName].filter(Boolean).join(' ') : null,
         },
         select: { id: true },
+      });
+      // La classe choisie est enregistrée tout de suite : c'est elle qui fait foi.
+      await tx.studentProfile.create({
+        data: {
+          userId: user.id,
+          classId: choice.classId,
+          seriesId: choice.seriesId,
+          seriesLabel: choice.seriesLabel,
+        },
       });
       await tx.verificationCode.create({
         data: {

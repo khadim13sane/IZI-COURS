@@ -1,4 +1,8 @@
-import { ANNALES_PAPERS } from '../data/annales.js';
+import { ANNALES_PAPERS as ALL_ANNALES_PAPERS } from '../data/annales.js';
+import { canAccessClass, visibleAnnales } from '../lib/classAccess.js';
+
+/** Annales du cloisonnement : un élève de 3ème n'a que le BFEM, un élève de Terminale que le BAC. */
+const annales = () => visibleAnnales(ALL_ANNALES_PAPERS);
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
@@ -41,14 +45,14 @@ function examBadgeLabel(exam) {
 
 function defaultExamForProfile(store) {
   const classId = store.getState().profile?.classId || '3eme';
-  if (classId === 'tle' || classId === '1ere' || classId === '2nde') {
+  if (['terminale', 'tle', 'premiere', '1ere', 'seconde', '2nde'].includes(classId)) {
     return 'Baccalauréat';
   }
   return 'BFEM';
 }
 
 function getPapersForExam(exam) {
-  return ANNALES_PAPERS.filter((p) => p.exam === exam).sort((a, b) => b.year - a.year);
+  return annales().filter((p) => p.exam === exam).sort((a, b) => b.year - a.year);
 }
 
 function getSubjectsForExam(exam) {
@@ -63,12 +67,12 @@ function getSubjectsForExam(exam) {
 
 function getPaperForSelection(exam, subjectId, preferredPaperId = '') {
   if (preferredPaperId) {
-    const exact = ANNALES_PAPERS.find((p) => p.id === preferredPaperId);
+    const exact = annales().find((p) => p.id === preferredPaperId);
     if (exact) return withCorrections(exact);
   }
   const papers = getPapersForExam(exam);
   const bySubject = papers.filter((p) => p.subjectId === subjectId);
-  return withCorrections(bySubject[0] || papers[0] || ANNALES_PAPERS[0]);
+  return withCorrections(bySubject[0] || papers[0] || annales()[0]);
 }
 
 function estimateInitialExerciseScore(ex, response) {
@@ -115,7 +119,7 @@ function buildCatchUpTips(paper, scoresMap) {
 }
 
 function createSessionState(store, params = {}) {
-  const preferredPaper = params.paper ? ANNALES_PAPERS.find((p) => p.id === params.paper) : null;
+  const preferredPaper = params.paper ? annales().find((p) => p.id === params.paper) : null;
   const exam = preferredPaper ? preferredPaper.exam : defaultExamForProfile(store);
   const subjects = getSubjectsForExam(exam);
   const subjectId = preferredPaper ? preferredPaper.subjectId : subjects[0]?.[0] || 'maths';
@@ -165,20 +169,20 @@ function renderConfigPhase(session) {
         <div class="stack-sm">
           <label class="field-label" style="font-weight:700;">1. Niveau d’examen</label>
           <div class="cluster">
-            <button
+            ${canAccessClass('3eme') ? `<button
               type="button"
               class="btn ${session.exam === 'BFEM' ? 'btn-primary' : 'btn-outline'} btn-sm"
               data-exam-choice="BFEM"
             >
               <span class="badge badge-violet" style="margin-right:0.35rem;">BFEM</span> Collège · 3ème
-            </button>
-            <button
+            </button>` : ''}
+            ${canAccessClass('terminale') ? `<button
               type="button"
               class="btn ${session.exam === 'Baccalauréat' ? 'btn-primary' : 'btn-outline'} btn-sm"
               data-exam-choice="Baccalauréat"
             >
               <span class="badge badge-coral" style="margin-right:0.35rem;">BAC</span> Lycée · Terminale
-            </button>
+            </button>` : ''}
           </div>
         </div>
 

@@ -196,8 +196,11 @@ export async function signInWithGoogle() {
   return { ok: true, url };
 }
 
-export async function signUpWithEmail(email, password, firstName = '', lastName = '') {
+export async function signUpWithEmail(email, password, firstName = '', lastName = '', classId = '', seriesId = '') {
   const body = { email, password };
+  // Classe obligatoire côté serveur : elle fixe ensuite l'accès de l'élève à ses ressources.
+  if (classId) body.classId = classId;
+  if (seriesId) body.seriesId = seriesId;
   if (firstName) body.firstName = firstName;
   if (lastName) body.lastName = lastName;
   const res = await apiFetch('/api/auth/signup', { method: 'POST', body });

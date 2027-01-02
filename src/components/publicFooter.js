@@ -1,4 +1,5 @@
 import { CONTACT_EMAIL } from '../lib/siteContact.js';
+import { isClassLocked } from '../lib/classAccess.js';
 
 /** Bas de page unique de l'application (accueil, cours, annales, FAQ, compte…). `extraLinksHtml` : liens légaux réglés par l'administration. */
 export function renderPublicFooter({ ctaHref = '#/classe/3eme', extraLinksHtml = '' } = {}) {
@@ -12,7 +13,7 @@ export function renderPublicFooter({ ctaHref = '#/classe/3eme', extraLinksHtml =
           <a href="#/recherche?cat=quiz">Quiz</a>
           <a href="#/recherche?tag=orientation">Orientation</a>
           <a href="#/prof">Espace Prof</a>
-          <a href="#/suivi">Suivi</a>
+          ${isClassLocked() ? '' : '<a href="#/suivi">Suivi</a>'}
           <a href="#/faq">FAQ</a>
           <a href="mailto:${CONTACT_EMAIL}">Contact</a>
           ${extraLinksHtml}

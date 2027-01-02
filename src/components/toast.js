@@ -2,7 +2,7 @@
  * Notifications toast accessibles (live region).
  */
 
-export function showToast(message) {
+export function showToast(message, duration = 3400) {
   let container = document.getElementById('toast-container');
   if (!container) {
     container = document.createElement('div');
@@ -20,5 +20,5 @@ export function showToast(message) {
 
   window.setTimeout(() => {
     toast.remove();
-  }, 3400);
+  }, duration);
 }

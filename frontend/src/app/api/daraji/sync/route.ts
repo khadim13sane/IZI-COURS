@@ -197,7 +197,7 @@ export async function PUT(req: NextRequest): Promise<NextResponse> {
 
       const stored = await prisma.studentProfile.findUnique({
         where: { userId },
-        select: { xp: true },
+        select: { xp: true, kind: true },
       });
       const fields = {
         school: profile.school || null,
@@ -209,11 +209,17 @@ export async function PUT(req: NextRequest): Promise<NextResponse> {
         dataSaver: profile.dataSaver,
         ...(profile.kind ? { kind: profile.kind } : {}),
       };
+      // La classe enregistrée fait foi : un élève ne la change pas par la synchro.
+      // Seuls les administrateurs et les comptes enseignants gardent la main dessus.
+      const { classId: _c, seriesId: _s, seriesLabel: _l, ...withoutClass } = fields;
+      const account = await prisma.user.findUnique({ where: { id: userId }, select: { role: true } });
+      const mayChangeClass =
+        account?.role === 'ADMIN' || account?.role === 'SUPERADMIN' || stored?.kind === 'teacher';
       ops.push(
         prisma.studentProfile.upsert({
           where: { userId },
           create: { userId, ...fields },
-          update: fields,
+          update: mayChangeClass ? fields : withoutClass,
         }),
       );
     }

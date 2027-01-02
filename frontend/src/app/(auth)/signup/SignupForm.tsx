@@ -3,7 +3,15 @@
 import { useState, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import { api, ApiError } from '@/lib/api';
-import { AuthCard, AuthField, AuthSubmit, AuthTabs, GoogleSection } from '@/components/AuthCard';
+import {
+  AuthCard,
+  AuthField,
+  AuthSelect,
+  AuthSubmit,
+  AuthTabs,
+  GoogleSection,
+} from '@/components/AuthCard';
+import { SIGNUP_CLASS_CHOICES, seriesOf } from '@/lib/server/daraji/class-options';
 import { ErrorNote } from '@/components/ui';
 
 const MESSAGES: Record<string, string> = {
@@ -26,6 +34,9 @@ export default function SignupForm({
   const [lastName, setLastName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [classId, setClassId] = useState('');
+  const [seriesId, setSeriesId] = useState('');
+  const series = seriesOf(classId);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
@@ -36,7 +47,7 @@ export default function SignupForm({
     try {
       await api('/api/auth/signup', {
         method: 'POST',
-        body: { email, password, firstName, lastName },
+        body: { email, password, firstName, lastName, classId, seriesId: seriesId || undefined },
       });
       router.push(
         `/verify-email?email=${encodeURIComponent(email)}&next=${encodeURIComponent(returnTo)}`,
@@ -78,6 +89,42 @@ export default function SignupForm({
             onChange={(e) => setLastName(e.target.value)}
           />
         </div>
+        <AuthSelect
+          label="Ta classe"
+          required
+          value={classId}
+          hint="Elle détermine les cours, exercices et annales auxquels ton compte donne accès."
+          onChange={(e) => {
+            setClassId(e.target.value);
+            setSeriesId('');
+          }}
+        >
+          <option value="" disabled>
+            Choisis ta classe
+          </option>
+          {SIGNUP_CLASS_CHOICES.map((c) => (
+            <option key={c.classId} value={c.classId}>
+              {c.label}
+            </option>
+          ))}
+        </AuthSelect>
+        {series.length > 0 && (
+          <AuthSelect
+            label="Ta série"
+            required={classId === 'terminale'}
+            value={seriesId}
+            onChange={(e) => setSeriesId(e.target.value)}
+          >
+            <option value="" disabled={classId === 'terminale'}>
+              {classId === 'terminale' ? 'Choisis ta série' : 'Je ne sais pas encore'}
+            </option>
+            {series.map((sr) => (
+              <option key={sr} value={sr}>
+                {sr === 'G' ? 'STEG' : sr}
+              </option>
+            ))}
+          </AuthSelect>
+        )}
         <AuthField
           label="Email"
           icon="mail"

@@ -231,3 +231,45 @@ describe('PUT /api/daraji/sync', () => {
     expect(prismaMock.user.update).not.toHaveBeenCalled();
   });
 });
+
+describe('PUT /api/daraji/sync — classe verrouillée', () => {
+  const put = () =>
+    PUT(
+      putReq({
+        profile: { ...PROFILE, classId: 'terminale', seriesId: 'S2', seriesLabel: 'Tle S2' },
+        lessons: [],
+        td: [],
+        dissertations: [],
+      }),
+    );
+
+  it("ne change pas la classe enregistrée d'un élève", async () => {
+    signedIn();
+    prismaMock.studentProfile.findUnique.mockResolvedValue({ xp: 0, kind: 'student' } as never);
+    prismaMock.user.findUnique.mockResolvedValue({ role: 'USER' } as never);
+    await put();
+    const args = prismaMock.studentProfile.upsert.mock.calls[0]?.[0];
+    expect(args?.update).not.toHaveProperty('classId');
+    expect(args?.update).not.toHaveProperty('seriesId');
+    expect(args?.update).not.toHaveProperty('seriesLabel');
+    expect(args?.update).toMatchObject({ examGoal: 'BFEM' });
+  });
+
+  it("laisse un administrateur changer de classe", async () => {
+    signedIn();
+    prismaMock.studentProfile.findUnique.mockResolvedValue({ xp: 0, kind: 'student' } as never);
+    prismaMock.user.findUnique.mockResolvedValue({ role: 'ADMIN' } as never);
+    await put();
+    const args = prismaMock.studentProfile.upsert.mock.calls[0]?.[0];
+    expect(args?.update).toMatchObject({ classId: 'terminale', seriesId: 'S2' });
+  });
+
+  it("enregistre la classe envoyée à la première synchronisation (compte sans profil)", async () => {
+    signedIn();
+    prismaMock.studentProfile.findUnique.mockResolvedValue(null);
+    prismaMock.user.findUnique.mockResolvedValue({ role: 'USER' } as never);
+    await put();
+    const args = prismaMock.studentProfile.upsert.mock.calls[0]?.[0];
+    expect(args?.create).toMatchObject({ classId: 'terminale', seriesId: 'S2' });
+  });
+});

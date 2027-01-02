@@ -6,6 +6,7 @@ import {
   type ButtonHTMLAttributes,
   type InputHTMLAttributes,
   type ReactNode,
+  type SelectHTMLAttributes,
 } from 'react';
 import { cn } from '@/lib/utils';
 
@@ -230,6 +231,29 @@ const INPUT_CLASS =
   'min-h-12 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] pl-11 text-base font-normal text-[#0F172A] placeholder:text-[#94A3B8] transition-colors focus:border-[#E85D3F] focus:bg-white focus:ring-4 focus:ring-[#E85D3F]/15 focus:outline-none sm:text-sm';
 
 /** Clean field with a thin icon; `type="password"` adds a show/hide eye. */
+/** Liste déroulante aux couleurs des champs de connexion (même libellé, même bordure). */
+export function AuthSelect({
+  label,
+  hint,
+  children,
+  ...props
+}: SelectHTMLAttributes<HTMLSelectElement> & { label: string; hint?: string; children: ReactNode }) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-[#334155]">
+        <span>
+          {label}
+          {props.required && <span className="text-[#E85D3F]"> *</span>}
+        </span>
+        <select {...props} className={cn(INPUT_CLASS, 'px-4')}>
+          {children}
+        </select>
+      </label>
+      {hint && <span className="text-xs text-[#64748B]">{hint}</span>}
+    </div>
+  );
+}
+
 export function AuthField({
   label,
   icon,

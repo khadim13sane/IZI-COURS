@@ -5,6 +5,8 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode } from './adminView.js';
+import { isClassLocked } from '../lib/classAccess.js';
+import { CONTACT_EMAIL } from '../lib/siteContact.js';
 import {
   getCurrentUser,
   signOutCloud,
@@ -14,7 +16,8 @@ import { openAuthModal } from '../components/authModal.js';
 
 export function renderAccountView(store) {
   const state = store.getState();
-  const { profile, classes, favorites, offlineIds, quizScores } = state;
+  const { profile, favorites, offlineIds, quizScores } = state;
+  const classes = store.getVisibleClasses();
   const globalStats = store.getProgressStats();
   const classStats = store.getProgressStats(profile.classId);
   const currentClass = store.getClassById(profile.classId);
@@ -147,11 +150,16 @@ export function renderAccountView(store) {
               <div class="grid grid-2">
                 <div class="form-field">
                   <label for="prof-classId">Ma classe actuelle</label>
-                  <select id="prof-classId" name="classId" class="select">
+                  ${
+                    isClassLocked()
+                      ? `<input id="prof-classId" class="input" value="${escapeHtml(profile.seriesLabel || currentClass?.name || profile.classId)}" readonly aria-describedby="prof-classId-hint" />
+                  <span id="prof-classId-hint" class="muted" style="font-size:0.82rem;">Ta classe est fixée à l’inscription. Une erreur ? <a href="mailto:${escapeHtml(CONTACT_EMAIL)}?subject=${encodeURIComponent('Erreur de classe sur mon compte DaradjiSN')}">Écris au support</a>.</span>`
+                      : `<select id="prof-classId" name="classId" class="select">
                     ${classes
                       .map((c) => `<option value="${escapeHtml(c.id)}" ${c.id === profile.classId ? 'selected' : ''}>${escapeHtml(c.name)} (${escapeHtml(c.cycle)})</option>`)
                       .join('')}
-                  </select>
+                  </select>`
+                  }
                 </div>
                 <div class="form-field">
                   <label for="prof-goal">Objectif d’examen</label>
@@ -306,7 +314,8 @@ export function bindAccountView(container, store, rerender) {
       firstName: String(fd.get('firstName') || '').trim() || 'Élève',
       lastName: String(fd.get('lastName') || '').trim(),
       school: String(fd.get('school') || '').trim(),
-      classId: String(fd.get('classId') || '3eme'),
+      // Compte élève : la classe ne se modifie pas ici (champ en lecture seule).
+      ...(isClassLocked() ? {} : { classId: String(fd.get('classId') || '3eme') }),
       examGoal: String(fd.get('examGoal') || '').trim()
     });
     showToast('Profil élève mis à jour !');

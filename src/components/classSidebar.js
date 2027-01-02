@@ -9,6 +9,7 @@ import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
 import { METHODO_CLASSES } from '../data/methodoData.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
+import { canAccessAnnale } from '../lib/classAccess.js';
 import { normalizeSubjectKey } from '../data/annales/helpers.js';
 import { subjectTheme } from '../data/subjectTheme.js';
 
@@ -34,6 +35,7 @@ function countAnnalesForClassSubject(classId, subjectId) {
   const normTarget = normalizeSubjectKey(subjectId);
   return (ANNALES_PAPERS || []).filter(
     (p) =>
+      canAccessAnnale(p) &&
       String(p.exam || '').toUpperCase() === targetExam.toUpperCase() &&
       (!subjectId || normalizeSubjectKey(p.subjectSlug || p.subjectId) === normTarget)
   ).length;

@@ -409,7 +409,7 @@ function bindAuthModalEvents(scope, store, rerender) {
 
     const res =
       mode === 'signup'
-        ? await signUpWithEmail(email, password, firstName, lastName)
+        ? await signUpWithEmail(email, password, firstName, lastName, classId)
         : await signInWithEmail(email, password);
 
     if (!res.ok) {
