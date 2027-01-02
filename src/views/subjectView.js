@@ -469,7 +469,7 @@ export function renderSubjectView(store, classId, subjectId) {
         }
 
         <p class="muted" style="font-size:0.85rem;margin-top:0.4rem;">
-          Conforme au programme officiel du Sénégal.
+          ${isTleEconomie ? 'Chapitres construits à partir des sujets du Bac STEG (Office du Bac, 2023–2026) : programme officiel non publié.' : 'Conforme au programme officiel du Sénégal.'}
         </p>
       </section>
 
@@ -540,7 +540,7 @@ export function renderSubjectView(store, classId, subjectId) {
       <section class="section" style="padding-top:0.75rem;">
         <div class="subject-main-layout">
           <div class="stack-md">
-            <h2 style="font-size:1.1rem;margin:0;color:var(--indigo-700);">Progression officielle — ${escapeHtml(cls.name)} ${escapeHtml(subj.name)} (${totalLessonCount} leçons)</h2>
+            <h2 style="font-size:1.1rem;margin:0;color:var(--indigo-700);">${isTleEconomie ? 'Progression' : 'Progression officielle'} — ${escapeHtml(cls.name)} ${escapeHtml(subj.name)} (${totalLessonCount} leçons)</h2>
             ${groupedParts
               .map(
                 ([partName, items], partIdx) => `
