@@ -16,6 +16,7 @@ import { openAuthModal } from './authModal.js';
 import { renderReportButton, bindReportButtons } from './reportButton.js';
 import { loadAnnaleCorrections, needsServerCorrections, getCachedCorrections, withCorrections } from '../lib/corriges.js';
 import { escapeHtml } from '../utils/dom.js';
+import { setExamFocusLock, clearExamFocusLock, getExamFocusLock } from '../lib/examFocusLock.js';
 import { formatMathInline, formatExerciseContent } from '../utils/mathFormat.js';
 
 /** Anciens identifiants d'annales remplacés par la version officielle de l'Office du Bac. */
@@ -747,7 +748,7 @@ export function renderAnnalesReader(rawPaperId) {
   }
 
   return `
-    <div class="ar-root" id="ar-root" data-paper-id="${escapeHtml(paper.id)}" data-duration-sec="${(paper.durationMinutes || 120) * 60}">
+    <div class="ar-root" id="ar-root" data-paper-id="${escapeHtml(paper.id)}" data-duration-sec="${(paper.durationMinutes || 120) * 60}" data-paper-title="${escapeHtml(`${paper.exam || ''} ${paper.year || ''} · ${paper.subjectLabel || ''}`.replace(/\s+/g, ' ').trim())}">
       <div class="container">
         ${renderBreadcrumb(
           [
@@ -1110,6 +1111,9 @@ export function bindAnnalesReader(container, renderApp, paperId) {
   const totalSec = Number(root.dataset.durationSec) || 7200;
   let remainingSec = totalSec;
   let running = false;
+  // Vue fraîche : le chrono n'est pas lancé, donc aucun verrou de cette épreuve ne doit subsister.
+  if (getExamFocusLock().type === 'annale') clearExamFocusLock();
+  const lockTitle = root.dataset.paperTitle || 'Épreuve';
   const chronoBtn = root.querySelector('#ar-chrono-toggle');
   const chronoLabel = root.querySelector('#ar-chrono-label');
   const chronoReset = root.querySelector('#ar-chrono-reset');
@@ -1141,6 +1145,8 @@ export function bindAnnalesReader(container, renderApp, paperId) {
       return;
     }
     running = true;
+    // Mode Examen lancé : Assistant Daradji en pause (le lecteur du corrigé seul ne bloque jamais).
+    setExamFocusLock(true, { type: 'annale', title: lockTitle, id: paperId || root.dataset.paperId || '' });
     if (chronoReset) chronoReset.hidden = false;
     if (floatingChrono) floatingChrono.hidden = false;
     syncChronoLabel();
@@ -1158,6 +1164,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
         clearAnnaleExamTimer();
         running = false;
         syncChronoLabel();
+        clearExamFocusLock({ finished: true });
         showToast('Temps écoulé ! Tu peux maintenant débloquer le corrigé.');
       }
     }, 1000);
@@ -1170,6 +1177,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     clearAnnaleExamTimer();
     running = false;
     remainingSec = totalSec;
+    clearExamFocusLock();
     chronoReset.hidden = true;
     if (floatingChrono) floatingChrono.hidden = true;
     const durShort = formatChrono(totalSec).slice(0, 5).replace(':', 'h');

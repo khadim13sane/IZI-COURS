@@ -11,9 +11,18 @@ import { formatExerciseContent } from '../utils/mathFormat.js';
 import { saveMockExamResultCloud } from '../lib/cloud.js';
 import { withCorrections, loadAnnaleCorrections } from '../lib/corriges.js';
 import { hasActivePass } from '../lib/passAccess.js';
+import { setExamFocusLock, clearExamFocusLock } from '../lib/examFocusLock.js';
 import { openPassPaywallModal } from '../components/passPaywallModal.js';
 
 let mockExamTimerId = null;
+
+function lockAssistantForMock(paper) {
+  setExamFocusLock(true, {
+    type: 'examen-blanc',
+    title: `${paper.exam || ''} ${paper.year || ''} · ${paper.subjectLabel || ''}`.replace(/\s+/g, ' ').trim() || 'Examen blanc',
+    id: paper.id
+  });
+}
 
 function clearMockExamTimer() {
   if (mockExamTimerId && typeof window !== 'undefined') {
@@ -633,14 +642,19 @@ export function bindMockExamView(container, store, params = {}, rerender = () =>
       activeSession.savedRecordId = null;
       activeSession.responses = {};
       activeSession.scores = {};
+      lockAssistantForMock(paper);
       rerender();
     });
+    // Pas d'épreuve en cours (configuration, ou rechargement de la page) : l'assistant est libre.
+    clearExamFocusLock();
     return;
   }
 
   if (activeSession.step === 'running') {
+    lockAssistantForMock(paper);
     const submitExam = (isAuto = false) => {
       clearMockExamTimer();
+      clearExamFocusLock({ finished: true });
       activeSession.autoSubmitted = isAuto;
       paper.exercises.forEach((ex) => {
         activeSession.scores[ex.id] = estimateInitialExerciseScore(ex, activeSession.responses[ex.id]);

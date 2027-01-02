@@ -3197,6 +3197,29 @@
   flex-shrink: 0;
 }
 
+/* Assistant en pause pendant une épreuve : sobre, palette DaradjiSN, cliquable pour expliquer. */
+#header-assistant-btn.is-exam-locked {
+  background: #f3f0ea;
+  border-color: #0b1026;
+  color: #0b1026;
+  opacity: 0.85;
+  cursor: default;
+}
+
+#header-assistant-btn.is-exam-locked svg {
+  color: #e85d3f;
+}
+
+:root[data-theme="dark"] #header-assistant-btn.is-exam-locked {
+  background: #0b1026;
+  border-color: #f59e0b;
+  color: #f5f1e8;
+}
+
+:root[data-theme="dark"] #header-assistant-btn.is-exam-locked svg {
+  color: #f59e0b;
+}
+
 :root[data-theme="dark"] .featured-open-btn {
   background: #252154;
   border: 1.5px solid var(--coral-400, #f4725e);

@@ -7,6 +7,8 @@
  * { ok: false, status: 0, data: null }.
  */
 
+import { isAssistantBlocked } from './examFocusLock.js';
+
 const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1']);
 const CSRF_COOKIE = 'app-csrf';
 
@@ -108,6 +110,10 @@ const NO_REFRESH_PATHS = new Set(['/api/auth/refresh', '/api/auth/login', '/api/
  * @returns {Promise<{ ok: boolean, status: number, data: any }>}
  */
 export async function apiFetch(path, { method = 'GET', body } = {}) {
+  // Garde-fou : aucune requête vers l'Assistant Daradji pendant une épreuve.
+  if (String(path).startsWith('/api/daraji/ai-chat') && isAssistantBlocked()) {
+    return { ok: false, status: 423, data: { error: 'EXAM_LOCKED' } };
+  }
   if (typeof fetch !== 'function') return { ok: false, status: 0, data: null };
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     return { ok: false, status: 0, data: null };

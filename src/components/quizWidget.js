@@ -7,6 +7,7 @@ import {
   shouldShowSoftQuizPrompt,
   dismissSoftQuizPrompt48h
 } from './authModal.js';
+import { setExamFocusLock, clearExamFocusLock } from '../lib/examFocusLock.js';
 
 export function buildQuestionPool(lesson, store, maxCount) {
   const base = (lesson.quiz || []).map((q, idx) => ({
@@ -185,6 +186,7 @@ export function bindQuizWidget(container, lesson, store) {
     activeQuestions = buildQuestionPool(lesson, store, mode === 'full' ? 15 : quickCount);
     answers = new Map();
     startedAt = Date.now();
+    clearExamFocusLock();
     if (questionsEl) {
       questionsEl.innerHTML = renderQuestionsListHtml(activeQuestions);
     }
@@ -219,6 +221,8 @@ export function bindQuizWidget(container, lesson, store) {
       }
     });
 
+    // Quiz terminé : résultats et explications s'affichent, l'assistant redevient disponible.
+    clearExamFocusLock({ finished: true });
     const elapsedSec = (Date.now() - startedAt) / 1000;
     const xpEarned = correct * 10 + (correct === total ? 20 : 0);
     const saved = store.saveQuizScore(lesson.id, correct, total);
@@ -364,6 +368,8 @@ export function bindQuizWidget(container, lesson, store) {
 
       const isRight = oIdx === q.correctIndex;
       answers.set(qIdx, { isRight, chosen: oIdx });
+      // Quiz commencé : l'Assistant Daradji reste en pause jusqu'au résumé final.
+      setExamFocusLock(true, { type: 'quiz', title: lesson.title, id: lesson.id });
 
       const card = widget.querySelector(`.quiz-question-card[data-q-index="${qIdx}"]`);
       card.querySelectorAll('.quiz-option').forEach((btn, idx) => {

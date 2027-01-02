@@ -11,6 +11,7 @@ import { apiFetch } from '../lib/apiClient.js';
 import { getCurrentUser, isCloudPassActive } from '../lib/cloud.js';
 import { isAdminBypassActive } from './adminView.js';
 import { hasActivePass } from '../lib/passAccess.js';
+import { isAssistantBlocked, getExamFocusLock, ASSISTANT_PAUSED_MESSAGE } from '../lib/examFocusLock.js';
 
 const THREADS_KEY = 'daraji_assistant_threads_v1';
 const CREDITS_KEY = 'daraji_assistant_credits_v1';
@@ -96,6 +97,26 @@ function formatRelativeAge(ts) {
 }
 
 export function renderAssistantPageView(store, params = {}) {
+  // Épreuve en cours : ni champ de saisie ni bouton d'envoi, seulement un retour vers l'épreuve.
+  if (isAssistantBlocked()) {
+    const lock = getExamFocusLock();
+    const back = lock.route ? `#${lock.route}` : '#/app';
+    return `
+      <div class="container section">
+        <article class="card stack-md exam-lock-card" id="assistant-exam-lock" role="status" style="max-width:560px;margin:2rem auto;text-align:center;">
+          <div class="cluster" style="justify-content:center;">
+            <span class="badge badge-coral">${renderIcon('lock', { size: 14 })} En pause</span>
+          </div>
+          <h1 style="margin:0;">Assistant Daradji</h1>
+          <p style="margin:0;line-height:1.6;">Il est en pause pendant ton épreuve${lock.title ? ` : <strong>${escapeHtml(lock.title)}</strong>` : ''}.</p>
+          <p class="muted" style="margin:0;line-height:1.6;">Concentre-toi : il se débloquera automatiquement dès que tu auras terminé. Tu pourras alors lui demander de t’expliquer tes erreurs.</p>
+          <div class="cluster" style="justify-content:center;">
+            <a href="${escapeHtml(back)}" class="btn btn-primary" id="assistant-back-to-exam">Revenir à l’épreuve</a>
+          </div>
+        </article>
+      </div>
+    `;
+  }
   if (!hasActivePass()) {
     return `
       <div class="container section">
@@ -324,6 +345,7 @@ export function renderAssistantPageView(store, params = {}) {
 }
 
 export function bindAssistantPageView(container, store, params = {}, rerender = () => {}) {
+  if (isAssistantBlocked()) return;
   const sidebar = container.querySelector('#assistant-sidebar');
   const historyToggle = container.querySelector('#assistant-history-toggle');
   const sidebarClose = container.querySelector('#assistant-sidebar-close');
@@ -371,6 +393,11 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
   const sendPrompt = async (rawText, imageUrl = '') => {
     const clean = (rawText || '').trim();
     if (!clean && !imageUrl) return;
+    // Garde-fou : aucune réponse, même locale, pendant une épreuve.
+    if (isAssistantBlocked()) {
+      showToast(ASSISTANT_PAUSED_MESSAGE, 6000);
+      return;
+    }
 
     const threads = loadRecentThreads();
     let thread = threads.find((t) => t.id === activeThreadId);

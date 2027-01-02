@@ -5,6 +5,7 @@ import { getCurrentUser, signOutCloud } from '../lib/cloud.js';
 import { openAuthModal } from './authModal.js';
 import { renderBrandLogo } from './brandLogo.js';
 import { hasActivePass } from '../lib/passAccess.js';
+import { isAssistantBlocked } from '../lib/examFocusLock.js';
 
 const THEME_STORAGE_KEY = 'daraji:theme:v2';
 
@@ -50,6 +51,7 @@ export function renderHeader(store, currentRoute, isOnline) {
   const isDark = getActiveTheme() === 'dark';
   const bannerHidden = isDemoBannerDismissed();
   const assistantOpen = typeof window !== 'undefined' && Boolean(window.__darajiAssistantOpen);
+  const assistantBlocked = isAssistantBlocked();
   const animateLogo = typeof window !== 'undefined' && !window.__darajiLogoAnimated;
 
   return `
@@ -99,12 +101,13 @@ export function renderHeader(store, currentRoute, isOnline) {
           <button
             type="button"
             id="header-assistant-btn"
-            class="btn btn-soft btn-sm"
+            class="btn btn-soft btn-sm${assistantBlocked ? ' is-exam-locked' : ''}"
             style="white-space:nowrap;"
-            aria-label="Ouvrir l’Assistant Daradji"
-            title="Assistant Daradji — Ton tuteur d’étude IA"
+            aria-label="${assistantBlocked ? 'Assistant Daradji indisponible pendant l’épreuve' : 'Ouvrir l’Assistant Daradji'}"
+            title="${assistantBlocked ? 'Indisponible pendant l’épreuve' : 'Assistant Daradji — Ton tuteur d’étude IA'}"
+            ${assistantBlocked ? 'aria-disabled="true"' : ''}
           >
-            ${renderIcon('sparkles', { size: 16 })}
+            ${renderIcon(assistantBlocked ? 'lock' : 'sparkles', { size: 16 })}
             <span class="assistant-btn-label">Assistant Daradji</span>
           </button>
           <button
@@ -263,4 +266,24 @@ export function bindHeaderEvents(root, store, navigate) {
     const q = input.value.trim();
     navigate(q ? `#/recherche?q=${encodeURIComponent(q)}` : '#/recherche');
   });
+}
+
+
+/** Met à jour le bouton de l'assistant sans recharger la page (changement du verrou d'épreuve). */
+export function syncAssistantButton(root = document) {
+  const btn = root.querySelector('#header-assistant-btn');
+  if (!btn) return;
+  const blocked = isAssistantBlocked();
+  btn.classList.toggle('is-exam-locked', blocked);
+  btn.setAttribute('aria-label', blocked ? 'Assistant Daradji indisponible pendant l’épreuve' : 'Ouvrir l’Assistant Daradji');
+  btn.setAttribute('title', blocked ? 'Indisponible pendant l’épreuve' : 'Assistant Daradji — Ton tuteur d’étude IA');
+  if (blocked) btn.setAttribute('aria-disabled', 'true');
+  else btn.removeAttribute('aria-disabled');
+  const svg = btn.querySelector('svg');
+  if (svg) {
+    const tmp = document.createElement('span');
+    tmp.innerHTML = renderIcon(blocked ? 'lock' : 'sparkles', { size: 16 });
+    const next = tmp.firstElementChild;
+    if (next) svg.replaceWith(next);
+  }
 }

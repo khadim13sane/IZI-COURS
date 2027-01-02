@@ -1,9 +1,17 @@
 import { store } from './state/store.js';
 import { renderAllMath } from './utils/mathFormat.js';
-import { renderHeader, bindHeaderEvents, getActiveTheme, applyTheme } from './components/header.js';
+import { renderHeader, bindHeaderEvents, getActiveTheme, applyTheme, syncAssistantButton } from './components/header.js';
 import { clearAnimatedHeadline } from './components/animatedHeadline.js';
 import { stopLessonAudio } from './components/lessonAudioPlayer.js';
 import { renderBottomNav } from './components/bottomNav.js';
+import {
+  isAssistantBlocked,
+  releaseIfRouteLeft,
+  setExamLockAdminCheck,
+  subscribeExamFocusLock,
+  ASSISTANT_PAUSED_MESSAGE,
+  ASSISTANT_BACK_MESSAGE
+} from './lib/examFocusLock.js';
 import { renderClassSidebarShell, bindClassSidebar } from './components/classSidebar.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal, ONBOARDING_CLASS_OPTIONS } from './components/onboardingModal.js';
@@ -64,7 +72,8 @@ import {
   isCloudPassActive,
   syncLocalToCloud,
   scheduleCloudSync,
-  fetchCloudFeaturedItems
+  fetchCloudFeaturedItems,
+  isCloudAdmin
 } from './lib/cloud.js';
 import { showToast } from './components/toast.js';
 import { updateDocumentSeo } from './utils/seo.js';
@@ -186,6 +195,8 @@ function renderApp() {
 
   enforceLockedProfile();
   const { path, segments, params } = parseHash();
+  // Sécurité : hors de la vue d'épreuve, l'Assistant Daradji n'est jamais laissé en pause.
+  releaseIfRouteLeft(path);
 
   // Cloisonnement par classe : un élève connecté ne sort pas de sa classe, même en tapant l'adresse.
   const lockedId = getLockedClassId();
@@ -434,6 +445,10 @@ function renderApp() {
 
   bindHeaderEvents(root, store, navigate);
   root.querySelector('#header-assistant-btn')?.addEventListener('click', () => {
+    if (isAssistantBlocked()) {
+      showToast(ASSISTANT_PAUSED_MESSAGE, 6000);
+      return;
+    }
     if (!hasActivePass()) {
       openPassPaywallModal({ feature: 'l’Assistant Daradji' });
       return;
@@ -469,6 +484,15 @@ window.addEventListener('beforeinstallprompt', (e) => {
 });
 
 window.addEventListener('hashchange', renderApp);
+
+// Verrou d'épreuve : les administrateurs ne sont jamais bloqués ; le bouton suit le verrou en direct.
+setExamLockAdminCheck(() => isCloudAdmin());
+subscribeExamFocusLock((detail) => {
+  syncAssistantButton(document);
+  if (detail.finished) showToast(ASSISTANT_BACK_MESSAGE, 5000);
+  // Sur la page de l'assistant, on bascule entre l'état verrouillé et le chat.
+  if (/^#\/assistant(\/|\?|$)/.test(window.location.hash)) renderApp();
+});
 window.addEventListener('keydown', (e) => {
   if ((e.ctrlKey || e.metaKey) && e.shiftKey && String(e.key || '').toLowerCase() === 'a') {
     e.preventDefault();
