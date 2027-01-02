@@ -1195,3 +1195,22 @@ export const LESSONS_TLE_PC_PLAN = [
   { order: 27, part: 'Physique-Chimie — Terminale', title: 'Savons, lessives, antiseptiques et désinfectants', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-27-l2-savons-antiseptiques', note: 'Rédigé' },
   { order: 28, part: 'Physique-Chimie — Terminale', title: 'Pollution de l’air et de l’eau', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-28-l2-pollution-air-eau', note: 'Rédigé' }
 ];
+
+export const LESSONS_TLE_ECONOMIE_PLAN = [
+  { order: 1, part: 'Économie — Terminale STEG : croissance et développement', title: 'La croissance économique : mesure et facteurs', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-01-croissance-economique', note: 'Rédigé' },
+  { order: 2, part: 'Économie — Terminale STEG : croissance et développement', title: 'Développement et sous-développement', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-02-developpement-sous-developpement', note: 'Rédigé' },
+  { order: 3, part: 'Économie — Terminale STEG : croissance et développement', title: 'La pauvreté : notions et mesures', duration: '40 min', status: 'terminée', lessonId: 'tle-eco-03-pauvrete', note: 'Rédigé' },
+  { order: 4, part: 'Économie — Terminale STEG : croissance et développement', title: 'Croissance économique et réduction de la pauvreté', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-04-croissance-pauvrete', note: 'Rédigé' },
+  { order: 5, part: 'Économie — Terminale STEG : croissance et développement', title: 'Capital humain et facteurs culturels de la croissance', duration: '40 min', status: 'terminée', lessonId: 'tle-eco-05-capital-humain-culture', note: 'Rédigé' },
+  { order: 6, part: 'Économie — Terminale STEG : industrialisation', title: 'L’industrialisation : notion et structure de l’économie', duration: '40 min', status: 'terminée', lessonId: 'tle-eco-06-industrialisation-structure', note: 'Rédigé' },
+  { order: 7, part: 'Économie — Terminale STEG : industrialisation', title: 'Industrialisation et croissance : le cas du Sénégal', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-07-industrialisation-croissance-senegal', note: 'Rédigé' },
+  { order: 8, part: 'Économie — Terminale STEG : industrialisation', title: 'Compétitivité prix et hors prix : les limites de l’industrie africaine', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-08-competitivite-industrie-africaine', note: 'Rédigé' },
+  { order: 9, part: 'Économie — Terminale STEG : commerce international', title: 'Le commerce extérieur : notions et balance commerciale', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-09-commerce-exterieur', note: 'Rédigé' },
+  { order: 10, part: 'Économie — Terminale STEG : commerce international', title: 'Les indicateurs du commerce extérieur : couverture, ouverture, pénétration', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-10-indicateurs-commerce', note: 'Rédigé' },
+  { order: 11, part: 'Économie — Terminale STEG : commerce international', title: 'Le libre-échange : avantages et limites pour les pays en développement', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-11-libre-echange', note: 'Rédigé' },
+  { order: 12, part: 'Économie — Terminale STEG : commerce international', title: 'Le protectionnisme : formes, arguments et effets', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-12-protectionnisme', note: 'Rédigé' },
+  { order: 13, part: 'Économie — Terminale STEG : commerce international', title: 'L’insertion de l’Afrique dans le commerce mondial et l’intégration régionale', duration: '45 min', status: 'terminée', lessonId: 'tle-eco-13-insertion-afrique-integration', note: 'Rédigé' },
+  { order: 14, part: 'Économie — Terminale STEG : méthodologie', title: 'Méthodologie 1 : définir des termes et interpréter des valeurs', duration: '40 min', status: 'terminée', lessonId: 'tle-eco-14-methodo-definir-interpreter', note: 'Rédigé' },
+  { order: 15, part: 'Économie — Terminale STEG : méthodologie', title: 'Méthodologie 2 : calculer et représenter graphiquement', duration: '50 min', status: 'terminée', lessonId: 'tle-eco-15-methodo-calculs-graphiques', note: 'Rédigé' },
+  { order: 16, part: 'Économie — Terminale STEG : méthodologie', title: 'Méthodologie 3 : le sujet argumentatif', duration: '50 min', status: 'terminée', lessonId: 'tle-eco-16-sujet-argumentatif', note: 'Rédigé' }
+];

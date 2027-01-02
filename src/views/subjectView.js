@@ -55,7 +55,8 @@ import {
   LESSONS_TLE_GEO_PLAN,
   LESSONS_TLE_MATHS_PLAN,
   LESSONS_TLE_SVT_PLAN,
-  LESSONS_TLE_PC_PLAN
+  LESSONS_TLE_PC_PLAN,
+  LESSONS_TLE_ECONOMIE_PLAN
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline } from '../utils/mathFormat.js';
@@ -291,6 +292,7 @@ export function renderSubjectView(store, classId, subjectId) {
   const isTleMaths = cls.id === 'terminale' && subj.id === 'mathematiques';
   const isTleSvt = cls.id === 'terminale' && subj.id === 'svt';
   const isTlePc = cls.id === 'terminale' && subj.id === 'physique-chimie';
+  const isTleEconomie = cls.id === 'terminale' && subj.id === 'economie';
   const activePlan = is6emeMaths
     ? LESSONS_6EME_MATHS_PLAN
     : is6emeFrancais
@@ -393,6 +395,8 @@ export function renderSubjectView(store, classId, subjectId) {
     ? LESSONS_TLE_SVT_PLAN
     : isTlePc
     ? LESSONS_TLE_PC_PLAN
+    : isTleEconomie
+    ? LESSONS_TLE_ECONOMIE_PLAN
     : null;
 
   const fallbackLessons = store.getLessonsByFilter({ classId: cls.id, subjectId: subj.id });

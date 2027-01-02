@@ -59,7 +59,7 @@ export const INITIAL_CLASSES = [
     cycle: 'Lycée',
     badge: 'Objectif Bac (L, L2, S1-S4)',
     description: 'Préparer le Baccalauréat selon sa série sans mélanger les chapitres des différentes filières.',
-    subjects: ['mathematiques', 'philosophie', 'francais', 'anglais', 'histoire', 'geographie', 'physique-chimie', 'svt']
+    subjects: ['mathematiques', 'philosophie', 'francais', 'anglais', 'histoire', 'geographie', 'physique-chimie', 'svt', 'economie']
   }
 ];
 
@@ -118,7 +118,7 @@ export const INITIAL_SUBJECTS = [
     name: 'Économie',
     iconKey: 'economy',
     color: 'coral',
-    summary: 'Économie générale (série L2 en Seconde et Première).'
+    summary: 'Économie générale (L2) et sciences économiques et sociales (STEG).'
   },
   {
     id: 'philosophie',
@@ -143,6 +143,7 @@ export const SERIES_BY_CLASS_SUBJECT = {
   'premiere:physique-chimie': ['L2', 'S'],
   'premiere:svt': ['L2', 'S1', 'S2'],
   'premiere:economie': ['L2'],
+  'terminale:economie': ['STEG'],
   'terminale:mathematiques': ['L', 'S1-S3', 'S2-S4'],
   'terminale:philosophie': ['L', 'S'],
   'terminale:physique-chimie': ['L2', 'S1-S2'],

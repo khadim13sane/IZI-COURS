@@ -83,6 +83,8 @@ import { LESSONS_1ERE_ANGLAIS_PART1 } from './lessons-1ere-anglais-part1.js';
 import { LESSONS_1ERE_ANGLAIS_PART2 } from './lessons-1ere-anglais-part2.js';
 import { LESSONS_1ERE_ECONOMIE_PART1 } from './lessons-1ere-economie-part1.js';
 import { LESSONS_1ERE_ECONOMIE_PART2 } from './lessons-1ere-economie-part2.js';
+import { LESSONS_TLE_ECONOMIE_PART1 } from './lessons-tle-economie-part1.js';
+import { LESSONS_TLE_ECONOMIE_PART2 } from './lessons-tle-economie-part2.js';
 import { LESSONS_1ERE_HISTOIRE_PART1 } from './lessons-1ere-histoire-part1.js';
 import { LESSONS_1ERE_HISTOIRE_PART2 } from './lessons-1ere-histoire-part2.js';
 import { LESSONS_1ERE_GEO_PART1 } from './lessons-1ere-geo-part1.js';
@@ -1244,6 +1246,8 @@ const BASE_LESSONS = [
   ...LESSONS_TLE_SVT_PART2,
   ...LESSONS_TLE_PC_PART1,
   ...LESSONS_TLE_PC_PART2,
+  ...LESSONS_TLE_ECONOMIE_PART1,
+  ...LESSONS_TLE_ECONOMIE_PART2,
 
   {
     id: '3eme-maths-exercices-thales',
