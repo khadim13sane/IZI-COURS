@@ -211,8 +211,14 @@ export async function PUT(req: NextRequest): Promise<NextResponse> {
       };
       // La classe enregistrée fait foi : un élève ne la change pas par la synchro.
       // Seuls les administrateurs et les comptes enseignants gardent la main dessus.
-      const { classId: _c, seriesId: _s, seriesLabel: _l, ...withoutClass } = fields;
-      const account = await prisma.user.findUnique({ where: { id: userId }, select: { role: true } });
+      const withoutClass: Partial<typeof fields> = { ...fields };
+      delete withoutClass.classId;
+      delete withoutClass.seriesId;
+      delete withoutClass.seriesLabel;
+      const account = await prisma.user.findUnique({
+        where: { id: userId },
+        select: { role: true },
+      });
       const mayChangeClass =
         account?.role === 'ADMIN' || account?.role === 'SUPERADMIN' || stored?.kind === 'teacher';
       ops.push(

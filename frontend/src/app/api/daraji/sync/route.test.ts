@@ -255,7 +255,7 @@ describe('PUT /api/daraji/sync — classe verrouillée', () => {
     expect(args?.update).toMatchObject({ examGoal: 'BFEM' });
   });
 
-  it("laisse un administrateur changer de classe", async () => {
+  it('laisse un administrateur changer de classe', async () => {
     signedIn();
     prismaMock.studentProfile.findUnique.mockResolvedValue({ xp: 0, kind: 'student' } as never);
     prismaMock.user.findUnique.mockResolvedValue({ role: 'ADMIN' } as never);
@@ -264,7 +264,7 @@ describe('PUT /api/daraji/sync — classe verrouillée', () => {
     expect(args?.update).toMatchObject({ classId: 'terminale', seriesId: 'S2' });
   });
 
-  it("enregistre la classe envoyée à la première synchronisation (compte sans profil)", async () => {
+  it('enregistre la classe envoyée à la première synchronisation (compte sans profil)', async () => {
     signedIn();
     prismaMock.studentProfile.findUnique.mockResolvedValue(null);
     prismaMock.user.findUnique.mockResolvedValue({ role: 'USER' } as never);

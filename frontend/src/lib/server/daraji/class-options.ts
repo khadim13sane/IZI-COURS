@@ -52,7 +52,9 @@ export function resolveClassChoice(classId: unknown, seriesId: unknown): ClassCh
   return {
     classId: cls,
     seriesId: series || null,
-    seriesLabel: series ? `${CLASS_LABEL[cls]} ${series === 'G' ? 'STEG' : series}` : CLASS_LABEL[cls],
+    seriesLabel: series
+      ? `${CLASS_LABEL[cls]} ${series === 'G' ? 'STEG' : series}`
+      : CLASS_LABEL[cls],
   };
 }
 

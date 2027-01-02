@@ -60,7 +60,9 @@ describe('POST /api/auth/signup', () => {
     prismaMock.user.create.mockResolvedValue({ id: 'u-new' } as never);
     prismaMock.verificationCode.create.mockResolvedValue({} as never);
 
-    const res = await POST(makeReq({ email: 'new@example.com', password: 'a-strong-passphrase', classId: '3eme' }));
+    const res = await POST(
+      makeReq({ email: 'new@example.com', password: 'a-strong-passphrase', classId: '3eme' }),
+    );
     expect(res.status).toBe(201);
     const body = await res.json();
     expect(body).toEqual({ ok: true });
@@ -97,10 +99,27 @@ describe('POST /api/auth/signup', () => {
 
   it.each([
     ['classe absente', { email: 'a@example.com', password: 'a-strong-passphrase' }],
-    ['classe inconnue', { email: 'a@example.com', password: 'a-strong-passphrase', classId: 'cm2' }],
-    ['Terminale sans série', { email: 'a@example.com', password: 'a-strong-passphrase', classId: 'terminale' }],
-    ['série au collège', { email: 'a@example.com', password: 'a-strong-passphrase', classId: '3eme', seriesId: 'S1' }],
-    ['série inconnue', { email: 'a@example.com', password: 'a-strong-passphrase', classId: 'terminale', seriesId: 'Z' }],
+    [
+      'classe inconnue',
+      { email: 'a@example.com', password: 'a-strong-passphrase', classId: 'cm2' },
+    ],
+    [
+      'Terminale sans série',
+      { email: 'a@example.com', password: 'a-strong-passphrase', classId: 'terminale' },
+    ],
+    [
+      'série au collège',
+      { email: 'a@example.com', password: 'a-strong-passphrase', classId: '3eme', seriesId: 'S1' },
+    ],
+    [
+      'série inconnue',
+      {
+        email: 'a@example.com',
+        password: 'a-strong-passphrase',
+        classId: 'terminale',
+        seriesId: 'Z',
+      },
+    ],
   ])('refuse une inscription sans classe valide (%s)', async (_label, body) => {
     const res = await POST(makeReq(body));
     expect(res.status).toBe(400);
@@ -165,7 +184,13 @@ describe('POST /api/auth/signup', () => {
     prismaMock.verificationCode.create.mockResolvedValue({} as never);
     prismaMock.user.update.mockResolvedValue({} as never);
 
-    await POST(makeReq({ email: 'pending@example.com', password: 'the-real-owner-passphrase', classId: '3eme' }));
+    await POST(
+      makeReq({
+        email: 'pending@example.com',
+        password: 'the-real-owner-passphrase',
+        classId: '3eme',
+      }),
+    );
 
     expect(prismaMock.user.update).toHaveBeenCalledTimes(1);
     const arg = prismaMock.user.update.mock.calls[0]![0];
@@ -183,12 +208,16 @@ describe('POST /api/auth/signup', () => {
       email: 'existing@example.com',
       emailVerifiedAt: new Date('2026-12-01T00:00:00Z'),
     } as never);
-    await POST(makeReq({ email: 'existing@example.com', password: 'a-strong-passphrase', classId: '3eme' }));
+    await POST(
+      makeReq({ email: 'existing@example.com', password: 'a-strong-passphrase', classId: '3eme' }),
+    );
     expect(prismaMock.user.update).not.toHaveBeenCalled();
   });
 
   it('rejects banned passwords with PASSWORD_BANNED before user lookup', async () => {
-    const res = await POST(makeReq({ email: 'foo@example.com', password: 'password', classId: '3eme' }));
+    const res = await POST(
+      makeReq({ email: 'foo@example.com', password: 'password', classId: '3eme' }),
+    );
     expect(res.status).toBe(400);
     const body = await res.json();
     expect(body.error).toBe('PASSWORD_BANNED');
@@ -196,7 +225,9 @@ describe('POST /api/auth/signup', () => {
   });
 
   it('rejects too-short passwords with PASSWORD_TOO_SHORT', async () => {
-    const res = await POST(makeReq({ email: 'foo@example.com', password: 'short', classId: '3eme' }));
+    const res = await POST(
+      makeReq({ email: 'foo@example.com', password: 'short', classId: '3eme' }),
+    );
     expect(res.status).toBe(400);
     const body = await res.json();
     expect(body.error).toBe('PASSWORD_TOO_SHORT');
@@ -205,7 +236,9 @@ describe('POST /api/auth/signup', () => {
   });
 
   it('returns VALIDATION_FAILED for malformed email', async () => {
-    const res = await POST(makeReq({ email: 'not-an-email', password: 'a-strong-passphrase', classId: '3eme' }));
+    const res = await POST(
+      makeReq({ email: 'not-an-email', password: 'a-strong-passphrase', classId: '3eme' }),
+    );
     expect(res.status).toBe(400);
     const body = await res.json();
     expect(body.error).toBe('VALIDATION_FAILED');
